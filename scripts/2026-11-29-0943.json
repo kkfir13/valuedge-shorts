@@ -1,0 +1,122 @@
+{
+  "slug": "2026-11-29-0943",
+  "title": "The Year Nobody Could Sell",
+  "film": true,
+  "seed": 17,
+  "tempo": 1.05,
+  "voice_label": "eleven:jackson-v4",
+  "beats": [
+    {
+      "text": "In nineteen fourteen, Wall Street stopped a crash by locking the doors."
+    },
+    {
+      "text": "Imagine it's July thirty-first. War just broke out in Europe."
+    },
+    {
+      "text": "Europeans are dumping American stocks to turn them into gold."
+    },
+    {
+      "text": "So the Stock Exchange just closes. For four and a half months."
+    },
+    {
+      "text": "Your shares have no price. Newspapers agree not to print one."
+    },
+    {
+      "text": "A few brokers trade in the street out back, cash only."
+    },
+    {
+      "text": "So what's your stock worth now?"
+    },
+    {
+      "text": "You see, think about your house."
+    },
+    {
+      "text": "Nobody shouts a price at your front door each morning."
+    },
+    {
+      "text": "It still has a roof, and rent coming in."
+    },
+    {
+      "text": "A price is just the last trade. The company keeps working anyway."
+    },
+    {
+      "text": "In December, the doors finally swing open."
+    },
+    {
+      "text": "And nineteen fifteen becomes the Dow's best year ever, up over eighty percent.",
+      "twist": true
+    },
+    {
+      "text": "Its best year ever came right after the market was locked shut.",
+      "finale": true
+    }
+  ],
+  "facts": [
+    {
+      "claim": "The NYSE closed on July 31, 1914, at the outbreak of World War I",
+      "sources": [
+        "https://users.nber.org/~confer/2003/URCDAE03/silber.pdf",
+        "https://www.history.com/this-day-in-history/november-28/new-york-stock-exchange-resumes-bond-trading",
+        "https://www.guinnessworldrecords.com/world-records/new-york-stock-exchange-longest-trading-suspension",
+        "https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf",
+        "https://www.advisorperspectives.com/articles/2014/07/29/the-great-war-the-nyse-and-a-legacy-of-strength"
+      ]
+    },
+    {
+      "claim": "Reason: European/foreign investors were selling US securities to raise money for the war and demand gold",
+      "sources": [
+        "https://w4.stern.nyu.edu/sternbusiness/spring_2007/triumphOf1914.html",
+        "https://www.history.com/this-day-in-history/november-28/new-york-stock-exchange-resumes-bond-trading",
+        "https://moneyweek.com/364124/12-december-1914-nyse-resumes-stock-trading",
+        "https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf"
+      ]
+    },
+    {
+      "claim": "Stock trading did not resume until December 12, 1914 (bonds Nov 28); about four and a half months, the longest closure in NYSE history",
+      "sources": [
+        "https://www.guinnessworldrecords.com/world-records/new-york-stock-exchange-longest-trading-suspension",
+        "https://w4.stern.nyu.edu/sternbusiness/spring_2007/triumphOf1914.html",
+        "https://dqydj.com/dow-jones-annual-return-rankings/",
+        "https://www.history.com/this-day-in-history/november-28/new-york-stock-exchange-resumes-bond-trading",
+        "https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf",
+        "https://moneyweek.com/364124/12-december-1914-nyse-resumes-stock-trading"
+      ]
+    },
+    {
+      "claim": "The NYSE persuaded newspapers not to publish off-exchange prices",
+      "sources": [
+        "https://users.nber.org/~confer/2003/URCDAE03/silber.pdf",
+        "https://www.advisorperspectives.com/articles/2014/07/29/the-great-war-the-nyse-and-a-legacy-of-strength"
+      ]
+    },
+    {
+      "claim": "An unofficial cash-only 'outlaw'/'gutter' market of brokers traded in New Street, right behind/next to the exchange",
+      "sources": [
+        "https://users.nber.org/~confer/2003/URCDAE03/silber.pdf",
+        "https://w4.stern.nyu.edu/sternbusiness/spring_2007/triumphOf1914.html",
+        "https://www.advisorperspectives.com/articles/2014/07/29/the-great-war-the-nyse-and-a-legacy-of-strength"
+      ]
+    },
+    {
+      "claim": "1915 was the Dow Jones Industrial Average's best calendar year on record, up 81.66%",
+      "sources": [
+        "https://www.guinnessworldrecords.com/world-records/74567-largest-percentage-gain-on-the-dow-jones-industrial-average-in-one-year",
+        "https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf",
+        "https://dqydj.com/dow-jones-annual-return-rankings/"
+      ]
+    }
+  ],
+  "caption": "July 31, 1914: war broke out in Europe and the New York Stock Exchange simply closed. For four and a half months your shares had no price.\nWhen it reopened, 1915 became the Dow's best year on record.\n\n#stockmarkethistory #1914 #longterminvesting #valueinvesting #investing #dowjones\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "yt_title": "1914: The Stock Market Closed for 4 Months. Then Came the Dow's Best Year Ever",
+  "sources": [
+    "https://users.nber.org/~confer/2003/URCDAE03/silber.pdf",
+    "https://w4.stern.nyu.edu/sternbusiness/spring_2007/triumphOf1914.html",
+    "https://www.history.com/this-day-in-history/november-28/new-york-stock-exchange-resumes-bond-trading",
+    "https://moneyweek.com/364124/12-december-1914-nyse-resumes-stock-trading",
+    "https://www.guinnessworldrecords.com/world-records/new-york-stock-exchange-longest-trading-suspension",
+    "https://www.guinnessworldrecords.com/world-records/74567-largest-percentage-gain-on-the-dow-jones-industrial-average-in-one-year",
+    "https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf",
+    "https://www.advisorperspectives.com/articles/2014/07/29/the-great-war-the-nyse-and-a-legacy-of-strength",
+    "https://dqydj.com/dow-jones-annual-return-rankings/"
+  ]
+}

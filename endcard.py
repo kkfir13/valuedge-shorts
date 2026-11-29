@@ -31,7 +31,10 @@ def avatar(d):
     av = None
     if os.path.exists(AVATAR):
         im = Image.open(AVATAR).convert("RGBA"); s = min(im.size)
-        im = im.crop(((im.width - s) // 2, (im.height - s) // 2, (im.width + s) // 2, (im.height + s) // 2)).resize((int(d), int(d)), Image.LANCZOS)
+        im = im.crop(((im.width - s) // 2, (im.height - s) // 2, (im.width + s) // 2, (im.height + s) // 2))
+        # a square logo reaches into its corners: pad it with its own background so the circle doesn't cut it
+        P = int(s * 1.28); bg = Image.new("RGBA", (P, P), im.getpixel((4, 4))); bg.paste(im, ((P - s) // 2, (P - s) // 2)); im = bg
+        im = im.resize((int(d), int(d)), Image.LANCZOS)
         mk = Image.new("L", im.size, 0); ImageDraw.Draw(mk).ellipse([0, 0, im.width - 1, im.height - 1], fill=255)
         im.putalpha(mk); av = im
     _AV[d] = av; return av
@@ -85,7 +88,7 @@ def frame(t, total):
     cd.rounded_rectangle([m, m, m + cw * SS, m + ch * SS], 56 * SS, fill=(255, 255, 255), outline=INK, width=6 * SS)
     # avatar
     ax, ay, ar = m + 130 * SS, m + 112 * SS, 78 * SS
-    cd.ellipse([ax - ar - 7 * SS, ay - ar - 7 * SS, ax + ar + 7 * SS, ay + ar + 7 * SS], fill=GREEN)
+    cd.ellipse([ax - ar - 7 * SS, ay - ar - 7 * SS, ax + ar + 7 * SS, ay + ar + 7 * SS], fill=INK if os.path.exists(AVATAR) else GREEN)
     av = avatar(2 * ar)
     if av is not None:
         card.alpha_composite(av, (int(ax - ar), int(ay - ar)))

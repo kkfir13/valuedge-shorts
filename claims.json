@@ -1,8 +1,14 @@
 [
-  {
-    "started": "2026-11-19T09:43:00+02:00",
-    "slug": "2026-11-19-0943",
-    "story": "Panic of 1792: William Duer's borrowed-money collapse and the Buttonwood Agreement two months later",
-    "theme": "leverage / birth of the NYSE"
-  }
+ {
+  "started": "2026-11-19T09:43:00+02:00",
+  "slug": "2026-11-19-0943",
+  "story": "Panic of 1792: William Duer's borrowed-money collapse and the Buttonwood Agreement two months later",
+  "theme": "leverage / birth of the NYSE"
+ },
+ {
+  "started": "2026-11-29T17:44:00+02:00",
+  "slug": "2026-11-29-1744",
+  "story": "1963 salad oil swindle: Allied Crude's Bayonne tanks were water under a slick of oil; American Express's warehouse subsidiary had vouched for it; AmEx paid $60M it didn't legally owe, stock fell $62 to $35, then passed its old price",
+  "theme": "fraud / scandal in a subsidiary vs a sound franchise"
+ }
 ]

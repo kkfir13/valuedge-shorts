@@ -1,0 +1,152 @@
+{
+  "slug": "2026-11-29-1744",
+  "title": "The Tanks Were Full of Water",
+  "film": true,
+  "seed": 23,
+  "tempo": 1.08,
+  "voice_label": "eleven:jackson-v4",
+  "beats": [
+    {
+      "text": "In nineteen sixty-three, salad oil nearly sank American Express."
+    },
+    {
+      "text": "Imagine lending to Tino De Angelis, against giant oil tanks in Bayonne, New Jersey."
+    },
+    {
+      "text": "American Express's warehouse arm vouches for the oil."
+    },
+    {
+      "text": "An inspector drops a tape measure in. Full!"
+    },
+    {
+      "text": "Under a thin slick of oil? Water."
+    },
+    {
+      "text": "His company goes bust. A hundred and fifty million dollars of oil? About six million was real."
+    },
+    {
+      "text": "American Express isn't legally liable. It offers sixty million anyway."
+    },
+    {
+      "text": "Its stock sinks from sixty-two to thirty-five dollars. Finished?"
+    },
+    {
+      "text": "You see, your favorite bakery's van rolls into a pond."
+    },
+    {
+      "text": "Do you stop buying the bread?"
+    },
+    {
+      "text": "The tanks were a sideline. The real business was trust: traveler's cheques and cards."
+    },
+    {
+      "text": "People bought even more cheques the next year."
+    },
+    {
+      "text": "Within three years, the shares beat their old price.",
+      "twist": true
+    },
+    {
+      "text": "The tanks were full of water. The business never was.",
+      "finale": true
+    },
+    {
+      "text": "Follow for another true market story tomorrow.",
+      "cta": true
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Tino De Angelis's Allied Crude Vegetable Oil Refining ran a tank farm / refinery in Bayonne, New Jersey; tanks many as tall as five-story buildings",
+      "sources": [
+        "https://content.time.com/time/subscriber/article/0,33009,898315-2,00.html",
+        "https://en.wikipedia.org/wiki/Tino_De_Angelis",
+        "https://www.todayifoundout.com/?p=43286",
+        "https://www.fortune.com/2024/09/22/warren-buffett-investing-strategy-american-express-stock-scandal"
+      ]
+    },
+    {
+      "claim": "He borrowed from 51 lenders against the oil as collateral",
+      "sources": [
+        "https://globalfinancialdata.com/the-fiftieth-anniversary-of-jfk-and-the-great-salad-oil-swindle",
+        "https://en.wikipedia.org/wiki/Tino_De_Angelis",
+        "https://www.todayifoundout.com/?p=43286"
+      ]
+    },
+    {
+      "claim": "An American Express warehousing subsidiary stored, inspected and vouched for the oil (warehouse receipts)",
+      "sources": [
+        "https://content.time.com/time/subscriber/article/0,33009,898315-2,00.html",
+        "https://time.com/archive/6636164/corporations-oil-vinegar-sugar",
+        "https://www.leagle.com/decision/1968890394f2d4961759",
+        "https://en.wikipedia.org/wiki/Salad_oil_scandal"
+      ]
+    },
+    {
+      "claim": "Inspection = climb to the top of a tank and measure down with a (weighted) tape",
+      "sources": [
+        "https://content.time.com/time/subscriber/article/0,33009,898315-2,00.html",
+        "https://www.todayifoundout.com/?p=43286"
+      ]
+    },
+    {
+      "claim": "Tanks held water topped by a thin slick of oil",
+      "sources": [
+        "https://content.time.com/time/subscriber/article/0,33009,898315-2,00.html",
+        "https://globalfinancialdata.com/the-fiftieth-anniversary-of-jfk-and-the-great-salad-oil-swindle",
+        "https://www.benzinga.com/government/21/05/21218856/wall-street-crime-and-punishment-the-salad-oil-scandal-of-1963",
+        "https://crossingwallstreet.com/?p=26332"
+      ]
+    },
+    {
+      "claim": "Allied filed for bankruptcy (Nov 19, 1963); supposed to have ~$150 million of oil collateral, only ~$6 million real",
+      "sources": [
+        "https://globalfinancialdata.com/the-fiftieth-anniversary-of-jfk-and-the-great-salad-oil-swindle",
+        "https://www.todayifoundout.com/?p=43286",
+        "https://crossingwallstreet.com/?p=26332"
+      ]
+    },
+    {
+      "claim": "American Express was not legally responsible for its subsidiary's claims but offered creditors $60 million",
+      "sources": [
+        "https://time.com/archive/6636164/corporations-oil-vinegar-sugar",
+        "https://en.wikipedia.org/wiki/Salad_oil_scandal",
+        "https://www.fortune.com/2024/09/22/warren-buffett-investing-strategy-american-express-stock-scandal"
+      ]
+    },
+    {
+      "claim": "AmEx stock fell from about $62 ($61.81) to about $35 ($35.31)",
+      "sources": [
+        "https://time.com/archive/6636164/corporations-oil-vinegar-sugar",
+        "https://www.fortune.com/2024/09/22/warren-buffett-investing-strategy-american-express-stock-scandal"
+      ]
+    },
+    {
+      "claim": "Travelers cheque sales rose in 1964 (TIME: +16% to ~$2.5bn; Fortune: +12%)",
+      "sources": [
+        "https://time.com/archive/6636164/corporations-oil-vinegar-sugar",
+        "https://www.fortune.com/2024/09/22/warren-buffett-investing-strategy-american-express-stock-scandal"
+      ]
+    },
+    {
+      "claim": "Within three years the stock passed its pre-scandal price (TIME Sept 1965: over $63 vs $62; Fortune: $92.50 about 2.5 years after mid-1964)",
+      "sources": [
+        "https://time.com/archive/6636164/corporations-oil-vinegar-sugar",
+        "https://www.fortune.com/2024/09/22/warren-buffett-investing-strategy-american-express-stock-scandal"
+      ]
+    }
+  ],
+  "caption": "1963: a New Jersey tank farm full of 'salad oil' was mostly water under a thin slick. American Express's warehouse arm had vouched for it, and its stock sank from $62 to $35.\nIt paid $60 million it didn't legally owe. People kept buying its traveler's cheques.\n\n#stockmarkethistory #valueinvesting #longterminvesting #investing #1963\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "yt_title": "The 1963 Salad Oil Swindle: Tanks Full of Water, and a Stock That Came Back",
+  "sources": [
+    "https://time.com/archive/6636164/corporations-oil-vinegar-sugar",
+    "https://content.time.com/time/subscriber/article/0,33009,898315-2,00.html",
+    "https://www.fortune.com/2024/09/22/warren-buffett-investing-strategy-american-express-stock-scandal",
+    "https://globalfinancialdata.com/the-fiftieth-anniversary-of-jfk-and-the-great-salad-oil-swindle",
+    "https://en.wikipedia.org/wiki/Salad_oil_scandal",
+    "https://en.wikipedia.org/wiki/Tino_De_Angelis",
+    "https://www.todayifoundout.com/?p=43286",
+    "https://www.leagle.com/decision/1968890394f2d4961759",
+    "https://crossingwallstreet.com/?p=26332"
+  ]
+}

@@ -2183,5 +2183,73 @@
    "wall:cut"
   ],
   "avg_shot_s": 2.03
+ },
+ {
+  "date": "2026-11-29",
+  "slug": "2026-11-29-1744",
+  "title": "The Tanks Were Full of Water",
+  "story": "1963 salad oil swindle: Tino De Angelis's Allied Crude Vegetable Oil Refining (Bayonne, N.J.) borrowed from 51 lenders against tanks that held water under a thin slick of oil, vouched for by American Express's warehousing subsidiary; Allied went bust Nov 19, 1963 (~$150M of oil collateral, ~$6M real); AmEx, not legally liable, offered $60M; stock fell ~$62 to ~$35; traveler's cheque sales still rose in 1964; shares passed the old price within three years",
+  "theme": "fraud / scandal in a subsidiary vs a sound franchise (trust)",
+  "sources": [
+   "https://time.com/archive/6636164/corporations-oil-vinegar-sugar",
+   "https://content.time.com/time/subscriber/article/0,33009,898315-2,00.html",
+   "https://www.fortune.com/2024/09/22/warren-buffett-investing-strategy-american-express-stock-scandal",
+   "https://globalfinancialdata.com/the-fiftieth-anniversary-of-jfk-and-the-great-salad-oil-swindle",
+   "https://en.wikipedia.org/wiki/Salad_oil_scandal",
+   "https://en.wikipedia.org/wiki/Tino_De_Angelis",
+   "https://www.todayifoundout.com/?p=43286",
+   "https://www.leagle.com/decision/1968890394f2d4961759",
+   "https://crossingwallstreet.com/?p=26332"
+  ],
+  "buffer": {
+   "instagram": "6b0c5269fdca5b4894e3d3c4",
+   "tiktok": "6b0c52697409e3e862917ea0",
+   "youtube": "6b0c526afdca5b4894e3d475"
+  },
+  "scheduled": "2026-11-30T16:30:00+02:00",
+  "retry": null,
+  "voice": "eleven:jackson-v4 (ElevenLabs Jackson, eleven_v4, tempo 1.08 to fit under 58 s; transcript matched 146/146)",
+  "cta": "Follow for another true market story tomorrow.",
+  "sets": [
+   "Bayonne tank farm (dusk/night): giant silver oil tanks with ladders, catwalk and hatch, pipes and a red valve wheel dripping oil on frame 0, ALLIED CRUDE VEGETABLE OIL sign that crashes down (BANKRUPT), a golden oil pool where a tiny marble 'AMERICAN EXPRESS' HQ sinks (GLUG!) next to a giant SALAD OIL bottle; inspector Hank drops a tape measure ('Full!'); finale: hatch geyser and the tank bursts on the last word (SPLOOSH!)",
+   "1963 lender's office: teak panels, teal carpet, money bag slid to Tino, warehouse receipt stamped VERIFIED",
+   "navy x-ray stage: one tank cut open — gold oil slick over blue water with a fish; a giant golden ghost tank ($150 MILLION) vs a tiny can ($6M REAL)",
+   "1963 boardroom: dark panels, red carpet, long table, chairman shrugs NOT LIABLE, $60,000,000 cheque slides across",
+   "orange stage with a giant brass elevator-style share-price dial: needle $62 -> $35, then back above the red OLD $62 mark (confetti), year calendar 1964-1966",
+   "village bakery with a pond (analogy): the FRESH BREAD van rolls into the pond (SPLASH!), customers still line up ('Two loaves!')",
+   "purple trust stage: tiny SIDELINE tank on a pedestal, giant glass TRUST jar filling with traveler's cheques and cards, 1963 vs 1964 cheque bars"
+  ],
+  "shots": [
+   "tanks:cut",
+   "tanks:cut",
+   "office:whip",
+   "office:cut",
+   "tanks:dissolve",
+   "office:cut",
+   "tanks:whip",
+   "tanks:cut",
+   "xray:zoom",
+   "tanks:smash",
+   "xray:whip",
+   "xray:cut",
+   "board:whip",
+   "board:cut",
+   "dial:whip",
+   "dial:cut",
+   "bakery:whip",
+   "bakery:cut",
+   "bakery:cut",
+   "trust:zoom",
+   "trust:cut",
+   "trust:cut",
+   "trust:dissolve",
+   "dial:whip",
+   "dial:cut",
+   "tanks:whip",
+   "tanks:cut",
+   "tanks:cut"
+  ],
+  "avg_shot_s": 2.08,
+  "duration_s": 57.97
  }
 ]

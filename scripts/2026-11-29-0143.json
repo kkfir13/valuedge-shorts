@@ -1,0 +1,136 @@
+{
+  "slug": "2026-11-29-0143",
+  "title": "The Safety Net That Sold You for a Penny",
+  "film": true,
+  "seed": 11,
+  "tempo": 1.05,
+  "voice_label": "eleven:jackson-v4",
+  "beats": [
+    {
+      "text": "On May sixth, twenty ten, a forty-dollar stock sold for one penny."
+    },
+    {
+      "text": "Imagine you own it."
+    },
+    {
+      "text": "Your stop-loss says: drop ten percent, and sell."
+    },
+    {
+      "text": "At two thirty-two, a fund's computer starts selling four billion dollars of futures, whatever the price."
+    },
+    {
+      "text": "In minutes, the Dow falls almost a thousand points."
+    },
+    {
+      "text": "Your stock slides. Your safety net fires."
+    },
+    {
+      "text": "And your shares sell for one cent."
+    },
+    {
+      "text": "How? Nothing about the company changed."
+    },
+    {
+      "text": "You see, a stop-loss doesn't mean sell at ten percent down. It means sell now, at any price."
+    },
+    {
+      "text": "Like yelling sold after every real bidder has gone home."
+    },
+    {
+      "text": "The only bids left were fake penny placeholders, never meant to be filled."
+    },
+    {
+      "text": "Your order grabbed one."
+    },
+    {
+      "text": "Minutes later, the stock was back near forty."
+    },
+    {
+      "text": "So the exchanges canceled every trade over sixty percent off. Yours too.",
+      "twist": true
+    },
+    {
+      "text": "But your neighbor sold fifty-nine percent down. His trade stood.",
+      "finale": true
+    }
+  ],
+  "facts": [
+    {
+      "claim": "May 6, 2010 (Thursday): stocks plunged and rebounded within minutes in the afternoon",
+      "sources": [
+        "https://www.sec.gov/files/marketevents-report.pdf",
+        "https://www.sec.gov/news/testimony/2010/ts051110mls.htm",
+        "https://www.kiplinger.com/article/investing/t052-c008-s001-lessons-from-the-may-6-flash-crash.html",
+        "https://www.npr.org/sections/money/2010/10/01/130272516/the-flash-crash-explained"
+      ]
+    },
+    {
+      "claim": "A stock that traded around $40 (Accenture, ~$40.13-$41) traded at one cent, then quickly returned near $40",
+      "sources": [
+        "https://www.sec.gov/news/testimony/2010/ts051110mls.htm",
+        "https://money.cnn.com/2010/05/06/markets/procter_and_gamble_stock/index.htm",
+        "https://fortune.com/2010/05/06/markets-turn-wild-and-wooly/",
+        "https://www.npr.org/sections/money/2010/10/01/130272516/the-flash-crash-explained"
+      ]
+    },
+    {
+      "claim": "At 2:32 p.m. a mutual fund firm started an automated program to sell 75,000 E-Mini futures contracts worth about $4.1 billion, executed without regard to price or time",
+      "sources": [
+        "https://www.sec.gov/files/marketevents-report.pdf",
+        "https://www.kiplinger.com/article/investing/t052-c008-s001-lessons-from-the-may-6-flash-crash.html",
+        "https://www.npr.org/sections/money/2010/10/01/130272516/the-flash-crash-explained"
+      ]
+    },
+    {
+      "claim": "The Dow fell to 9,872.57 at 2:47 p.m., down 9.16% (about 996 points from the prior close of 10,868.12); described as about 1,000 points",
+      "sources": [
+        "https://www.sec.gov/news/testimony/2010/ts051110mls.htm",
+        "https://money.cnn.com/2010/05/06/markets/procter_and_gamble_stock/index.htm",
+        "https://fortune.com/2010/05/06/markets-turn-wild-and-wooly/"
+      ]
+    },
+    {
+      "claim": "Stop-loss orders are triggered by price declines and turn into market orders (sell at any price); many retail stop-loss orders were triggered on May 6",
+      "sources": [
+        "https://www.sec.gov/news/testimony/2010/ts051110mls.htm",
+        "https://www.sec.gov/files/marketevents-report.pdf",
+        "https://www.kiplinger.com/article/investing/t052-c008-s001-lessons-from-the-may-6-flash-crash.html"
+      ]
+    },
+    {
+      "claim": "Stub quotes are placeholder quotes at absurd prices such as a penny, never meant to be executed, which were hit on May 6",
+      "sources": [
+        "https://www.sec.gov/news/testimony/2010/ts051110mls.htm",
+        "https://www.kiplinger.com/article/investing/t052-c008-s001-lessons-from-the-may-6-flash-crash.html",
+        "https://www.sec.gov/files/marketevents-report.pdf"
+      ]
+    },
+    {
+      "claim": "Individual stocks recovered within minutes (Accenture back to $39.57; stocks righted in about 20 minutes)",
+      "sources": [
+        "https://money.cnn.com/2010/05/06/markets/procter_and_gamble_stock/index.htm",
+        "https://www.kiplinger.com/article/investing/t052-c008-s001-lessons-from-the-may-6-flash-crash.html",
+        "https://www.sec.gov/files/marketevents-report.pdf"
+      ]
+    },
+    {
+      "claim": "Exchanges cancelled trades executed 2:40-3:00 p.m. at prices 60% or more away from the 2:40 p.m. price; over 20,000 trades cancelled; trades less than 60% away stood",
+      "sources": [
+        "https://www.sec.gov/files/marketevents-report.pdf",
+        "https://www.kiplinger.com/article/investing/t052-c008-s001-lessons-from-the-may-6-flash-crash.html",
+        "https://www.sec.gov/news/testimony/2010/ts051110mls.htm",
+        "https://money.cnn.com/2010/05/06/markets/procter_and_gamble_stock/index.htm"
+      ]
+    }
+  ],
+  "caption": "May 6, 2010: a $40 stock traded for one penny, and came back within minutes.\nStop-losses turned into sell-at-any-price orders and hit placeholder bids. Exchanges cancelled trades 60%+ off. The rest stood.\n\n#flashcrash #stoploss #stockmarkethistory #investing #longterminvesting #valueinvesting\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "yt_title": "The 2010 Flash Crash: How a Stop-Loss Sold a $40 Stock for One Penny",
+  "sources": [
+    "https://www.sec.gov/files/marketevents-report.pdf",
+    "https://www.sec.gov/news/testimony/2010/ts051110mls.htm",
+    "https://www.kiplinger.com/article/investing/t052-c008-s001-lessons-from-the-may-6-flash-crash.html",
+    "https://www.npr.org/sections/money/2010/10/01/130272516/the-flash-crash-explained",
+    "https://money.cnn.com/2010/05/06/markets/procter_and_gamble_stock/index.htm",
+    "https://fortune.com/2010/05/06/markets-turn-wild-and-wooly/"
+  ]
+}

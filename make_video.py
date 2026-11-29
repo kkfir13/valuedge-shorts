@@ -13,6 +13,7 @@ sys.path.insert(0, ROOT)
 import audio_lib as A
 
 FPS, SR = 30, 48000
+CARD_MIN_F = 54  # frames the follow end card needs (pop-in, tap at 0.78 s, "Following" held)
 VOICE_ID = os.environ.get("VOICE_ID", "CwhRBWXzGAHq8TQ4Fs17")  # ElevenLabs premade "Roger - Laid-Back, Casual, Resonant"
 VOICE_SETTINGS = {"stability": 0.55, "similarity_boost": 0.70}
 SHOT_LOC = {"vault": "vault", "crates": "porch", "rock": "chair", "empty_chair": "chair", "grow": "meadow", "rain": "hill", "finale": "hill",
@@ -239,6 +240,24 @@ def words_from_transcript(beats, tw, scale=1.0):
     return [{"w": w, "s": s / scale, "e": max(s, e) / scale} for w, (s, e) in zip(sw, S)]
 
 
+def cta_breath(beats, words, voice, dur, gap=0.55):
+    """The follow line comes right after the punch line in one TTS take, often with no pause. Open a short silence
+    between them (audio and word times) so the punch lands before the ask."""
+    if not beats[-1].get("cta"): return words, dur, voice
+    n = len(beats[-1]["text"].split()); i = len(words) - n
+    pe, cs = words[i - 1]["e"], words[i]["s"]
+    add = round(gap - (cs - pe), 3)
+    if add <= 0.03: return words, dur, voice
+    cut = (pe + cs) / 2; out = voice[:-4] + "_cta.mp3"  # a new file, so a reused voice.mp3 is never padded twice
+    sh(["ffmpeg", "-v", "error", "-y", "-i", voice, "-filter_complex",
+        f"[0]aresample=44100,aformat=channel_layouts=mono,asplit[x][y];[x]atrim=0:{cut:.3f},asetpts=N/SR/TB,afade=t=out:st={cut - 0.02:.3f}:d=0.02[a];"
+        f"[y]atrim=start={cut:.3f},asetpts=N/SR/TB,afade=t=in:d=0.02[b];aevalsrc=0:c=mono:s=44100:d={add:.3f}[z];[a][z][b]concat=n=3:v=0:a=1",
+        "-ar", "44100", "-b:a", "192k", out])
+    words = [w if k < i else {**w, "s": w["s"] + add, "e": w["e"] + add} for k, w in enumerate(words)]
+    print(f"cta: opened {add:.2f}s of silence before the follow line")
+    return words, duration(out), out
+
+
 # ---------------- board ----------------
 def build_board(script, words, dur):
     beats, wi = [], 0
@@ -279,11 +298,13 @@ def film_timing(script, words, dur):
     for i, b in enumerate(script["beats"]):
         n = len(b["text"].split()); bw = words[wi:wi + n]; wi += n
         if len(bw) < n: raise SystemExit(f"timing mismatch in beat {i}")
-        beats.append({"text": b["text"], "twist": bool(b.get("twist")), "finale": bool(b.get("finale")), "_s": bw[0]["s"], "_e": bw[-1]["e"], "_words": bw})
+        beats.append({"text": b["text"], "twist": bool(b.get("twist")), "finale": bool(b.get("finale")), "cta": bool(b.get("cta")), "_s": bw[0]["s"], "_e": bw[-1]["e"], "_words": bw})
+    if any(bt["cta"] for bt in beats[:-1]): raise SystemExit("the cta beat must be the last beat")
     N = int(math.ceil((dur + 0.6) * FPS))
+    if beats[-1]["cta"]: N = max(N, round(beats[-1]["_s"] * FPS) - 4 + CARD_MIN_F)  # the follow card needs time for its tap
     for i, bt in enumerate(beats): bt["a"] = 0 if i == 0 else max(beats[i - 1]["a"] + 8, round(bt["_s"] * FPS) - 2)
     for i, bt in enumerate(beats): bt["b"] = beats[i + 1]["a"] if i + 1 < len(beats) else N
-    timing = {"fps": FPS, "frames": N, "beats": [{"a": bt["a"], "b": bt["b"], "text": bt["text"],
+    timing = {"fps": FPS, "frames": N, "beats": [{"a": bt["a"], "b": bt["b"], "text": bt["text"], **({"cta": True} if bt["cta"] else {}),
               "words": [{"w": w["w"], "f": round(w["s"] * FPS), "e": round(w["e"] * FPS)} for w in bt["_words"]]} for bt in beats]}
     board = {"frames": N, "seed": script.get("seed", 0),
              "beats": [{"a": bt["a"], "b": bt["b"], "twist": bt["twist"], "shot": "finale" if bt["finale"] else "film",
@@ -418,11 +439,22 @@ def film_main(a, script, slug, work, voice, words, dur):
     t0 = time.time()
     render(None, f"{work}/frames", N, a.scale, a.procs, film=film, manifest=man)
     M = json.load(open(man))
+    card_f = max(0, round(beats[-1]["_s"] * FPS) - 4) if beats[-1]["cta"] else None
+    if card_f is not None:  # follow end card: pop-in sound, then the tap
+        import endcard
+        M["cues"] = [c for c in M["cues"] if c[1] < card_f] + [["card", card_f], ["tap", card_f + round(endcard.TAP_T * FPS)]]
     levels = make_audio(board, [], voice, work, cues=M["cues"])
     cues = captions(beats, N / FPS, work, f"{ROOT}/out/{slug}.srt")
     mp4 = f"{ROOT}/out/{slug}.mp4"
-    sh(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", f"{work}/frames/f%04d.jpg", "-i", f"{work}/master.wav",
-        "-map", "0:v:0", "-map", "1:a:0", "-vf", f"scale=1080:1920:flags=lanczos,ass={work}/subs.ass", "-c:v", "libx264", "-preset", "veryfast",
+    if card_f is not None:
+        shutil.rmtree(f"{work}/card", ignore_errors=True); pat = endcard.render(f"{work}/card", N - card_f, FPS)
+        vin = ["-framerate", str(FPS), "-i", pat]
+        vf = ["-filter_complex", f"[0:v]scale=1080:1920:flags=lanczos[b];[2:v]setpts=PTS+{card_f / FPS:.4f}/TB[c];"
+              f"[b][c]overlay=0:{endcard.CARD_Y}:eof_action=pass[o];[o]ass={work}/subs.ass[v]", "-map", "[v]"]
+    else:
+        vin, vf = [], ["-map", "0:v:0", "-vf", f"scale=1080:1920:flags=lanczos,ass={work}/subs.ass"]
+    sh(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", f"{work}/frames/f%04d.jpg", "-i", f"{work}/master.wav", *vin,
+        *vf, "-map", "1:a:0", "-c:v", "libx264", "-preset", "veryfast",
         "-crf", "20", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "192k", "-shortest", mp4])
     qa = subprocess.run(["ffmpeg", "-hide_banner", "-i", mp4, "-vf", "freezedetect=n=0.0005:d=0.4,blackdetect=d=0.05:pix_th=0.05",
                          "-af", "ebur128=framelog=quiet", "-f", "null", "-"], capture_output=True, text=True).stderr
@@ -432,7 +464,7 @@ def film_main(a, script, slug, work, voice, words, dur):
             "freezes": re.findall(r"freeze_duration: ([\d.]+)", qa), "black": re.findall(r"black_start:([\d.]+)", qa),
             "lufs": (re.findall(r"I:\s+(-?[\d.]+) LUFS", qa) or [None])[-1], "render_s": round(time.time() - t0), "captions": len(cues),
             "mode": "film", "shots": [f"{s['set']}:{s['trans']}" + (f":{s['name']}" if s.get("name") else "") for s in M["shots"]],
-            "sets": sorted(set(s["set"] for s in M["shots"])), "avg_shot_s": round(sum(sl) / len(sl) / FPS, 2), "sfx_cues": len(M["cues"]),
+            "sets": sorted(set(s["set"] for s in M["shots"])), "cta": beats[-1]["text"] if beats[-1]["cta"] else None, "avg_shot_s": round(sum(sl) / len(sl) / FPS, 2), "sfx_cues": len(M["cues"]),
             "narrator": script.get("voice_label") or ("file:" + os.path.basename(a.voice) if a.voice else (script.get("narrator") or KOKORO_VOICE) if a.tts == "kokoro" else "eleven:roger")}
     json.dump(meta, open(f"{ROOT}/out/{slug}.json", "w"), indent=1)
     print(json.dumps(meta))
@@ -471,7 +503,9 @@ def main():
         else: al = eleven(text, voice, float(script.get("speed", 1.08))); json.dump(al, open(f"{work}/align.json", "w"))
         dur = duration(voice)
         words = words_from_alignment(text, al) if al else words_from_silence(script["beats"], speech_segments(voice))
-    if script.get("film"): return film_main(a, script, slug, work, voice, words, dur)
+    if script.get("film"):
+        words, dur, voice = cta_breath(script["beats"], words, voice, dur)
+        return film_main(a, script, slug, work, voice, words, dur)
     board, beats, flashes = build_board(script, words, dur)
     bname = f"boards/{slug}.json"; os.makedirs(f"{ROOT}/web/boards", exist_ok=True)
     json.dump(board, open(f"{ROOT}/web/{bname}", "w"), indent=1)

@@ -54,7 +54,8 @@ The scheduled task fires every 4 hours, and runs can also be started by hand. A 
 - **No template videos.** Each story gets its own worlds, built for it in its film module (section 3): the places where it
   really happened, period costumes, a cast dressed for the part, props and signs from the story, and a metaphor set for the
   mechanism. Compare against the last entries in `posted.json` (`sets`, `shots`) and never reuse a recent set idea or opening.
-- Each post caption ends with: `Not financial advice. Stories for long-term investors. valuedge.app`
+- Each post caption's second-to-last line is a follow line in your own words (e.g. `Follow for a true market story every
+  day.`), then it ends with: `Not financial advice. Stories for long-term investors. valuedge.app`
 
 ## 1b. What a 10-million-view short does (studied 2026-11-16: "Why the Second Draw Always Wins", 56 s, same art style)
 Measured, not guessed: 219 words in 56 s (3.9 words/s); a new picture every ~2 s; one-word captions; hook action on frame 0.
@@ -90,7 +91,8 @@ The narration lives in the script; the pictures live in a **film module** you wr
     "beats": [
     {"text": "Scientists once thought one marshmallow could predict a child's future."},
     {"text": "Same test. Same marshmallow. Four times the patience.", "twist": true},
-    {"text": "And nobody waits for a promise they don't believe.", "finale": true}
+    {"text": "And nobody waits for a promise they don't believe.", "finale": true},
+    {"text": "Follow for tomorrow's true market story.", "cta": true}
   ],
   "facts": [{"claim": "...", "sources": ["url", "url"]}],
   "caption": "2–4 short lines + 3–6 hashtags + the disclaimer line",
@@ -98,10 +100,19 @@ The narration lives in the script; the pictures live in a **film module** you wr
   "sources": ["https://…", "https://…"]
 }
 ```
-- Beats are sentences (or two short ones), 12–18 of them, **125–150 spoken words** → 48–60 s with the Jackson voice
-  (section 4). Every word must earn its place: short, concrete, spoken sentences.
+- Beats are sentences (or two short ones), 12–18 of them, **120–142 spoken words of story** plus the follow line → 48–60 s
+  with the Jackson voice (section 4). Every word must earn its place: short, concrete, spoken sentences.
 - `twist: true` stops the music on that beat (put it on the line before the payoff). `finale: true` on the last beat adds the
   closing chord on its last word. No shot fields in the script — staging is all in the film module.
+- **The follow ending (owner's request 2026-11-29: turn viewers into followers in the last 1–2 s).** After the punch line
+  (`finale`), one more beat with `"cta": true`, 4–7 words, spoken by the same voice in the same take. It promises the
+  next story; it never summarises or moralises. Pick a line not used in the last three `posted.json` entries (`cta`), e.g.
+  "Follow for tomorrow's true market story." / "Follow. Tomorrow's story is even stranger." / "Follow, and tomorrow I'll
+  tell you another one." / "Follow for one more true story tomorrow." — or write a fresh one that teases this story's
+  theme ("Follow. Tomorrow, the crash nobody saw coming." only if tomorrow's queued story really is about that).
+  make_video does the rest automatically: it opens a ~0.5 s silence between the punch and the follow line so the punch
+  lands, and overlays the follow card (endcard.py: the ValuEdge chip pops in, a cartoon glove taps "+ Follow", it flips to
+  "Following ✓", with a pop and a ding). The card covers 24–42 % of the frame height.
 - Write it with the cartoon-audio-short skill's Stage 2 and Stage 3 rules (invoke `anthropic-skills:cartoon-audio-short`
   when available; its Stage 4 build kit is replaced by this repo). Formula: (1) Hook — sentence 1, the absurd/wrong-sounding
   fact, no setup; (2) Setting — when, where, who, one concrete detail; (3) Escalation — each beat bigger, one exaggeration
@@ -135,7 +146,12 @@ The narration lives in the script; the pictures live in a **film module** you wr
   giant object on a stage, a map, a time tunnel…). Vary light per corner (`desert`, `golden`, `sunset`, `night`, `neon`,
   `storm`, `cold`, `interior`, `lamp`, `office`, `mind`, `dream`, `danger`, `K.backdrop(colour)`).
 - 4–7 sets per video, 22–30 shots, average shot 1.5–2.2 s, no shot longer than 3.5 s; at least 3 whips/dissolves, one
-  push-through (`zoom`) into the metaphor set, and a physical payoff (impact/chomp/crash/door slam) on the last word.
+  push-through (`zoom`) into the metaphor set, and a physical payoff (impact/chomp/crash/door slam) on the punch line's
+  last word.
+- **The follow shot (the `cta` beat, `T` marks it `cta: true`; it runs to the last frame):** cut on "Follow" to one calm
+  shot in the story's own world — the everyman (or the story's hero object) faces the camera with a pleased face and
+  points up at the card (`prop: "up"`), framed in the lower half of the picture. Keep the band 24–42 % from the top clear
+  of faces and text (the card sits there), no pops or speech bubbles in this shot, and no new set.
 - A named everyman (in dialogue or visibly, never a living real person), 1–3 speech bubbles max 5 words each, and facial
   expressions that change with the story. No living people, no logos, no politics, nothing graphic or violent.
 
@@ -213,7 +229,7 @@ python3 make_video.py scripts/<slug>.json --tts kokoro                        # 
   with `FILM=films/<slug>.js TIMING=films/<slug>.timing.json SCALE=0.5 node render.mjs /tmp/chk "120,124,128"` if unsure.
 - The full build renders in the background (run it with nohup, poll the log). Sound effects come automatically from
   pops, kicks and transitions; music sits 16 dB under the voice (owner's choice), SFX 6 dB under; burned-in captions +
-  valuedge.app mark. QA in out/<slug>.json: duration 45–60 s, freezes and black empty, LUFS ≈ −14, `avg_shot_s` ≤ 2.3.
+  valuedge.app mark. QA in out/<slug>.json: `cta` is the follow line (not null), duration 45–60 s, freezes and black empty, LUFS ≈ −14, `avg_shot_s` ≤ 2.3.
 - **Voice — ElevenLabs "Jackson" on the eleven_v4 model (owner's choice 2026-11-17: the most human-sounding of the
   tested voices; paid Starter plan), Kokoro only as the fallback:**
   1. ElevenLabs connector `account_get_usage`: if `character_limit − character_count` is below the narration length + 300,
@@ -230,7 +246,7 @@ python3 make_video.py scripts/<slug>.json --tts kokoro                        # 
      `--voice work/<slug>/eleven.mp3 --words work/<slug>/words.json` instead of `--tts kokoro`. make_video prints
      "transcript matched N/N words" — it must match at least 95 %; without `--words` it falls back to guessing word times
      from pauses (that guess was up to 2 s off and made captions, cuts and pops drift — never ship that). Jackson reads at ≈2.4 words/s, so the script is
-     125–150 words and lands at 48–60 s. **Naturalness beats speed**: never set tempo above 1.08 (heavier time-stretching
+     120–142 words of story plus the follow line and lands at 48–60 s. **Naturalness beats speed**: never set tempo above 1.08 (heavier time-stretching
      is what made the earlier Roger videos sound synthetic); if the narration is too long, cut words instead.
   4. Fallback when the plan is out of characters, the generation fails, or the download is refused: `--tts kokoro`
      (`am_fenrir`), and say which voice was used and why in the run's report.
@@ -254,4 +270,4 @@ python3 make_video.py scripts/<slug>.json --tts kokoro                        # 
    already has 2 YouTube posts (scheduled or sent); if YouTube still rejects it, retry YouTube alone once at the next free slot.
 3. Append the story to `posted.json` (date, slug, title, sources, Buffer post ids, `sets` = the set ideas you built (short
    descriptions such as "nursery playroom", "pink candy stage", "mind control room"), `shots` and `avg_shot_s` from
-   out/<slug>.json, narrator) and commit the script, `web/films/<slug>.js`, its timing JSON and posted.json to `main`.
+   out/<slug>.json, narrator, `cta` = the follow line) and commit the script, `web/films/<slug>.js`, its timing JSON and posted.json to `main`.

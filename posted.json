@@ -2314,5 +2314,67 @@
    "shop:cut"
   ],
   "avg_shot_s": 2.2
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "2026-11-30-0944",
+  "title": "The Shout That Held for an Afternoon",
+  "yt_title": "One Shout Tried to Stop the 1929 Crash. It Worked for an Afternoon.",
+  "story": "Black Thursday, Oct 24 1929: ticker ~4 h late; bankers' pool at J.P. Morgan; ~1:30 pm Richard Whitney (acting NYSE president) bid 205 for 10,000 U.S. Steel at Post 2 (Steel ~190); prices bounced that afternoon; Dow -13% Oct 28, -12% Oct 29; Dow 41.22 on July 8 1932, -89% from 381.17",
+  "theme": "confidence bid vs. business value (price vs. earnings)",
+  "sources": [
+   "https://content.time.com/time/subscriber/article/0,33009,965876-2,00.html",
+   "https://historynet.com/wall-street-embezzler-richard-whitney/",
+   "https://www.pbs.org/wgbh/americanexperience/features/crash-selected-wall-street-chronology/",
+   "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+   "https://time.com/archive/6913583/the-crash-of-1929",
+   "https://time.com/5707876/1929-wall-street-crash/",
+   "https://moneyweek.com/328900/8-july-1932-the-dow-jones-industrial-average-hits-rock-bottom"
+  ],
+  "buffer": {
+   "instagram": "6b0d335cc1f25bc86533a962",
+   "tiktok": "6b0d335d15035160ec1591ee",
+   "youtube": "6b0d335e11708d9fc891820a"
+  },
+  "scheduled": "2026-12-01T08:30:00+02:00",
+  "voice": "ElevenLabs Jackson eleven_v4 (tempo 1.05, transcript matched 131/131)",
+  "duration": 55.733333,
+  "cta": "Follow. Tomorrow's story is even stranger.",
+  "sets": [
+   "1929 NYSE trading floor: tall sage-green hall, plank floor littered with order slips, octagonal wooden POST 2 · U.S. STEEL booth with gold poles and a flip price board (205→198→190 red, back to 205 green), big NEW YORK STOCK EXCHANGE wall board; frame 0 slips raining as the camera cranes down onto the post; Whitney (black suit) bids '205 for 10,000!'; cheering bowler-hat traders; sunset; empty night version in JULY 1932 with Lou sweeping and the wall board DOW JONES 381 → 41, −89%",
+   "brokerage customers' room: brown wallpaper, purple carpet, rows of chairs, crawling ticker-tape band, big wall clock spinning (4 HOURS LATE), green chalkboard DOW JONES AVERAGE with MON OCT 28 −13% / TUE OCT 29 −12% (storm light)",
+   "J.P. Morgan partners' room: dark wood panels, red rug, long table, top-hatted bankers, money bags hopping into a brass POOL pot, 23 WALL ST. plaque, BUYING POOL",
+   "Lou's 1929 kitchen (analogy): cream tiles, red/white checker floor, a sagging STOCKS shelf of jars Lou props up by hand (SAGGING, PUSH!); payoff: an EARNINGS bracket hammered in with a mallet, BANG! on 'years.'; follow shot",
+   "sky-blue balloon stage (metaphor): a blue BID pump inflating a red PRICE balloon tied to a PROFITS crate that never moves (SAME); dusk version where Whitney pumps and the balloon sags back on 'afternoon.'"
+  ],
+  "shots": [
+   "floor:cut",
+   "floor:whip",
+   "floor:whip",
+   "floor:cut",
+   "tape:whip",
+   "tape:cut",
+   "morgan:whip",
+   "morgan:cut",
+   "floor:dissolve",
+   "floor:cut",
+   "floor:cut",
+   "floor:smash",
+   "floor:whip",
+   "floor:cut",
+   "floor:dissolve",
+   "tape:flash",
+   "tape:cut",
+   "kitchen:zoom",
+   "kitchen:cut",
+   "balloon:whip",
+   "balloon:cut",
+   "floor:dip",
+   "floor:cut",
+   "balloon:whip",
+   "kitchen:whip",
+   "kitchen:cut"
+  ],
+  "avg_shot_s": 2.14
  }
 ]

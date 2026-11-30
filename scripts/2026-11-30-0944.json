@@ -1,0 +1,125 @@
+{
+ "slug": "2026-11-30-0944",
+ "title": "The Shout That Held for an Afternoon",
+ "film": true,
+ "seed": 7,
+ "tempo": 1.05,
+ "voice_label": "eleven:jackson-v4",
+ "beats": [
+  {
+   "text": "In nineteen twenty-nine, Wall Street tried stopping a crash with one shout."
+  },
+  {
+   "text": "October twenty-fourth. You're on the exchange floor."
+  },
+  {
+   "text": "The ticker runs four hours late."
+  },
+  {
+   "text": "The big bankers huddle at J.P. Morgan."
+  },
+  {
+   "text": "Their man Richard Whitney marches to the U.S. Steel post."
+  },
+  {
+   "text": "Steel's under two hundred. He bids two hundred five, ten thousand shares!"
+  },
+  {
+   "text": "The crowd roars. Prices bounce back."
+  },
+  {
+   "text": "Did one shout save the market?"
+  },
+  {
+   "text": "Four days later, the Dow drops thirteen percent. Next day, twelve more."
+  },
+  {
+   "text": "You see, it's like propping up a sagging shelf."
+  },
+  {
+   "text": "It stays up only while you push."
+  },
+  {
+   "text": "A bid moves the price. Not the profits."
+  },
+  {
+   "text": "By July nineteen thirty-two, the Dow was down eighty-nine percent.",
+   "twist": true
+  },
+  {
+   "text": "A shout holds a price for an afternoon. Earnings hold it for years.",
+   "finale": true
+  },
+  {
+   "text": "Follow. Tomorrow's story is even stranger.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Black Thursday was October 24, 1929; record volume about 12.9-13 million shares",
+   "sources": [
+    "https://www.pbs.org/wgbh/americanexperience/features/crash-selected-wall-street-chronology/",
+    "https://content.time.com/time/subscriber/article/0,33009,965876-2,00.html",
+    "https://time.com/archive/6913583/the-crash-of-1929"
+   ]
+  },
+  {
+   "claim": "The ticker ran about four hours late that day",
+   "sources": [
+    "https://www.pbs.org/wgbh/americanexperience/features/crash-selected-wall-street-chronology/",
+    "https://time.com/archive/6913583/the-crash-of-1929"
+   ]
+  },
+  {
+   "claim": "Leading bankers met at J.P. Morgan & Co. around noon and formed a buying pool",
+   "sources": [
+    "https://content.time.com/time/subscriber/article/0,33009,965876-2,00.html",
+    "https://time.com/5707876/1929-wall-street-crash/",
+    "https://historynet.com/wall-street-embezzler-richard-whitney/"
+   ]
+  },
+  {
+   "claim": "At about 1:30 p.m. Richard Whitney, acting president of the NYSE, went to Post No. 2 (U.S. Steel) and bid 205 for 10,000 shares; Steel had slid below 200 (to about 190)",
+   "sources": [
+    "https://content.time.com/time/subscriber/article/0,33009,965876-2,00.html",
+    "https://historynet.com/wall-street-embezzler-richard-whitney/"
+   ]
+  },
+  {
+   "claim": "Prices rebounded that afternoon, closing near the previous day's level",
+   "sources": [
+    "https://time.com/5707876/1929-wall-street-crash/",
+    "https://content.time.com/time/subscriber/article/0,33009,965876-2,00.html",
+    "https://www.digitalhistory.uh.edu/disp_textbook.cfm?smtID=2&psid=3431"
+   ]
+  },
+  {
+   "claim": "Dow fell about 13% on Monday Oct 28 and about 12% on Tuesday Oct 29, 1929",
+   "sources": [
+    "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+    "https://time.com/archive/6913583/the-crash-of-1929"
+   ]
+  },
+  {
+   "claim": "Dow closed at 41.22 on July 8, 1932, about 89% below its Sept 3, 1929 peak of 381.17",
+   "sources": [
+    "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+    "https://moneyweek.com/328900/8-july-1932-the-dow-jones-industrial-average-hits-rock-bottom",
+    "https://www.fool.com/investing/general/2013/07/08/the-end-of-the-worst-crash-in-history.aspx",
+    "https://www.guinnessworldrecords.com/world-records/68799-lowest-closing-on-the-dow-jones-industrial-average"
+   ]
+  }
+ ],
+ "caption": "October 24, 1929: with the ticker four hours behind, Richard Whitney walked to the U.S. Steel post and bid $205 for 10,000 shares. Prices bounced back that afternoon.\nFour days later the Dow fell 13%, and 12% more the next day. By July 1932 it was down 89%.\n\n#stockmarkethistory #1929crash #blackthursday #valueinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "One Shout Tried to Stop the 1929 Crash. It Worked for an Afternoon.",
+ "sources": [
+  "https://content.time.com/time/subscriber/article/0,33009,965876-2,00.html",
+  "https://historynet.com/wall-street-embezzler-richard-whitney/",
+  "https://www.pbs.org/wgbh/americanexperience/features/crash-selected-wall-street-chronology/",
+  "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+  "https://time.com/archive/6913583/the-crash-of-1929",
+  "https://time.com/5707876/1929-wall-street-crash/",
+  "https://moneyweek.com/328900/8-july-1932-the-dow-jones-industrial-average-hits-rock-bottom"
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "slug": "2026-11-30-0143",
+ "title": "He Couldn't Print the Gold",
+ "film": true,
+ "seed": 31,
+ "tempo": 1.08,
+ "voice_label": "eleven:jackson-v4",
+ "beats": [
+  {
+   "text": "Your stock rises twenty times in a year. Then owning gold becomes a crime."
+  },
+  {
+   "text": "Paris, seventeen nineteen. John Law's Mississippi Company sells a dream of Louisiana gold."
+  },
+  {
+   "text": "May: five hundred livres a share. December: ten thousand."
+  },
+  {
+   "text": "How does a swamp become the world's hottest stock?"
+  },
+  {
+   "text": "Six thousand poor Parisians parade shovels, as if off to the mines."
+  },
+  {
+   "text": "You, Pierre the wigmaker, buy. Right at the top."
+  },
+  {
+   "text": "You see, picture a banker who prints money whenever you buy."
+  },
+  {
+   "text": "Law's bank printed notes and bought shares at a fixed, high price."
+  },
+  {
+   "text": "More paper, higher prices."
+  },
+  {
+   "text": "So you ask for gold instead."
+  },
+  {
+   "text": "February, seventeen twenty: nobody may keep over five hundred livres in coin."
+  },
+  {
+   "text": "By next December, your share's worth a thousand. Law flees France.",
+   "twist": true
+  },
+  {
+   "text": "He could print the price. He couldn't print the gold.",
+   "finale": true
+  },
+  {
+   "text": "Follow for tomorrow's true story.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Mississippi Company shares went from about 500 livres (May 1719 / start of 1719) to 10,000 livres by late December 1719 (about twenty times)",
+   "sources": [
+    "https://www.aeaweb.org/annual_mtg_papers/2007/0106_1015_1204.pdf",
+    "https://mshistory.mdah.ms.gov/issue/john-law-and-the-mississippi-bubble-1718-1720",
+    "https://hnoc.org/publishing/first-draft/the-rise-and-fall-of-john-law"
+   ]
+  },
+  {
+   "claim": "The company was John Law's; its Louisiana land was rumoured to hold gold and silver",
+   "sources": [
+    "https://mshistory.mdah.ms.gov/issue/john-law-and-the-mississippi-bubble-1718-1720",
+    "https://www.winton.com/longer-view/the-mississippi-bubble",
+    "https://gallica.bnf.fr/dossiers/html/dossiers/FranceAmerique/en/D2/T2-2-3-b.htm"
+   ]
+  },
+  {
+   "claim": "About 6,000 poor Parisians were conscripted and paraded through Paris with shovels/mining tools as if leaving for Louisiana's gold mines",
+   "sources": [
+    "https://www.winton.com/longer-view/the-mississippi-bubble",
+    "https://genehoots.substack.com/p/the-mississippi-scheme-1716-1721-c64"
+   ]
+  },
+  {
+   "claim": "The Banque Royale's paper notes were made legal tender; the bank pegged the share price at a fixed level above market (9,000 livres, 5 March 1720), exchanging new notes for shares, causing a massive note issue",
+   "sources": [
+    "https://www.winton.com/longer-view/the-mississippi-bubble",
+    "https://www.aeaweb.org/annual_mtg_papers/2007/0106_1015_1204.pdf",
+    "https://mshistory.mdah.ms.gov/issue/john-law-and-the-mississippi-bubble-1718-1720"
+   ]
+  },
+  {
+   "claim": "An edict of February 1720 forbade anyone to hold more than 500 livres in coin (possession of gold made illegal)",
+   "sources": [
+    "https://www.winton.com/longer-view/the-mississippi-bubble",
+    "https://genehoots.substack.com/p/the-mississippi-scheme-1716-1721-c64",
+    "https://www.aeaweb.org/annual_mtg_papers/2007/0106_1015_1204.pdf"
+   ]
+  },
+  {
+   "claim": "By December 1720 the share price had fallen to 1,000 livres",
+   "sources": [
+    "https://www.winton.com/longer-view/the-mississippi-bubble",
+    "https://mshistory.mdah.ms.gov/issue/john-law-and-the-mississippi-bubble-1718-1720"
+   ]
+  },
+  {
+   "claim": "John Law fled France in December 1720",
+   "sources": [
+    "https://www.winton.com/longer-view/the-mississippi-bubble",
+    "https://hnoc.org/publishing/first-draft/the-rise-and-fall-of-john-law",
+    "https://gallica.bnf.fr/dossiers/html/dossiers/FranceAmerique/en/D2/T2-2-3-b.htm",
+    "https://www.aeaweb.org/annual_mtg_papers/2007/0106_1015_1204.pdf"
+   ]
+  }
+ ],
+ "caption": "Paris, 1719: John Law's Mississippi Company went from 500 livres a share to 10,000 in seven months, bought with paper notes his own bank printed.\nWhen people wanted gold instead, holding more than 500 livres in coin became illegal. By December 1720 shares were at 1,000 and Law had fled France.\n\n#stockmarkethistory #bubbles #mississippibubble #valueinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1720: The Stock Bubble Paid for With Printed Paper, and the Gold Nobody Could Keep",
+ "sources": [
+  "https://www.aeaweb.org/annual_mtg_papers/2007/0106_1015_1204.pdf",
+  "https://mshistory.mdah.ms.gov/issue/john-law-and-the-mississippi-bubble-1718-1720",
+  "https://www.winton.com/longer-view/the-mississippi-bubble",
+  "https://hnoc.org/publishing/first-draft/the-rise-and-fall-of-john-law",
+  "https://gallica.bnf.fr/dossiers/html/dossiers/FranceAmerique/en/D2/T2-2-3-b.htm",
+  "https://genehoots.substack.com/p/the-mississippi-scheme-1716-1721-c64"
+ ]
+}

@@ -2251,5 +2251,68 @@
   ],
   "avg_shot_s": 2.08,
   "duration_s": 57.97
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "2026-11-30-0143",
+  "title": "He Couldn't Print the Gold",
+  "yt_title": "1720: The Stock Bubble Paid for With Printed Paper, and the Gold Nobody Could Keep",
+  "story": "Mississippi Bubble: John Law's Mississippi Company shares ~500 livres (May 1719) -> 10,000 (Dec 1719); 6,000 poor Parisians paraded with shovels as if leaving for Louisiana gold mines; Law's royal bank printed notes and bought shares at a fixed high price; Feb 1720 edict: nobody may keep more than 500 livres in coin; shares 1,000 by Dec 1720 and Law fled France. Board-game banker analogy.",
+  "theme": "bubble fuelled by printed money / price measured in paper",
+  "sources": [
+   "https://www.aeaweb.org/annual_mtg_papers/2007/0106_1015_1204.pdf",
+   "https://mshistory.mdah.ms.gov/issue/john-law-and-the-mississippi-bubble-1718-1720",
+   "https://www.winton.com/longer-view/the-mississippi-bubble",
+   "https://hnoc.org/publishing/first-draft/the-rise-and-fall-of-john-law",
+   "https://gallica.bnf.fr/dossiers/html/dossiers/FranceAmerique/en/D2/T2-2-3-b.htm",
+   "https://genehoots.substack.com/p/the-mississippi-scheme-1716-1721-c64"
+  ],
+  "buffer": {
+   "instagram": "6b0cc2e43e3c740122fde572",
+   "tiktok": "6b0cc2e57409e3e862c6f732",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-01T00:30:00+02:00",
+  "retry": null,
+  "voice": "eleven:jackson-v4 (ElevenLabs Jackson, eleven_v4, tempo 1.08; transcript matched 137/137; first take at 142 words ran 63 s and was not used, text cut and regenerated once)",
+  "duration": 57.2,
+  "cta": "Follow for tomorrow's true story.",
+  "sets": [
+   "1719 rue Quincampoix: cobbled street of cream plaster and brick houses, a brick MISSISSIPPI COMPANY house, a giant black-and-gold wooden share-price board (500 -> 10,000 -> 1,000 LIVRES), tricorn crowds; frame 0 a column of banknotes rockets YOUR SHARE up the street (x20); also night (town crier on a crate, posted royal DECREE with seal) and storm",
+   "Pierre's wig shop: purple wallpaper, wig stands, counter with a gold coin stack, soldier 'Halt!' and CRIME! stamp, coins hidden in a wig by lamplight; follow shot",
+   "Louisiana swamp: water with grassy islands and bare trees; dream light with a giant golden mountain mirage; storm light with a sinking GOLD MINES sign",
+   "teal board-game metaphor stage: giant board with coloured tiles, a top-hat banker with a red toy printing press spitting notes, a little green house bought, a paper-note tower lifting a gold 1 SHARE block",
+   "Banque Royale: marble hall with checkered floor, a giant wooden printing press, WE BUY SHARES / FIXED PRICE counter with cash stacks; payoff the press slams on a gold blank (CLUNK!)",
+   "night road out of France: fields, fence, striped barrier and BRUXELLES border sign, Law hurrying away"
+  ],
+  "shots": [
+   "street:cut",
+   "shop:whip",
+   "street:whip",
+   "street:cut",
+   "swamp:dissolve",
+   "street:whip",
+   "street:cut",
+   "swamp:whip",
+   "street:whip",
+   "street:cut",
+   "shop:whip",
+   "street:cut",
+   "game:zoom",
+   "game:cut",
+   "bank:whip",
+   "bank:cut",
+   "game:dissolve",
+   "bank:whip",
+   "street:smash",
+   "street:cut",
+   "shop:whip",
+   "street:flash",
+   "road:whip",
+   "bank:whip",
+   "bank:cut",
+   "shop:cut"
+  ],
+  "avg_shot_s": 2.2
  }
 ]

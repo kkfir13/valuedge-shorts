@@ -1,0 +1,139 @@
+{
+ "slug": "2026-11-30-1743",
+ "title": "The Obituary for Stocks",
+ "film": true,
+ "seed": 11,
+ "tempo": 1.05,
+ "voice_label": "eleven:jackson-v4",
+ "beats": [
+  {
+   "text": "August nineteen seventy-nine. A magazine prints an obituary: The Death of Equities."
+  },
+  {
+   "text": "Imagine you're young that summer. Prices soar. Your stocks go nowhere."
+  },
+  {
+   "text": "Seven million shareholders have already walked away."
+  },
+  {
+   "text": "Friends buy gold, diamonds, even stamps."
+  },
+  {
+   "text": "Still holding stocks? A young executive calls you an old fogey."
+  },
+  {
+   "text": "And the magazine calls it near-permanent."
+  },
+  {
+   "text": "So what happens to the fogies?"
+  },
+  {
+   "text": "August nineteen eighty-two. The Dow is even lower than on obituary day."
+  },
+  {
+   "text": "That same week, one of history's greatest bull markets begins."
+  },
+  {
+   "text": "You see, that obituary is a closing-down sale sign. It goes up once everyone who wanted out is out."
+  },
+  {
+   "text": "Who's left to sell? Only fogies. And fogies don't sell."
+  },
+  {
+   "text": "By early two thousand, the Dow had grown about fifteen-fold.",
+   "twist": true
+  },
+  {
+   "text": "The corpse got up and ran. The mourners had already sold.",
+   "finale": true
+  },
+  {
+   "text": "Follow, and tomorrow I'll tell you another one.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "BusinessWeek's cover story 'The Death of Equities: How Inflation Is Destroying the Stock Market' ran on August 13, 1979",
+   "sources": [
+    "https://ritholtz.com/1979/08/the-death-of-equities/",
+    "https://www.bloombergquint.com/bq-blue-exclusive/it-s-been-40-years-since-our-cover-story-declared-the-death-of-equities",
+    "https://www.crossingwallstreet.com/?p=84",
+    "https://acquirersmultiple.com/2023/12/howard-marks-the-death-of-equities-a-bull-markets-dark-prophecy-and-why-it-was-wrong"
+   ]
+  },
+  {
+   "claim": "At least 7 million shareholders had defected from the stock market since 1970",
+   "sources": [
+    "https://ritholtz.com/1979/08/the-death-of-equities/",
+    "https://www.bloombergquint.com/bq-blue-exclusive/it-s-been-40-years-since-our-cover-story-declared-the-death-of-equities",
+    "https://acquirersmultiple.com/2023/12/howard-marks-the-death-of-equities-a-bull-markets-dark-prophecy-and-why-it-was-wrong"
+   ]
+  },
+  {
+   "claim": "Investors were turning to gold, diamonds, stamps, real estate and other 'hard assets' instead",
+   "sources": [
+    "https://ritholtz.com/1979/08/the-death-of-equities/",
+    "https://www.bloombergquint.com/bq-blue-exclusive/it-s-been-40-years-since-our-cover-story-declared-the-death-of-equities",
+    "https://acquirersmultiple.com/2023/12/howard-marks-the-death-of-equities-a-bull-markets-dark-prophecy-and-why-it-was-wrong"
+   ]
+  },
+  {
+   "claim": "A young executive quoted in the article said of stockholders: 'They're all old fogies'; younger investors in particular were avoiding stocks",
+   "sources": [
+    "https://ritholtz.com/1979/08/the-death-of-equities/",
+    "https://acquirersmultiple.com/2023/12/howard-marks-the-death-of-equities-a-bull-markets-dark-prophecy-and-why-it-was-wrong"
+   ]
+  },
+  {
+   "claim": "The article called the death of equities a 'near-permanent condition—reversible some day, but not soon'",
+   "sources": [
+    "https://ritholtz.com/1979/08/the-death-of-equities/",
+    "https://www.bloombergquint.com/bq-blue-exclusive/it-s-been-40-years-since-our-cover-story-declared-the-death-of-equities"
+   ]
+  },
+  {
+   "claim": "Inflation was the theme (subtitle: How Inflation Is Destroying the Stock Market); Dow had sunk ~20% from its 1973 high of 1051",
+   "sources": [
+    "https://ritholtz.com/1979/08/the-death-of-equities/",
+    "https://www.bloombergquint.com/bq-blue-exclusive/it-s-been-40-years-since-our-cover-story-declared-the-death-of-equities"
+   ]
+  },
+  {
+   "claim": "Dow at the time of the cover was 830 (article) / 867 (WSJ quoted by BQ); on Aug 12, 1982 it closed at 776.92, lower than on cover day",
+   "sources": [
+    "https://ritholtz.com/1979/08/the-death-of-equities/",
+    "https://www.bloombergquint.com/bq-blue-exclusive/it-s-been-40-years-since-our-cover-story-declared-the-death-of-equities",
+    "https://www.fool.com/investing/general/2013/08/12/the-greatest-bull-market-begins-as-the-worst-bear.aspx",
+    "https://www.crossingwallstreet.com/?p=84"
+   ]
+  },
+  {
+   "claim": "The great bull market began from the Aug 12, 1982 low; Fed rate cut and rally the following days",
+   "sources": [
+    "https://www.fool.com/investing/general/2013/08/12/the-greatest-bull-market-begins-as-the-worst-bear.aspx",
+    "https://www.crossingwallstreet.com/?p=84",
+    "https://money.cnn.com/2002/08/12/news/birthdaybull/",
+    "https://www.jec.senate.gov/reports/97th%20Congress/Economic%20Impact%20of%20the%201982%20Bull%20Market%20(1149).pdf"
+   ]
+  },
+  {
+   "claim": "From 776 in Aug 1982 the Dow rose to 11,723 in early 2000 (~15x; Fool: +1,400% 1982 to early 2000)",
+   "sources": [
+    "https://money.cnn.com/2002/08/12/news/birthdaybull/",
+    "https://www.fool.com/investing/general/2013/08/12/the-greatest-bull-market-begins-as-the-worst-bear.aspx"
+   ]
+  }
+ ],
+ "caption": "August 13, 1979: a famous business magazine ran a cover called \"The Death of Equities.\" 7 million shareholders had quit stocks for gold, diamonds and even stamps.\nThree years later the Dow was lower still. Then the great bull market began, and by early 2000 the Dow was about 15 times higher.\n\n#stockmarkethistory #1979 #bullmarket #valueinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1979: A Magazine Declared Stocks Dead. Then Came the Greatest Bull Market.",
+ "sources": [
+  "https://ritholtz.com/1979/08/the-death-of-equities/",
+  "https://www.bloombergquint.com/bq-blue-exclusive/it-s-been-40-years-since-our-cover-story-declared-the-death-of-equities",
+  "https://money.cnn.com/2002/08/12/news/birthdaybull/",
+  "https://www.fool.com/investing/general/2013/08/12/the-greatest-bull-market-begins-as-the-worst-bear.aspx",
+  "https://www.crossingwallstreet.com/?p=84",
+  "https://acquirersmultiple.com/2023/12/howard-marks-the-death-of-equities-a-bull-markets-dark-prophecy-and-why-it-was-wrong",
+  "https://www.jec.senate.gov/reports/97th%20Congress/Economic%20Impact%20of%20the%201982%20Bull%20Market%20(1149).pdf"
+ ]
+}

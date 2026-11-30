@@ -2376,5 +2376,70 @@
    "kitchen:cut"
   ],
   "avg_shot_s": 2.14
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "2026-11-30-1743",
+  "title": "The Obituary for Stocks",
+  "yt_title": "1979: A Magazine Declared Stocks Dead. Then Came the Greatest Bull Market.",
+  "story": "BusinessWeek 'The Death of Equities' cover, Aug 13 1979: at least 7 million shareholders gone since 1970 for gold, diamonds, stamps, houses; a young executive called stockholders 'old fogies'; 'near-permanent condition'; Aug 12 1982 Dow 776.92, lower than on cover day (830/867), and the great bull market began; Dow 776 -> 11,723 by early 2000 (~15x). Closing-down-sale analogy.",
+  "theme": "peak pessimism / magazine-cover obituary vs. what came next",
+  "sources": [
+   "https://ritholtz.com/1979/08/the-death-of-equities/",
+   "https://www.bloombergquint.com/bq-blue-exclusive/it-s-been-40-years-since-our-cover-story-declared-the-death-of-equities",
+   "https://money.cnn.com/2002/08/12/news/birthdaybull/",
+   "https://www.fool.com/investing/general/2013/08/12/the-greatest-bull-market-begins-as-the-worst-bear.aspx",
+   "https://www.crossingwallstreet.com/?p=84",
+   "https://acquirersmultiple.com/2023/12/howard-marks-the-death-of-equities-a-bull-markets-dark-prophecy-and-why-it-was-wrong",
+   "https://www.jec.senate.gov/reports/97th%20Congress/Economic%20Impact%20of%20the%201982%20Bull%20Market%20(1149).pdf"
+  ],
+  "buffer": {
+   "instagram": "6b0da2a45d05dfc799726dd1",
+   "tiktok": "6b0da2a5e978207b36d1eed8",
+   "youtube": "6b0da2a6e978207b36d1ef36"
+  },
+  "scheduled": "2026-12-01T16:30:00+02:00",
+  "retry": null,
+  "voice": "ElevenLabs Jackson eleven_v4 (tempo 1.05, transcript matched 139/139; take ran 65.3 s raw, so pauses longer than 0.3 s were trimmed to 0.3 s with word times remapped — no regeneration)",
+  "duration": 56.266667,
+  "cta": "Follow, and tomorrow I'll tell you another one.",
+  "sets": [
+   "1979 street corner newsstand: green kiosk with red/white striped awning, NEWS sign, rack of magazines and a big black 'THE DEATH OF EQUITIES' cover with a little R.I.P. tombstone; frame 0 a bundle of magazines thumps down; sunset line of 7,000,000 walking away down the road; night 1982 version with a DOW 777 LOWER STILL paper",
+   "Gus's 1979 den: orange wallpaper, gold shag carpet, armchair, little TV with a flat YOUR STOCKS line, grocery bag with a swelling PRICE $$$ tag, the cover on the coffee table (NEAR-PERMANENT), lava lamp; Gus turns into a white-haired old fogey",
+   "plum shop of GOLD · DIAMONDS · STAMPS: counter with gold bars, a spinning diamond, a stamp album and a giant RARE stamp that slaps down; young executive: 'Old fogey!'",
+   "cemetery on a green hill (metaphor): R.I.P. EQUITIES 1979 tombstone, a STOCKS coffin on a grave mound, mourners in black, two fogies (Walt, Edna) on a bench ('Not selling!'), iron gate in a fence; storm, dusk, spring and sunrise light; coffin rattles on 'begins', lid blasts off and a green arrow rockets up on 'got up and ran'; gate slams on SOLD mourners on 'sold.'; follow shot",
+   "closing-down-sale shop (analogy): cream walls, green checker floor, shelves with ½ PRICE tags, SALE crates, big red CLOSING DOWN SALE / EVERYTHING MUST GO sign dropped in on 'sign.', last shoppers out the door, SLAM on 'out.'",
+   "teal chart stage: five bars 1982 -> 2000 growing to a gold x15 bar, confetti"
+  ],
+  "shots": [
+   "stand:cut",
+   "stand:dissolve",
+   "stand:smash",
+   "den:dissolve",
+   "den:cut",
+   "den:whip",
+   "stand:whip",
+   "shop:whip",
+   "shop:cut",
+   "den:whip",
+   "shop:whip",
+   "den:smash",
+   "den:cut",
+   "grave:zoom",
+   "stand:flash",
+   "stand:cut",
+   "grave:whip",
+   "grave:cut",
+   "sale:whip",
+   "sale:cut",
+   "grave:whip",
+   "grave:cut",
+   "chart:flash",
+   "chart:cut",
+   "grave:smash",
+   "grave:cut",
+   "grave:cut"
+  ],
+  "avg_shot_s": 2.08
  }
 ]

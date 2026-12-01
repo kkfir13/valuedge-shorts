@@ -2441,5 +2441,70 @@
    "grave:cut"
   ],
   "avg_shot_s": 2.08
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "2026-12-01-0143",
+  "title": "The Can of Paint",
+  "theme": "name mania / label over substance (dot-com name changes)",
+  "sources": [
+   "https://ideas.repec.org/a/bla/jfinan/v56y2001i6p2371-2388.html",
+   "https://econpapers.repec.org/RePEc:bla:jfinan:v:56:y:2001:i:6:p:2371-2388",
+   "https://www.raghurau.com/research_investors.html",
+   "https://econpapers.repec.org/RePEc:eee:corfin:v:11:y:2005:i:1-2:p:319-335",
+   "https://alphaarchitect.com/how-crazy-is-the-current-market-not-that-crazy/",
+   "https://www.fool.com/investing/2017/12/19/bitcoin-stocks-its-the-name-that-counts.aspx",
+   "https://gulfnews.com/uae/anything-but-dotcom-in-a-firms-name-1.356605"
+  ],
+  "buffer": {
+   "instagram": "6b0e14862a8bcb25401b9f53",
+   "tiktok": "6b0e1486cc1c975dc3709c57",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-02T00:30:00+02:00",
+  "voice": "eleven:jackson-v4 (tempo 1.07, 149/149 words matched)",
+  "narrator": "eleven:jackson-v4",
+  "cta": "Follow for one more true story tomorrow.",
+  "sets": [
+   "red-brick screw factory yard: BIXBY SCREWS sign that grows a red brush-painted .COM (and loses it at dusk), aluminium ladder, smokestack, paint can tossed up on frame 0; follow shot at sunset by a fence and meadow",
+   "1999 home office: periwinkle wallpaper, beige CRT with a BXBY ticker line (flat, leap, again), Y2K READY? note, desk lamp",
+   "factory floor: brick walls, conveyor of screws, SCREWS crates, beige box with unplugged look (BARELY ONLINE), giant screw driven into a plank (CLUNK! on 'time.')",
+   "researchers' library study at night: books, paper stacks under a desk lamp, green chalk screen with a gold line rocketing to +74%",
+   "village pizza shop (analogy): green door, striped awning, PIZZA sign, GOURMET brushed in gold over the door, line of customers",
+   "purple label stage (metaphor): giant tin can on a pedestal with a sparkly SCREWS.COM label adored by buyers, dusty THE BOOKS on a side stand, DOT-COM soap bubble that pops in 2000"
+  ],
+  "shots": [
+   "yard:cut",
+   "office:whip",
+   "yard:cut",
+   "office:dissolve",
+   "yard:whip",
+   "office:cut",
+   "office:cut",
+   "yard:whip",
+   "yard:cut",
+   "yard:cut",
+   "floor:dissolve",
+   "office:smash",
+   "yard:whip",
+   "study:dissolve",
+   "study:cut",
+   "study:cut",
+   "floor:whip",
+   "pizza:whip",
+   "pizza:cut",
+   "pizza:cut",
+   "pizza:dissolve",
+   "label:zoom",
+   "label:cut",
+   "label:flash",
+   "yard:whip",
+   "yard:cut",
+   "office:smash",
+   "floor:whip",
+   "yard:cut"
+  ],
+  "avg_shot_s": 1.98,
+  "retry": null
  }
 ]

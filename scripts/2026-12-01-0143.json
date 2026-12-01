@@ -1,0 +1,43 @@
+{
+  "slug": "2026-12-01-0143",
+  "title": "The Can of Paint",
+  "film": true,
+  "seed": 7,
+  "tempo": 1.07,
+  "voice_label": "eleven:jackson-v4",
+  "beats": [
+    {"text": "In the late nineties, the fastest way to raise a stock price was a can of paint."},
+    {"text": "Imagine you own shares in Bixby Screws, a sleepy screw maker."},
+    {"text": "The price hasn't moved in years."},
+    {"text": "Then Dave the sign painter climbs a ladder and adds three letters: dot com."},
+    {"text": "Same screws, same factory, and your shares leap."},
+    {"text": "Why would anyone pay more for a sign?"},
+    {"text": "Researchers later measured firms that did exactly this."},
+    {"text": "In ten days, they beat the market by about seventy-four percent, even firms that barely touched the internet."},
+    {"text": "You see, it's like a pizza place painting Gourmet over the door. Same dough, longer line."},
+    {"text": "In a mania, buyers read the label, not the books."},
+    {"text": "Then, in two thousand, the bubble burst."},
+    {"text": "So Dave climbed back up and painted it off."},
+    {"text": "And the stock jumped again.", "twist": true},
+    {"text": "Same screws the whole time.", "finale": true},
+    {"text": "Follow for one more true story tomorrow.", "cta": true}
+  ],
+  "facts": [
+    {"claim": "Cooper, Dimitrov and Rau, 'A Rose.com by Any Other Name', Journal of Finance 56(6), 2001: firms that changed their names to dotcom names earned cumulative abnormal returns on the order of 74 percent for the 10 days surrounding the announcement day", "sources": ["https://ideas.repec.org/a/bla/jfinan/v56y2001i6p2371-2388.html", "https://econpapers.repec.org/RePEc:bla:jfinan:v:56:y:2001:i:6:p:2371-2388", "https://www.raghurau.com/research_investors.html", "https://alphaarchitect.com/how-crazy-is-the-current-market-not-that-crazy/", "https://www.fool.com/investing/2017/12/19/bitcoin-stocks-its-the-name-that-counts.aspx"]},
+    {"claim": "The name changes studied happened during the late-1990s internet boom (1998-1999)", "sources": ["https://www.fool.com/investing/2017/12/19/bitcoin-stocks-its-the-name-that-counts.aspx", "https://gulfnews.com/uae/anything-but-dotcom-in-a-firms-name-1.356605"]},
+    {"claim": "The announcement effect was similar across all firms regardless of their level of involvement with the Internet; some firms had nothing to do with the Internet", "sources": ["https://ideas.repec.org/a/bla/jfinan/v56y2001i6p2371-2388.html", "https://www.raghurau.com/research_investors.html", "https://alphaarchitect.com/how-crazy-is-the-current-market-not-that-crazy/", "https://gulfnews.com/uae/anything-but-dotcom-in-a-firms-name-1.356605"]},
+    {"claim": "After the internet crash of 2000, investors reacted positively to firms removing dot com from their names (Cooper, Khorana, Osobov, Patel, Rau, Journal of Corporate Finance 2005: about 64% over sixty days; news report: +10% on the announcement day, +29% a month later)", "sources": ["https://www.raghurau.com/research_investors.html", "https://gulfnews.com/uae/anything-but-dotcom-in-a-firms-name-1.356605", "https://econpapers.repec.org/RePEc:eee:corfin:v:11:y:2005:i:1-2:p:319-335"]},
+    {"claim": "Bixby Screws, Dave the sign painter and the pizza place are invented illustrations, framed with 'Imagine' and 'it's like'", "sources": []}
+  ],
+  "caption": "Late 1990s: companies added \".com\" to their names, and in the ten days around the change their shares beat the market by about 74% on average, even firms with little to do with the internet.\nAfter the 2000 crash, firms that dropped the \".com\" saw their shares jump too. Same business both times.\n\n#dotcombubble #stockmarkethistory #behavioralfinance #valueinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "yt_title": "Add \".com\" to a Company's Name, Stock Beats the Market by 74%? The 1990s Did It",
+  "sources": [
+    "https://ideas.repec.org/a/bla/jfinan/v56y2001i6p2371-2388.html",
+    "https://econpapers.repec.org/RePEc:bla:jfinan:v:56:y:2001:i:6:p:2371-2388",
+    "https://www.raghurau.com/research_investors.html",
+    "https://econpapers.repec.org/RePEc:eee:corfin:v:11:y:2005:i:1-2:p:319-335",
+    "https://alphaarchitect.com/how-crazy-is-the-current-market-not-that-crazy/",
+    "https://www.fool.com/investing/2017/12/19/bitcoin-stocks-its-the-name-that-counts.aspx",
+    "https://gulfnews.com/uae/anything-but-dotcom-in-a-firms-name-1.356605"
+  ]
+}

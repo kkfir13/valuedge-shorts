@@ -2574,5 +2574,69 @@
    "row:cut"
   ],
   "avg_shot_s": 1.92
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "2026-12-01-1744",
+  "title": "The Dividend That Hit Back",
+  "yt_title": "1609: History's First Bear Raider Demanded a Dividend. He Got One, Paid in Spice",
+  "story": "Isaac Le Maire, founding VOC director and big shareholder pushed off the board in 1605 over a money dispute; 24 Jan 1609 complaint (no dividends, secret accounts); with partners (Groote Compagnie) sold VOC shares he did not own for later delivery, gloomy rumours, price fell (first famous bear raid); 1610 Holland banned selling shares you don't own and the VOC paid its first dividend, in mace; price jumped, short sellers squeezed, several partners bankrupt. Bike-sold-for-next-year analogy, seesaw metaphor.",
+  "theme": "short selling / first bear raid and squeeze",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Isaac_Le_Maire",
+   "https://shareholderforum.com/ACCESS/Library/20100110_Jongh.pdf",
+   "https://repub.eur.nl/pub/19907/ERS-2010-026-FA.pdf",
+   "https://news.yale.edu/2009/10/30/som-event-explores-origins-shareholder-activism-around-world?page=1",
+   "https://kentclarkcenter.org/shorting-selling-is-as-old-as-financial-markets/",
+   "https://qz.com/1966947/the-history-of-shorting-stocks-is-400-years-old",
+   "https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange",
+   "https://en.wikipedia.org/wiki/Bear_raid"
+  ],
+  "buffer": {
+   "instagram": "6b0ef8151a963de047fc5149",
+   "tiktok": "6b0ef81518914b532328953f",
+   "youtube": "6b0ef816719fab415f5c28e7"
+  },
+  "scheduled": "2026-12-02T16:30:00+02:00",
+  "voice": "eleven:jackson-v4 (tempo 1.05, long pauses trimmed to 0.42 s, 147/147 words matched)",
+  "cta": "Follow. Tomorrow's story has a bigger twist.",
+  "sets": [
+   "1609 Amsterdam canal: cobbled quays, gabled village/brick houses, wooden bridge with traders, live VOC SHARES price board (steady/falling red/leaping green), placard post (HOLLAND 1610 ... BANNED); frame 0 a SELL slip flutters down into Isaac's hand on the bridge; follow shot at sunset on the east quay",
+   "VOC boardroom: dark panels, black-and-white checker floor, EAST INDIES map, Isaac's portrait crossed out in red, long table with money bag and coin stacks, door Isaac is booted through ('Out!')",
+   "Isaac's candlelit study: plaster walls, globe, bookshelf, COMPLAINT scroll (NO DIVIDENDS / SECRET ACCOUNTS), forward CONTRACT signed with a quill (NOT OURS!)",
+   "spice harbour at golden hour/dusk: VOC ship, dock, NUTMEG/PEPPER/MACE crates, row of MACE sacks; payoff: a giant MACE sack slams onto Isaac's purse (WHAM!) on 'wallet.'",
+   "modern suburban driveway (analogy): neighbour Hank, red bike with SOLD! DELIVERY: NEXT YEAR tag ('My bike?!')",
+   "lime seesaw stage (metaphor): gold PRICE block on one end, Isaac on the other; CHEAP lifts him (+GAP coins), PRICEY flings him down (BONK!, PAY ANYTHING)"
+  ],
+  "shots": [
+   "canal:cut",
+   "board:whip",
+   "canal:dissolve",
+   "canal:cut",
+   "canal:whip",
+   "board:whip",
+   "board:cut",
+   "study:whip",
+   "study:cut",
+   "study:dissolve",
+   "study:cut",
+   "canal:whip",
+   "canal:cut",
+   "canal:dissolve",
+   "suburb:whip",
+   "suburb:cut",
+   "saw:zoom",
+   "saw:cut",
+   "canal:flash",
+   "canal:cut",
+   "harbor:whip",
+   "harbor:cut",
+   "canal:smash",
+   "canal:whip",
+   "harbor:whip",
+   "harbor:cut",
+   "canal:cut"
+  ],
+  "avg_shot_s": 2.08
  }
 ]

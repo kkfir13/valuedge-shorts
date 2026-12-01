@@ -1,0 +1,142 @@
+{
+ "slug": "2026-12-01-1744",
+ "title": "The Dividend That Hit Back",
+ "film": true,
+ "seed": 17,
+ "tempo": 1.05,
+ "voice_label": "eleven:jackson-v4",
+ "beats": [
+  {
+   "text": "The first famous bet against a stock came from the company's own ex-director."
+  },
+  {
+   "text": "Amsterdam, sixteen oh nine. You're Isaac Le Maire, a big shareholder of the Dutch East India Company."
+  },
+  {
+   "text": "The board kicked you out over money."
+  },
+  {
+   "text": "Your complaint: no dividends, and secret accounts."
+  },
+  {
+   "text": "So you and some partners sell shares you don't own."
+  },
+  {
+   "text": "Gloomy rumours spread, and the price really falls."
+  },
+  {
+   "text": "How do you profit when a company loses value?"
+  },
+  {
+   "text": "You see, it's like selling your neighbor's bike now, for delivery next year."
+  },
+  {
+   "text": "If bikes get cheap, you pocket the gap."
+  },
+  {
+   "text": "If they get pricey, you pay anything."
+  },
+  {
+   "text": "Sixteen ten: Holland bans selling shares you don't own."
+  },
+  {
+   "text": "Then the company pays its first dividend ever, in a spice called mace."
+  },
+  {
+   "text": "The price leaps. Several partners go broke.",
+   "twist": true
+  },
+  {
+   "text": "You begged for a dividend. You got one, right in the wallet.",
+   "finale": true
+  },
+  {
+   "text": "Follow. Tomorrow's story has a bigger twist.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Isaac Le Maire (c.1559-1624) was a founding director and one of the largest shareholders of the Dutch East India Company (VOC); Wikipedia: 85,000 guilders, largest individual investor",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isaac_Le_Maire",
+    "https://shareholderforum.com/ACCESS/Library/20100110_Jongh.pdf",
+    "https://repub.eur.nl/pub/19907/ERS-2010-026-FA.pdf"
+   ]
+  },
+  {
+   "claim": "He left the board in 1605 after a dispute (over money/accounts; suspected fraud) and signed a non-compete",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isaac_Le_Maire",
+    "https://kentclarkcenter.org/shorting-selling-is-as-old-as-financial-markets/",
+    "https://shareholderforum.com/ACCESS/Library/20100110_Jongh.pdf",
+    "https://qz.com/1966947/the-history-of-shorting-stocks-is-400-years-old"
+   ]
+  },
+  {
+   "claim": "On 24 January 1609 he filed a petition/remonstrance against the company: no dividends, accounts kept secret/merged, governance",
+   "sources": [
+    "https://news.yale.edu/2009/10/30/som-event-explores-origins-shareholder-activism-around-world?page=1",
+    "https://shareholderforum.com/ACCESS/Library/20100110_Jongh.pdf",
+    "https://repub.eur.nl/pub/19907/ERS-2010-026-FA.pdf"
+   ]
+  },
+  {
+   "claim": "In 1609 he and partners (a syndicate, the Groote Compagnie) sold VOC shares they did not own via forward contracts for later delivery (first contract: sell in a year at 145 guilders)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isaac_Le_Maire",
+    "https://shareholderforum.com/ACCESS/Library/20100110_Jongh.pdf",
+    "https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange",
+    "https://kentclarkcenter.org/shorting-selling-is-as-old-as-financial-markets/",
+    "https://qz.com/1966947/the-history-of-shorting-stocks-is-400-years-old"
+   ]
+  },
+  {
+   "claim": "The syndicate was accused of spreading unfavourable rumours; the VOC price fell (212% in 1607 to 126% in 1609 per de Jongh)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isaac_Le_Maire",
+    "https://shareholderforum.com/ACCESS/Library/20100110_Jongh.pdf",
+    "https://qz.com/1966947/the-history-of-shorting-stocks-is-400-years-old"
+   ]
+  },
+  {
+   "claim": "Considered the first recorded bear raid on a stock",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isaac_Le_Maire",
+    "https://en.wikipedia.org/wiki/Bear_raid",
+    "https://kentclarkcenter.org/shorting-selling-is-as-old-as-financial-markets/",
+    "https://qz.com/1966947/the-history-of-shorting-stocks-is-400-years-old"
+   ]
+  },
+  {
+   "claim": "In 1610 the States of Holland banned selling shares one does not own (blanco actien; 27 February 1610)",
+   "sources": [
+    "https://shareholderforum.com/ACCESS/Library/20100110_Jongh.pdf",
+    "https://repub.eur.nl/pub/19907/ERS-2010-026-FA.pdf",
+    "https://kentclarkcenter.org/shorting-selling-is-as-old-as-financial-markets/",
+    "https://en.wikipedia.org/wiki/Isaac_Le_Maire"
+   ]
+  },
+  {
+   "claim": "In 1610 the VOC paid its first dividend, 75% of nominal capital in kind, in mace; the price rose, the short sellers were squeezed, several syndicate members went bankrupt",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Isaac_Le_Maire",
+    "https://shareholderforum.com/ACCESS/Library/20100110_Jongh.pdf",
+    "https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange",
+    "https://repub.eur.nl/pub/19907/ERS-2010-026-FA.pdf"
+   ]
+  }
+ ],
+ "caption": "1609: Isaac Le Maire, pushed off the Dutch East India Company's board, complained it paid no dividends. Then he and his partners sold shares they didn't own: history's first famous bear raid.\nIn 1610 Holland banned it, and the company paid its first dividend ever, in a spice called mace. The price jumped, and the short sellers got squeezed.\n\n#shortselling #stockmarkethistory #dividends #valueinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1609: History's First Bear Raider Demanded a Dividend. He Got One, Paid in Spice",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Isaac_Le_Maire",
+  "https://shareholderforum.com/ACCESS/Library/20100110_Jongh.pdf",
+  "https://repub.eur.nl/pub/19907/ERS-2010-026-FA.pdf",
+  "https://news.yale.edu/2009/10/30/som-event-explores-origins-shareholder-activism-around-world?page=1",
+  "https://kentclarkcenter.org/shorting-selling-is-as-old-as-financial-markets/",
+  "https://qz.com/1966947/the-history-of-shorting-stocks-is-400-years-old",
+  "https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange",
+  "https://en.wikipedia.org/wiki/Bear_raid"
+ ]
+}

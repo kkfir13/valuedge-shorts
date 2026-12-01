@@ -1,0 +1,143 @@
+{
+ "slug": "2026-12-01-0943",
+ "title": "The Auditor's Snowball",
+ "film": true,
+ "seed": 11,
+ "tempo": 1.05,
+ "voice_label": "eleven:jackson-v4",
+ "beats": [
+  {
+   "text": "Her job was reading rich people's tax returns, and she never got promoted."
+  },
+  {
+   "text": "Meet Anne Scheiber, a tax auditor earning at most four thousand a year."
+  },
+  {
+   "text": "Every return told her one secret: big fortunes were built on stocks."
+  },
+  {
+   "text": "In World War Two, she retired with five thousand dollars and bought shares."
+  },
+  {
+   "text": "A soda company, a drug maker, a movie studio."
+  },
+  {
+   "text": "Then she did almost nothing."
+  },
+  {
+   "text": "Same black coat, same hat, same tiny studio."
+  },
+  {
+   "text": "So how does five thousand become millions?"
+  },
+  {
+   "text": "You see, it's a snowball rolling downhill. The bigger it gets, the more it grabs."
+  },
+  {
+   "text": "Every dividend bought more shares, which paid more dividends."
+  },
+  {
+   "text": "She rarely sold. For fifty years, she let it roll."
+  },
+  {
+   "text": "At one hundred and one, she died worth twenty-two million dollars.",
+   "twist": true
+  },
+  {
+   "text": "The tax office never promoted her. It just showed her the answer.",
+   "finale": true
+  },
+  {
+   "text": "Follow for tomorrow's true market story.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Anne Scheiber was an auditor at the Internal Revenue Service and was never promoted / felt held back",
+   "sources": [
+    "https://content.time.com/time/subscriber/article/0,33009,983853-2,00.html",
+    "https://archive.seattletimes.com/archive/19951204/2156028/gift-is-borne-of-bitterness----anne-scheiber-left-22-million-to-benefit-women-because-she-felt-she-was-unfairly-denied-promotion",
+    "https://www.nasdaq.com/articles/tax-auditors-secret-building-22-million-fortune/"
+   ]
+  },
+  {
+   "claim": "She never earned more than $4,000 a year (TIME: $3,150 at retirement, jweekly: highest $3,150)",
+   "sources": [
+    "https://archive.seattletimes.com/archive/19951204/2156028/gift-is-borne-of-bitterness----anne-scheiber-left-22-million-to-benefit-women-because-she-felt-she-was-unfairly-denied-promotion",
+    "https://en.wikipedia.org/wiki/Anne_Scheiber",
+    "https://www.nasdaq.com/articles/tax-auditors-secret-building-22-million-fortune/",
+    "https://content.time.com/time/subscriber/article/0,33009,983853-1,00.html"
+   ]
+  },
+  {
+   "claim": "Auditing returns taught her that those who left large estates had built their money in common stocks / almost all owned stocks",
+   "sources": [
+    "https://content.time.com/time/subscriber/article/0,33009,983853-1,00.html",
+    "https://www.nasdaq.com/articles/tax-auditors-secret-building-22-million-fortune/"
+   ]
+  },
+  {
+   "claim": "She retired during World War II (1943 per TIME and Detroit Jewish News, 1944 per Motley Fool; AP: 'at the height of World War II') with $5,000 in savings that she invested in stocks",
+   "sources": [
+    "https://archive.seattletimes.com/archive/19951204/2156028/gift-is-borne-of-bitterness----anne-scheiber-left-22-million-to-benefit-women-because-she-felt-she-was-unfairly-denied-promotion",
+    "https://content.time.com/time/subscriber/article/0,33009,983853-1,00.html",
+    "https://digital.bentley.umich.edu/djnews/djn.1996.01.19.001/166/download_text",
+    "https://www.nasdaq.com/articles/tax-auditors-secret-building-22-million-fortune/"
+   ]
+  },
+  {
+   "claim": "Holdings included Coca-Cola (soda), Schering-Plough / Bristol-Myers (drug makers) and Paramount (movie studio)",
+   "sources": [
+    "https://content.time.com/time/subscriber/article/0,33009,983853-1,00.html",
+    "https://www.nasdaq.com/articles/tax-auditors-secret-building-22-million-fortune/",
+    "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "https://archive.seattletimes.com/archive/19951204/2156028/gift-is-borne-of-bitterness----anne-scheiber-left-22-million-to-benefit-women-because-she-felt-she-was-unfairly-denied-promotion"
+   ]
+  },
+  {
+   "claim": "Same cheap black coat and hat; small Manhattan rent-controlled studio apartment with peeling paint",
+   "sources": [
+    "https://content.time.com/time/subscriber/article/0,33009,983853-1,00.html",
+    "https://digital.bentley.umich.edu/djnews/djn.1996.01.19.001/166/download_text",
+    "https://www.nasdaq.com/articles/tax-auditors-secret-building-22-million-fortune/"
+   ]
+  },
+  {
+   "claim": "Reinvested dividends and rarely sold",
+   "sources": [
+    "https://archive.seattletimes.com/archive/19951204/2156028/gift-is-borne-of-bitterness----anne-scheiber-left-22-million-to-benefit-women-because-she-felt-she-was-unfairly-denied-promotion",
+    "https://content.time.com/time/subscriber/article/0,33009,983853-1,00.html",
+    "https://www.nasdaq.com/articles/tax-auditors-secret-building-22-million-fortune/",
+    "https://en.wikipedia.org/wiki/Anne_Scheiber"
+   ]
+  },
+  {
+   "claim": "About fifty years of investing (1943/44 to 1995; jweekly 'spent 50 years')",
+   "sources": [
+    "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "https://www.nasdaq.com/articles/tax-auditors-secret-building-22-million-fortune/"
+   ]
+  },
+  {
+   "claim": "Died January 1995 aged 101 with a $22 million fortune, left to Yeshiva University (Stern College for Women, Albert Einstein College of Medicine) for scholarships and loans for women",
+   "sources": [
+    "https://archive.seattletimes.com/archive/19951204/2156028/gift-is-borne-of-bitterness----anne-scheiber-left-22-million-to-benefit-women-because-she-felt-she-was-unfairly-denied-promotion",
+    "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+    "https://content.time.com/time/subscriber/article/0,33009,983853-2,00.html",
+    "https://digital.bentley.umich.edu/djnews/djn.1996.01.19.001/166/download_text"
+   ]
+  }
+ ],
+ "caption": "Anne Scheiber audited tax returns for the IRS, was never promoted and never earned more than $4,000 a year. The returns taught her that big fortunes were built on stocks.\nShe retired during World War II with $5,000, bought shares, reinvested the dividends and rarely sold. She died in 1995 at 101 with $22 million, left to scholarships for women.\n\n#compounding #dividends #buyandhold #valueinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "She Audited Rich People's Taxes, Retired With $5,000, and Died With $22 Million",
+ "sources": [
+  "https://content.time.com/time/subscriber/article/0,33009,983853-1,00.html",
+  "https://content.time.com/time/subscriber/article/0,33009,983853-2,00.html",
+  "https://archive.seattletimes.com/archive/19951204/2156028/gift-is-borne-of-bitterness----anne-scheiber-left-22-million-to-benefit-women-because-she-felt-she-was-unfairly-denied-promotion",
+  "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+  "https://digital.bentley.umich.edu/djnews/djn.1996.01.19.001/166/download_text",
+  "https://www.nasdaq.com/articles/tax-auditors-secret-building-22-million-fortune/",
+  "https://en.wikipedia.org/wiki/Anne_Scheiber"
+ ]
+}

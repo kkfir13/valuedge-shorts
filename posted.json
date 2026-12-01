@@ -2506,5 +2506,73 @@
   ],
   "avg_shot_s": 1.98,
   "retry": null
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "2026-12-01-0943",
+  "title": "The Auditor's Snowball",
+  "yt_title": "She Audited Rich People's Taxes, Retired With $5,000, and Died With $22 Million",
+  "story": "Anne Scheiber: IRS auditor never promoted, never earned more than $4,000 a year; auditing showed her big estates were built on common stocks; retired during WWII (1943/44) with $5,000, bought blue chips (soda, drug makers, movie studio), same black coat and hat, small studio, reinvested dividends, rarely sold; died Jan 1995 at 101 worth $22 million, left to Yeshiva University scholarships for women. Snowball analogy.",
+  "theme": "compounding / buy-and-hold by a frugal ordinary investor",
+  "sources": [
+   "https://content.time.com/time/subscriber/article/0,33009,983853-1,00.html",
+   "https://content.time.com/time/subscriber/article/0,33009,983853-2,00.html",
+   "https://archive.seattletimes.com/archive/19951204/2156028/gift-is-borne-of-bitterness----anne-scheiber-left-22-million-to-benefit-women-because-she-felt-she-was-unfairly-denied-promotion",
+   "https://jweekly.com/1995/12/08/22-million-gift-to-yeshiva-u-sparks-big-fund-raising-effort/",
+   "https://digital.bentley.umich.edu/djnews/djn.1996.01.19.001/166/download_text",
+   "https://www.nasdaq.com/articles/tax-auditors-secret-building-22-million-fortune/",
+   "https://en.wikipedia.org/wiki/Anne_Scheiber"
+  ],
+  "buffer": {
+   "instagram": "6b0e867fef67b9c220449f9f",
+   "tiktok": "6b0e867f07d68f03b28f47ab",
+   "youtube": "6b0e868007d68f03b28f47f9"
+  },
+  "scheduled": "2026-12-02T08:30:00+02:00",
+  "retry": null,
+  "voice": "eleven:jackson-v4 (ElevenLabs Jackson, eleven_v4, tempo 1.05, transcript matched 143/143)",
+  "narrator": "eleven:jackson-v4",
+  "duration": 57.5,
+  "cta": "Follow for tomorrow's true market story.",
+  "sets": [
+   "1940s IRS audit hall: mint-striped walls, checker tile floor, rows of desks with green lamps, towers of tax returns, PROMOTIONS chalkboard (three ticks, A. SCHEIBER dash/NEVER), giant red rubber stamp that slams STOCKS on the payoff; frame 0 a return flies onto the tower",
+   "Anne's tiny studio: peeling plaster patches, narrow bed, dusty bookcase, coat and hat on a hook, shoebox of share certificates, cash stacks, ringing telephone ('No, thank you.')",
+   "snowy 1940s company row: SODA BOTTLING CO. with a giant hopping bottle, DRUG MAKER · LABS with a pill bottle, MOVIE STUDIO bulb marquee with a film reel; falling snow, lamp posts; follow shot at dusk under a lamp post by a bench",
+   "snowy hill (metaphor): a $5,000 snowball rolls down a long slope, grows, grabs gold coins, ends at the bottom as a giant $22 MILLION ball at dusk",
+   "orange dividend-press stage (metaphor): stack of share certificates on a pedestal, DIVIDENDS coin stack, coins pop out and the MORE SHARES stack grows"
+  ],
+  "shots": [
+   "irs:cut",
+   "irs:whip",
+   "irs:dissolve",
+   "irs:cut",
+   "irs:whip",
+   "irs:cut",
+   "irs:cut",
+   "irs:flash",
+   "flat:whip",
+   "flat:cut",
+   "row:whip",
+   "row:whip",
+   "row:whip",
+   "flat:dissolve",
+   "row:whip",
+   "row:cut",
+   "flat:dissolve",
+   "flat:smash",
+   "hill:zoom",
+   "hill:cut",
+   "hill:dissolve",
+   "press:whip",
+   "press:cut",
+   "flat:whip",
+   "hill:dissolve",
+   "hill:flash",
+   "hill:cut",
+   "irs:whip",
+   "irs:whip",
+   "row:cut"
+  ],
+  "avg_shot_s": 1.92
  }
 ]

@@ -2638,5 +2638,71 @@
    "canal:cut"
   ],
   "avg_shot_s": 2.08
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "2026-12-02-0144",
+  "title": "The Permanently High Plateau",
+  "yt_title": "1929: America's Greatest Economist Saw a 'Permanent Plateau.' Nine Days Later, the Crash",
+  "story": "Irving Fisher, Oct 15 1929: 'what looks like a permanently high plateau' at the Purchasing Agents Association dinner, nine days before the crash; rich from his visible card-index file (merged 1925 into what became Remington Rand), he borrowed to buy more shares; they fell from the high fifties to about $1; Yale bought his house and rented it back; in 1933 he published The Debt-Deflation Theory of Great Depressions",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Irving_Fisher",
+   "https://www.econlib.org/?p=1133",
+   "https://www.fool.com/investing/general/2013/10/15/theres-no-such-thing-as-a-permanently-high-plateau.aspx",
+   "https://www.history.com/news/1929-stock-market-crash-warning-signs",
+   "https://www.independent.org/news/article.asp?id=11642",
+   "https://www.encyclopedia.com/people/social-sciences-and-law/economics-biographies/irving-fisher",
+   "https://www.markethistories.com/en/irving-fisher-the-economist-who-lost-his-fortune-and-explained-the-depression-1867-1947",
+   "https://larrymacdon.substack.com/p/how-to-lose-8-million-in-the-market-162"
+  ],
+  "buffer": {
+   "instagram": "6b0f6521667b9591ecf59482",
+   "tiktok": "6b0f6521f77e1a4f4a96934b",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-03T00:30:00+02:00",
+  "voice": "eleven:jackson-v4 (ElevenLabs Jackson, eleven_v4, tempo 1.05, transcript matched 148/148; raw take 62.6 s, so silences longer than 0.35 s were shortened to 0.35 s with word times remapped — no regeneration)",
+  "cta": "Follow. Tomorrow's story is even stranger.",
+  "sets": [
+   "desert plateau (metaphor): giant flat-topped orange mesa, STOCKS flag slams into the top on frame 0, Fisher on top; storm light '9 DAYS LATER', the front edge cracks and he drops on 'cliff.'; dazed in a crater at the foot ('BROKE?')",
+   "New Haven autumn street: Fisher's grey victorian house with porch, fences, lamp post, SOLD TO YALE sign that slams in ('Stay, professor.'), follow shot at sunset in front of the house",
+   "Fisher's card-index office: green wallpaper, INDEX VISIBLE sign, spinning rotary card file, RAND SHARES stack that grows, banker with money bag (LOAN), wall screen REMINGTON RAND $58 -> $1; at night 1933: the ECONOMETRICA debt-deflation paper with a red spiral; BANK STATEMENT 'OVERDRAWN' slams onto the desk (WHAM!) on 'statement.'",
+   "1929 dinner hall: red wallpaper, PURCHASING AGENTS ASSOCIATION banner, chandeliers, white-cloth tables, guests in bowlers, podium N.Y. 1929 ('A permanently high plateau!')",
+   "bicycle shop (analogy): blue walls, BICYCLES sign, wall of bikes, kid Benny with a green bike, clerk ('Pay me later, Benny!'), $100 tag flips to $50, I.O.U. $100 iron weight crashes down (THUD!)",
+   "violet spiral-slide stage (metaphor): yellow/orange helix of planks round a white pole, DEBT sacks slide down and swell (SELL, PRICES FALL, HEAVIER)"
+  ],
+  "shots": [
+   "mesa:cut",
+   "mesa:cut",
+   "mesa:dissolve",
+   "house:whip",
+   "office:whip",
+   "office:cut",
+   "office:dissolve",
+   "dinner:whip",
+   "dinner:cut",
+   "dinner:cut",
+   "mesa:dissolve",
+   "mesa:smash",
+   "mesa:cut",
+   "office:whip",
+   "office:cut",
+   "house:whip",
+   "mesa:whip",
+   "shop:whip",
+   "shop:cut",
+   "shop:cut",
+   "shop:cut",
+   "spiral:zoom",
+   "spiral:cut",
+   "office:flash",
+   "office:cut",
+   "office:dissolve",
+   "office:whip",
+   "house:cut"
+  ],
+  "avg_shot_s": 2.0,
+  "duration": 56.033333,
+  "lufs": "-14.7"
  }
 ]

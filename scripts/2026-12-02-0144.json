@@ -1,0 +1,125 @@
+{
+ "slug": "2026-12-02-0144",
+ "title": "The Permanently High Plateau",
+ "film": true,
+ "seed": 23,
+ "tempo": 1.05,
+ "voice_label": "eleven:jackson-v4",
+ "beats": [
+  {
+   "text": "In nineteen twenty-nine, America's greatest economist looked at the stock market and saw a plateau."
+  },
+  {
+   "text": "You're Irving Fisher, Yale professor, rich from inventing an office card file."
+  },
+  {
+   "text": "Sure of your company's shares, you borrow to buy more."
+  },
+  {
+   "text": "October fifteenth, you tell a dinner crowd:"
+  },
+  {
+   "text": "Stock prices have reached what looks like a permanently high plateau."
+  },
+  {
+   "text": "Nine days later, the plateau is a cliff."
+  },
+  {
+   "text": "Your shares slide from almost sixty dollars to about one."
+  },
+  {
+   "text": "Yale buys your house so you can stay."
+  },
+  {
+   "text": "How does a genius go broke?"
+  },
+  {
+   "text": "You see, loans don't shrink when prices do."
+  },
+  {
+   "text": "Borrow a hundred for a bike. It drops to fifty. You still owe a hundred."
+  },
+  {
+   "text": "So borrowers sell, prices fall, debts get heavier."
+  },
+  {
+   "text": "In nineteen thirty-three, Fisher published the theory of that spiral.",
+   "twist": true
+  },
+  {
+   "text": "He'd found what turned a crash into a Depression. In his own bank statement.",
+   "finale": true
+  },
+  {
+   "text": "Follow. Tomorrow's story is even stranger.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On October 15, 1929, nine days before the crash, Irving Fisher said stock prices had 'reached what looks like a permanently high plateau', at the Purchasing Agents Association's monthly dinner in New York (NYT Oct 16 1929: 'Fisher Sees Stocks Permanently High; Yale Economist Tells Purchasing Agents')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irving_Fisher",
+    "https://www.fool.com/investing/general/2013/10/15/theres-no-such-thing-as-a-permanently-high-plateau.aspx",
+    "https://www.history.com/news/1929-stock-market-crash-warning-signs",
+    "https://www.markethistories.com/en/irving-fisher-the-economist-who-lost-his-fortune-and-explained-the-depression-1867-1947"
+   ]
+  },
+  {
+   "claim": "Fisher (1867-1947), Yale economist, called by Schumpeter 'the greatest economist the United States has ever produced' (repeated by Tobin and Friedman)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irving_Fisher",
+    "https://www.econlib.org/?p=1133"
+   ]
+  },
+  {
+   "claim": "He grew rich from his patented visible card index filing system; his firm merged in 1925 into what became Remington Rand",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irving_Fisher",
+    "https://www.econlib.org/?p=1133",
+    "https://www.encyclopedia.com/people/social-sciences-and-law/economics-biographies/irving-fisher"
+   ]
+  },
+  {
+   "claim": "He borrowed from banks to buy more of the company's shares; holdings near $10 million, mostly borrowed against shares of one office-equipment company",
+   "sources": [
+    "https://larrymacdon.substack.com/p/how-to-lose-8-million-in-the-market-162",
+    "https://www.markethistories.com/en/irving-fisher-the-economist-who-lost-his-fortune-and-explained-the-depression-1867-1947"
+   ]
+  },
+  {
+   "claim": "Remington Rand stock went from about $58 (high fifties) before the crash to about $1 by 1933",
+   "sources": [
+    "https://larrymacdon.substack.com/p/how-to-lose-8-million-in-the-market-162",
+    "https://www.markethistories.com/en/irving-fisher-the-economist-who-lost-his-fortune-and-explained-the-depression-1867-1947"
+   ]
+  },
+  {
+   "claim": "His losses ran as high as $10 million; Yale University bought his house and rented it back to him so he was not evicted",
+   "sources": [
+    "https://www.independent.org/news/article.asp?id=11642",
+    "https://larrymacdon.substack.com/p/how-to-lose-8-million-in-the-market-162",
+    "https://www.markethistories.com/en/irving-fisher-the-economist-who-lost-his-fortune-and-explained-the-depression-1867-1947"
+   ]
+  },
+  {
+   "claim": "In 1933 he published 'The Debt-Deflation Theory of Great Depressions' (Econometrica): debtors liquidating to pay debts push prices down, which raises the real burden of debt",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irving_Fisher",
+    "https://www.markethistories.com/en/irving-fisher-the-economist-who-lost-his-fortune-and-explained-the-depression-1867-1947"
+   ]
+  }
+ ],
+ "caption": "October 15, 1929: Irving Fisher, the most celebrated economist in America, said stocks had reached 'what looks like a permanently high plateau.' Nine days later came the crash.\nHe had borrowed to buy more of his own company's shares. They fell from almost $60 to about $1, and Yale bought his house so he could stay in it.\nIn 1933 he published the debt-deflation theory: borrowers sell, prices fall, debts get heavier.\n\n#stockmarkethistory #1929 #margin #valueinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1929: America's Greatest Economist Saw a 'Permanent Plateau.' Nine Days Later, the Crash",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Irving_Fisher",
+  "https://www.econlib.org/?p=1133",
+  "https://www.fool.com/investing/general/2013/10/15/theres-no-such-thing-as-a-permanently-high-plateau.aspx",
+  "https://www.history.com/news/1929-stock-market-crash-warning-signs",
+  "https://www.independent.org/news/article.asp?id=11642",
+  "https://www.encyclopedia.com/people/social-sciences-and-law/economics-biographies/irving-fisher",
+  "https://www.markethistories.com/en/irving-fisher-the-economist-who-lost-his-fortune-and-explained-the-depression-1867-1947",
+  "https://larrymacdon.substack.com/p/how-to-lose-8-million-in-the-market-162"
+ ]
+}

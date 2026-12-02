@@ -191,6 +191,7 @@ def sfx_film(cues, dur, fps=30):
         elif kind == "speed": add(s, whoosh(0.5, 0.1, 0.6), t, 0.4)
         elif kind == "aura": add(s, lp(noise(0.8), 0.08) * env(int(0.8 * SR), 0.05, 0.4), t, 0.5)
         elif kind == "sweat": add(s, pop(), t, 0.2)
+        elif kind == "hookpop": add(s, pop(), t, 0.22)
         elif kind == "card": add(s, whoosh(0.3, 0.1, 0.6), t - 0.08, 0.35); add(s, pop(), t + 0.05, 0.55)
         elif kind == "tap":
             add(s, lp(noise(0.025), 0.9) * env(int(0.025 * SR), 0.0005, 0.008), t, 0.6)

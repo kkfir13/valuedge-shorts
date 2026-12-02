@@ -443,16 +443,29 @@ def film_main(a, script, slug, work, voice, words, dur):
     if card_f is not None:  # follow end card: pop-in sound, then the tap
         import endcard
         M["cues"] = [c for c in M["cues"] if c[1] < card_f] + [["card", card_f], ["tap", card_f + round(endcard.TAP_T * FPS)]]
+    hook = (script.get("hook_text") or "").strip()
+    if hook:  # on-screen headline for the first ~2.8 s: a soft pop per word
+        import hookcard
+        nw = len(hookcard.parse(hook))
+        M["cues"] = M["cues"] + [["hookpop", round(k * hookcard.STAGGER * FPS)] for k in range(1, nw)]
+    else:
+        print("WARNING: no hook_text in the script — the first seconds have no on-screen headline (AGENT.md section 2)")
     levels = make_audio(board, [], voice, work, cues=M["cues"])
     cues = captions(beats, N / FPS, work, f"{ROOT}/out/{slug}.srt")
     mp4 = f"{ROOT}/out/{slug}.mp4"
+    # overlays on top of the rendered frames, then the captions: [hook headline at 0 s] [follow card at the cta beat]
+    vin, chain, last, k = [], ["[0:v]scale=1080:1920:flags=lanczos[b0]"], "b0", 2
+    if hook:
+        shutil.rmtree(f"{work}/hook", ignore_errors=True); pat, _ = hookcard.render(hook, f"{work}/hook", FPS)
+        vin += ["-framerate", str(FPS), "-i", pat]
+        chain.append(f"[{last}][{k}:v]overlay=0:{hookcard.HOOK_Y}:eof_action=pass[b{k}]"); last = f"b{k}"; k += 1
     if card_f is not None:
         shutil.rmtree(f"{work}/card", ignore_errors=True); pat = endcard.render(f"{work}/card", N - card_f, FPS)
-        vin = ["-framerate", str(FPS), "-i", pat]
-        vf = ["-filter_complex", f"[0:v]scale=1080:1920:flags=lanczos[b];[2:v]setpts=PTS+{card_f / FPS:.4f}/TB[c];"
-              f"[b][c]overlay=0:{endcard.CARD_Y}:eof_action=pass[o];[o]ass={work}/subs.ass[v]", "-map", "[v]"]
-    else:
-        vin, vf = [], ["-map", "0:v:0", "-vf", f"scale=1080:1920:flags=lanczos,ass={work}/subs.ass"]
+        vin += ["-framerate", str(FPS), "-i", pat]
+        chain.append(f"[{k}:v]setpts=PTS+{card_f / FPS:.4f}/TB[c{k}];[{last}][c{k}]overlay=0:{endcard.CARD_Y}:eof_action=pass[b{k}]")
+        last = f"b{k}"; k += 1
+    chain.append(f"[{last}]ass={work}/subs.ass[v]")
+    vf = ["-filter_complex", ";".join(chain), "-map", "[v]"]
     sh(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", f"{work}/frames/f%04d.jpg", "-i", f"{work}/master.wav", *vin,
         *vf, "-map", "1:a:0", "-c:v", "libx264", "-preset", "veryfast",
         "-crf", "20", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "192k", "-shortest", mp4])
@@ -464,7 +477,7 @@ def film_main(a, script, slug, work, voice, words, dur):
             "freezes": re.findall(r"freeze_duration: ([\d.]+)", qa), "black": re.findall(r"black_start:([\d.]+)", qa),
             "lufs": (re.findall(r"I:\s+(-?[\d.]+) LUFS", qa) or [None])[-1], "render_s": round(time.time() - t0), "captions": len(cues),
             "mode": "film", "shots": [f"{s['set']}:{s['trans']}" + (f":{s['name']}" if s.get("name") else "") for s in M["shots"]],
-            "sets": sorted(set(s["set"] for s in M["shots"])), "cta": beats[-1]["text"] if beats[-1]["cta"] else None, "avg_shot_s": round(sum(sl) / len(sl) / FPS, 2), "sfx_cues": len(M["cues"]),
+            "sets": sorted(set(s["set"] for s in M["shots"])), "hook_text": hook or None, "cta": beats[-1]["text"] if beats[-1]["cta"] else None, "avg_shot_s": round(sum(sl) / len(sl) / FPS, 2), "sfx_cues": len(M["cues"]),
             "narrator": script.get("voice_label") or ("file:" + os.path.basename(a.voice) if a.voice else (script.get("narrator") or KOKORO_VOICE) if a.tts == "kokoro" else "eleven:roger")}
     json.dump(meta, open(f"{ROOT}/out/{slug}.json", "w"), indent=1)
     print(json.dumps(meta))

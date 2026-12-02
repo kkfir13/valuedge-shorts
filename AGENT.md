@@ -54,8 +54,43 @@ The scheduled task fires every 4 hours, and runs can also be started by hand. A 
 - **No template videos.** Each story gets its own worlds, built for it in its film module (section 3): the places where it
   really happened, period costumes, a cast dressed for the part, props and signs from the story, and a metaphor set for the
   mechanism. Compare against the last entries in `posted.json` (`sets`, `shots`) and never reuse a recent set idea or opening.
-- Each post caption's second-to-last line is a follow line in your own words (e.g. `Follow for a true market story every
-  day.`), then it ends with: `Not financial advice. Stories for long-term investors. valuedge.app`
+- **Post caption** (150–300 characters before the fixed lines): line 1 is the plain search phrase with the key number
+  ("The 2010 Flash Crash: how a $40 stock traded for one penny"); line 2 one or two sentences of story or fine print;
+  then the send prompt ("Send this to the friend who says this time is different."); then 3–5 hashtags; then the
+  follow line in your own words (e.g. `Follow for a true market story every day.`); it ends with:
+  `Not financial advice. Stories for long-term investors. valuedge.app`. The `yt_title` also carries the search phrase.
+
+## 1a. Reach rules (owner 2026-12-02: "stuck around 2,000 views, I want us to go viral") — read before every story
+Our own numbers (Buffer, 2026-11-25 → 12-02, ~56 s videos): Instagram 200–2,800 views, average watch 18–35 s; TikTok
+~100–500 views, average watch 7–14 s (most viewers leave in the first seconds, so TikTok never widens the test);
+YouTube 0–7 views; shares and comments almost zero everywhere. The Instagram winners (2,000–2,800 views and the longest
+watch) opened on a concrete money outcome or a myth about the viewer's own investing: "a $40 stock traded for one penny",
+"buy Japanese stocks at the end of 1989 and…", "pros vs. darts for 14 years", "Ford couldn't pay the Dodge brothers".
+The flops (170–300 views) opened on obscure history with a date: a 1648 water board, Bangladesh butter, 1637 tulips,
+1907 call money, the late-nineties ".com" paint can. Studied sources: ootto-ai/claude-virality-skill (262 posts, 3.5M
+views), vyralcontent/content-skills (Reels, TikTok, Shorts signals), Ava Yuergens' outlier method. Rules:
+1. **Shorter: 30–40 s** (was 48–60). Average watch is ~25 s on Instagram and ~10 s on TikTok, so a 56 s video is watched
+   less than half; at 35 s the same viewers finish it, loop it, and the platforms push it further.
+2. **The first 3 seconds decide everything.** Frame 0 already moves and shows something an investor recognises at a
+   glance (a price, a chart, a stock certificate, money, a ticker, a famous market scene), never an abstract or
+   unrelated picture; the biggest element fills ≥ 40 % of the frame; something extraordinary happens before 3 s (a
+   price crashes, a number races and locks, a certificate burns, a chart snaps). The first spoken word is within 0.5 s
+   and is the subject or the number ("A forty-dollar stock…", "Your savings…", "Ten thousand dollars…"), **never a date
+   or "In nineteen…"** — the date goes in the second beat.
+3. **The topic must be legible on mute:** every script has `hook_text` (section 2), the on-screen headline that
+   make_video pops in word by word over the first 2.8 s.
+4. **Pick stories with a money outcome the viewer can feel** (what happened to the price, the savings, the fortune)
+   and, preferably, a name or event investors already know (1929, the Flash Crash, Japan 1989, Graham, Munger, Ford,
+   the dot-com bubble, dividends that compounded). Obscure history is fine only if the hook is a money shock.
+5. **Rotate the hook angle** (record `hook_angle` in `posted.json`; never the same as either of the last two):
+   `result-first` (open on the outcome, then how) · `myth` (a belief investors hold, broken) · `you-pain` (the
+   viewer's own mistake: "You sold too early. So did…") · `something-breaks` (the market literally breaks on screen) ·
+   `number-race` (a number races and locks: "$1,000 became…").
+6. **Earn sends, not likes.** A DM share weighs several times a like on Instagram and drives reach on all three. The
+   spoken ending is a **named-persona send prompt** (section 2), the caption repeats it, and the follow card stays.
+7. **Captions are search.** First caption line = the plain keyword phrase someone would type (section 2).
+8. **Learn from our own numbers every run** (section 5, step 0): record each post's stats in `posted.json` and copy
+   what the top three share; avoid what the bottom three share.
 
 ## 1b. What a 10-million-view short does (studied 2026-11-16: "Why the Second Draw Always Wins", 56 s, same art style)
 Measured, not guessed: 219 words in 56 s (3.9 words/s); a new picture every ~2 s; one-word captions; hook action on frame 0.
@@ -74,8 +109,8 @@ Use these principles (never copy its story or shots):
    lighting (night blue for the explanation) — not unrelated sets glued together.
 7. **End on the mechanism, abruptly — no moral, no summary.** The last line is the punch; the investing lesson is implied
    for the viewer to connect (it makes them replay and comment). Never end on a lecture.
-8. **Universal topic first, finance second.** Lead with a human-behaviour or history hook anyone would watch; the investing
-   connection is the twist or the subtext. Panic selling, FOMO, patience, compounding, hidden value all fit this.
+8. **(Superseded by 1a for our account.)** The reference could open on a universal hook; our data says our hooks must
+   make the money / stock-market topic obvious in the first second, with the human behaviour as the twist.
 9. **Captions one or two words at a time**, at ~70 % height; cuts on words, whips, dissolves and push-throughs instead
    of white flashes (a flash only for a true time jump). Section 3a has the frame-by-frame measurements.
 
@@ -88,28 +123,36 @@ The narration lives in the script; the pictures live in a **film module** you wr
   "title": "The Marshmallow Test Was Never About Willpower",
   "film": true,
   "seed": 2,
+  "hook_text": "A *$40 stock* sold for *one penny*",
+  "hook_angle": "result-first",
     "beats": [
     {"text": "Scientists once thought one marshmallow could predict a child's future."},
     {"text": "Same test. Same marshmallow. Four times the patience.", "twist": true},
     {"text": "And nobody waits for a promise they don't believe.", "finale": true},
-    {"text": "Follow for tomorrow's true market story.", "cta": true}
+    {"text": "Send this to the friend who says this time is different.", "cta": true}
   ],
   "facts": [{"claim": "...", "sources": ["url", "url"]}],
-  "caption": "2–4 short lines + 3–6 hashtags + the disclaimer line",
+  "caption": "search line + 1–2 story lines + send prompt + 3–5 hashtags + follow line + the disclaimer line",
   "yt_title": "Max 90 chars, curiosity-driven, honest",
   "sources": ["https://…", "https://…"]
 }
 ```
-- Beats are sentences (or two short ones), 12–18 of them, **120–142 spoken words of story** plus the follow line → 48–60 s
-  with the Jackson voice (section 4). Every word must earn its place: short, concrete, spoken sentences.
+- Beats are sentences (or two short ones), 8–11 of them, **70–88 spoken words of story** plus the ending line → 30–40 s
+  with the Jackson voice (section 4). Every word must earn its place: short, concrete, spoken sentences. Cut the
+  setting to one line; one escalation, not three.
+- **`hook_text`** (required): the on-screen headline for the first 2.8 s, 3–7 words, written as a headline (not the
+  spoken sentence), with the money or market keyword and the number in it; wrap the one or two words to highlight in
+  stars: `"A *$40 stock* sold for *one penny*"`, `"*$10,000* in 1989. *Still down.*"`, `"Pros lost to *darts*"`.
+  Its first two words appear on frame 0, so they must already be strong. `hook_angle` names the angle (section 1a, 5).
 - `twist: true` stops the music on that beat (put it on the line before the payoff). `finale: true` on the last beat adds the
   closing chord on its last word. No shot fields in the script — staging is all in the film module.
-- **The follow ending (owner's request 2026-11-29: turn viewers into followers in the last 1–2 s).** After the punch line
-  (`finale`), one more beat with `"cta": true`, 4–7 words, spoken by the same voice in the same take. It promises the
-  next story; it never summarises or moralises. Pick a line not used in the last three `posted.json` entries (`cta`), e.g.
-  "Follow for tomorrow's true market story." / "Follow. Tomorrow's story is even stranger." / "Follow, and tomorrow I'll
-  tell you another one." / "Follow for one more true story tomorrow." — or write a fresh one that teases this story's
-  theme ("Follow. Tomorrow, the crash nobody saw coming." only if tomorrow's queued story really is about that).
+- **The ending (owner 2026-11-29: followers; 2026-12-02: reach).** After the punch line (`finale`), one more beat with
+  `"cta": true`, 6–11 words, spoken by the same voice in the same take: a **send prompt to one recognisable person**,
+  tied to this story's lesson — "Send this to the friend who says this time is different." / "Send this to whoever
+  sold their winners too early." / "Send this to the friend who checks their portfolio every hour." / "Send this to
+  the one who thinks dividends are boring." Never generic ("share with a friend"), never a summary or moral, never the
+  same persona as the last three `posted.json` entries (`cta`). The follow card (below) still asks for the follow
+  visually, and the caption carries the follow line.
   make_video does the rest automatically: it opens a ~0.5 s silence between the punch and the follow line so the punch
   lands, and overlays the follow card (endcard.py: the ValuEdge chip pops in, a cartoon glove taps "+ Follow", it flips to
   "Following ✓", with a pop and a ding). The card covers 24–42 % of the frame height.
@@ -145,11 +188,14 @@ The narration lives in the script; the pictures live in a **film module** you wr
   props and signs from the story, plus one metaphor set that shows the mechanism (inside a head, a machine, a scale, a
   giant object on a stage, a map, a time tunnel…). Vary light per corner (`desert`, `golden`, `sunset`, `night`, `neon`,
   `storm`, `cold`, `interior`, `lamp`, `office`, `mind`, `dream`, `danger`, `K.backdrop(colour)`).
-- 4–7 sets per video, 22–30 shots, average shot 1.5–2.2 s, no shot longer than 3.5 s; at least 3 whips/dissolves, one
+- **The hook shot(s), 0–3 s:** frame 0 already in motion on the money / market object (section 1a rule 2), something
+  extraordinary before 3 s, characters and faces framed below 45 % of the height — the band 17–43 % from the top holds
+  the `hook_text` headline until 2.9 s.
+- 3–5 sets per video, 15–22 shots, average shot 1.5–2.2 s, no shot longer than 3.5 s; at least 3 whips/dissolves, one
   push-through (`zoom`) into the metaphor set, and a physical payoff (impact/chomp/crash/door slam) on the punch line's
   last word.
-- **The follow shot (the `cta` beat, `T` marks it `cta: true`; it runs to the last frame):** cut on "Follow" to one calm
-  shot in the story's own world — the everyman (or the story's hero object) faces the camera with a pleased face and
+- **The follow shot (the `cta` beat, `T` marks it `cta: true`; it runs to the last frame):** cut on the first word of the
+  ending line to one calm shot in the story's own world — the everyman (or the story's hero object) faces the camera with a pleased face and
   points up at the card (`prop: "up"`), framed in the lower half of the picture. Keep the band 24–42 % from the top clear
   of faces and text (the card sits there), no pops or speech bubbles in this shot, and no new set.
 - A named everyman (in dialogue or visibly, never a living real person), 1–3 speech bubbles max 5 words each, and facial
@@ -229,7 +275,7 @@ python3 make_video.py scripts/<slug>.json --tts kokoro                        # 
   with `FILM=films/<slug>.js TIMING=films/<slug>.timing.json SCALE=0.5 node render.mjs /tmp/chk "120,124,128"` if unsure.
 - The full build renders in the background (run it with nohup, poll the log). Sound effects come automatically from
   pops, kicks and transitions; music sits 16 dB under the voice (owner's choice), SFX 6 dB under; burned-in captions +
-  valuedge.app mark. QA in out/<slug>.json: `cta` is the follow line (not null), duration 45–60 s, freezes and black empty, LUFS ≈ −14, `avg_shot_s` ≤ 2.3.
+  valuedge.app mark. QA in out/<slug>.json: `cta` is the send line and `hook_text` is set (not null), duration 30–42 s, freezes and black empty, LUFS ≈ −14, `avg_shot_s` ≤ 2.3.
 - **Voice — ElevenLabs "Jackson" on the eleven_v4 model (owner's choice 2026-11-17: the most human-sounding of the
   tested voices; paid Starter plan), Kokoro only as the fallback:**
   1. ElevenLabs connector `account_get_usage`: if `character_limit − character_count` is below the narration length + 300,
@@ -246,7 +292,7 @@ python3 make_video.py scripts/<slug>.json --tts kokoro                        # 
      `--voice work/<slug>/eleven.mp3 --words work/<slug>/words.json` instead of `--tts kokoro`. make_video prints
      "transcript matched N/N words" — it must match at least 95 %; without `--words` it falls back to guessing word times
      from pauses (that guess was up to 2 s off and made captions, cuts and pops drift — never ship that). Jackson reads at ≈2.4 words/s, so the script is
-     120–142 words of story plus the follow line and lands at 48–60 s. **Naturalness beats speed**: never set tempo above 1.08 (heavier time-stretching
+     70–88 words of story plus the ending line and lands at 30–40 s. **Naturalness beats speed**: never set tempo above 1.08 (heavier time-stretching
      is what made the earlier Roger videos sound synthetic); if the narration is too long, cut words instead.
   4. Fallback when the plan is out of characters, the generation fails, or the download is refused: `--tts kokoro`
      (`am_fenrir`), and say which voice was used and why in the run's report.
@@ -257,6 +303,12 @@ python3 make_video.py scripts/<slug>.json --tts kokoro                        # 
    If one is in status `error` (Instagram sometimes rejects a reel at send time even when the file is fine), create that
    channel's post again once with the same text, asset and metadata, `customScheduled` 10 minutes from now, write the new
    id into that entry, and mention it in the report. Never retry a channel twice, and never touch posts that were sent.
+   **Then record the numbers** (section 1a rule 8): one `list_posts` call (status sent, the three channel ids,
+   `includeMetrics: true`, `first: 40`, sorted by dueAt desc); for every `posted.json` entry whose posts are 2–14 days
+   old, write `stats` = {"ig_views", "ig_avg_watch_s", "ig_shares", "ig_saves", "tt_views", "tt_avg_watch_s", "yt_views",
+   "updated"} (match by the Buffer post ids). Rank the entries that have stats by `ig_views`; before choosing the
+   story, write two lines for yourself — what the top three share (topic, hook angle, first words, hook_text) and what
+   the bottom three share — and let them steer this run's choice. Commit the stats with this run's other changes.
 1. Copy the three MP4s to the `media` branch (orphan branch holding only yesterday's and today's dated folders plus
    everything under `media/keep/` and `media/test/` — those are never deleted; one fresh commit, force-pushed) under
    `media/<YYYY-MM-DD>/<slug>.mp4`. Public URL: `https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/<YYYY-MM-DD>/<slug>.mp4`.
@@ -270,4 +322,4 @@ python3 make_video.py scripts/<slug>.json --tts kokoro                        # 
    already has 2 YouTube posts (scheduled or sent); if YouTube still rejects it, retry YouTube alone once at the next free slot.
 3. Append the story to `posted.json` (date, slug, title, sources, Buffer post ids, `sets` = the set ideas you built (short
    descriptions such as "nursery playroom", "pink candy stage", "mind control room"), `shots` and `avg_shot_s` from
-   out/<slug>.json, narrator, `cta` = the follow line) and commit the script, `web/films/<slug>.js`, its timing JSON and posted.json to `main`.
+   out/<slug>.json, narrator, `cta` = the ending line, `hook_text`, `hook_angle`, `duration`) and commit the script, `web/films/<slug>.js`, its timing JSON and posted.json to `main`.

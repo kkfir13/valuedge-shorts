@@ -1,0 +1,117 @@
+{
+ "slug": "2026-12-02-0944",
+ "title": "The Partner Who Doesn't Exist",
+ "film": true,
+ "seed": 7,
+ "beats": [
+  {
+   "text": "The best partner you'll ever have doesn't exist."
+  },
+  {
+   "text": "The father of value investing, Benjamin Graham, made him up in nineteen forty-nine."
+  },
+  {
+   "text": "Imagine you own a thousand-dollar share in a private business."
+  },
+  {
+   "text": "Every day your partner, Mr. Market, knocks with a price for your share."
+  },
+  {
+   "text": "Some days he's giddy and offers a crazy price."
+  },
+  {
+   "text": "Other days he's gloomy and begs to sell you his for pennies."
+  },
+  {
+   "text": "Same business. Different mood."
+  },
+  {
+   "text": "So what is your share really worth?"
+  },
+  {
+   "text": "You see, picture a neighbour yelling a new price for your house every morning."
+  },
+  {
+   "text": "You wouldn't move out because he's grumpy."
+  },
+  {
+   "text": "The price is just an offer. You judge the business."
+  },
+  {
+   "text": "When he panics, you can buy cheap. When he's giddy, you can sell."
+  },
+  {
+   "text": "The rest of the time, Graham said, leave him alone.",
+   "twist": true
+  },
+  {
+   "text": "He'll knock again tomorrow. He only wins if you open the door.",
+   "finale": true
+  },
+  {
+   "text": "Follow for another true story tomorrow.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Mr. Market is an imaginary character (allegory) created by Benjamin Graham in The Intelligent Investor, first published 1949",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mr._Market",
+    "https://c250.columbia.edu/c250_celebrates/your_columbians/benjamin_graham.html",
+    "https://www.americanheritage.com/intelligent-investor"
+   ]
+  },
+  {
+   "claim": "Graham is widely called the father of value investing / security analysis; Columbia faculty 1928-1955; lived 1894-1976",
+   "sources": [
+    "https://c250.columbia.edu/c250_celebrates/your_columbians/benjamin_graham.html",
+    "https://www.americanheritage.com/intelligent-investor",
+    "https://en.wikipedia.org/wiki/Mr._Market"
+   ]
+  },
+  {
+   "claim": "Parable: you own a small share in a private business that cost you $1,000; your partner Mr. Market every day tells you what he thinks your interest is worth and offers to buy you out or sell you an additional interest",
+   "sources": [
+    "https://legomate.blogspot.com/2006/10/mr-markets-parable.html",
+    "https://wealthbuch.blogspot.com/2011/08/excerpts-from-intelligent-investor.html",
+    "https://kiplinger.com/article/investing/t052-c000-s002-mr-market-gets-silly.html"
+   ]
+  },
+  {
+   "claim": "His enthusiasm or his fears run away with him; sometimes his value seems a little short of silly (very high when euphoric, very low when depressed)",
+   "sources": [
+    "https://legomate.blogspot.com/2006/10/mr-markets-parable.html",
+    "https://kiplinger.com/article/investing/t052-c000-s002-mr-market-gets-silly.html",
+    "https://csus.edu/indiv/k/kuhlej/135c6/tsld016.htm",
+    "https://www.morningstar.com.au/learn/investing/205024/the-wisdom-of-grahams-mr-market"
+   ]
+  },
+  {
+   "claim": "The investor can use the price to buy low / sell high or leave it alone, judging the business on its own value rather than his quote",
+   "sources": [
+    "https://wealthbuch.blogspot.com/2011/08/excerpts-from-intelligent-investor.html",
+    "https://en.wikipedia.org/wiki/Mr._Market",
+    "https://www.morningstar.com.au/learn/investing/205024/the-wisdom-of-grahams-mr-market"
+   ]
+  },
+  {
+   "claim": "Neighbour/house analogy, the giddy 'crazy price' and 'pennies' are illustrative staging of the parable, not historical events",
+   "sources": []
+  }
+ ],
+ "caption": "In 1949 Benjamin Graham invented the most useful partner an investor can have: Mr. Market.\nEvery day he names a price for your share of the business. Giddy one day, gloomy the next.\nThe price is an offer, not a verdict on what the business is worth.\n\n#benjamingraham #mrmarket #valueinvesting #intelligentinvestor #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Benjamin Graham's Imaginary Partner Knocks Every Day. Don't Open the Door.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mr._Market",
+  "https://legomate.blogspot.com/2006/10/mr-markets-parable.html",
+  "https://wealthbuch.blogspot.com/2011/08/excerpts-from-intelligent-investor.html",
+  "https://kiplinger.com/article/investing/t052-c000-s002-mr-market-gets-silly.html",
+  "https://c250.columbia.edu/c250_celebrates/your_columbians/benjamin_graham.html",
+  "https://www.americanheritage.com/intelligent-investor",
+  "https://csus.edu/indiv/k/kuhlej/135c6/tsld016.htm",
+  "https://www.morningstar.com.au/learn/investing/205024/the-wisdom-of-grahams-mr-market"
+ ],
+ "narrator": "am_fenrir",
+ "speed": 0.98
+}

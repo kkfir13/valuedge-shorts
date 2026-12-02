@@ -1,0 +1,186 @@
+{
+ "slug": "2026-12-02-1744",
+ "title": "The Hole in the Ground",
+ "film": true,
+ "seed": 11,
+ "beats": [
+  {
+   "text": "He found real nickel. That was the problem."
+  },
+  {
+   "text": "Nineteen sixty-nine. Gold hunter Ken Shirley spots nickel in the Australian outback."
+  },
+  {
+   "text": "His tiny company, Poseidon, drills: three and a half percent nickel!"
+  },
+  {
+   "text": "A Canadian strike has the world short of nickel."
+  },
+  {
+   "text": "Imagine you're Dottie, a typist. Poseidon is under a dollar."
+  },
+  {
+   "text": "Within weeks, over thirty. Brokers are screaming for shares."
+  },
+  {
+   "text": "By February, two hundred eighty dollars a share."
+  },
+  {
+   "text": "So how do you lose money on real nickel?"
+  },
+  {
+   "text": "You see, you find twenty dollars in an old coat. So the street bids a thousand for the coat."
+  },
+  {
+   "text": "The price wasn't buying nickel in the ground. It bought the nickel people imagined."
+  },
+  {
+   "text": "Then the mine opens: poorer ore, cheaper nickel."
+  },
+  {
+   "text": "By nineteen seventy-six, the company is in receivership."
+  },
+  {
+   "text": "The nickel was real. They mined it for years.",
+   "twist": true
+  },
+  {
+   "text": "Only the price was a hole in the ground.",
+   "finale": true
+  },
+  {
+   "text": "Follow, and tomorrow I'll tell you another one.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Ken Shirley, a veteran gold prospector (prospecting since 1930; 'a veteran of 40 years' prospecting for gold in the Outback', aged 55), found the nickel at Mt Windarra for Poseidon NL in 1969",
+   "sources": [
+    "https://exhibitions.slwa.wa.gov.au/s/mewa/page/KenShirley",
+    "https://time.com/archive/6637691/australia-nickel-and-dime-boom",
+    "https://inherit.dplh.wa.gov.au/public/inventory/details/cf9bc5cf-25c4-4138-b03a-44398bdbb858"
+   ]
+  },
+  {
+   "claim": "Windarra is in Western Australia, near Laverton (outback)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Poseidon_bubble",
+    "https://exhibitions.slwa.wa.gov.au/s/mewa/page/KenShirley",
+    "https://time.com/archive/6637691/australia-nickel-and-dime-boom"
+   ]
+  },
+  {
+   "claim": "Poseidon was a tiny/obscure mining company",
+   "sources": [
+    "https://time.com/archive/6637691/australia-nickel-and-dime-boom",
+    "https://www.winton.com/longer-view/australias-lesser-known-commodities-booms"
+   ]
+  },
+  {
+   "claim": "The first drill hole assayed about 3.5% nickel (3.56% over 40 m); a single borehole",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Poseidon_bubble",
+    "https://mining-journal.com/base-metals/news/1373647/black-swan-revisited",
+    "https://archive.spectator.co.uk/article/28th-march-1970/23/earth-shaking-down-under",
+    "https://time.com/archive/6637691/australia-nickel-and-dime-boom"
+   ]
+  },
+  {
+   "claim": "Nickel was scarce because strikes/industrial action shut Canadian (Inco) supply",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Poseidon_bubble",
+    "https://mining-journal.com/base-metals/news/1373647/black-swan-revisited",
+    "https://archive.spectator.co.uk/article/28th-march-1970/23/earth-shaking-down-under",
+    "https://www.winton.com/longer-view/australias-lesser-known-commodities-booms"
+   ]
+  },
+  {
+   "claim": "Before the find Poseidon traded under $1 (about 80 cents early Sept 1969; 50c earlier in the year)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Poseidon_bubble",
+    "https://www.firstlinks.com.au/fifty-years-ago-poseidon-made-todays-waaax-look-waned",
+    "https://mining-journal.com/base-metals/news/1373647/black-swan-revisited",
+    "https://time.com/archive/6637691/australia-nickel-and-dime-boom"
+   ]
+  },
+  {
+   "claim": "Within weeks the shares were over $30 ($35 by TIME 24 Oct 1969; $38 in Sept-Oct per Firstlinks)",
+   "sources": [
+    "https://time.com/archive/6637691/australia-nickel-and-dime-boom",
+    "https://www.firstlinks.com.au/fifty-years-ago-poseidon-made-todays-waaax-look-waned"
+   ]
+  },
+  {
+   "claim": "Brokers screaming for shares; secretaries/typists and clerks crowded in to buy",
+   "sources": [
+    "https://time.com/archive/6637691/australia-nickel-and-dime-boom",
+    "https://archive.spectator.co.uk/article/28th-march-1970/23/earth-shaking-down-under"
+   ]
+  },
+  {
+   "claim": "Peak about $280 a share in February 1970",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Poseidon_bubble",
+    "https://www.firstlinks.com.au/fifty-years-ago-poseidon-made-todays-waaax-look-waned",
+    "https://www.winton.com/longer-view/australias-lesser-known-commodities-booms",
+    "https://mining-journal.com/base-metals/news/1373647/black-swan-revisited"
+   ]
+  },
+  {
+   "claim": "Investors who missed Poseidon chased other companies near Windarra / new nickel listings; mining stocks peaked Jan 1970 then crashed",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Poseidon_bubble",
+    "https://exhibitions.slwa.wa.gov.au/s/mewa/page/nickel",
+    "https://archive.spectator.co.uk/article/28th-march-1970/23/earth-shaking-down-under"
+   ]
+  },
+  {
+   "claim": "Production began in 1974; ore poorer than first thought; nickel prices had fallen; costs higher",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Windarra_Nickel_Mine",
+    "https://inherit.dplh.wa.gov.au/public/inventory/details/cf9bc5cf-25c4-4138-b03a-44398bdbb858",
+    "https://exhibitions.slwa.wa.gov.au/s/mewa/page/nickel",
+    "https://en.wikipedia.org/wiki/Poseidon_bubble",
+    "https://www.winton.com/longer-view/australias-lesser-known-commodities-booms"
+   ]
+  },
+  {
+   "claim": "Poseidon entered receivership in (September) 1976 and was delisted in 1976; Western Mining took over",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Windarra_Nickel_Mine",
+    "https://en.wikipedia.org/wiki/Poseidon_bubble",
+    "https://exhibitions.slwa.wa.gov.au/s/mewa/page/nickel",
+    "https://www.firstlinks.com.au/fifty-years-ago-poseidon-made-todays-waaax-look-waned"
+   ]
+  },
+  {
+   "claim": "The deposit was real: Windarra was mined from 1974 into the early 1990s (Mt Windarra closed 1990, South Windarra 1991, plant decommissioned 1994)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Windarra_Nickel_Mine",
+    "https://inherit.dplh.wa.gov.au/public/inventory/details/cf9bc5cf-25c4-4138-b03a-44398bdbb858",
+    "https://en.wikipedia.org/wiki/Poseidon_bubble"
+   ]
+  },
+  {
+   "claim": "Dottie the typist, the coat analogy and the kite metaphor are illustrative inventions (narration says 'Imagine')",
+   "sources": []
+  }
+ ],
+ "caption": "1969: a prospector found real nickel in the Australian outback, and Poseidon's shares went from under $1 to $280.\nThe nickel was real. The mine opened, ran for years, and the company still ended in receivership in 1976.\nThe price had been paying for the nickel people imagined.\n\n#poseidonbubble #stockmarkethistory #bubble #valueinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1969: He Found Real Nickel. The Stock Went From $1 to $280. Investors Still Lost.",
+ "sources": [
+  "https://time.com/archive/6637691/australia-nickel-and-dime-boom",
+  "https://archive.spectator.co.uk/article/28th-march-1970/23/earth-shaking-down-under",
+  "https://exhibitions.slwa.wa.gov.au/s/mewa/page/KenShirley",
+  "https://exhibitions.slwa.wa.gov.au/s/mewa/page/nickel",
+  "https://inherit.dplh.wa.gov.au/public/inventory/details/cf9bc5cf-25c4-4138-b03a-44398bdbb858",
+  "https://en.wikipedia.org/wiki/Poseidon_bubble",
+  "https://en.wikipedia.org/wiki/Windarra_Nickel_Mine",
+  "https://www.firstlinks.com.au/fifty-years-ago-poseidon-made-todays-waaax-look-waned",
+  "https://mining-journal.com/base-metals/news/1373647/black-swan-revisited",
+  "https://www.winton.com/longer-view/australias-lesser-known-commodities-booms"
+ ],
+ "narrator": "am_fenrir",
+ "speed": 0.98
+}

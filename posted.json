@@ -2774,5 +2774,72 @@
   "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-02/2026-12-02-0944.mp4",
   "yt_title": "Benjamin Graham's Imaginary Partner Knocks Every Day. Don't Open the Door.",
   "retry": null
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "2026-12-02-1744",
+  "title": "The Hole in the Ground",
+  "yt_title": "1969: He Found Real Nickel. The Stock Went From $1 to $280. Investors Still Lost.",
+  "story": "Poseidon nickel bubble: 1969 gold hunter Ken Shirley finds nickel at Windarra (W. Australia) for tiny Poseidon NL; first hole ~3.5% nickel; Canadian strike leaves world short of nickel; shares from under $1 (80c) to over $30 within weeks (TIME: $35), brokers screaming for shares, typists/clerks buying; peak $280 Feb 1970; mine opened 1974 with poorer ore and falling nickel prices; receivership 1976, delisted; Windarra mined until 1991. Twenty-dollars-in-an-old-coat analogy, PRICE kite tied to the nickel rock metaphor; kite THUDs into a hole on 'ground.'",
+  "theme": "bubble on a real discovery / price vs value (mining mania)",
+  "sources": [
+   "https://time.com/archive/6637691/australia-nickel-and-dime-boom",
+   "https://archive.spectator.co.uk/article/28th-march-1970/23/earth-shaking-down-under",
+   "https://exhibitions.slwa.wa.gov.au/s/mewa/page/KenShirley",
+   "https://exhibitions.slwa.wa.gov.au/s/mewa/page/nickel",
+   "https://inherit.dplh.wa.gov.au/public/inventory/details/cf9bc5cf-25c4-4138-b03a-44398bdbb858",
+   "https://en.wikipedia.org/wiki/Poseidon_bubble",
+   "https://en.wikipedia.org/wiki/Windarra_Nickel_Mine",
+   "https://www.firstlinks.com.au/fifty-years-ago-poseidon-made-todays-waaax-look-waned",
+   "https://mining-journal.com/base-metals/news/1373647/black-swan-revisited",
+   "https://www.winton.com/longer-view/australias-lesser-known-commodities-booms"
+  ],
+  "buffer": {
+   "instagram": "6b10465d43573da7da53fea4",
+   "tiktok": "6b10465edc71520ecd556ef6",
+   "youtube": "6b10465fdc71520ecd556f85"
+  },
+  "scheduled": "2026-12-03T16:30:00+02:00",
+  "voice": "kokoro:am_fenrir (fallback: ElevenLabs had 782 of 36,101 characters left this month, narration needs ~1,100; resets 2026-12-17)",
+  "cta": "Follow, and tomorrow I'll tell you another one.",
+  "sets": [
+   "red-dirt outback drill camp near Windarra: white ute, canvas tent, red POSEIDON N.L. drill rig with pounding hammer, spinifex bushes, green-grey nickel rocks, ASSAY 3.5% NICKEL card on a crate; frame 0 Ken's shovel flicks a nickel chip up; night shot with campfire; follow shot at sunset",
+   "1969 stock exchange floor: gold carpet, panelled walls, raised gallery, desks with phones, green chalk board POSEIDON 80c -> $6.60 -> $35 -> $280 (FEB 1970) -> IN RECEIVERSHIP, receiver in a bowler",
+   "1960s typing pool: orange wallpaper, teal-checker floor, teal typewriters, STRIKE SHUTS CANADA NICKEL newspaper, big spinning globe (SHORT OF NICKEL)",
+   "night flea market (analogy): string lights, striped stalls, coat on a rack with a $1 tag that flips to $1,000, Dottie finds a $20, bidders raise hands ('A thousand!')",
+   "sky-blue kite stage (metaphor): nickel rock on a pedestal (NICKEL IN THE GROUND / VALUE), yellow PRICE kite on a string soars in the IMAGINED wind, then in dark light plunges into a hole in the floor (THUD! on 'ground.')",
+   "1974 Windarra mine: steel headframe with red wheel, WINDARRA shed, tailings heap, rails and an ore cart full of nickel ore (POORER ORE, NICKEL PRICE down; REAL; 1974 -> 1991) at noon, sunset and dusk"
+  ],
+  "shots": [
+   "outback:cut",
+   "outback:cut",
+   "outback:whip",
+   "outback:cut",
+   "outback:dissolve",
+   "outback:cut",
+   "outback:smash",
+   "typing:whip",
+   "typing:cut",
+   "typing:dissolve",
+   "exchange:whip",
+   "exchange:cut",
+   "exchange:cut",
+   "exchange:flash",
+   "exchange:cut",
+   "outback:dissolve",
+   "market:whip",
+   "market:cut",
+   "kite:zoom",
+   "kite:cut",
+   "mine:whip",
+   "mine:cut",
+   "exchange:whip",
+   "mine:dissolve",
+   "mine:cut",
+   "kite:cut",
+   "kite:cut",
+   "outback:cut"
+  ],
+  "avg_shot_s": 1.97
  }
 ]

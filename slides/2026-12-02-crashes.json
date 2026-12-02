@@ -1,0 +1,78 @@
+{
+ "slug": "2026-12-02-crashes",
+ "title": "5 crashes: how long until you got your money back",
+ "film": "films/slides/2026-12-02-crashes.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "slides": [
+  {
+   "text": "5 famous stock market crashes.\nhow long until you got your money back?"
+  },
+  {
+   "text": "2020 covid crash: -34%\nback to the old high in 6 months"
+  },
+  {
+   "text": "2008 financial crisis: -57%\nback in 5 and a half years"
+  },
+  {
+   "text": "dot-com bubble 2000: nasdaq -78%\nback in 15 years"
+  },
+  {
+   "text": "1929: the dow fell 89%\nback in 25 years"
+  },
+  {
+   "text": "japan 1989: the nikkei\ntook 34 years"
+  },
+  {
+   "text": "be honest: which one\nwould you have held through?"
+  }
+ ],
+ "format": "ranked list with numbers",
+ "caption": "How long stock market crashes took to recover: 2020, 6 months. 2008, 5 and a half years. Dot-com, 15 years. 1929, 25 years. Japan 1989, 34 years.\nMeasured as the index closing back above its old high, before dividends and inflation.\nWhich one would you have held through?\n\n#stockmarketcrash #investing #stockmarkethistory\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "How long stock market crashes took to recover",
+ "facts": [
+  {
+   "claim": "Dow closed at 381.17 on Sept 3, 1929, fell to 41.22 on July 8, 1932, and first closed above the 1929 high on Nov 23, 1954",
+   "sources": [
+    "https://www.benzinga.com/general/education/21/11/24250394/this-day-in-market-history-dow-completes-25-year-great-depression-recovery",
+    "https://www.bloomberg.com/view/articles/2011-11-23/how-the-dow-distorts-the-history-of-wall-street-echoes"
+   ]
+  },
+  {
+   "claim": "Nasdaq record close 5,048.62 on March 10, 2000; lost 78.4% to the 2002 low; closed above it on April 23, 2015 (15 years, 1 month, 13 days)",
+   "sources": [
+    "https://www.ktvu.com/news/nasdaq-sets-record-high-15-years-after-dot-com-bubble",
+    "https://fortune.com/2015/04/23/nasdaq-supasses-internet-bubble-peak-to-set-new-record/",
+    "https://money.cnn.com/2015/04/23/investing/nasdaq-record-closing-high/index.html"
+   ]
+  },
+  {
+   "claim": "S&P 500 record close 1,565.15 on Oct 9, 2007; fell 57% to 676.53 on March 9, 2009; closed above it on March 28, 2013",
+   "sources": [
+    "https://www.upi.com/Business_News/2013/03/28/SP-500-closes-at-an-all-time-high/UPI-81891364481596/",
+    "https://www.pri.org/stories/2013-03-28/sp-500-closes-1569-new-record-high"
+   ]
+  },
+  {
+   "claim": "S&P 500 record close 3,386.15 on Feb 19, 2020; fell ~34% to March 23; closed above it on Aug 18, 2020",
+   "sources": [
+    "https://fortune.com/2020/08/18/sp-500-new-record-pandemic/",
+    "https://www.axios.com/2020/08/18/sp500-stock-record-high-pandemic"
+   ]
+  },
+  {
+   "claim": "Nikkei record close 38,915.87 on Dec 29, 1989; first closed above it on Feb 22, 2024 (34 years 2 months)",
+   "sources": [
+    "https://www.nippon.com/en/japan-data/h01927/nikkei-index-sets-first-record-high-since-1989.html",
+    "https://www.bostonglobe.com/2024/02/22/business/japans-nikkei-stock-index-breaks-its-1989-record-surges-an-all-time-high/"
+   ]
+  }
+ ],
+ "hook_alternatives": [
+  "how long it took to break even after 5 famous crashes",
+  "the longest wait in stock market history was 34 years",
+  "you bought at the top. how long until you're even?"
+ ]
+}

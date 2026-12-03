@@ -1,0 +1,110 @@
+{
+ "slug": "2026-12-03-0943",
+ "title": "The Company Never Crashed",
+ "film": true,
+ "seed": 17,
+ "hook_text": "*$1,000* of Amazon became *$56*",
+ "hook_angle": "number-race",
+ "hooks_considered": [
+  "number-race: A thousand dollars of Amazon stock shrank to fifty-six.",
+  "you-pain: You'd have sold Amazon at six dollars a share. Be honest.",
+  "myth: Great companies don't fall ninety-four percent. Amazon did."
+ ],
+ "beats": [
+  {
+   "text": "A thousand dollars of Amazon stock shrank to fifty-six."
+  },
+  {
+   "text": "You bought the dot-com top, December nineteen ninety-nine."
+  },
+  {
+   "text": "Twenty-one months later, each share was under six dollars."
+  },
+  {
+   "text": "The company must be dying, right?"
+  },
+  {
+   "text": "Wrong. In two thousand, sales grew by two thirds."
+  },
+  {
+   "text": "You see, in the short run, the market votes."
+  },
+  {
+   "text": "In the long run, it weighs."
+  },
+  {
+   "text": "The business kept getting heavier, the votes kept falling."
+  },
+  {
+   "text": "Your shares didn't get back to even until October two thousand nine.",
+   "twist": true
+  },
+  {
+   "text": "The company never crashed. Only its price did.",
+   "finale": true
+  },
+  {
+   "text": "Send this to the friend who sold at the bottom.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Amazon's dot-com closing high was $106.68/$106.69 (pre-2022-split) in December 1999 (Dec 10, 1999 close); intraday high about $113 on Dec 9, 1999",
+   "sources": [
+    "https://money.cnn.com/2009/10/23/news/companies/Amazon/",
+    "https://www.crossingwallstreet.com/?p=4670",
+    "https://www.fool.com/investing/2016/06/26/amazon-stocks-history-the-importance-of-patience.aspx",
+    "https://commoncog.com/c/cases/how-amazon-survived-dotcom-bust/"
+   ]
+  },
+  {
+   "claim": "Amazon's low was $5.97 in September 2001 (split-adjusted $0.30), a decline of about 94% from $106.69; $1,000 x 5.97/106.69 = about $56; Dec 1999 to Sept 2001 = 21 months",
+   "sources": [
+    "https://www.fool.com/investing/2016/06/26/amazon-stocks-history-the-importance-of-patience.aspx",
+    "https://kiplinger.com/investing/stocks/amazon-amzn-stock-100-000-percent-return-club",
+    "https://www.cnbc.com/2018/12/18/dotcom-bubble-amazon-stock-lost-more-than-90percent-long-term-investors-still-got-rich.html"
+   ]
+  },
+  {
+   "claim": "Sales grew to $2.76 billion in 2000 from $1.64 billion in 1999 (+68%, about two thirds); customers 14 million -> 20 million; shares down more than 80% at the time of the 2000 letter",
+   "sources": [
+    "https://archive.seattletimes.com/archive/20010414/bezosletter/jeff-bezos-2000-letter-to-shareholders",
+    "https://commoncog.com/c/cases/how-amazon-survived-dotcom-bust/",
+    "https://www.sec.gov/Archives/edgar/data/1018724/000103221002000059/dex991.htm"
+   ]
+  },
+  {
+   "claim": "2001 net sales $3.12 billion, up 13% over 2000 (the business kept growing through the crash)",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1018724/000103221002000059/dex991.htm"
+   ]
+  },
+  {
+   "claim": "The stock first closed above its 1999 closing high on October 23, 2009 ($118.49 vs $106.68), nearly ten years later",
+   "sources": [
+    "https://money.cnn.com/2009/10/23/news/companies/Amazon/",
+    "https://www.crossingwallstreet.com/?p=4670"
+   ]
+  },
+  {
+   "claim": "Voting machine / weighing machine: Graham & Dodd's Security Analysis (1934) has the voting-machine metaphor; the short-run/long-run form was popularised by Buffett (1994) and quoted in Amazon's 2000 shareholder letter. The narration states it as an idea without attributing it.",
+   "sources": [
+    "https://quoteinvestigator.com/2020/01/09/market/",
+    "https://archive.seattletimes.com/archive/20010414/bezosletter/jeff-bezos-2000-letter-to-shareholders"
+   ]
+  }
+ ],
+ "caption": "Amazon stock in the dot-com crash: how $1,000 became $56\nFrom the December 1999 top to September 2001 the shares fell about 94%. Sales grew 68% in 2000 anyway. Buyers at the top only got back to even in October 2009.\nSend this to the friend who sold at the bottom.\n\n#stockmarkethistory #dotcombubble #longterminvesting #valueinvesting\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Amazon stock in the dot-com crash: how $1,000 became $56 (and the business kept growing)",
+ "sources": [
+  "https://www.fool.com/investing/2016/06/26/amazon-stocks-history-the-importance-of-patience.aspx",
+  "https://money.cnn.com/2009/10/23/news/companies/Amazon/",
+  "https://www.crossingwallstreet.com/?p=4670",
+  "https://kiplinger.com/investing/stocks/amazon-amzn-stock-100-000-percent-return-club",
+  "https://archive.seattletimes.com/archive/20010414/bezosletter/jeff-bezos-2000-letter-to-shareholders",
+  "https://www.sec.gov/Archives/edgar/data/1018724/000103221002000059/dex991.htm",
+  "https://commoncog.com/c/cases/how-amazon-survived-dotcom-bust/"
+ ],
+ "narrator": "am_fenrir"
+}

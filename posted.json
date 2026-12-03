@@ -2988,5 +2988,38 @@
    "house:cut"
   ],
   "avg_shot_s": 1.83
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "2026-12-03-0943",
+  "title": "The Company Never Crashed",
+  "sources": [
+   "https://www.fool.com/investing/2016/06/26/amazon-stocks-history-the-importance-of-patience.aspx",
+   "https://money.cnn.com/2009/10/23/news/companies/Amazon/",
+   "https://www.crossingwallstreet.com/?p=4670",
+   "https://kiplinger.com/investing/stocks/amazon-amzn-stock-100-000-percent-return-club",
+   "https://archive.seattletimes.com/archive/20010414/bezosletter/jeff-bezos-2000-letter-to-shareholders",
+   "https://www.sec.gov/Archives/edgar/data/1018724/000103221002000059/dex991.htm",
+   "https://commoncog.com/c/cases/how-amazon-survived-dotcom-bust/"
+  ],
+  "buffer": {
+   "instagram": "6b1125855e55b99b94a941f4",
+   "tiktok": "6b11258667d9e457b818cd46",
+   "youtube": "6b11258667d9e457b818cfe0"
+  },
+  "scheduled": "2026-12-04T08:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs fallback: only 782 characters left this month, needed ~853)",
+  "cta": "Send this to the friend who sold at the bottom.",
+  "hook_text": "*$1,000* of Amazon became *$56*",
+  "hook_angle": "number-race",
+  "duration": 33.3,
+  "sets": [
+   "2000 fulfilment warehouse: orange racks of cardboard boxes, a conveyor, frame 0 a cash tower on a box whose counter races $1,000 -> $56 as bills fly off; lights blaze on 'Wrong.' (Rosa the packer), 1999 vs 2000 box columns (+68%); golden version where the hanging PRICE sign drops and CRASHes on 'did.'",
+   "Kevin's 1999 dial-up den: green wallpaper, beige PC with a CRT price chart (THE TOP $106 -> $5.97 -> break-even line -> $118), month/year flip calendar, lava lamp; night version (-94%), 2009 lamp-lit version with grey-haired Kevin; follow shot in golden light",
+   "violet stage with a giant brass scale (metaphor): VOTES ballot box pan jitters, BUSINESS boxes pan; 2000 and 2001 crates thud down; PRICE board over the votes pan slides to $5.97 ('Sell!')"
+  ],
+  "shots": 17,
+  "avg_shot_s": 1.96
  }
 ]

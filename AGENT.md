@@ -56,8 +56,7 @@ The scheduled task fires every 4 hours, and runs can also be started by hand. A 
   mechanism. Compare against the last entries in `posted.json` (`sets`, `shots`) and never reuse a recent set idea or opening.
 - **Post caption** (150–300 characters before the fixed lines): line 1 is the plain search phrase with the key number
   ("The 2010 Flash Crash: how a $40 stock traded for one penny"); line 2 one or two sentences of story or fine print;
-  then the send prompt ("Send this to the friend who says this time is different."); then 3–4 specific hashtags
-  (topic words people search, e.g. #stockmarkethistory #valueinvesting — never #fyp, #viral or #foryou); then the
+  then the send prompt ("Send this to the friend who says this time is different."); then 3–5 hashtags; then the
   follow line in your own words (e.g. `Follow for a true market story every day.`); it ends with:
   `Not financial advice. Stories for long-term investors. valuedge.app`. The `yt_title` also carries the search phrase.
 

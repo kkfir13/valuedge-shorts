@@ -1,0 +1,104 @@
+{
+ "slug": "2026-12-03-0144",
+ "title": "The Spare Key Inside the House",
+ "film": true,
+ "seed": 13,
+ "hook_text": "*$90* to *under $1.* Their retirement.",
+ "hook_angle": "result-first",
+ "hooks_considered": [
+  "result-first: Ninety dollars to under one: the stock Enron's workers kept their retirement in.",
+  "you-pain: Your paycheck and your retirement, in the same company. Enron's workers had exactly that.",
+  "something-breaks: Two thirds of a retirement plan in one stock, and then the plan froze."
+ ],
+ "beats": [
+  {
+   "text": "Ninety dollars to under one: the stock Enron's workers kept their retirement in."
+  },
+  {
+   "text": "About two thirds of their whole plan sat in it."
+  },
+  {
+   "text": "Then, in October two thousand one, the price slid, and the plan froze."
+  },
+  {
+   "text": "For about two weeks, nobody could sell."
+  },
+  {
+   "text": "So why bet a retirement on one stock?"
+  },
+  {
+   "text": "You see, it never felt like a bet. It was their company."
+  },
+  {
+   "text": "That's like hiding your spare key inside the house."
+  },
+  {
+   "text": "On December second, Enron went bankrupt.",
+   "twist": true
+  },
+  {
+   "text": "Their paychecks and their savings sank with the same ship.",
+   "finale": true
+  },
+  {
+   "text": "Send this to the friend who owns only their employer's stock.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Enron stock peaked around $90 (US$90.75 in August 2000) and fell to under $1 by late November 2001 ($0.26 at the close on Nov 30, 2001; about 68 cents per CBS)",
+   "sources": [
+    "https://www.britannica.com/event/Enron-scandal/Downfall-and-bankruptcy",
+    "https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy",
+    "https://www.cbsnews.com/news/enron-workers-went-down-with-ship"
+   ]
+  },
+  {
+   "claim": "About two thirds of Enron 401(k) plan assets were in Enron stock (63% end of 2000 per DOL/GAO; 62% per Reason; 'two-thirds' per Sen. Lieberman's hearing statement)",
+   "sources": [
+    "https://www.gao.gov/assets/a109117.html",
+    "https://reason.com/2001/12/27/enrons-401k-calamity",
+    "https://hsgac.senate.gov/media/dems/retirement-insecurity-401k-crisis-at-enron-statement-by-chairman-joe-lieberman"
+   ]
+  },
+  {
+   "claim": "In October 2001 the stock was falling and the 401(k) plan was locked down while Enron changed plan administrators: Enron says 12 trading days, Oct 26 - Nov 12, 2001 (price $13.81 -> $9.98); 'at least two weeks' per Lieberman; a 10-day freeze per CBS; participants could not sell or transfer",
+   "sources": [
+    "https://reason.com/2001/12/27/enrons-401k-calamity",
+    "https://www.cbsnews.com/news/enron-workers-went-down-with-ship",
+    "https://hsgac.senate.gov/media/dems/retirement-insecurity-401k-crisis-at-enron-statement-by-chairman-joe-lieberman",
+    "https://www.gao.gov/assets/a109117.html",
+    "https://money.cnn.com/2002/03/05/retirement/enron_retirees/index.htm"
+   ]
+  },
+  {
+   "claim": "Enron filed for Chapter 11 bankruptcy on December 2, 2001",
+   "sources": [
+    "https://www.britannica.com/event/Enron-scandal/Downfall-and-bankruptcy",
+    "https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy",
+    "https://www.cbsnews.com/news/enron-workers-went-down-with-ship"
+   ]
+  },
+  {
+   "claim": "Employees lost both jobs and retirement savings in the collapse (some 5,600 jobs; retirement accounts wiped out; workers 'went down with the ship')",
+   "sources": [
+    "https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy",
+    "https://www.cbsnews.com/news/enron-workers-went-down-with-ship",
+    "https://hsgac.senate.gov/media/dems/retirement-insecurity-401k-crisis-at-enron-statement-by-chairman-joe-lieberman"
+   ]
+  }
+ ],
+ "caption": "Enron stock went from $90 to under $1, with about two thirds of its employees' 401(k) money inside.\nAs it fell, the plan froze for about two weeks and nobody in it could sell. On December 2, 2001, Enron went bankrupt.\nSend this to the friend who owns only their employer's stock.\n\n#enron #401k #diversification #stockmarkethistory\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Enron Stock: $90 to Under $1, With Employees' 401(k) Savings Inside",
+ "sources": [
+  "https://www.gao.gov/assets/a109117.html",
+  "https://hsgac.senate.gov/media/dems/retirement-insecurity-401k-crisis-at-enron-statement-by-chairman-joe-lieberman",
+  "https://reason.com/2001/12/27/enrons-401k-calamity",
+  "https://www.cbsnews.com/news/enron-workers-went-down-with-ship",
+  "https://money.cnn.com/2002/03/05/retirement/enron_retirees/index.htm",
+  "https://www.britannica.com/event/Enron-scandal/Downfall-and-bankruptcy",
+  "https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy"
+ ],
+ "narrator": "am_fenrir"
+}

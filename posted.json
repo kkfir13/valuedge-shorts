@@ -2920,5 +2920,58 @@
    "outback:cut"
   ],
   "avg_shot_s": 1.97
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "2026-12-03-0144",
+  "title": "The Spare Key Inside the House",
+  "theme": "concentration in employer stock / job and savings in one basket",
+  "sources": [
+   "https://www.gao.gov/assets/a109117.html",
+   "https://hsgac.senate.gov/media/dems/retirement-insecurity-401k-crisis-at-enron-statement-by-chairman-joe-lieberman",
+   "https://reason.com/2001/12/27/enrons-401k-calamity",
+   "https://www.cbsnews.com/news/enron-workers-went-down-with-ship",
+   "https://money.cnn.com/2002/03/05/retirement/enron_retirees/index.htm",
+   "https://www.britannica.com/event/Enron-scandal/Downfall-and-bankruptcy",
+   "https://www.history.com/this-day-in-history/december-2/enron-files-for-bankruptcy"
+  ],
+  "buffer": {
+   "instagram": "6b10b7b4cc18dc552b89cb79",
+   "tiktok": "6b10b7b531ce307e3670f0d1",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-04T00:30:00+02:00",
+  "narrator": "kokoro:am_fenrir (ElevenLabs out of characters: 782 left, needed ~850)",
+  "cta": "Send this to the friend who owns only their employer's stock.",
+  "hook_text": "*$90* to *under $1.* Their retirement.",
+  "hook_angle": "result-first",
+  "duration": 32.97,
+  "sets": [
+   "Houston office-tower lobby: marble, glass, giant ENRON CORP. price screen (frame 0: green line to $90, then the crash races the number to $0.26 and the glass cracks), ENRON sign that falls on 'bankrupt.' (DEC 2, 2001, CHAPTER 11); golden and night versions; Dale, Rita, Ted",
+   "2001 cubicle floor: grey partitions, beige PC with MY 401(k) pie (red ENRON slice sweeps to 2/3), padlock slams down + chains, screen ices LOCKED ('FROZEN!'), wall calendar flips OCT 26 -> NOV 12, Dale yells 'SELL!'",
+   "suburban house at night (analogy): Dale locked out at the blue door, the spare key hanging inside the lit window; follow shot at golden morning in front of the house",
+   "storm-sea stage (metaphor): ENRON-flagged ship carrying PAYCHECK and SAVINGS crates with tiny Dale aboard; it sinks with a SPLASH on 'ship.'"
+  ],
+  "shots": [
+   "lobby:cut",
+   "lobby:whip",
+   "office:whip",
+   "office:cut",
+   "office:cut",
+   "lobby:whip",
+   "office:smash",
+   "office:cut",
+   "office:cut",
+   "lobby:dissolve",
+   "lobby:whip",
+   "lobby:cut",
+   "house:zoom",
+   "house:cut",
+   "lobby:flash",
+   "sea:whip",
+   "sea:cut",
+   "house:cut"
+  ],
+  "avg_shot_s": 1.83
  }
 ]

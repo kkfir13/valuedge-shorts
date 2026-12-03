@@ -7,8 +7,8 @@ One run = one slideshow, published to the ValuEdge TikTok (Buffer channel 6afc44
 has an entry for today, stop.
 
 Built from: social-media-skills/tiktok-slideshow-skill (MIT — its renderer is vendored here as `render_slides.py`, with
-TikTok Sans), moussaoui-ghiles' tiktok-slideshow-machine (content ledger, visual QA, one action per final slide), and
-the reach rules in `AGENT.md` section 1a.
+TikTok Sans) and moussaoui-ghiles' tiktok-slideshow-machine (content ledger, visual QA, one action per final slide).
+The reels' playbook (`AGENT.md`) is separate; nothing here changes the reels.
 
 ## 1. What a slideshow is
 - **5–7 slides, 1080×1920, a native TikTok photo post** (several image assets in one Buffer post), never a video.
@@ -20,7 +20,7 @@ the reach rules in `AGENT.md` section 1a.
   faces and the key prop sit in the lower half, never under the text.
 
 ## 2. Topic and formats (investor audience, money outcome, true)
-Same territory and honesty rules as the reels (`AGENT.md` section 1 and 1a): stock market, long-term and value
+Same territory and honesty rules as the reels (`AGENT.md` section 1): stock market, long-term and value
 investing; no picks, no advice, no living people as characters, no politics; every number confirmed in two sources
 (one primary or institutional where possible) and recorded in the spec's `facts`. Formats that suit photo mode:
 - **ranked list with numbers** ("5 crashes: how long until you got your money back", "what $1,000 became in …")

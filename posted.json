@@ -3021,5 +3021,38 @@
   ],
   "shots": 17,
   "avg_shot_s": 1.96
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "2026-12-03-1744",
+  "title": "The Yawn Was the Discount",
+  "story": "Shelby Cullom Davis (NY first deputy superintendent of insurance 1944-47) started in 1947 with his wife Kathryn's $50,000 in insurance stocks; 1947-49 the Dow fell 24% while his seven insurers more than quadrupled; insurers sold at ~4x earnings in 1950, earnings quadrupled over the decade and buyers paid 15-20x: the Davis double play; ~$900M at his death in 1994. House-fixer-upper analogy, PRICE MACHINE metaphor; DISCOUNT tag SLAMs on the day-old bread cart.",
+  "sources": [
+   "https://www.morningstar.com.au/insights/personal-finance/165469/shelby-davis-the-time-to-make-money-is-in-a-bear-market",
+   "https://www.institutionalinvestor.com/article/b15134lbn9h4zz/family-affair",
+   "https://www.gurufocus.com/news/190806/growing-50000-into-900-million-davis-and-his-insurance-investing",
+   "https://americanantiquarian.org/sites/default/files/proceedings/44517828.pdf",
+   "https://en.wikipedia.org/wiki/Shelby_Cullom_Davis"
+  ],
+  "buffer": {
+   "instagram": "6b11978aa755999dbe015916",
+   "tiktok": "6b11978baab5fe0e62186f49",
+   "youtube": "6b11978c615a08b78b3c2508"
+  },
+  "scheduled": "2026-12-04T16:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs fallback: only 782 characters left this month, needed ~1,060)",
+  "cta": "Follow for tomorrow's true investing story.",
+  "duration": 57.0,
+  "sets": [
+   "1947 Wall Street cobbles: brownstone/brick facades, a DAY-OLD bread cart of INSURANCE loaves; frame 0 Lou the yawning broker flings a loaf into the cart (THUD); storm-lit DOW board flips to -24%; payoff: a gold DISCOUNT tag SLAMs onto the cart on 'discount.'",
+   "N.Y. Insurance Dept. ledger archive: walls of books, green desk lamp, open ledger ticking BONDS/MORTGAGES/PROFITS SAFE, filing cabinets, 1947 card; night version for 'Why?'",
+   "1947 Davis kitchen: tiled walls, red-checkered tablecloth, seven coin stacks that grow x4, Kathryn's money bag; follow shot in golden light",
+   "mint-green stage with the PRICE MACHINE (metaphor): green PROFIT and blue MULTIPLE towers with a gold x, a gold PRICE tower behind that rockets out of frame (4x EARNINGS, PROFIT x4, MULTIPLE x4)",
+   "village street (analogy): shabby grey plank cottage with boarded windows becomes a yellow cottage with a red roof as neighbours stroll in; FOR SALE board, x2",
+   "1959 skyline plaza: glass INSURANCE CO. tower with a board flipping 4x -> 15-20x EARNINGS, the crowd (Lou in front) rushing in waving cash, Davis 'Double play!'"
+  ],
+  "shots": 28,
+  "avg_shot_s": 2.03
  }
 ]

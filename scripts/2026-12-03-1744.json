@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-03-1744",
+  "title": "The Yawn Was the Discount",
+  "film": true,
+  "seed": 13,
+  "narrator": "am_fenrir",
+  "speed": 0.98,
+  "beats": [
+    {"text": "A man turned fifty thousand dollars into nine hundred million with stocks nobody wanted."},
+    {"text": "It's nineteen forty-seven. You're Shelby Davis, New York's former insurance regulator."},
+    {"text": "You've seen their books: safe bonds, steady profits."},
+    {"text": "Brokers treat them like week-old bread."},
+    {"text": "So you buy seven with your wife's fifty thousand."},
+    {"text": "In two years the Dow drops twenty-four percent. Your seven more than quadruple."},
+    {"text": "And the big money hasn't even started. Why?"},
+    {"text": "You see, a price is profit, times what people will pay for it."},
+    {"text": "Like fixing up a house as its street gets popular: you win twice."},
+    {"text": "In nineteen fifty, insurers sold for about four times earnings."},
+    {"text": "Over ten years, their earnings quadrupled."},
+    {"text": "Then the crowd that yawned paid fifteen to twenty times."},
+    {"text": "Davis called it the double play."},
+    {"text": "Four times the profit, times about four times the price.", "twist": true},
+    {"text": "The yawn was the discount.", "finale": true},
+    {"text": "Follow for tomorrow's true investing story.", "cta": true}
+  ],
+  "facts": [
+    {"claim": "Shelby Cullom Davis began investing on his own in 1947 (in his late thirties, after leaving his state job) with $50,000 that came from his wife Kathryn", "sources": ["https://www.morningstar.com.au/insights/personal-finance/165469/shelby-davis-the-time-to-make-money-is-in-a-bear-market", "https://www.institutionalinvestor.com/article/b15134lbn9h4zz/family-affair", "https://www.gurufocus.com/news/190806/growing-50000-into-900-million-davis-and-his-insurance-investing"]},
+    {"claim": "He had been New York's First Deputy Superintendent of Insurance under Governor Dewey, 1944-1947", "sources": ["https://americanantiquarian.org/sites/default/files/proceedings/44517828.pdf", "https://en.wikipedia.org/wiki/Shelby_Cullom_Davis", "https://www.institutionalinvestor.com/article/b15134lbn9h4zz/family-affair"]},
+    {"claim": "Insurers held bonds and mortgages that most investors overlooked; he bought them cheap (below book value, high dividend yields)", "sources": ["https://www.institutionalinvestor.com/article/b15134lbn9h4zz/family-affair", "https://www.gurufocus.com/news/190806/growing-50000-into-900-million-davis-and-his-insurance-investing"]},
+    {"claim": "From 1947 to 1949 the Dow fell 24% while his seven insurance stocks more than quadrupled", "sources": ["https://www.morningstar.com.au/insights/personal-finance/165469/shelby-davis-the-time-to-make-money-is-in-a-bear-market", "https://www.institutionalinvestor.com/article/b15134lbn9h4zz/family-affair"]},
+    {"claim": "In 1950 insurers sold for about 4x earnings; a decade later 15-20x, while their earnings roughly quadrupled", "sources": ["https://www.morningstar.com.au/insights/personal-finance/165469/shelby-davis-the-time-to-make-money-is-in-a-bear-market", "https://www.gurufocus.com/news/190806/growing-50000-into-900-million-davis-and-his-insurance-investing"]},
+    {"claim": "Rising earnings plus a higher multiple on them is the 'Davis Double Play'", "sources": ["https://www.morningstar.com.au/insights/personal-finance/165469/shelby-davis-the-time-to-make-money-is-in-a-bear-market", "https://www.gurufocus.com/news/190806/growing-50000-into-900-million-davis-and-his-insurance-investing"]},
+    {"claim": "The $50,000 grew to about $900 million by his death in 1994 (aged 85)", "sources": ["https://www.morningstar.com.au/insights/personal-finance/165469/shelby-davis-the-time-to-make-money-is-in-a-bear-market", "https://www.institutionalinvestor.com/article/b15134lbn9h4zz/family-affair", "https://www.gurufocus.com/news/190806/growing-50000-into-900-million-davis-and-his-insurance-investing", "https://americanantiquarian.org/sites/default/files/proceedings/44517828.pdf"]},
+    {"claim": "Arithmetic: 4x earnings times a multiple going from ~4 to 15-20 (about 4-5x) is roughly a 15-20x price", "sources": ["derived from the two figures above"]}
+  ],
+  "caption": "1947: Shelby Davis put his wife's $50,000 into insurance stocks Wall Street found too dull to bother with.\nIn 1950 they sold for about 4x earnings. A decade later their earnings had quadrupled and buyers paid 15-20x. He called it the double play.\nHe died in 1994 worth about $900 million.\n\n#shelbydavis #valueinvesting #stockmarkethistory #longterminvesting\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "yt_title": "He Turned $50,000 Into $900 Million With Stocks Nobody Wanted: the Davis Double Play",
+  "sources": [
+    "https://www.morningstar.com.au/insights/personal-finance/165469/shelby-davis-the-time-to-make-money-is-in-a-bear-market",
+    "https://www.institutionalinvestor.com/article/b15134lbn9h4zz/family-affair",
+    "https://www.gurufocus.com/news/190806/growing-50000-into-900-million-davis-and-his-insurance-investing",
+    "https://americanantiquarian.org/sites/default/files/proceedings/44517828.pdf",
+    "https://en.wikipedia.org/wiki/Shelby_Cullom_Davis"
+  ]
+}

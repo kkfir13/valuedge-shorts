@@ -1,0 +1,74 @@
+{
+ "slug": "2026-12-03-dow12",
+ "title": "The first Dow had 12 companies. How many are still in it?",
+ "film": "films/slides/2026-12-03-dow12.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "slides": [
+  {
+   "text": "1896: the dow had 12 companies.\nhow many are still in it?"
+  },
+  {
+   "text": "may 26, 1896: the first\ndow jones average was 40.94"
+  },
+  {
+   "text": "among the 12: sugar, tobacco,\nleather, rubber and gas companies"
+  },
+  {
+   "text": "one by one they were dropped.\nge, the last original, left in 2018"
+  },
+  {
+   "text": "0 of the 12 are left.\nin 2026 the dow closed above 50,000"
+  },
+  {
+   "text": "be honest: would you rather own\nthe 12 stocks or the index?"
+  }
+ ],
+ "format": "then vs. now",
+ "caption": "The first Dow Jones Industrial Average, May 26, 1896: 12 companies, 40.94 points. GE, the last original member, was dropped in 2018. In February 2026 the Dow closed above 50,000 with none of the original 12.\nPrice index only: not adjusted for dividends or inflation, and its members and divisor changed over 130 years.\nWould you rather own the 12 stocks or the index?\n\n#dowjones #stockmarkethistory #indexinvesting\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "The first Dow Jones had 12 companies in 1896. None are left.",
+ "facts": [
+  {
+   "claim": "The DJIA was first published May 26, 1896 with 12 industrial companies and a value of 40.94",
+   "sources": [
+    "https://www.spglobal.com/spdji/en/index-announcements/article/dow-jones-industrial-average-celebrates-130-years-as-iconic-american-benchmark/",
+    "https://www.spglobal.com/spdji/en/documents/education/education-130-years-of-stewardship-the-evolution-of-the-dow.pdf",
+    "https://www.aol.com/finance/dow-jones-12-original-companies-202145931.html"
+   ]
+  },
+  {
+   "claim": "The original 12 were in cottonseed oil, sugar, tobacco, leather, rubber, gas, steel and electricity (American Cotton Oil, American Sugar Refining, American Tobacco, Chicago Gas, Distilling & Cattle Feeding, General Electric, Laclede Gas, National Lead, North American Co., Tennessee Coal Iron & Railroad, US Leather, US Rubber)",
+   "sources": [
+    "https://www.spglobal.com/spdji/en/documents/education/education-130-years-of-stewardship-the-evolution-of-the-dow.pdf",
+    "https://www.aol.com/finance/dow-jones-12-original-companies-202145931.html"
+   ]
+  },
+  {
+   "claim": "General Electric, the last remaining original member, was removed from the Dow in June 2018 (replaced by Walgreens, effective June 26)",
+   "sources": [
+    "https://www.kpbs.org/news/2018/06/19/dow-jones-drops-ge-a-member-of-the-original",
+    "https://fortune.com/2018/06/19/ge-last-original-dow-industrial-stock-out-walgreens-in/",
+    "https://www.aol.com/finance/dow-jones-12-original-companies-202145931.html"
+   ]
+  },
+  {
+   "claim": "The Dow closed above 50,000 for the first time on Feb 6, 2026 (about 50,137)",
+   "sources": [
+    "https://www.spglobal.com/spdji/en/index-announcements/article/dow-jones-industrial-average-celebrates-130-years-as-iconic-american-benchmark/",
+    "https://m.washingtontimes.com/news/2026/feb/6/dow-closes-record-high-crossing-50000-first-time/",
+    "https://www.goodmorningamerica.com/news/story/dow-crosses-50000-time-129930238"
+   ]
+  }
+ ],
+ "hook_alternatives": [
+  "the dow started at 40.94. what happened to its 12 companies?",
+  "the first 12 dow stocks sold sugar, tobacco and leather",
+  "40.94 to 50,000, and not one 1896 company made it",
+  "the original dow had 12 companies. 0 survived in it",
+  "would the 1896 dow stocks have made you rich?",
+  "ge lasted longest. even it got dropped",
+  "130 years of the dow in 6 slides"
+ ]
+}

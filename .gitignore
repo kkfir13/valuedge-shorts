@@ -5,3 +5,4 @@ stills/
 web/boards/
 *.log
 __pycache__/
+/fonts/

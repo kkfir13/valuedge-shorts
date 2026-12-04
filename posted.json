@@ -3122,5 +3122,70 @@
    "garonne:cut"
   ],
   "avg_shot_s": 1.97
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "2026-12-04-0943",
+  "title": "The Capital Is at Hazard",
+  "yt_title": "1830: Harvard Sued a Man Over His Stock Picks. The Judge Said No Stock Is Safe",
+  "story": "Harvard College v. Amory (Mass. SJC, 1830): John McLean (Boston merchant, d. 1823) left $50,000 in trust, income to widow Ann, then Harvard College and Massachusetts General Hospital; will said 'safe and productive stock'; trustees Jonathan and Francis Amory bought Boston Manufacturing Co., Merrimack Manufacturing Co. and insurance stock; values fell; Harvard/MGH called it speculation and demanded the trustee make up the deficiency; Justice Samuel Putnam ruled for Amory ('how men of prudence, discretion and intelligence manage their own affairs') = prudent man rule; 'Do what you will, the capital is at hazard.' Careful-driver-in-a-hailstorm analogy; SAFE STOCK vault door bursts open and a storm cloud zaps the CAPITAL bag on 'hazard.'",
+  "theme": "no riskless investment / judge the decision process, not the outcome (prudent man rule)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harvard_College_v._Amory",
+   "https://hallapproved.com/ma/cases/supreme/1830/6532349/",
+   "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p18",
+   "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p19",
+   "https://en.wikipedia.org/wiki/John_McLean_(merchant)",
+   "https://whenandwhereinboston.org/entry/harvard-college-and-massachusetts-general-hospital-v-francis-amory-decision-establishes-the-prudent-man-rule",
+   "https://www.philanthropyroundtable.org/magazine/a-matter-of-trust/"
+  ],
+  "buffer": {
+   "instagram": "6b127933cdf2d3a0414027f3",
+   "tiktok": "6b127934d6295805229f54c6",
+   "youtube": "6b127934bfab66921bd87e33"
+  },
+  "scheduled": "2026-12-05T08:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs fallback: only 782 characters left this month, needed ~1,000 + 300 margin; resets 2026-12-17)",
+  "cta": "Follow for one more true story tomorrow.",
+  "duration": 52.833333,
+  "sets": [
+   "1830 Supreme Judicial Court: wood-panelled courtroom, high bench on a platform, SUPREME JUDICIAL COURT plaque and MASS. 1830 seal, dock rails; frame 0 the HARVARD v. AMORY scroll flies from the crimson Harvard lawyer onto the bench (SUED!); Putnam's page where PRUDENCE / DISCRETION / INTELLIGENCE appear word by word; gold THE PRUDENT MAN RULE banner drops on 'rule.'",
+   "snowy 1820s Boston street: Victorian shopfronts in falling snow, three company signs on posts (BOSTON MFG. CO., MERRIMACK MFG., INSURANCE CO.), McLean in a tricorn hands Amory a $50,000 money bag, three share certificates; night version under a lamp post; golden follow shot",
+   "the widow's violet parlour: brick fireplace, armchair, side table with a coin jar filling with income, the door where the Harvard lawyer and a hospital doctor peek in, the LAST WILL insert ('invest in SAFE and PRODUCTIVE stock')",
+   "pale-blue stage (metaphor): snowy SHARE PRICES slope with three certificate sleds whooshing down",
+   "farm road in a hailstorm (analogy): careful driver Ned's blue car creeping along, hailstones, DINK! dents, Ned shrugs",
+   "steel bank vault (metaphor): round vault door under a SAFE STOCK sign, CAPITAL money bag on a pedestal; on 'hazard.' the door bursts open and a storm cloud zaps the bag (HAZARD!)"
+  ],
+  "shots": [
+   "court:cut",
+   "court:cut",
+   "boston:whip",
+   "boston:dissolve",
+   "boston:cut",
+   "parlour:whip",
+   "parlour:cut",
+   "parlour:dissolve",
+   "parlour:cut",
+   "boston:whip",
+   "boston:cut",
+   "slope:whip",
+   "court:smash",
+   "court:cut",
+   "boston:dissolve",
+   "road:whip",
+   "road:cut",
+   "court:whip",
+   "court:dissolve",
+   "court:cut",
+   "court:cut",
+   "court:cut",
+   "court:cut",
+   "vault:zoom",
+   "vault:dissolve",
+   "vault:smash",
+   "boston:cut"
+  ],
+  "avg_shot_s": 1.96
  }
 ]

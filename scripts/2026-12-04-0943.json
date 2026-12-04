@@ -1,0 +1,168 @@
+{
+ "slug": "2026-12-04-0943",
+ "title": "The Capital Is at Hazard",
+ "film": true,
+ "seed": 23,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "beats": [
+  {
+   "text": "In eighteen thirty, Harvard sued a man over his stock picks."
+  },
+  {
+   "text": "Imagine you're that man: Francis Amory."
+  },
+  {
+   "text": "A rich Boston merchant leaves you fifty thousand dollars to invest."
+  },
+  {
+   "text": "His widow lives on the income; then Harvard and a hospital get the rest."
+  },
+  {
+   "text": "His will says one thing: buy safe and productive stock."
+  },
+  {
+   "text": "So you buy two factory companies and an insurer."
+  },
+  {
+   "text": "Then the prices slide."
+  },
+  {
+   "text": "Harvard calls it speculation and wants you to cover the losses."
+  },
+  {
+   "text": "So which stock would've been safe?"
+  },
+  {
+   "text": "You see, nobody blames a careful driver for a hailstorm."
+  },
+  {
+   "text": "Justice Samuel Putnam asks how you drove."
+  },
+  {
+   "text": "Watch, he writes, how men of prudence, discretion and intelligence manage their own affairs."
+  },
+  {
+   "text": "That line becomes the prudent man rule."
+  },
+  {
+   "text": "You win. Not because your stocks were safe.",
+   "twist": true
+  },
+  {
+   "text": "Because, the judge wrote, do what you will, the capital is at hazard.",
+   "finale": true
+  },
+  {
+   "text": "Follow for one more true story tomorrow.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Case decided in 1830 by the Massachusetts Supreme Judicial Court; Harvard College and Massachusetts General Hospital were the appellants suing trustee Francis Amory",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harvard_College_v._Amory",
+    "https://hallapproved.com/ma/cases/supreme/1830/6532349/",
+    "https://whenandwhereinboston.org/entry/harvard-college-and-massachusetts-general-hospital-v-francis-amory-decision-establishes-the-prudent-man-rule"
+   ]
+  },
+  {
+   "claim": "John McLean, a wealthy Boston merchant, died 1823 and left $50,000 in trust",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harvard_College_v._Amory",
+    "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p18",
+    "https://en.wikipedia.org/wiki/John_McLean_(merchant)"
+   ]
+  },
+  {
+   "claim": "Widow Ann McLean received the income for life; then Harvard College and Massachusetts General Hospital got the principal",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harvard_College_v._Amory",
+    "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p18",
+    "https://hallapproved.com/ma/cases/supreme/1830/6532349/"
+   ]
+  },
+  {
+   "claim": "Trustees were Jonathan and Francis Amory; Francis the surviving trustee",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harvard_College_v._Amory",
+    "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p18",
+    "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p19"
+   ]
+  },
+  {
+   "claim": "Will: invest 'in safe and productive stock, either in the public funds, bank shares or other stock'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harvard_College_v._Amory",
+    "https://hallapproved.com/ma/cases/supreme/1830/6532349/"
+   ]
+  },
+  {
+   "claim": "Trustees bought two manufacturing company stocks (Boston Manufacturing Co., Merrimack Manufacturing Co.) and insurance stock",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harvard_College_v._Amory",
+    "https://hallapproved.com/ma/cases/supreme/1830/6532349/",
+    "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p18"
+   ]
+  },
+  {
+   "claim": "The portfolio's market value fell / the accounts showed a loss",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harvard_College_v._Amory",
+    "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p19"
+   ]
+  },
+  {
+   "claim": "Remaindermen argued the investments were speculative and demanded the trustee make up the deficiency",
+   "sources": [
+    "https://hallapproved.com/ma/cases/supreme/1830/6532349/",
+    "https://en.wikipedia.org/wiki/Harvard_College_v._Amory",
+    "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p19"
+   ]
+  },
+  {
+   "claim": "Justice Samuel Putnam wrote the opinion; Amory was not liable; trustees judged by soundness of decision process, not outcome",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harvard_College_v._Amory",
+    "https://hallapproved.com/ma/cases/supreme/1830/6532349/",
+    "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p19",
+    "https://whenandwhereinboston.org/entry/harvard-college-and-massachusetts-general-hospital-v-francis-amory-decision-establishes-the-prudent-man-rule"
+   ]
+  },
+  {
+   "claim": "Quote: a trustee 'is to observe how men of prudence, discretion and intelligence manage their own affairs'",
+   "sources": [
+    "https://hallapproved.com/ma/cases/supreme/1830/6532349/",
+    "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p19"
+   ]
+  },
+  {
+   "claim": "Quote: 'Do what you will, the capital is at hazard.'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harvard_College_v._Amory",
+    "https://hallapproved.com/ma/cases/supreme/1830/6532349/"
+   ]
+  },
+  {
+   "claim": "The opinion became known as the prudent man rule",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harvard_College_v._Amory",
+    "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p19",
+    "https://www.philanthropyroundtable.org/magazine/a-matter-of-trust/",
+    "https://whenandwhereinboston.org/entry/harvard-college-and-massachusetts-general-hospital-v-francis-amory-decision-establishes-the-prudent-man-rule"
+   ]
+  }
+ ],
+ "caption": "1830, Boston: Harvard and Massachusetts General Hospital sued trustee Francis Amory after the factory and insurance stocks he bought for a $50,000 trust fell in value.\nJustice Samuel Putnam ruled for Amory: judge a trustee by how prudent people manage their own affairs. It became the prudent man rule.\nHis most honest line: \"Do what you will, the capital is at hazard.\"\n\n#investinghistory #stockmarkethistory #riskmanagement #longterminvesting #valueinvesting\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1830: Harvard Sued a Man Over His Stock Picks. The Judge Said No Stock Is Safe",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Harvard_College_v._Amory",
+  "https://hallapproved.com/ma/cases/supreme/1830/6532349/",
+  "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p18",
+  "https://fhmagazine.org/financial-history-148-winter-2024/0678390001707395176/p19",
+  "https://en.wikipedia.org/wiki/John_McLean_(merchant)",
+  "https://whenandwhereinboston.org/entry/harvard-college-and-massachusetts-general-hospital-v-francis-amory-decision-establishes-the-prudent-man-rule",
+  "https://www.philanthropyroundtable.org/magazine/a-matter-of-trust/"
+ ]
+}

@@ -10,7 +10,12 @@
   "buffer_post_id": "6b1086a447f2388f26461223",
   "published_at": "2026-12-02T20:59Z",
   "stats": {
-   "note": "1 day old on 2026-12-03; metrics first read from 2026-12-04 (2-14 day window)"
+   "views": 140,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_s": 7.52,
+   "updated": "2026-12-03T19:28Z (Buffer metricsUpdatedAt, read 2026-12-04)"
   }
  },
  {
@@ -66,5 +71,60 @@
   "buffer_post_id": "6b11b4ca3f66c132899cf498",
   "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:28Z",
   "published_at": "2026-12-03T18:28Z"
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "2026-12-04-bestdays",
+  "title": "\"I'll sit out the scary days.\" What missing the best days cost, 2005-2024",
+  "format": "myth vs. data",
+  "hook": "\"i'll just sit out the scary days.\"\n20 years of data on what that costs",
+  "slides": [
+   "\"i'll just sit out the scary days.\"\n20 years of data on what that costs",
+   "$10,000 in the s&p 500, 2005-2024,\nfully invested: $71,750",
+   "miss only the 10 best days:\n$32,871. less than half",
+   "miss the 60 best days:\n$4,712. less than you put in",
+   "the catch: 7 of the 10 best days\ncame within 2 weeks of the 10 worst",
+   "be honest: would you have\nstayed invested?"
+  ],
+  "caption": "Missing the stock market's best days, S&P 500 2005-2024: $10,000 fully invested grew to $71,750. Miss the 10 best days: $32,871. Miss the 60 best: $4,712. Seven of the 10 best days came within two weeks of the 10 worst.\nHypothetical, per J.P. Morgan Asset Management's 2025 Guide to Retirement: S&P 500 Total Return Index, dividends reinvested, Jan 3 2005 to Dec 31 2024. Past performance is no guarantee.\nWould you have stayed invested?\n\n#stockmarket #longterminvesting #sp500\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "facts": [
+   {
+    "claim": "$10,000 in the S&P 500 (Total Return Index, dividends reinvested), Jan 3 2005 to Dec 31 2024, fully invested: $71,750 (10.4% a year)",
+    "sources": [
+     "https://www.expanderscos.com/wp-content/uploads/2025/03/guide-to-retirement-2025-us-jpm.pdf (J.P. Morgan Asset Management, Guide to Retirement 2025, 'Impact of being out of the market')",
+     "https://www.nbclosangeles.com/news/business/money-report/selling-out-during-the-markets-worst-days-can-hurt-you-research-shows-heres-how-much-you-could-lose/3672609/ (CNBC, Apr 2025)",
+     "https://financialgroup.com/the-cost-of-missing-the-markets-best-days/"
+    ]
+   },
+   {
+    "claim": "Missing the 10 best days: $32,871 (6.1% a year) — less than half of $71,750",
+    "sources": [
+     "J.P. Morgan Guide to Retirement 2025 (above)",
+     "CNBC via NBC Los Angeles (above)",
+     "https://financialgroup.com/the-cost-of-missing-the-markets-best-days/"
+    ]
+   },
+   {
+    "claim": "Missing the 60 best days: $4,712 (-3.7% a year) — below the $10,000 invested",
+    "sources": [
+     "J.P. Morgan Guide to Retirement 2025 (above)",
+     "CNBC via NBC Los Angeles (above)",
+     "https://financialgroup.com/the-cost-of-missing-the-markets-best-days/"
+    ]
+   },
+   {
+    "claim": "Seven of the 10 best days occurred within two weeks of the 10 worst days (J.P. Morgan, 20-year window)",
+    "sources": [
+     "J.P. Morgan Guide to Retirement 2025 (above)",
+     "CNBC via NBC Los Angeles (above)",
+     "https://401kspecialistmag.com/folly-of-timing-the-market-explained-in-jpmams-2024-guide-to-retirement/ (same finding, 2024 edition)"
+    ]
+   }
+  ],
+  "set": "round studio stage, three price bars ($71,750 / $32,871 / $4,712) on plinths, bench, storm cloud on the scary slides; one investor in a yellow raincoat and red beanie",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-04/2026-12-04-bestdays/",
+  "buffer_post_id": "6b1306666a4ff8487fa40ca5",
+  "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:30Z",
+  "published_at": "2026-12-04T18:28Z"
  }
 ]

@@ -3054,5 +3054,73 @@
   ],
   "shots": 28,
   "avg_shot_s": 2.03
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "2026-12-04-0144",
+  "title": "The Prize Was in the Sack",
+  "yt_title": "The World's Oldest Stock Paid Dividends in Wheat. Its Price Barely Moved in 600 Years.",
+  "story": "Bazacle mill company of Toulouse (founded 1372, nationalised 1946), the earliest documented shareholding corporation: shares freely sold, revenue a 1/16 share of grain milled, dividends paid in grain for centuries; floods, plagues, Revolution; 1709 ice destroyed the dam and the share price collapsed, non-paying owners lost their shares; Le Bris/Goetzmann/Pouget: ~5% average dividend yield and near-zero real capital appreciation over six centuries. Apple-tree analogy; giant golden sack SLAMs the empty PRICE trophy on 'sack.'",
+  "theme": "dividends are the return / oldest shares, price vs payout",
+  "sources": [
+   "https://www.nber.org/papers/w20199",
+   "https://www.nber.org/system/files/working_papers/w20199/w20199.pdf",
+   "https://www.nber.org/papers/w21335.pdf",
+   "https://publications.ut-capitole.fr/23686/1/pii/S0304405X18302836",
+   "https://www.tse-fr.eu/node/95136",
+   "https://qz.com/219270/bazacle",
+   "https://som.yale.edu/news/2014/08/the-fascinating-600-year-history-of-french-mill-the-world-s-oldest-shareholding-company",
+   "https://en.wikipedia.org/wiki/Bazacle_Milling_Company"
+  ],
+  "buffer": {
+   "instagram": "6b1208fdbc85def9b1903f0f",
+   "tiktok": "6b1208fea1170022f5a483e0",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-05T00:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs fallback: only 782 characters left this month, needed ~1,050; resets 2026-12-17)",
+  "cta": "Follow, and tomorrow I'll tell you another one.",
+  "duration": 55.233333,
+  "sets": [
+   "Garonne weir: grass bank, river, long stone weir with three pink-brick mills and turning water wheels; frame 0 a grain sack flung from the loft across the river into Bernat's arms (THUD); ONE COMPANY · 1372 banner drops; storm version with rising river and FLOODS/PLAGUES/REVOLUTION cards; night version; golden follow shot",
+   "mill floor: wooden cabin, turning millstone and hopper, a row of sixteen sacks (the 16th hops up: 1 IN 16), golden dividend sack handed to Bernat, NO COINS / GRAIN!",
+   "pink-brick Toulouse market street: market stall of sacks, notary's SHARE PRICE board (HIGH -> CRASH), SHARE scroll sold to Peira ('Sold!'), the wigged notary's REPAIRS bill ('Pay up!') and the scroll taken away",
+   "frozen Garonne 1709: snow banks, ice slabs drifting into the weir, segments fly on 'dam,' (CRACK!)",
+   "modern economist's office: ledger towers, Dr. Rosa, a wall chart of the real share price 1372-1946 drawing itself flat (≈ 0%)",
+   "old apple orchard: thick old tree, basket, apples dropping in one by one",
+   "amber stage (metaphor): a chute pouring dividend sacks onto a growing pile, a year counter 1400 -> 1946, a flat PRICE chart, an empty PRICE trophy crushed by a giant golden sack (SLAM)"
+  ],
+  "shots": [
+   "garonne:cut",
+   "garonne:cut",
+   "toulouse:whip",
+   "garonne:whip",
+   "garonne:cut",
+   "toulouse:dissolve",
+   "toulouse:cut",
+   "millroom:whip",
+   "millroom:cut",
+   "millroom:cut",
+   "millroom:cut",
+   "garonne:whip",
+   "garonne:dissolve",
+   "ice:flash",
+   "ice:smash",
+   "toulouse:whip",
+   "toulouse:dissolve",
+   "study:dissolve",
+   "study:cut",
+   "study:cut",
+   "garonne:dissolve",
+   "orchard:whip",
+   "orchard:cut",
+   "stage:zoom",
+   "stage:cut",
+   "stage:cut",
+   "stage:smash",
+   "garonne:cut"
+  ],
+  "avg_shot_s": 1.97
  }
 ]

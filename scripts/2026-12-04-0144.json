@@ -1,0 +1,143 @@
+{
+ "slug": "2026-12-04-0144",
+ "title": "The Prize Was in the Sack",
+ "film": true,
+ "seed": 17,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "beats": [
+  {
+   "text": "The oldest stock on Earth paid its dividends in wheat."
+  },
+  {
+   "text": "Toulouse, France, thirteen seventy-two. Millers on the Garonne merge their mills into one company."
+  },
+  {
+   "text": "Centuries before Amsterdam, you can sell your share to anyone."
+  },
+  {
+   "text": "Every farmer who grinds wheat here leaves one sack in sixteen."
+  },
+  {
+   "text": "That grain is your dividend. Not coins. Grain."
+  },
+  {
+   "text": "Floods, plagues, a revolution. The wheels keep turning."
+  },
+  {
+   "text": "Then in seventeen oh nine, ice smashes the dam, and the share price collapses."
+  },
+  {
+   "text": "Owners who can't pay for repairs lose their shares."
+  },
+  {
+   "text": "Economists checked six centuries of records. After inflation, the price barely moved."
+  },
+  {
+   "text": "So where did the money come from?"
+  },
+  {
+   "text": "You see, an old apple tree doesn't grow any bigger. It just gives you apples."
+  },
+  {
+   "text": "The mill paid out around five percent a year, on average, for centuries."
+  },
+  {
+   "text": "The price was never the prize.",
+   "twist": true
+  },
+  {
+   "text": "The prize was in the sack.",
+   "finale": true
+  },
+  {
+   "text": "Follow, and tomorrow I'll tell you another one.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Bazacle company of Toulouse, earliest documented shareholding corporation, formed 1372 from a merger of mills on the Garonne",
+   "sources": [
+    "https://www.nber.org/papers/w20199",
+    "https://www.nber.org/papers/w21335.pdf",
+    "https://qz.com/219270/bazacle",
+    "https://som.yale.edu/news/2014/08/the-fascinating-600-year-history-of-french-mill-the-world-s-oldest-shareholding-company"
+   ]
+  },
+  {
+   "claim": "It predates the Dutch East India Company (Amsterdam, 1602) by more than two centuries",
+   "sources": [
+    "https://qz.com/219270/bazacle",
+    "https://som.yale.edu/news/2014/08/the-fascinating-600-year-history-of-french-mill-the-world-s-oldest-shareholding-company"
+   ]
+  },
+  {
+   "claim": "Shares (uchaux) could be sold freely to anyone, without other partners' consent",
+   "sources": [
+    "https://qz.com/219270/bazacle",
+    "https://en.wikipedia.org/wiki/Bazacle_Milling_Company"
+   ]
+  },
+  {
+   "claim": "Revenue was a 1/16 share of all grain milled, paid to the shareholders",
+   "sources": [
+    "https://www.nber.org/papers/w21335.pdf",
+    "https://qz.com/219270/bazacle",
+    "https://en.wikipedia.org/wiki/Bazacle_Milling_Company"
+   ]
+  },
+  {
+   "claim": "For centuries the dividend was paid in kind (grain distributions, 'partisons'), not money",
+   "sources": [
+    "https://www.nber.org/system/files/working_papers/w20199/w20199.pdf",
+    "https://www.nber.org/papers/w21335.pdf",
+    "https://en.wikipedia.org/wiki/Bazacle_Milling_Company"
+   ]
+  },
+  {
+   "claim": "The company lived through floods, plagues and the French Revolution",
+   "sources": [
+    "https://www.nber.org/system/files/working_papers/w20199/w20199.pdf",
+    "https://qz.com/219270/bazacle",
+    "https://en.wikipedia.org/wiki/Bazacle_Milling_Company"
+   ]
+  },
+  {
+   "claim": "In 1709 ice on the Garonne destroyed the dam and share prices collapsed",
+   "sources": [
+    "https://www.nber.org/system/files/working_papers/w20199/w20199.pdf",
+    "https://www.nber.org/papers/w21335.pdf",
+    "https://qz.com/219270/bazacle"
+   ]
+  },
+  {
+   "claim": "Shareholders paid repair contributions (talhas); shares of non-payers were seized and auctioned/forfeited; an engineer (Abeille) repaired the dam for half the shares",
+   "sources": [
+    "https://www.nber.org/papers/w21335.pdf",
+    "https://qz.com/219270/bazacle"
+   ]
+  },
+  {
+   "claim": "Average dividend yield about 5% per year 1372-1946, near-zero long-term real capital appreciation",
+   "sources": [
+    "https://www.nber.org/papers/w20199",
+    "https://www.nber.org/system/files/working_papers/w20199/w20199.pdf",
+    "https://publications.ut-capitole.fr/23686/1/pii/S0304405X18302836",
+    "https://www.tse-fr.eu/node/95136"
+   ]
+  }
+ ],
+ "caption": "1372, Toulouse: millers on the Garonne merged their mills into a company whose shares anyone could buy.\nFor centuries the dividend was paid in grain: a sixteenth of all the wheat ground at the mill.\nSix centuries of records later: about 5% a year in dividends, and almost no real price growth.\n\n#dividends #stockmarkethistory #valueinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "The World's Oldest Stock Paid Dividends in Wheat. Its Price Barely Moved in 600 Years.",
+ "sources": [
+  "https://www.nber.org/papers/w20199",
+  "https://www.nber.org/system/files/working_papers/w20199/w20199.pdf",
+  "https://www.nber.org/papers/w21335.pdf",
+  "https://publications.ut-capitole.fr/23686/1/pii/S0304405X18302836",
+  "https://www.tse-fr.eu/node/95136",
+  "https://qz.com/219270/bazacle",
+  "https://som.yale.edu/news/2014/08/the-fascinating-600-year-history-of-french-mill-the-world-s-oldest-shareholding-company",
+  "https://en.wikipedia.org/wiki/Bazacle_Milling_Company"
+ ]
+}

@@ -3187,5 +3187,69 @@
    "boston:cut"
   ],
   "avg_shot_s": 1.96
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "2026-12-04-1743",
+  "title": "The Risk in the Mirror",
+  "yt_title": "He Won a Nobel for the Perfect Portfolio. For His Own Money, He Split It 50/50",
+  "story": "Harry Markowitz (b. Chicago 1927, d. 2023): as a Chicago student in the early 1950s he got the portfolio idea in the library reading John Burr Williams (value = future dividends; if only expected return mattered you'd own one stock, but people diversify because they fear risk); 'Portfolio Selection' 1952 (risk = how holdings move together), Nobel 1990. For his own TIAA-CREF retirement contributions he skipped the efficient frontier and split 50/50 bonds/equities: 'My intention was to minimize my future regret.' Half-and-half pizza analogy; REGRET stamp THUNKs onto his mirror on 'mirror.'",
+  "theme": "regret aversion / a plan you can live with vs. the optimal formula",
+  "sources": [
+   "https://www.nobelprize.org/prizes/economics/1990/markowitz/biographical/",
+   "https://ubs.com/microsites/nobel-perspectives/en/laureates/harry-markowitz.html",
+   "https://jasonzweig.com/what-harry-markowitz-meant/",
+   "https://alphaarchitect.com/2014/10/harry-markowitz-an-equal-weight-investor/",
+   "https://ofdollarsanddata.com/we-all-make-mistakes/",
+   "https://rpc.cfainstitute.org/index%2ephp/blogs/enterprising-investor/2024/managing-regret-risk-the-role-of-asset-allocation",
+   "https://rpc.cfainstitute.org/blogs/enterprising-investor/2012/dividend-investing-and-the-lasting-influence-of-john-burr-williams-the-theory-of-investment-value",
+   "https://highered.mheducation.com/sites/0217511447/student_view0/chapter34/origin_of_the_idea.html"
+  ],
+  "buffer": {
+   "instagram": "6b12e91d5454958897293042",
+   "tiktok": "6b12e91e10d0500bceb6ba93",
+   "youtube": "6b12e91e54549588972930db"
+  },
+  "scheduled": "2026-12-05T16:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs fallback: only 782 characters left this month, needed ~860 + 300 margin; resets 2026-12-17)",
+  "cta": "Follow. Tomorrow's story is even stranger.",
+  "duration": 53.97,
+  "sets": [
+   "1950s Chicago library: book walls, long reading table with green banker's lamps, the THEORY OF INVESTMENT VALUE book spitting dividend coins, PORTFOLIO SELECTION 1952 journal slap; golden follow shot",
+   "butter-yellow egg-basket stage (metaphor): investors Ed, Mae and Lou around one giant THE ONE BEST STOCK basket, which turns into four small baskets",
+   "navy 'frontier' math stage: big screen where a gold curve (THE PERFECT MIX) draws itself, a star slams onto it at frame 0; STOCK A/B certificates fall TOGETHER; red X on 'formula'; green arrow soaring / red arrow CRASH",
+   "blue-and-gold Nobel hall 1990: gold columns, NOBEL PRIZE 1990 banner, medal, confetti",
+   "Harry's night study: desk with RETIREMENT PLAN form, BONDS/STOCKS jars filling 50/50, quote card, standing mirror with his reflection; REGRET stamp slams onto the mirror",
+   "checkered red-white 1950s pizzeria: Gus the pizza man serves a half-and-half pizza (analogy)"
+  ],
+  "shots": [
+   "frontier:cut",
+   "study:whip",
+   "library:flash",
+   "library:cut",
+   "library:dissolve",
+   "library:cut",
+   "basket:whip",
+   "basket:cut",
+   "basket:cut",
+   "frontier:zoom",
+   "frontier:cut",
+   "library:whip",
+   "nobel:smash",
+   "study:dissolve",
+   "study:cut",
+   "frontier:whip",
+   "frontier:cut",
+   "frontier:whip",
+   "diner:whip",
+   "diner:cut",
+   "study:dissolve",
+   "study:cut",
+   "study:whip",
+   "study:cut",
+   "library:cut"
+  ],
+  "avg_shot_s": 2.16
  }
 ]

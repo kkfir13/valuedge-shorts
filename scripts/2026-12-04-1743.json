@@ -1,0 +1,47 @@
+{
+ "slug": "2026-12-04-1743",
+ "title": "The Risk in the Mirror",
+ "film": true,
+ "seed": 31,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "beats": [
+  {"text": "The man who invented the perfect portfolio skipped it for his own savings."},
+  {"text": "Chicago, the early fifties. You're Harry Markowitz, a student in the library."},
+  {"text": "The book says a stock is worth the dividends it'll pay."},
+  {"text": "So everyone should just own the one best stock."},
+  {"text": "But nobody does. People spread out, because they fear losses."},
+  {"text": "So you write the math of risk: how stocks fall together."},
+  {"text": "Nineteen fifty-two, you publish it. Thirty-eight years later, a Nobel Prize."},
+  {"text": "So how did you invest your own retirement?"},
+  {"text": "Fifty-fifty. Half bonds, half stocks."},
+  {"text": "No formula. You pictured stocks soaring without you, or crashing with you all in."},
+  {"text": "You see, it's a half-and-half pizza: never the best, never only the wrong half."},
+  {"text": "In your words: my intention was to minimize my future regret.", "twist": true},
+  {"text": "You measured every risk in the market, except the one in the mirror.", "finale": true},
+  {"text": "Follow. Tomorrow's story is even stranger.", "cta": true}
+ ],
+ "facts": [
+  {"claim": "Harry Markowitz was born in Chicago in 1927 and studied at the University of Chicago", "sources": ["https://www.nobelprize.org/prizes/economics/1990/markowitz/biographical/", "https://ubs.com/microsites/nobel-perspectives/en/laureates/harry-markowitz.html"]},
+  {"claim": "In the early 1950s, as a Chicago graduate student, the basic idea of portfolio theory came to him in the library while reading John Burr Williams's Theory of Investment Value", "sources": ["https://www.nobelprize.org/prizes/economics/1990/markowitz/biographical/", "https://ubs.com/microsites/nobel-perspectives/en/laureates/harry-markowitz.html"]},
+  {"claim": "Williams held that a stock's value comes from (the present value of) its future dividends", "sources": ["https://ubs.com/microsites/nobel-perspectives/en/laureates/harry-markowitz.html", "https://rpc.cfainstitute.org/blogs/enterprising-investor/2012/dividend-investing-and-the-lasting-influence-of-john-burr-williams-the-theory-of-investment-value"]},
+  {"claim": "If investors cared only about expected return they would put everything in a single asset; investors diversify because they care about risk", "sources": ["https://highered.mheducation.com/sites/0217511447/student_view0/chapter34/origin_of_the_idea.html", "https://ubs.com/microsites/nobel-perspectives/en/laureates/harry-markowitz.html"]},
+  {"claim": "His insight: portfolio risk depends on how the holdings move together (covariance), not only on each holding's own risk", "sources": ["https://ubs.com/microsites/nobel-perspectives/en/laureates/harry-markowitz.html", "https://highered.mheducation.com/sites/0217511447/student_view0/chapter34/origin_of_the_idea.html"]},
+  {"claim": "'Portfolio Selection' was published in 1952; Nobel Prize in Economic Sciences 1990 (38 years later)", "sources": ["https://www.nobelprize.org/prizes/economics/1990/markowitz/biographical/", "https://ubs.com/microsites/nobel-perspectives/en/laureates/harry-markowitz.html", "https://highered.mheducation.com/sites/0217511447/student_view0/chapter34/origin_of_the_idea.html"]},
+  {"claim": "Called the father of Modern Portfolio Theory; in his own (TIAA-CREF retirement) contributions he split 50/50 between bonds and equities", "sources": ["https://jasonzweig.com/what-harry-markowitz-meant/", "https://alphaarchitect.com/2014/10/harry-markowitz-an-equal-weight-investor/", "https://rpc.cfainstitute.org/index%2ephp/blogs/enterprising-investor/2024/managing-regret-risk-the-role-of-asset-allocation"]},
+  {"claim": "Quote: 'I should have computed the historical co-variances of the asset classes and drawn an efficient frontier. Instead, I visualized my grief if the stock market went way up and I wasn't in it, or if it went way down and I was completely in it. My intention was to minimize my future regret.'", "sources": ["https://jasonzweig.com/what-harry-markowitz-meant/", "https://ofdollarsanddata.com/we-all-make-mistakes/", "https://alphaarchitect.com/2014/10/harry-markowitz-an-equal-weight-investor/"]},
+  {"claim": "Context kept honest: the hook says he skipped it for that decision; Markowitz later (2009) said he no longer used a plain 50/50 split", "sources": ["https://jasonzweig.com/what-harry-markowitz-meant/"]}
+ ],
+ "caption": "Harry Markowitz turned diversification into math in 1952 and won the 1990 Nobel Prize for it.\nWhen it came to his own retirement contributions, he skipped the formula and split them 50/50 between bonds and stocks.\nHis reason: \"My intention was to minimize my future regret.\"\n\n#investinghistory #portfoliotheory #behavioralfinance #longterminvesting #diversification\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "He Won a Nobel for the Perfect Portfolio. For His Own Money, He Split It 50/50",
+ "sources": [
+  "https://www.nobelprize.org/prizes/economics/1990/markowitz/biographical/",
+  "https://ubs.com/microsites/nobel-perspectives/en/laureates/harry-markowitz.html",
+  "https://jasonzweig.com/what-harry-markowitz-meant/",
+  "https://alphaarchitect.com/2014/10/harry-markowitz-an-equal-weight-investor/",
+  "https://ofdollarsanddata.com/we-all-make-mistakes/",
+  "https://rpc.cfainstitute.org/index%2ephp/blogs/enterprising-investor/2024/managing-regret-risk-the-role-of-asset-allocation",
+  "https://rpc.cfainstitute.org/blogs/enterprising-investor/2012/dividend-investing-and-the-lasting-influence-of-john-burr-williams-the-theory-of-investment-value",
+  "https://highered.mheducation.com/sites/0217511447/student_view0/chapter34/origin_of_the_idea.html"
+ ]
+}

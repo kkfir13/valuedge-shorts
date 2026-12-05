@@ -14,7 +14,7 @@
    ],
    "intent": "informational / how-to, with tool-evaluation sub-intent",
    "cluster": "AI Investing",
-   "title": "How to Use ChatGPT for Stock Analysis (With Real Data, Not Made-Up Numbers)",
+   "title": "How to Use ChatGPT for Stock Analysis (With Real Data)",
    "example_ticker": "KO",
    "destination": "https://valuedge.app/mcp",
    "utm_link": "https://valuedge.app/mcp?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-05-chatgpt-stock-analysis",
@@ -55,7 +55,7 @@
      "checked": "2026-12-05"
     },
     {
-     "claim": "ChatGPT and Claude support adding remote MCP servers as custom connectors; ChatGPT availability depends on plan/workspace settings.",
+     "claim": "ChatGPT and Claude support adding remote MCP servers as custom connectors; availability depends on plan/workspace settings.",
      "sources": [
       "https://help.openai.com/en/articles/12584461",
       "https://developers.openai.com/api/docs/guides/developer-mode.md",
@@ -64,7 +64,7 @@
      "checked": "2026-12-05"
     },
     {
-     "claim": "ValuEdge is listed in ChatGPT's app directory (Valuation & Portfolio Research) and its MCP endpoint is https://valuedge.app/mcp.",
+     "claim": "ValuEdge is listed in ChatGPT's app directory and its MCP endpoint is https://valuedge.app/mcp.",
      "sources": [
       "https://chatgpt.com/plugins/plugin_asdk_app_6aa3d8f77b608191b760aa5119fb20d3",
       "https://mcpservers.org/servers/valuedge-app-connect",
@@ -75,14 +75,21 @@
     {
      "claim": "KO latest close $95.72 on 2026-12-04 (NYSE).",
      "sources": [
-      "ValuEdge get_stock_quotes (fmp_eod_bulk_verified, latest_close, tradingDate 2026-12-04)",
-      "ValuEdge get_stock_valuation current_price 95.72"
+      "ValuEdge get_stock_quotes (latest_close, tradingDate 2026-12-04)",
+      "ValuEdge get_stock_valuation current_price 95.72",
+      "ValuEdge get_historical_stock_prices last point 2026-12-04 95.72"
      ],
-     "checked": "2026-12-05",
-     "note": "Shown as connector output; external page cross-check (Fox Business, 5 Nov 2026 close 95.86) consistent with the level."
+     "checked": "2026-12-05"
     },
     {
-     "claim": "KO blended fair value $81.58 = 0.45*75.09 + 0.55*86.89; MoS -17.33%; range 30.16-86.89; model agreement wide; confidence medium; WACC 6.54%; terminal growth 2%; revenue growth input -3.2%; discount-rate inputs dated 2026-07-01; internal DCF outlier, external DCF selected; P/E 28.15; historical reference P/E 25.21; forward EPS growth 9.7%; last_updated 2026-12-05.",
+     "claim": "KO 1-year price return +37.69% (69.52 on 2025-12-04 to 95.72 on 2026-12-04); first close above 81.58 on 2026-06-10; last close below 81.58 on 2026-07-23 (81.17), every close since above (min 82.25).",
+     "sources": [
+      "ValuEdge get_historical_stock_prices KO 1Y, retrieved 2026-12-05 (priceReturnPercent 37.687); series saved in seo/data/KO-1Y-2026-12-04.json and recomputed"
+     ],
+     "checked": "2026-12-05"
+    },
+    {
+     "claim": "KO blended fair value $81.58 = 0.45*75.09 + 0.55*86.89; MoS -17.33%; range 30.16-86.89; model agreement wide; confidence medium; WACC 6.54%; terminal growth 2%; discount-rate inputs dated 2026-07-01; internal DCF outlier, closer DCF leg selected; P/E 28.15; historical reference P/E 25.21; forward EPS growth 9.7%; last_updated 2026-12-05.",
      "sources": [
       "ValuEdge get_stock_valuation KO, retrieved 2026-12-05T17:13Z (valuedge_canonical)"
      ],
@@ -94,60 +101,65 @@
    "captions": "seo/published/2026-12-05-chatgpt-stock-analysis/captions.srt",
    "qa": {
     "slug": "2026-12-05-chatgpt-stock-analysis",
-    "duration_s": 265.97,
-    "size_mb": 10.1,
+    "duration_s": 247.1,
+    "size_mb": 35.1,
     "resolution": "1920x1080",
-    "lufs": -14.4,
+    "fps": 30,
+    "lufs": -14.0,
+    "true_peak_dbfs": -1.2,
     "black_segments": [],
-    "caption_words": 717,
-    "script_words": 717,
+    "caption_words": 666,
+    "script_words": 666,
     "chapters": [
      [
       "0:00",
       "The short answer"
      ],
      [
-      "0:25",
+      "0:26",
       "Why ChatGPT alone gets numbers wrong"
      ],
      [
-      "0:52",
+      "0:47",
       "Step 1: Connect a data source"
      ],
      [
-      "1:35",
+      "1:26",
       "Step 2: Ask for dated facts first"
      ],
      [
-      "2:06",
+      "2:11",
       "Step 3: Make it explain the model"
      ],
      [
-      "2:52",
+      "2:51",
       "Step 4: Ask where it's uncertain"
      ],
      [
-      "3:21",
+      "3:20",
       "Step 5: Ask what would change the answer"
      ],
      [
-      "3:54",
-      "Five prompts to copy"
-     ],
-     [
-      "4:06",
+      "3:51",
       "Try it yourself"
      ]
     ],
     "chapters_ok": true,
-    "description_chars": 2451,
+    "title_chars": 54,
+    "keyword_in_description_first_160": true,
+    "description_chars": 2490,
+    "longest_scene_s": 29.6,
+    "thumbnail_offset_ms": 800,
     "voice": "kokoro af_heart",
     "link": "https://valuedge.app/mcp?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-05-chatgpt-stock-analysis",
+    "mix": {
+     "premix_lufs": -18.21
+    },
     "pass": true
    },
    "buffer_post_id": "6b144b251c202fc1dc090458",
    "slot": "2026-12-07T08:30:00+02:00",
-   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-05/2026-12-05-chatgpt-stock-analysis.mp4",
+   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-05/2026-12-05-chatgpt-stock-analysis-v2.mp4",
    "status": "scheduled",
    "youtube_url": null,
    "metrics": {
@@ -155,7 +167,11 @@
     "d30": null,
     "d90": null
    },
-   "lessons": []
+   "lessons": [
+    "2026-12-05 owner: v1 (static slides, hard cuts, no music) was 'not good quality'. v2 rebuilt on the motion engine per the video/YouTube-SEO skills he supplied: hook in 3 s, answer in 15 s, typed prompts, real price chart, word-cued reveals, ducked music bed, title <= 60 chars, no recap, minimal end card."
+   ],
+   "thumbnail": "seo/published/2026-12-05-chatgpt-stock-analysis/thumbnail.jpg",
+   "version": 2
   }
  ]
 }

@@ -1,77 +1,79 @@
-Here's how to use ChatGPT for stock analysis without getting made-up numbers.
+Ask ChatGPT about a stock from memory, and you may get a confident number that's months out of date.
 
-Don't ask it to remember prices or financials. Connect it to a dated data source, then use it to explain the numbers, question the assumptions, and show you what would change the conclusion.
+Here's how to use ChatGPT for stock analysis with real, dated data instead.
 
-That's five steps, and we'll run all five on a real stock, Coca-Cola, with data pulled on December fifth, twenty twenty-six.
+The short answer: connect it to a data source, then make it work like an analyst, not an oracle.
 
-First, the problem.
+Ask for dated facts, make it explain the model, ask where it's uncertain, and ask what would change the answer.
 
-On its own, ChatGPT answers from its training data, and that data stops at a cutoff date.
+Why does this matter? On its own, ChatGPT answers from training data that stops at a cutoff date.
 
-OpenAI's own help center says it can sound confident even when it's wrong, and tells you to verify important information.
+OpenAI's own help center says it can sound confident and still be wrong, and tells you to verify important information.
 
-For stocks, that matters. A price, a margin, or a debt figure from memory can be months old, or simply invented.
+With a connector, the numbers come in when you ask, each with a date and a source.
 
-So the fix isn't a cleverer prompt. It's better inputs.
+So you check the inputs, not the prose.
 
-There are three ways to give ChatGPT real data.
+Step one. Give ChatGPT real data, and there are three ways to do it.
 
-You can upload a filing or a spreadsheet for a single chat.
+Upload a filing or a spreadsheet for a single chat.
 
-You can turn on web search, and then check every source it cites.
+Turn on web search, and check every source it cites.
 
-Or you can add a connector built on the Model Context Protocol, an open standard Anthropic introduced in November twenty twenty-four, so the assistant can call a data service directly.
+Or add a connector, so the assistant can pull data from a service by itself.
 
-ChatGPT and Claude both let you add these as custom connectors, although the exact menus, and which plans include them, keep changing.
+Connectors use the Model Context Protocol, an open standard Anthropic introduced in November twenty twenty-four.
 
-In this demo we use ValuEdge's own connector, because it returns valuations with dates and warnings attached. It's our product, so judge the method, not the brand.
+ChatGPT and Claude both let you add them as custom connectors, though the menus, and the plans that include them, keep changing.
+
+In this demo we use ValuEdge's own connector. It's our product, so judge the method, not the brand.
 
 Step two. Ask for the facts before any opinion, and ask for the date of every number.
 
-Here's what came back.
-
-The latest close was ninety-five dollars and seventy-two cents, from December fourth.
+Here's what came back. The latest close was ninety-five dollars and seventy-two cents, from December fourth.
 
 The blended fair value estimate is eighty-one dollars and fifty-eight cents.
 
-That puts the margin of safety at about minus seventeen percent, which means the price sits above the estimate.
+So the margin of safety is about minus seventeen percent. The price sits above the estimate.
 
-And the valuation itself was updated on December fifth. Without dates, you can't tell a live number from a stale one.
+And the valuation was updated on December fifth. Without dates, you can't tell a live number from a stale one.
 
-Step three. Make ChatGPT explain where the estimate comes from.
+Over the past year, Coca-Cola's price rose about thirty-eight percent, from about seventy to about ninety-six dollars.
 
-A discounted cash flow model says about seventy-five dollars, and it gets forty-five percent of the weight.
+It first crossed the model's fair value estimate in June, and it has closed above it every trading day since late July.
 
-A historical multiples model says about eighty-seven dollars, and it gets the other fifty-five percent.
+Step three. Make it explain where the estimate comes from.
 
-Blend the two and you get eighty-one fifty-eight, against a price of ninety-five seventy-two.
+A discounted cash flow model says about seventy-five dollars, and it carries forty-five percent of the weight.
 
-Now ask what's inside the cash flow model. It uses a discount rate of six point five four percent and long-term growth of two percent.
+A historical multiples model says about eighty-seven, with the other fifty-five percent.
 
-The connector also flags that the discount rate inputs are dated July first, so they aren't live market rates.
+Blend them and you get eighty-one fifty-eight, against a price of ninety-five seventy-two.
 
-Small changes to those inputs move a cash flow valuation a lot, and that is exactly where your own judgment belongs.
+Then ask what's inside the cash flow model.
 
-Step four. Ask what the model is unsure about. This is the step most people skip.
+It uses a six point five four percent discount rate and two percent long-term growth.
 
-For Coca-Cola, the methods disagree by more than a hundred percent, so the connector shows a wide range, from about thirty dollars to about eighty-seven.
+The connector flags that those rate inputs are dated July first, so they aren't live market rates. Small changes here move a cash flow value a lot, and that's where your own judgment belongs.
 
-Confidence is rated medium, and one cash flow model was flagged as an outlier, so the closer of two cash flow estimates went into the blend.
+Step four. Ask what the model is unsure about. Most people skip this step.
+
+For Coca-Cola, the methods disagree by more than a hundred percent, so the range runs from about thirty dollars to about eighty-seven.
+
+The blended estimate sits near the top of that range, and the latest close sits above all of it.
+
+Confidence is rated medium, and one cash flow model was flagged as an outlier.
 
 A single fair value number hides all of that. A good answer shows it.
 
 Step five. Ask what would have to be true for the conclusion to flip.
 
-One quick check is the price to earnings ratio. Coca-Cola trades at about twenty-eight times earnings, against a historical reference of about twenty-five in the same data.
+One quick test is valuation multiples. Coca-Cola trades at about twenty-eight times earnings, against a historical reference of about twenty-five in the same data.
 
-So the next question is what earnings growth would justify that premium. The forward estimate the connector returns is about nine point seven percent for next year, and that is a forecast, not a fact.
+So ask what earnings growth would justify that premium. The forward estimate the connector returns is about nine point seven percent for next year, and that's a forecast, not a fact.
 
-That turns a vague question, is this stock cheap, into a specific claim you can test.
-
-Here are the five prompts in one place. They're also in the description, and they work for any stock.
-
-One rule ties them together. Every number in the answer should have a source and a date, and if it doesn't, ask again.
+That turns a vague question into a specific claim you can test.
 
 To try this with the same data, add the ValuEdge connector to ChatGPT or Claude. The link is in the description.
 
-This is research, not a recommendation, and nothing here says to buy or sell Coca-Cola. It shows how to make an AI explain a valuation honestly.
+This is research, not a recommendation, and nothing here says to buy or sell Coca-Cola.

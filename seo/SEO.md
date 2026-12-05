@@ -54,40 +54,58 @@ activation, paid plans), not views. Accuracy is the gate: a video that fails QA 
 
 ## 4. Script (`seo/scripts/<slug>.json`, slug = `<YYYY-MM-DD>-<short-keyword>`)
 Copy the structure of `seo/scripts/2026-12-05-chatgpt-stock-analysis.json` (scenes + beats + description + facts + research).
-- **Answer the query in the first two sentences** (AEO): the first chapter is "The short answer" and states the answer plainly.
-- Chapters (`chapter` on a beat): first at 0:00, at least 3, each at least 10 s. They become the YouTube chapters.
-- Information gain: run the method on real data from the ValuEdge connectors in this session (Quant_Stock_Research
-  get_stock_valuation / compare_stocks, Stock_Screener screen_stocks, Technical_Analysis get_stock_technicals,
-  ValuEdge/Trading_pilot preview_backtest or run_backtest, Stock_Market_News_Data get_stock_quotes). Show the returned
-  numbers with their dates and source on the slide (`source` line), plus the connector's own warnings and ranges.
-  Re-compute any arithmetic you show. Use a different example ticker from the last 5 library entries.
-- Never fabricate screenshots, UI, returns, testimonials or product features. This environment cannot open valuedge.app,
-  so no product screenshots: show connector output as data slides, labelled as such. Describe only features the
-  connectors or ValuEdge's own pages confirm.
-- Every external claim gets a `facts` entry with sources read this run (OpenAI/Anthropic docs, filings, academic or
-  institutional pages). Write for the ear: numbers as words in `text`, short sentences, every beat ends with . ! or ?
+The owner judged the first slide-based version "not good quality" (2026-12-05). The bar since then, from the video and
+YouTube-SEO skills he supplied (coreyhaines31/marketingskills video, kostja94 youtube-seo + video-marketing, claude-seo geo):
+
+**Structure**
+- **Hook in the first 3 s** (contrarian or result line on screen + spoken), then **the short answer within ~15 s** (AEO:
+  a self-contained, quotable answer in the first 40–60 spoken words). Chapter 1 is "The short answer".
+- Body = numbered steps; each step **types the exact prompt on screen** (`prompt` scene) and then shows what the data
+  returned (`prompt` rows, `chart`, `bars`, `range`). One idea per scene; no scene held longer than ~30 s without a new event.
+- **No recap** at the end. End card = logo lockup, one line, quiet URL (`end` scene), plus a one-sentence disclaimer.
 - Disclosure line that ValuEdge makes the video and the tool; "not financial advice"; no buy/sell language, price
-  targets or return promises; no living people as characters; no hype or clickbait. 450–900 spoken words.
-- Title ≤ 90 chars, leading with the primary query in natural words. Description ≤ 4,900 chars: answer first, chapters
-  (`{CHAPTERS}`), copyable prompts or steps, data shown with dates, `{LINK}` (UTM added automatically:
-  `utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=<slug>`), sources, disclosure, ≤ 3 hashtags.
-- `destination`: the most relevant ValuEdge page for the topic. Verify it with WebFetch before publishing (it must load a
-  human-readable page about that feature). Known: `https://valuedge.app/mcp` (connector setup for ChatGPT/Claude).
-  If a feature page cannot be verified, fall back to a verified one; if none verifies, do not publish (record why).
+  targets or return promises; no hype or clickbait. 500–900 spoken words, as long as the question needs.
+
+**Visual grammar** (engine `seo/film/engine.js`, every frame a pure function of t)
+- Scene types: hook, answer, compare, list, mcp (flow diagram), prompt (typed prompt + optional result rows), chart (line
+  series + reference line + end tag), bars (animated, values count up), range (band + pins + fact rows), end.
+- Reveal every row/bar/pin **on the spoken word** it belongs to: `"at": [beat_in_scene, word_in_beat]` (word index
+  counts whitespace-separated words of that beat, from 0). Integers mean "start of that beat".
+- Real data only: charts and numbers come from the ValuEdge connectors this run; save series under `seo/data/` and
+  re-compute any statement made about them (returns, crossings, highs). Product UI cannot be captured from this cloud
+  environment, so never draw an imitation of ValuEdge, ChatGPT or Claude UI; show data, prompts and diagrams instead.
+- Every data scene has a `source` line with the tool and retrieval date. Body text ≥ 26 px; nothing under the caption band.
+
+**Metadata (YouTube SEO)**
+- Title ≤ 60 characters, primary query in natural words near the start, honest, no ALL CAPS.
+- Description: first 160 characters contain the primary query and say what the viewer gets; then chapters
+  (`{CHAPTERS}`), the copyable prompts/steps, data shown with dates, `{LINK}` (UTM added automatically), sources,
+  disclosure, ≤ 3 hashtags. Same core message in title, description and thumbnail frame.
+- Thumbnail: Buffer cannot set a YouTube thumbnail (its thumbnailOffset works only for Instagram/TikTok/Pinterest), so the
+  hook card is designed as one: `lead_s` (0.9 s silent lead-in) keeps captions off it and `thumbnail_s` (0.8) picks the
+  frame. Save it as `seo/published/<slug>/thumbnail.jpg` (1280x720) and put its raw GitHub URL in the report so the
+  owner can upload it in YouTube Studio.
+- Write for the ear: numbers as words in `text`, short sentences, every beat ends with . ! or ?
+
+`destination`: the most relevant ValuEdge page for the topic. Verify it with WebFetch before publishing (it must load a
+human-readable page about that feature). Known: `https://valuedge.app/mcp` (connector setup for ChatGPT/Claude).
+If a feature page cannot be verified, fall back to a verified one; if none verifies, do not publish (record why).
 
 ## 5. Build
 ```bash
-python3 seo/make_explainer.py seo/scripts/<slug>.json --stills-only   # voice + slides + sheet, ~4 min
-#   open out/seo/<slug>/sheet.jpg and at least 3 slides at full size (work/seo/<slug>/slides/*.png) with Read
-python3 seo/make_explainer.py seo/scripts/<slug>.json                 # full MP4 + captions + QA, ~6 min
+python3 seo/make_explainer.py seo/scripts/<slug>.json --stills-only   # voice + 2 stills per scene + thumbnail frame, ~3 min
+#   open out/seo/<slug>/sheet.jpg, thumbnail_frame.jpg and 3–4 stills at full size (work/seo/<slug>/stills/) with Read;
+#   fix overlaps, empty-looking scenes, wrong cue timing, any number that differs from the connector output
+python3 seo/make_explainer.py seo/scripts/<slug>.json                 # full film: frames (2 workers, ~5 min) + mix + QA
 ```
-Slide types: answer, compare, list (dim_future), prompt, data (rows [label, value, note, "neg"|"hl"]), bars, cta, title.
-`reveal` on a beat = how many rows/items are visible. Look at every unique slide on the sheet: readable, nothing
-overlapping the bottom caption band, numbers identical to the connector output, no empty slide held for long.
+Audio: offline Kokoro voice + an original music bed ducked under the voice (sidechain) + soft whooshes on scene
+changes, two-pass loudnorm to −14 LUFS / −1.2 dBTP (`seo/audio.py`). Agents cannot listen: read the transcript back
+against the slides, and report that a human ear-check of the voice and music is still worth doing.
 
 ## 6. Quality gate (all must pass, else fix; if unfixable, do not publish and record `status: "failed"` + reason)
-`out/seo/<slug>/qa.json` `pass: true` (1920x1080, LUFS −16…−12, no black, caption words = spoken words, chapters valid,
-description ≤ 4,900 chars, file < 95 MB); every number on screen traced to a connector result or a source in `facts`;
+`out/seo/<slug>/qa.json` `pass: true` (1920x1080, LUFS −15…−13, true peak ≤ −0.9 dBFS, no black, caption words = spoken
+words, chapters valid, title ≤ 60 chars, primary query in the description's first 160 chars, description ≤ 4,900 chars,
+file < 95 MB); every number on screen traced to a connector result or a source in `facts`;
 the answer is in the first 15 s; destination verified this run; title honest; no duplicate primary keyword; listen check:
 read `out/seo/<slug>/transcript.txt` once more against the slides for any misread number.
 
@@ -95,7 +113,7 @@ read `out/seo/<slug>/transcript.txt` once more against the slides for any misrea
 1. `bash seo/push_media.sh <slug> <YYYY-MM-DD>` → raw URL. Check it with `curl -sI` (HTTP 200, video/mp4, right size).
 2. Re-run step 1.3 (`yt_slot.py`) and use its slot (08:30). Buffer create_post on the YouTube channel:
    schedulingType "automatic", mode "customScheduled", dueAt = slot, text = description.txt,
-   assets = [{video: {url: raw URL, metadata: {thumbnailOffset: 2000}}}],
+   assets = [{video: {url: raw URL}}] (no thumbnailOffset: Buffer ignores it for YouTube),
    metadata.youtube = {type: "regularVideo", title, categoryId: "27", privacy: "public", madeForKids: false,
    notifySubscribers: true}. One attempt plus at most one retry; never shareNow (it would break the 2-per-24 h window).
 3. get_post: confirm status scheduled, dueAt, the asset. Library entry status `scheduled` with the Buffer id. A later run

@@ -1,528 +1,496 @@
 1
-00:00:00,250 --> 00:00:02,206
-Here's how to use ChatGPT for
+00:00:01,150 --> 00:00:03,610
+Ask ChatGPT about a stock from memory,
 
 2
-00:00:02,226 --> 00:00:05,518
-stock analysis without getting made-up numbers.
+00:00:03,470 --> 00:00:05,275
+and you may get a confident
 
 3
-00:00:06,008 --> 00:00:08,813
-Don't ask it to remember prices or financials.
+00:00:05,135 --> 00:00:07,337
+number that's months out of date.
 
 4
-00:00:08,833 --> 00:00:10,917
-Connect it to a dated data source,
+00:00:07,777 --> 00:00:09,786
+Here's how to use ChatGPT
 
 5
-00:00:10,937 --> 00:00:13,081
-then use it to explain the numbers,
+00:00:09,646 --> 00:00:11,943
+for stock analysis with real,
 
 6
-00:00:13,101 --> 00:00:14,644
-question the assumptions,
+00:00:11,803 --> 00:00:13,420
+dated data instead.
 
 7
-00:00:14,664 --> 00:00:17,620
-and show you what would change the conclusion.
+00:00:13,660 --> 00:00:14,815
+The short answer:
 
 8
-00:00:17,910 --> 00:00:19,018
-That's five steps,
+00:00:14,675 --> 00:00:16,450
+connect it to a data source,
 
 9
-00:00:19,038 --> 00:00:20,383
-and we'll run all five
+00:00:16,310 --> 00:00:18,423
+then make it work like an analyst,
 
 10
-00:00:20,403 --> 00:00:21,393
-on a real stock,
+00:00:18,283 --> 00:00:19,309
+not an oracle.
 
 11
-00:00:21,413 --> 00:00:23,233
-Coca-Cola, with data pulled on
+00:00:19,549 --> 00:00:20,829
+Ask for dated facts,
 
 12
-00:00:23,253 --> 00:00:25,461
-December fifth, twenty twenty-six.
+00:00:20,689 --> 00:00:22,296
+make it explain the model,
 
 13
-00:00:25,751 --> 00:00:27,050
-First, the problem.
+00:00:22,156 --> 00:00:23,707
+ask where it's uncertain,
 
 14
-00:00:27,340 --> 00:00:28,099
-On its own,
+00:00:23,567 --> 00:00:25,811
+and ask what would change the answer.
 
 15
-00:00:28,119 --> 00:00:30,694
-ChatGPT answers from its training data,
+00:00:26,051 --> 00:00:27,592
+Why does this matter?
 
 16
-00:00:30,714 --> 00:00:33,310
-and that data stops at a cutoff date.
+00:00:27,452 --> 00:00:28,356
+On its own,
 
 17
-00:00:33,600 --> 00:00:35,904
-OpenAI's own help center says it can
+00:00:28,216 --> 00:00:30,903
+ChatGPT answers from training data that
 
 18
-00:00:35,924 --> 00:00:38,292
-sound confident even when it's wrong,
+00:00:30,763 --> 00:00:32,472
+stops at a cutoff date.
 
 19
-00:00:38,312 --> 00:00:39,800
-and tells you to verify
+00:00:32,712 --> 00:00:35,231
+OpenAI's own help center says it can
 
 20
-00:00:39,820 --> 00:00:42,415
-important information. For stocks,
+00:00:35,091 --> 00:00:37,546
+sound confident and still be wrong,
 
 21
-00:00:42,435 --> 00:00:44,478
-that matters. A price, a margin,
+00:00:37,406 --> 00:00:40,608
+and tells you to verify important information.
 
 22
-00:00:44,498 --> 00:00:45,854
-or a debt figure from
+00:00:40,848 --> 00:00:41,903
+With a connector,
 
 23
-00:00:45,874 --> 00:00:47,479
-memory can be months old,
+00:00:41,763 --> 00:00:43,632
+the numbers come in when you ask,
 
 24
-00:00:47,499 --> 00:00:48,880
-or simply invented.
+00:00:43,492 --> 00:00:45,248
+each with a date and a source.
 
 25
-00:00:49,170 --> 00:00:51,224
-So the fix isn't a cleverer prompt.
+00:00:45,488 --> 00:00:46,929
+So you check the inputs,
 
 26
-00:00:51,244 --> 00:00:52,526
-It's better inputs.
+00:00:46,789 --> 00:00:48,794
+not the prose. Step one.
 
 27
-00:00:52,816 --> 00:00:54,260
-There are three ways to
+00:00:48,654 --> 00:00:50,392
+Give ChatGPT real data,
 
 28
-00:00:54,280 --> 00:00:55,875
-give ChatGPT real data.
+00:00:50,252 --> 00:00:52,762
+and there are three ways to do it.
 
 29
-00:00:56,165 --> 00:00:57,617
-You can upload a filing or
+00:00:53,002 --> 00:00:54,333
+Upload a filing or a
 
 30
-00:00:57,637 --> 00:00:59,567
-a spreadsheet for a single chat.
+00:00:54,193 --> 00:00:56,131
+spreadsheet for a single chat.
 
 31
-00:00:59,857 --> 00:01:01,236
-You can turn on web search,
+00:00:56,371 --> 00:00:57,570
+Turn on web search,
 
 32
-00:01:01,256 --> 00:01:03,285
-and then check every source it cites.
+00:00:57,430 --> 00:00:59,358
+and check every source it cites.
 
 33
-00:01:03,575 --> 00:01:05,203
-Or you can add a connector
+00:00:59,598 --> 00:01:00,878
+Or add a connector,
 
 34
-00:01:05,223 --> 00:01:07,461
-built on the Model Context Protocol,
+00:01:00,738 --> 00:01:02,644
+so the assistant can pull data
 
 35
-00:01:07,481 --> 00:01:09,780
-an open standard Anthropic introduced
+00:01:02,504 --> 00:01:04,166
+from a service by itself.
 
 36
-00:01:09,800 --> 00:01:11,732
-in November twenty twenty-four,
+00:01:04,406 --> 00:01:07,246
+Connectors use the Model Context Protocol,
 
 37
-00:01:11,752 --> 00:01:13,319
-so the assistant can call
+00:01:07,106 --> 00:01:09,632
+an open standard Anthropic introduced
 
 38
-00:01:13,339 --> 00:01:14,995
-a data service directly.
+00:01:09,492 --> 00:01:11,681
+in November twenty twenty-four.
 
 39
-00:01:15,285 --> 00:01:17,317
+00:01:11,921 --> 00:01:13,999
 ChatGPT and Claude both let you
 
 40
-00:01:17,337 --> 00:01:19,370
-add these as custom connectors,
+00:01:13,859 --> 00:01:15,876
+add them as custom connectors,
 
 41
-00:01:19,390 --> 00:01:21,038
-although the exact menus,
+00:01:15,736 --> 00:01:16,965
+though the menus,
 
 42
-00:01:21,058 --> 00:01:24,075
-and which plans include them, keep changing.
+00:01:16,825 --> 00:01:19,912
+and the plans that include them, keep changing.
 
 43
-00:01:24,365 --> 00:01:27,212
-In this demo we use ValuEdge's own connector,
+00:01:20,152 --> 00:01:23,199
+In this demo we use ValuEdge's own connector.
 
 44
-00:01:27,232 --> 00:01:29,394
-because it returns valuations with
-
-45
-00:01:29,414 --> 00:01:31,202
-dates and warnings attached.
-
-46
-00:01:31,222 --> 00:01:32,324
+00:01:23,059 --> 00:01:24,337
 It's our product,
 
-47
-00:01:32,344 --> 00:01:33,633
+45
+00:01:24,197 --> 00:01:25,664
 so judge the method,
 
-48
-00:01:33,653 --> 00:01:35,575
+46
+00:01:25,524 --> 00:01:27,619
 not the brand. Step two.
 
-49
-00:01:35,595 --> 00:01:37,805
+47
+00:01:27,479 --> 00:01:29,850
 Ask for the facts before any opinion,
 
-50
-00:01:37,825 --> 00:01:40,186
+48
+00:01:29,710 --> 00:01:32,120
 and ask for the date of every number.
 
-51
-00:01:40,476 --> 00:01:41,766
+49
+00:01:32,360 --> 00:01:33,828
 Here's what came back.
 
-52
-00:01:42,056 --> 00:01:43,949
+50
+00:01:33,688 --> 00:01:35,732
 The latest close was ninety-five
 
-53
-00:01:43,969 --> 00:01:45,746
+51
+00:01:35,592 --> 00:01:37,522
 dollars and seventy-two cents,
 
-54
-00:01:45,766 --> 00:01:47,171
+52
+00:01:37,382 --> 00:01:38,831
 from December fourth.
 
-55
-00:01:47,461 --> 00:01:49,381
+53
+00:01:39,071 --> 00:01:41,151
 The blended fair value estimate is
 
-56
-00:01:49,401 --> 00:01:51,858
+54
+00:01:41,011 --> 00:01:43,518
 eighty-one dollars and fifty-eight cents.
 
+55
+00:01:43,758 --> 00:01:45,302
+So the margin of safety
+
+56
+00:01:45,162 --> 00:01:47,291
+is about minus seventeen percent.
+
 57
-00:01:52,148 --> 00:01:53,928
-That puts the margin of safety
+00:01:47,151 --> 00:01:49,379
+The price sits above the estimate.
 
 58
-00:01:53,948 --> 00:01:55,903
-at about minus seventeen percent,
+00:01:49,619 --> 00:01:52,620
+And the valuation was updated on December fifth.
 
 59
-00:01:55,923 --> 00:01:58,783
-which means the price sits above the estimate.
-
-60
-00:01:59,073 --> 00:02:00,779
-And the valuation itself was
-
-61
-00:02:00,799 --> 00:02:02,386
-updated on December fifth.
-
-62
-00:02:02,406 --> 00:02:03,279
+00:01:52,480 --> 00:01:53,495
 Without dates,
 
-63
-00:02:03,299 --> 00:02:04,588
+60
+00:01:53,355 --> 00:01:54,780
 you can't tell a live
 
-64
-00:02:04,608 --> 00:02:06,226
+61
+00:01:54,640 --> 00:01:56,279
 number from a stale one.
 
+62
+00:01:56,519 --> 00:01:57,848
+Over the past year,
+
+63
+00:01:57,708 --> 00:02:00,879
+Coca-Cola's price rose about thirty-eight percent,
+
+64
+00:02:00,739 --> 00:02:03,772
+from about seventy to about ninety-six dollars.
+
 65
-00:02:06,516 --> 00:02:07,240
-Step three.
+00:02:04,012 --> 00:02:05,746
+It first crossed the model's
 
 66
-00:02:07,260 --> 00:02:10,615
-Make ChatGPT explain where the estimate comes from.
+00:02:05,606 --> 00:02:07,340
+fair value estimate in June,
 
 67
-00:02:10,905 --> 00:02:12,475
-A discounted cash flow model
+00:02:07,200 --> 00:02:08,825
+and it has closed above it
 
 68
-00:02:12,495 --> 00:02:14,285
-says about seventy-five dollars,
+00:02:08,685 --> 00:02:10,789
+every trading day since late July.
 
 69
-00:02:14,305 --> 00:02:16,957
-and it gets forty-five percent of the weight.
+00:02:11,029 --> 00:02:11,794
+Step three.
 
 70
-00:02:17,247 --> 00:02:20,832
-A historical multiples model says about eighty-seven dollars,
+00:02:11,654 --> 00:02:14,283
+Make it explain where the estimate comes from.
 
 71
-00:02:20,852 --> 00:02:23,423
-and it gets the other fifty-five percent.
+00:02:14,523 --> 00:02:16,237
+A discounted cash flow model
 
 72
-00:02:23,713 --> 00:02:26,563
-Blend the two and you get eighty-one fifty-eight,
+00:02:16,097 --> 00:02:18,028
+says about seventy-five dollars,
 
 73
-00:02:26,583 --> 00:02:29,238
-against a price of ninety-five seventy-two.
+00:02:17,888 --> 00:02:20,727
+and it carries forty-five percent of the weight.
 
 74
-00:02:29,528 --> 00:02:32,161
-Now ask what's inside the cash flow model.
+00:02:20,967 --> 00:02:24,218
+A historical multiples model says about eighty-seven,
 
 75
-00:02:32,181 --> 00:02:33,827
-It uses a discount rate of
+00:02:24,078 --> 00:02:26,275
+with the other fifty-five percent.
 
 76
-00:02:33,847 --> 00:02:35,801
-six point five four percent and
+00:02:26,515 --> 00:02:29,363
+Blend them and you get eighty-one fifty-eight,
 
 77
-00:02:35,821 --> 00:02:37,987
-long-term growth of two percent.
+00:02:29,223 --> 00:02:31,938
+against a price of ninety-five seventy-two.
 
 78
-00:02:38,277 --> 00:02:40,755
-The connector also flags that the discount
+00:02:32,178 --> 00:02:34,457
+Then ask what's inside the cash flow model.
 
 79
-00:02:40,775 --> 00:02:42,731
-rate inputs are dated July first,
+00:02:34,697 --> 00:02:37,011
+It uses a six point five four percent
 
 80
-00:02:42,751 --> 00:02:44,857
-so they aren't live market rates.
+00:02:36,871 --> 00:02:39,797
+discount rate and two percent long-term growth.
 
 81
-00:02:45,147 --> 00:02:47,309
-Small changes to those inputs move
+00:02:40,037 --> 00:02:42,279
+The connector flags that those rate
 
 82
-00:02:47,329 --> 00:02:49,117
-a cash flow valuation a lot,
+00:02:42,139 --> 00:02:43,972
+inputs are dated July first,
 
 83
-00:02:49,137 --> 00:02:50,737
-and that is exactly where
+00:02:43,832 --> 00:02:45,956
+so they aren't live market rates.
 
 84
-00:02:50,757 --> 00:02:52,571
-your own judgment belongs.
+00:02:45,816 --> 00:02:47,474
+Small changes here move a
 
 85
-00:02:52,861 --> 00:02:54,308
-Step four. Ask what the
+00:02:47,334 --> 00:02:48,817
+cash flow value a lot,
 
 86
-00:02:54,328 --> 00:02:55,715
-model is unsure about.
+00:02:48,677 --> 00:02:50,335
+and that's where your own
 
 87
-00:02:55,735 --> 00:02:57,060
-This is the step most
+00:02:50,195 --> 00:02:52,454
+judgment belongs. Step four.
 
 88
-00:02:57,080 --> 00:02:59,192
-people skip. For Coca-Cola,
+00:02:52,314 --> 00:02:54,576
+Ask what the model is unsure about.
 
 89
-00:02:59,212 --> 00:03:00,965
-the methods disagree by more
+00:02:54,436 --> 00:02:57,559
+Most people skip this step. For Coca-Cola,
 
 90
-00:03:00,985 --> 00:03:02,433
-than a hundred percent,
+00:02:57,419 --> 00:02:59,324
+the methods disagree by more
 
 91
-00:03:02,453 --> 00:03:04,695
-so the connector shows a wide range,
+00:02:59,184 --> 00:03:00,784
+than a hundred percent,
 
 92
-00:03:04,715 --> 00:03:07,841
-from about thirty dollars to about eighty-seven.
+00:03:00,644 --> 00:03:02,549
+so the range runs from about
 
 93
-00:03:08,131 --> 00:03:09,826
-Confidence is rated medium,
+00:03:02,409 --> 00:03:04,902
+thirty dollars to about eighty-seven.
 
 94
-00:03:09,846 --> 00:03:11,297
-and one cash flow model
+00:03:05,142 --> 00:03:07,002
+The blended estimate sits near
 
 95
-00:03:11,317 --> 00:03:12,951
-was flagged as an outlier,
+00:03:06,862 --> 00:03:08,279
+the top of that range,
 
 96
-00:03:12,971 --> 00:03:14,544
-so the closer of two cash
+00:03:08,139 --> 00:03:09,722
+and the latest close sits
 
 97
-00:03:14,564 --> 00:03:16,899
-flow estimates went into the blend.
+00:03:09,582 --> 00:03:10,705
+above all of it.
 
 98
-00:03:17,189 --> 00:03:18,764
-A single fair value number
+00:03:10,945 --> 00:03:12,778
+Confidence is rated medium,
 
 99
-00:03:18,784 --> 00:03:19,886
-hides all of that.
+00:03:12,638 --> 00:03:14,229
+and one cash flow model
 
 100
-00:03:19,906 --> 00:03:22,260
-A good answer shows it. Step five.
+00:03:14,089 --> 00:03:15,901
+was flagged as an outlier.
 
 101
-00:03:22,280 --> 00:03:23,529
-Ask what would have to be
+00:03:16,141 --> 00:03:17,875
+A single fair value number
 
 102
-00:03:23,549 --> 00:03:25,291
-true for the conclusion to flip.
+00:03:17,735 --> 00:03:18,997
+hides all of that.
 
 103
-00:03:25,581 --> 00:03:26,941
-One quick check is the
+00:03:18,857 --> 00:03:21,371
+A good answer shows it. Step five.
 
 104
-00:03:26,961 --> 00:03:28,441
-price to earnings ratio.
+00:03:21,231 --> 00:03:22,641
+Ask what would have to be
 
 105
-00:03:28,461 --> 00:03:31,740
-Coca-Cola trades at about twenty-eight times earnings,
+00:03:22,501 --> 00:03:24,292
+true for the conclusion to flip.
 
 106
-00:03:31,760 --> 00:03:34,140
-against a historical reference of about
+00:03:24,532 --> 00:03:27,180
+One quick test is valuation multiples.
 
 107
-00:03:34,160 --> 00:03:36,090
-twenty-five in the same data.
+00:03:27,040 --> 00:03:30,718
+Coca-Cola trades at about twenty-eight times earnings,
 
 108
-00:03:36,380 --> 00:03:38,111
-So the next question is what
+00:03:30,578 --> 00:03:33,290
+against a historical reference of about
 
 109
-00:03:38,131 --> 00:03:40,768
-earnings growth would justify that premium.
+00:03:33,150 --> 00:03:35,259
+twenty-five in the same data.
 
 110
-00:03:40,788 --> 00:03:43,907
-The forward estimate the connector returns is about
+00:03:35,499 --> 00:03:37,367
+So ask what earnings growth
 
 111
-00:03:43,927 --> 00:03:46,322
-nine point seven percent for next year,
+00:03:37,227 --> 00:03:39,095
+would justify that premium.
 
 112
-00:03:46,342 --> 00:03:47,771
-and that is a forecast,
+00:03:38,955 --> 00:03:42,304
+The forward estimate the connector returns is about
 
 113
-00:03:47,791 --> 00:03:48,645
-not a fact.
+00:03:42,164 --> 00:03:44,772
+nine point seven percent for next year,
 
 114
-00:03:48,935 --> 00:03:50,542
-That turns a vague question,
+00:03:44,632 --> 00:03:46,192
+and that's a forecast,
 
 115
-00:03:50,562 --> 00:03:51,721
-is this stock cheap,
+00:03:46,052 --> 00:03:46,972
+not a fact.
 
 116
-00:03:51,741 --> 00:03:53,891
-into a specific claim you can test.
+00:03:47,212 --> 00:03:49,177
+That turns a vague question into
 
 117
-00:03:54,181 --> 00:03:56,287
-Here are the five prompts in one place.
+00:03:49,037 --> 00:03:50,931
+a specific claim you can test.
 
 118
-00:03:56,307 --> 00:03:58,042
-They're also in the description,
-
-119
-00:03:58,062 --> 00:03:59,734
-and they work for any stock.
-
-120
-00:04:00,024 --> 00:04:01,583
-One rule ties them together.
-
-121
-00:04:01,603 --> 00:04:03,434
-Every number in the answer should
-
-122
-00:04:03,454 --> 00:04:04,849
-have a source and a date,
-
-123
-00:04:04,869 --> 00:04:06,632
-and if it doesn't, ask again.
-
-124
-00:04:06,922 --> 00:04:09,050
+00:03:51,171 --> 00:03:53,459
 To try this with the same data,
 
-125
-00:04:09,070 --> 00:04:12,340
+119
+00:03:53,319 --> 00:03:56,749
 add the ValuEdge connector to ChatGPT or Claude.
 
-126
-00:04:12,360 --> 00:04:14,638
+120
+00:03:56,609 --> 00:03:58,937
 The link is in the description.
 
-127
-00:04:14,928 --> 00:04:16,081
+121
+00:03:59,177 --> 00:04:00,413
 This is research,
 
-128
-00:04:16,101 --> 00:04:17,514
+122
+00:04:00,273 --> 00:04:01,753
 not a recommendation,
 
-129
-00:04:17,534 --> 00:04:19,144
+123
+00:04:01,613 --> 00:04:03,275
 and nothing here says to
 
-130
-00:04:19,164 --> 00:04:20,642
+124
+00:04:03,135 --> 00:04:04,716
 buy or sell Coca-Cola.
-
-131
-00:04:20,662 --> 00:04:22,206
-It shows how to make an
-
-132
-00:04:22,226 --> 00:04:24,357
-AI explain a valuation honestly.
 

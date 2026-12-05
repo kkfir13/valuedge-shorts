@@ -1,0 +1,134 @@
+{
+ "slug": "2026-12-05-0943",
+ "title": "Priced in Pieces of Eight",
+ "film": true,
+ "seed": 53,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "beats": [
+  {
+   "text": "Until two thousand one, Wall Street priced stocks like pirate treasure. In eighths."
+  },
+  {
+   "text": "Picture a Spanish silver dollar. Colonists chopped it into eight bits."
+  },
+  {
+   "text": "Wall Street counted that way for two centuries."
+  },
+  {
+   "text": "Imagine you're Two-Bit Tony in nineteen ninety-six, buying your first shares."
+  },
+  {
+   "text": "The price? Sixteen and three-eighths."
+  },
+  {
+   "text": "The smallest step: one eighth. Twelve and a half cents."
+  },
+  {
+   "text": "Sellers ask an eighth above the bid, so you pay that gap."
+  },
+  {
+   "text": "Why would the richest market count in chopped-up coins?"
+  },
+  {
+   "text": "You see, think of a quarters-only vending machine."
+  },
+  {
+   "text": "Gum costs fifteen cents. The machine keeps ten."
+  },
+  {
+   "text": "Wide steps work the same way: the middleman keeps the difference."
+  },
+  {
+   "text": "In ninety-seven, it shrank to a sixteenth."
+  },
+  {
+   "text": "Then, in January two thousand one, the New York Stock Exchange switched to pennies.",
+   "twist": true
+  },
+  {
+   "text": "Sixteen and three-eighths became sixteen thirty-eight. The machine finally gave change.",
+   "finale": true
+  },
+  {
+   "text": "Follow for tomorrow's forgotten market story.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "U.S. stocks were quoted in fractions (eighths, later sixteenths) for more than 200 years, a legacy of Spanish traders whose currency (the Spanish dollar, split into 'pieces of eight') came in eighths",
+   "sources": [
+    "https://www.sechistorical.org/museum/galleries/msr/msr04b_increments_ecns.php",
+    "https://www.cbsnews.com/news/wall-street-adios-fractions",
+    "https://thedailyrecord.com/2001/01/29/nyse-goes-totally-decimal-8212-finally/"
+   ]
+  },
+  {
+   "claim": "The Spanish dollar was the 8-real piece of eight; short of coin, colonists cut it into eight pieces ('bits') for change; two bits = a quarter",
+   "sources": [
+    "https://www.nps.gov/articles/000/spanish-coins.htm",
+    "https://www.atlantafed.org/about/tours/story-of-money/09-commerce-in-colonies/new-world-mint-coins",
+    "https://libertystreeteconomics.newyorkfed.org/?p=859"
+   ]
+  },
+  {
+   "claim": "The minimum price increment was one eighth of a dollar = 12.5 cents, which held the bid-ask spread to at least 12.5 cents",
+   "sources": [
+    "https://money.cnn.com/1997/06/05/markets/decimal/",
+    "https://csmonitor.com/1997/0609/060997.econ.econ.2.html",
+    "https://www.sechistorical.org/museum/galleries/msr/msr04b_increments_ecns.php",
+    "https://researchmagazine.uga.edu/summer2001/tick.html"
+   ]
+  },
+  {
+   "claim": "Under fractions brokers profited by rounding prices up to the next fraction; an SEC commissioner concluded fractions were a means to keep an artificially wide tick size",
+   "sources": [
+    "https://www.cbsnews.com/news/wall-street-adios-fractions",
+    "https://www.sechistorical.org/museum/galleries/msr/msr04b_increments_ecns.php"
+   ]
+  },
+  {
+   "claim": "In 1997 the increment was cut to sixteenths (6.25 cents)",
+   "sources": [
+    "https://money.cnn.com/1997/06/05/markets/decimal/",
+    "https://csmonitor.com/1997/0609/060997.econ.econ.2.html",
+    "https://researchmagazine.uga.edu/summer2001/tick.html"
+   ]
+  },
+  {
+   "claim": "On Monday, January 29, 2001 the NYSE began trading all its stocks in decimals (pennies); a $16 3/8 stock became $16.38",
+   "sources": [
+    "https://thedailyrecord.com/2001/01/29/nyse-goes-totally-decimal-8212-finally/",
+    "https://www.cbsnews.com/news/wall-street-adios-fractions",
+    "https://researchmagazine.uga.edu/summer2001/tick.html"
+   ]
+  },
+  {
+   "claim": "Spreads narrowed after decimalization",
+   "sources": [
+    "https://www.sechistorical.org/museum/galleries/msr/msr04b_increments_ecns.php",
+    "https://www.sec.gov/news/speech/spch509.htm",
+    "https://researchmagazine.uga.edu/summer2001/tick.html"
+   ]
+  },
+  {
+   "claim": "Two-Bit Tony (1996) and the vending machine are illustrative, framed in the narration with 'Imagine' and 'think of'",
+   "sources": []
+  }
+ ],
+ "caption": "Until January 29, 2001, the New York Stock Exchange quoted every stock in fractions: a legacy of the Spanish dollar, the 'piece of eight' colonists cut into eight bits.\nThe smallest step was an eighth of a dollar, twelve and a half cents, and buyers paid to cross that gap. In 1997 it became a sixteenth. Then pennies: 16 3/8 became $16.38.\n\n#stockmarkethistory #wallstreet #investing #longterminvesting #tradingcosts\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Until 2001, Wall Street Priced Every Stock in Pieces of Eight. Here's What It Cost You",
+ "sources": [
+  "https://www.sechistorical.org/museum/galleries/msr/msr04b_increments_ecns.php",
+  "https://www.cbsnews.com/news/wall-street-adios-fractions",
+  "https://thedailyrecord.com/2001/01/29/nyse-goes-totally-decimal-8212-finally/",
+  "https://money.cnn.com/1997/06/05/markets/decimal/",
+  "https://csmonitor.com/1997/0609/060997.econ.econ.2.html",
+  "https://researchmagazine.uga.edu/summer2001/tick.html",
+  "https://www.sec.gov/news/speech/spch509.htm",
+  "https://www.nps.gov/articles/000/spanish-coins.htm",
+  "https://www.atlantafed.org/about/tours/story-of-money/09-commerce-in-colonies/new-world-mint-coins",
+  "https://libertystreeteconomics.newyorkfed.org/?p=859"
+ ]
+}

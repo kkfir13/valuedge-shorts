@@ -3251,5 +3251,41 @@
    "library:cut"
   ],
   "avg_shot_s": 2.16
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "2026-12-05-0143",
+  "title": "The List Kept Hiring",
+  "yt_title": "The First Dow Had 12 Companies, One a Whiskey Trust That Fed Cows. None Are Left In It",
+  "story": "First Dow Jones Industrial Average, May 26, 1896: Charles Dow added 12 stock prices and divided by 12 = 40.94; one member was Distilling and Cattle Feeding (Peoria whiskey trust whose distillery mash fed cattle); gas companies and the whiskey trust out within three years, then the rest; GE the last original, dropped June 2018; the Dow crossed 50,000 on Feb 6, 2026 anyway. Football-club analogy (players leave, the club signs new ones); HIRED! stamp slams onto the board of new tiles on 'hiring.'",
+  "theme": "index turnover / creative destruction: companies are mortal, the index rotates",
+  "sources": [
+   "https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf",
+   "https://www.spglobal.com/spdji/en/documents/education/education-130-years-of-stewardship-the-evolution-of-the-dow.pdf",
+   "https://www.fool.com/investing/general/2013/04/09/what-happened-to-the-first-12-stocks-on-the-dow.aspx",
+   "https://fortune.com/2018/06/19/ge-last-original-dow-industrial-stock-out-walgreens-in/",
+   "https://www.peoriamagazine.com/archive/ibi_article/2012/peoria-union-stockyards/",
+   "https://www.goodbeerhunting.com/blog/2022/3/1/in-liquor-we-trust-the-rise-fall-and-rebirth-of-americas-original-whiskey-boomtown",
+   "https://m.washingtontimes.com/news/2026/feb/6/dow-closes-record-high-crossing-50000-first-time/"
+  ],
+  "buffer": {
+   "instagram": "6b1359ec791eaf0af23734bf",
+   "tiktok": "6b1359ed7dfe7571aa126f51",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-06T00:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs fallback: only 782 characters left this month, needed ~860 + 300 margin; resets 2026-12-17)",
+  "cta": "Follow for another true market story tomorrow.",
+  "duration": 53.633333,
+  "sets": [
+   "deep-teal 'board' stage (metaphor): a giant list board with twelve cream name tiles that SLAM in at frame 0, fall off one by one (CLANG/OUT!), lie on the floor (1896–2018), gold NEW CO. tiles slide in, NOW HIRING sign, HIRED! stamp slam",
+   "1896 New York newsroom: wallpaper, desks, telegraph, Charles Dow, a ledger of the twelve names with + and ÷ 12, chalkboard where 40.94 is chalked, INDUSTRIAL AVERAGE paper and confetti",
+   "Peoria distillery yard: brick distillery with DISTILLING & CATTLE FEEDING CO. sign, chimney smoke, copper still, barrels (one rolling), fence, mash trough with three munching cows, Jake the farmhand shovelling",
+   "night city plaza: lit glass towers, giant DOW ticker screen climbing 40.94 -> 50,000 (1896 → 2026), confetti, Walt puzzled",
+   "football pitch (analogy): grandstand with CITY F.C. · SINCE 1896 banner, goal, 1896 squad photo, old white-moustached player waves off, new player signs with Coach Mo ('Welcome aboard!'); golden follow shot"
+  ],
+  "shots": 29,
+  "avg_shot_s": 1.85
  }
 ]

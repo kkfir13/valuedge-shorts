@@ -1,0 +1,45 @@
+{
+ "slug": "2026-12-05-0143",
+ "title": "The List Kept Hiring",
+ "film": true,
+ "seed": 47,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "beats": [
+  {"text": "The world's most famous stock list once included a whiskey company that fed cows."},
+  {"text": "May eighteen ninety-six: Charles Dow adds twelve stock prices and divides by twelve."},
+  {"text": "Forty point nine four."},
+  {"text": "The Dow Jones Industrial Average is born."},
+  {"text": "Imagine you own all twelve, including Distilling and Cattle Feeding, whose cattle ate the whiskey mash."},
+  {"text": "Within three years, the gas companies and the whiskey trust are out. Then the rest."},
+  {"text": "By twenty eighteen, only General Electric is left, and then it's dropped too."},
+  {"text": "Yet this year, the Dow crossed fifty thousand. How?"},
+  {"text": "You see, think of a football club."},
+  {"text": "The old players are gone, yet it still plays every Saturday."},
+  {"text": "When a player fades, it signs a new one. The Dow does the same with companies."},
+  {"text": "Not one of your twelve stayed.", "twist": true},
+  {"text": "The companies were mortal. The list just kept hiring.", "finale": true},
+  {"text": "Follow for another true market story tomorrow.", "cta": true}
+ ],
+ "facts": [
+  {"claim": "The Dow Jones Industrial Average was first published on May 26, 1896, at 40.94", "sources": ["https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf", "https://www.spglobal.com/spdji/en/documents/education/education-130-years-of-stewardship-the-evolution-of-the-dow.pdf"]},
+  {"claim": "Charles Dow added the prices of the 12 stocks and divided by twelve", "sources": ["https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf", "https://www.spglobal.com/spdji/en/documents/education/education-130-years-of-stewardship-the-evolution-of-the-dow.pdf"]},
+  {"claim": "The 12 originals: American Cotton Oil, American Sugar, American Tobacco, Chicago Gas, Distilling and Cattle Feeding, General Electric, Laclede Gas, National Lead, North American, Tennessee Coal & Iron, U.S. Leather (preferred), U.S. Rubber", "sources": ["https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf", "https://www.fool.com/investing/general/2013/04/09/what-happened-to-the-first-12-stocks-on-the-dow.aspx"]},
+  {"claim": "Distilling and Cattle Feeding was the Peoria whiskey trust (formed 1887 as the Distillers' and Cattle Feeders' Trust); Peoria distilleries fed the leftover grain mash (slop/stillage) to cattle", "sources": ["https://www.peoriamagazine.com/archive/ibi_article/2012/peoria-union-stockyards/", "https://www.goodbeerhunting.com/blog/2022/3/1/in-liquor-we-trust-the-rise-fall-and-rebirth-of-americas-original-whiskey-boomtown", "https://ww2.peoriamagazines.com/node/10094/printable/print"]},
+  {"claim": "Chicago Gas and Laclede Gas were replaced in 1898; Distilling and Cattle Feeding (by then American Spirits) was dropped in 1899, i.e. within three years", "sources": ["https://www.fool.com/investing/general/2013/04/09/what-happened-to-the-first-12-stocks-on-the-dow.aspx", "https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf"]},
+  {"claim": "By 2016 only General Electric of the originals remained (it had been out 1898-99 and 1901-07); GE was removed in June 2018 and replaced by Walgreens, leaving no original member", "sources": ["https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf", "https://fortune.com/2018/06/19/ge-last-original-dow-industrial-stock-out-walgreens-in/", "https://www.fool.com/investing/general/2013/04/09/what-happened-to-the-first-12-stocks-on-the-dow.aspx"]},
+  {"claim": "Components are changed as needed by the Averages Committee, not by fixed rules: fading companies replaced by rising ones (Woolworth -> Walmart, Kodak -> Intel)", "sources": ["https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf", "https://www.spglobal.com/spdji/en/documents/education/education-130-years-of-stewardship-the-evolution-of-the-dow.pdf"]},
+  {"claim": "The Dow crossed 50,000 for the first time on Feb. 6, 2026", "sources": ["https://www.spglobal.com/spdji/en/documents/education/education-130-years-of-stewardship-the-evolution-of-the-dow.pdf", "https://m.washingtontimes.com/news/2026/feb/6/dow-closes-record-high-crossing-50000-first-time/"]}
+ ],
+ "caption": "May 26, 1896: Charles Dow added up twelve stock prices, divided by twelve and got 40.94.\nOne of the twelve was the Distilling and Cattle Feeding Company, the whiskey trust whose cattle ate the leftover mash.\nBy 2018 every original member was gone. In 2026 the Dow crossed 50,000 anyway: the list replaces companies as they fade.\n\n#stockmarkethistory #dowjones #indexinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "The First Dow Had 12 Companies, One a Whiskey Trust That Fed Cows. None Are Left In It",
+ "sources": [
+  "https://www.spglobal.com/spdji/en/documents/research/spdji-the-dow-turns-120.pdf",
+  "https://www.spglobal.com/spdji/en/documents/education/education-130-years-of-stewardship-the-evolution-of-the-dow.pdf",
+  "https://www.fool.com/investing/general/2013/04/09/what-happened-to-the-first-12-stocks-on-the-dow.aspx",
+  "https://fortune.com/2018/06/19/ge-last-original-dow-industrial-stock-out-walgreens-in/",
+  "https://www.peoriamagazine.com/archive/ibi_article/2012/peoria-union-stockyards/",
+  "https://www.goodbeerhunting.com/blog/2022/3/1/in-liquor-we-trust-the-rise-fall-and-rebirth-of-americas-original-whiskey-boomtown",
+  "https://m.washingtontimes.com/news/2026/feb/6/dow-closes-record-high-crossing-50000-first-time/"
+ ]
+}

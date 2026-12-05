@@ -1,0 +1,77 @@
+Here's how to use ChatGPT for stock analysis without getting made-up numbers.
+
+Don't ask it to remember prices or financials. Connect it to a dated data source, then use it to explain the numbers, question the assumptions, and show you what would change the conclusion.
+
+That's five steps, and we'll run all five on a real stock, Coca-Cola, with data pulled on December fifth, twenty twenty-six.
+
+First, the problem.
+
+On its own, ChatGPT answers from its training data, and that data stops at a cutoff date.
+
+OpenAI's own help center says it can sound confident even when it's wrong, and tells you to verify important information.
+
+For stocks, that matters. A price, a margin, or a debt figure from memory can be months old, or simply invented.
+
+So the fix isn't a cleverer prompt. It's better inputs.
+
+There are three ways to give ChatGPT real data.
+
+You can upload a filing or a spreadsheet for a single chat.
+
+You can turn on web search, and then check every source it cites.
+
+Or you can add a connector built on the Model Context Protocol, an open standard Anthropic introduced in November twenty twenty-four, so the assistant can call a data service directly.
+
+ChatGPT and Claude both let you add these as custom connectors, although the exact menus, and which plans include them, keep changing.
+
+In this demo we use ValuEdge's own connector, because it returns valuations with dates and warnings attached. It's our product, so judge the method, not the brand.
+
+Step two. Ask for the facts before any opinion, and ask for the date of every number.
+
+Here's what came back.
+
+The latest close was ninety-five dollars and seventy-two cents, from December fourth.
+
+The blended fair value estimate is eighty-one dollars and fifty-eight cents.
+
+That puts the margin of safety at about minus seventeen percent, which means the price sits above the estimate.
+
+And the valuation itself was updated on December fifth. Without dates, you can't tell a live number from a stale one.
+
+Step three. Make ChatGPT explain where the estimate comes from.
+
+A discounted cash flow model says about seventy-five dollars, and it gets forty-five percent of the weight.
+
+A historical multiples model says about eighty-seven dollars, and it gets the other fifty-five percent.
+
+Blend the two and you get eighty-one fifty-eight, against a price of ninety-five seventy-two.
+
+Now ask what's inside the cash flow model. It uses a discount rate of six point five four percent and long-term growth of two percent.
+
+The connector also flags that the discount rate inputs are dated July first, so they aren't live market rates.
+
+Small changes to those inputs move a cash flow valuation a lot, and that is exactly where your own judgment belongs.
+
+Step four. Ask what the model is unsure about. This is the step most people skip.
+
+For Coca-Cola, the methods disagree by more than a hundred percent, so the connector shows a wide range, from about thirty dollars to about eighty-seven.
+
+Confidence is rated medium, and one cash flow model was flagged as an outlier, so the closer of two cash flow estimates went into the blend.
+
+A single fair value number hides all of that. A good answer shows it.
+
+Step five. Ask what would have to be true for the conclusion to flip.
+
+One quick check is the price to earnings ratio. Coca-Cola trades at about twenty-eight times earnings, against a historical reference of about twenty-five in the same data.
+
+So the next question is what earnings growth would justify that premium. The forward estimate the connector returns is about nine point seven percent for next year, and that is a forecast, not a fact.
+
+That turns a vague question, is this stock cheap, into a specific claim you can test.
+
+Here are the five prompts in one place. They're also in the description, and they work for any stock.
+
+One rule ties them together. Every number in the answer should have a source and a date, and if it doesn't, ask again.
+
+To try this with the same data, add the ValuEdge connector to ChatGPT or Claude. The link is in the description.
+
+This is research, not a recommendation, and nothing here says to buy or sell Coca-Cola. It shows how to make an AI explain a valuation honestly.

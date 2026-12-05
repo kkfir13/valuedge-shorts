@@ -1,0 +1,507 @@
+{
+ "slug": "2026-12-05-chatgpt-stock-analysis",
+ "title": "How to Use ChatGPT for Stock Analysis (With Real Data, Not Made-Up Numbers)",
+ "primary_keyword": "how to use chatgpt for stock analysis",
+ "secondary_keywords": [
+  "chatgpt stock analysis",
+  "chatgpt stock analysis prompt",
+  "claude stock analysis",
+  "connect financial data to chatgpt",
+  "chatgpt fair value"
+ ],
+ "intent": "informational / how-to, with tool-evaluation sub-intent",
+ "cluster": "AI Investing",
+ "destination": "https://valuedge.app/mcp",
+ "destination_label": "ValuEdge MCP connector page (ChatGPT and Claude)",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "scenes": {
+  "answer": {
+   "type": "answer",
+   "kicker": "How to use ChatGPT for stock analysis",
+   "text": "Don't ask it to remember numbers. Connect it to dated data, then make it explain and test them.",
+   "items": [
+    "Connect a data source",
+    "Ask for dated facts first",
+    "Make it explain the model",
+    "Ask where it is uncertain",
+    "Ask what would change the answer"
+   ]
+  },
+  "problem": {
+   "type": "compare",
+   "kicker": "Why ChatGPT alone gets numbers wrong",
+   "title": "Memory vs. a dated source",
+   "left": {
+    "title": "ChatGPT from memory",
+    "items": [
+     "Training data stops at a cutoff date",
+     "Can sound confident and still be wrong",
+     "Prices and financials may be stale or invented"
+    ]
+   },
+   "right": {
+    "title": "ChatGPT + a data connector",
+    "items": [
+     "Pulls numbers when you ask",
+     "Every figure has a source and a date",
+     "You check the inputs, not the prose"
+    ]
+   },
+   "source": "Source: OpenAI Help Center, \"Does ChatGPT tell the truth?\" (help.openai.com/en/articles/8313428), read 5 Dec 2026."
+  },
+  "ways": {
+   "type": "list",
+   "kicker": "Step 1 · Connect a data source",
+   "title": "Three ways to give ChatGPT real data",
+   "dim_future": true,
+   "items": [
+    [
+     "Upload a filing or spreadsheet",
+     "Works for one chat. You choose the source."
+    ],
+    [
+     "Turn on web search",
+     "Check every source it cites."
+    ],
+    [
+     "Add an MCP connector",
+     "Open standard from Anthropic (Nov 2024). The assistant calls a data service directly."
+    ]
+   ]
+  },
+  "prompt2": {
+   "type": "prompt",
+   "kicker": "Step 2 · Ask for dated facts first",
+   "title": "Facts before opinions",
+   "label": "Prompt",
+   "text": "Using the ValuEdge connector, give me Coca-Cola's (KO) latest price, fair value estimate and margin of safety, with the date of each number. No opinions yet."
+  },
+  "facts": {
+   "type": "data",
+   "kicker": "Step 2 · What came back",
+   "title": "Coca-Cola (KO): the dated facts",
+   "rows": [
+    [
+     "Latest close",
+     "$95.72",
+     "4 Dec 2026 · NYSE"
+    ],
+    [
+     "Fair value estimate (blend)",
+     "$81.58",
+     "ValuEdge Valuation Lab"
+    ],
+    [
+     "Margin of safety",
+     "−17.3%",
+     "(fair value − price) ÷ fair value",
+     "neg"
+    ],
+    [
+     "Valuation updated",
+     "5 Dec 2026",
+     "Confidence: medium"
+    ]
+   ],
+   "source": "Data: ValuEdge connector (get_stock_valuation, get_stock_quotes), retrieved 5 Dec 2026. Research data, not a recommendation."
+  },
+  "blend": {
+   "type": "bars",
+   "kicker": "Step 3 · Make it explain the model",
+   "title": "Where the $81.58 comes from",
+   "bars": [
+    {
+     "label": "Cash flow (DCF) · 45%",
+     "value": 75.09,
+     "display": "$75.09"
+    },
+    {
+     "label": "Historical multiples · 55%",
+     "value": 86.89,
+     "display": "$86.89"
+    },
+    {
+     "label": "Blended fair value",
+     "value": 81.58,
+     "display": "$81.58",
+     "cls": "hl"
+    },
+    {
+     "label": "Latest close (4 Dec)",
+     "value": 95.72,
+     "display": "$95.72",
+     "cls": "px"
+    }
+   ],
+   "source": "Data: ValuEdge connector, retrieved 5 Dec 2026. 0.45 × 75.09 + 0.55 × 86.89 = 81.58."
+  },
+  "assump": {
+   "type": "data",
+   "kicker": "Step 3 · The inputs that move it",
+   "title": "Inside the cash flow model",
+   "rows": [
+    [
+     "Discount rate (WACC)",
+     "6.54%",
+     "Market inputs dated 1 Jul 2026 (flagged)"
+    ],
+    [
+     "Long-term growth",
+     "2.0%",
+     "Sector default"
+    ]
+   ],
+   "source": "Data: ValuEdge connector assumptions for KO, retrieved 5 Dec 2026."
+  },
+  "uncert": {
+   "type": "data",
+   "kicker": "Step 4 · Ask where it is uncertain",
+   "title": "What one number hides",
+   "rows": [
+    [
+     "Model agreement",
+     "Wide",
+     "Methods differ by more than 100%"
+    ],
+    [
+     "Fair value range",
+     "$30.16–$86.89",
+     "Low to high across methods"
+    ],
+    [
+     "Confidence",
+     "Medium",
+     ""
+    ],
+    [
+     "Flag",
+     "DCF outlier",
+     "Closer of two DCF estimates used in the blend"
+    ]
+   ],
+   "source": "Data: ValuEdge connector warnings and confidence reasons for KO, retrieved 5 Dec 2026."
+  },
+  "flip": {
+   "type": "data",
+   "kicker": "Step 5 · Ask what would change the answer",
+   "title": "Turn \"is it cheap?\" into a testable claim",
+   "rows": [
+    [
+     "Price / earnings (current)",
+     "28.2×",
+     "Trailing"
+    ],
+    [
+     "Historical reference P/E",
+     "25.2×",
+     "ValuEdge historical multiples"
+    ],
+    [
+     "Expected EPS growth, next year",
+     "9.7%",
+     "Forward estimate returned by the connector"
+    ]
+   ],
+   "source": "Data: ValuEdge connector for KO, retrieved 5 Dec 2026. Forward estimates are forecasts, not facts."
+  },
+  "prompts": {
+   "type": "list",
+   "kicker": "Copy these",
+   "title": "Five prompts for any stock",
+   "items": [
+    "Give me the latest price, fair value and margin of safety, with dates.",
+    "Explain how the fair value was calculated and how each method is weighted.",
+    "List the key assumptions and which ones move the value most.",
+    "Where do the methods disagree, and how wide is the range?",
+    "What would have to be true for this conclusion to flip?"
+   ]
+  },
+  "cta": {
+   "type": "cta",
+   "kicker": "Try it yourself",
+   "title": "Add the ValuEdge connector to ChatGPT or Claude",
+   "items": [
+    "Also listed in ChatGPT's app directory",
+    "Every number comes with a date",
+    "Read-only research. It cannot trade."
+   ],
+   "url": "valuedge.app/mcp",
+   "source": "Not financial advice. Nothing here says to buy or sell any security."
+  }
+ },
+ "beats": [
+  {
+   "text": "Here's how to use ChatGPT for stock analysis without getting made-up numbers.",
+   "scene": "answer",
+   "reveal": 0,
+   "chapter": "The short answer"
+  },
+  {
+   "text": "Don't ask it to remember prices or financials. Connect it to a dated data source, then use it to explain the numbers, question the assumptions, and show you what would change the conclusion.",
+   "scene": "answer",
+   "reveal": 5
+  },
+  {
+   "text": "That's five steps, and we'll run all five on a real stock, Coca-Cola, with data pulled on December fifth, twenty twenty-six.",
+   "scene": "answer",
+   "reveal": 5
+  },
+  {
+   "text": "First, the problem.",
+   "scene": "problem",
+   "reveal": 0,
+   "chapter": "Why ChatGPT alone gets numbers wrong"
+  },
+  {
+   "text": "On its own, ChatGPT answers from its training data, and that data stops at a cutoff date.",
+   "scene": "problem",
+   "reveal": 1
+  },
+  {
+   "text": "OpenAI's own help center says it can sound confident even when it's wrong, and tells you to verify important information.",
+   "scene": "problem",
+   "reveal": 2
+  },
+  {
+   "text": "For stocks, that matters. A price, a margin, or a debt figure from memory can be months old, or simply invented.",
+   "scene": "problem",
+   "reveal": 3
+  },
+  {
+   "text": "So the fix isn't a cleverer prompt. It's better inputs.",
+   "scene": "problem",
+   "reveal": 3
+  },
+  {
+   "text": "There are three ways to give ChatGPT real data.",
+   "scene": "ways",
+   "reveal": 0,
+   "chapter": "Step 1: Connect a data source"
+  },
+  {
+   "text": "You can upload a filing or a spreadsheet for a single chat.",
+   "scene": "ways",
+   "reveal": 1
+  },
+  {
+   "text": "You can turn on web search, and then check every source it cites.",
+   "scene": "ways",
+   "reveal": 2
+  },
+  {
+   "text": "Or you can add a connector built on the Model Context Protocol, an open standard Anthropic introduced in November twenty twenty-four, so the assistant can call a data service directly.",
+   "scene": "ways",
+   "reveal": 3
+  },
+  {
+   "text": "ChatGPT and Claude both let you add these as custom connectors, although the exact menus, and which plans include them, keep changing.",
+   "scene": "ways",
+   "reveal": 3
+  },
+  {
+   "text": "In this demo we use ValuEdge's own connector, because it returns valuations with dates and warnings attached. It's our product, so judge the method, not the brand.",
+   "scene": "ways",
+   "reveal": 3
+  },
+  {
+   "text": "Step two. Ask for the facts before any opinion, and ask for the date of every number.",
+   "scene": "prompt2",
+   "chapter": "Step 2: Ask for dated facts first"
+  },
+  {
+   "text": "Here's what came back.",
+   "scene": "facts",
+   "reveal": 0
+  },
+  {
+   "text": "The latest close was ninety-five dollars and seventy-two cents, from December fourth.",
+   "scene": "facts",
+   "reveal": 1
+  },
+  {
+   "text": "The blended fair value estimate is eighty-one dollars and fifty-eight cents.",
+   "scene": "facts",
+   "reveal": 2
+  },
+  {
+   "text": "That puts the margin of safety at about minus seventeen percent, which means the price sits above the estimate.",
+   "scene": "facts",
+   "reveal": 3
+  },
+  {
+   "text": "And the valuation itself was updated on December fifth. Without dates, you can't tell a live number from a stale one.",
+   "scene": "facts",
+   "reveal": 4
+  },
+  {
+   "text": "Step three. Make ChatGPT explain where the estimate comes from.",
+   "scene": "blend",
+   "reveal": 0,
+   "chapter": "Step 3: Make it explain the model"
+  },
+  {
+   "text": "A discounted cash flow model says about seventy-five dollars, and it gets forty-five percent of the weight.",
+   "scene": "blend",
+   "reveal": 1
+  },
+  {
+   "text": "A historical multiples model says about eighty-seven dollars, and it gets the other fifty-five percent.",
+   "scene": "blend",
+   "reveal": 2
+  },
+  {
+   "text": "Blend the two and you get eighty-one fifty-eight, against a price of ninety-five seventy-two.",
+   "scene": "blend",
+   "reveal": 4
+  },
+  {
+   "text": "Now ask what's inside the cash flow model. It uses a discount rate of six point five four percent and long-term growth of two percent.",
+   "scene": "assump",
+   "reveal": 2
+  },
+  {
+   "text": "The connector also flags that the discount rate inputs are dated July first, so they aren't live market rates.",
+   "scene": "assump",
+   "reveal": 2
+  },
+  {
+   "text": "Small changes to those inputs move a cash flow valuation a lot, and that is exactly where your own judgment belongs.",
+   "scene": "assump",
+   "reveal": 2
+  },
+  {
+   "text": "Step four. Ask what the model is unsure about. This is the step most people skip.",
+   "scene": "uncert",
+   "reveal": 0,
+   "chapter": "Step 4: Ask where it's uncertain"
+  },
+  {
+   "text": "For Coca-Cola, the methods disagree by more than a hundred percent, so the connector shows a wide range, from about thirty dollars to about eighty-seven.",
+   "scene": "uncert",
+   "reveal": 2
+  },
+  {
+   "text": "Confidence is rated medium, and one cash flow model was flagged as an outlier, so the closer of two cash flow estimates went into the blend.",
+   "scene": "uncert",
+   "reveal": 4
+  },
+  {
+   "text": "A single fair value number hides all of that. A good answer shows it.",
+   "scene": "uncert",
+   "reveal": 4
+  },
+  {
+   "text": "Step five. Ask what would have to be true for the conclusion to flip.",
+   "scene": "flip",
+   "reveal": 0,
+   "chapter": "Step 5: Ask what would change the answer"
+  },
+  {
+   "text": "One quick check is the price to earnings ratio. Coca-Cola trades at about twenty-eight times earnings, against a historical reference of about twenty-five in the same data.",
+   "scene": "flip",
+   "reveal": 2
+  },
+  {
+   "text": "So the next question is what earnings growth would justify that premium. The forward estimate the connector returns is about nine point seven percent for next year, and that is a forecast, not a fact.",
+   "scene": "flip",
+   "reveal": 3
+  },
+  {
+   "text": "That turns a vague question, is this stock cheap, into a specific claim you can test.",
+   "scene": "flip",
+   "reveal": 3
+  },
+  {
+   "text": "Here are the five prompts in one place. They're also in the description, and they work for any stock.",
+   "scene": "prompts",
+   "chapter": "Five prompts to copy"
+  },
+  {
+   "text": "One rule ties them together. Every number in the answer should have a source and a date, and if it doesn't, ask again.",
+   "scene": "prompts"
+  },
+  {
+   "text": "To try this with the same data, add the ValuEdge connector to ChatGPT or Claude. The link is in the description.",
+   "scene": "cta",
+   "reveal": 3,
+   "chapter": "Try it yourself"
+  },
+  {
+   "text": "This is research, not a recommendation, and nothing here says to buy or sell Coca-Cola. It shows how to make an AI explain a valuation honestly.",
+   "scene": "cta",
+   "reveal": 3
+  }
+ ],
+ "description": "How to use ChatGPT for stock analysis without made-up numbers: don't ask it to remember prices or financials. Connect it to a dated data source, then make it explain the valuation, show its assumptions, admit its uncertainty, and tell you what would change the conclusion.\n\nWe run all five steps on Coca-Cola (KO) using data pulled through the ValuEdge connector on 5 Dec 2026.\n\nChapters\n{CHAPTERS}\n\nThe five prompts\n1. Using the ValuEdge connector, give me [ticker]'s latest price, fair value estimate and margin of safety, with the date of each number. No opinions yet.\n2. Explain how the fair value was calculated and how each method is weighted.\n3. List the key assumptions and which ones move the value most.\n4. Where do the valuation methods disagree, and how wide is the range?\n5. What would have to be true for this conclusion to flip?\nRule: every number should have a source and a date. If it doesn't, ask again.\n\nData shown (ValuEdge connector, retrieved 5 Dec 2026): KO latest close $95.72 (4 Dec 2026, NYSE); blended fair value $81.58 = 45% DCF ($75.09) + 55% historical multiples ($86.89); margin of safety -17.3%; method range $30.16-$86.89, model agreement wide, confidence medium; WACC 6.54% (market inputs dated 1 Jul 2026), terminal growth 2%; P/E 28.2x vs historical reference 25.2x; forward EPS growth estimate 9.7% (a forecast).\n\nTry the same workflow in ChatGPT or Claude with the ValuEdge connector (read-only research, cannot trade):\n{LINK}\n\nSources\nOpenAI Help Center, \"Does ChatGPT tell the truth?\": https://help.openai.com/en/articles/8313428\nAnthropic, \"Introducing the Model Context Protocol\" (25 Nov 2024): https://www.anthropic.com/news/model-context-protocol\nOpenAI, \"Developer mode and MCP apps in ChatGPT\": https://help.openai.com/en/articles/12584461\n\nDisclosure: ValuEdge makes this video and the connector shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Valuations are model estimates with stated uncertainty.\n\n#ChatGPT #StockAnalysis #Investing",
+ "facts": [
+  {
+   "claim": "ChatGPT's models have a knowledge cutoff and can give confident but wrong answers; OpenAI advises verifying important information.",
+   "sources": [
+    "https://help.openai.com/en/articles/8313428"
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "claim": "MCP is an open standard introduced by Anthropic on 25 Nov 2024 for connecting AI assistants to data sources.",
+   "sources": [
+    "https://www.anthropic.com/news/model-context-protocol",
+    "https://techcrunch.com/2024/11/25/anthropic-proposes-a-way-to-connect-data-to-ai-chatbots/",
+    "https://en.wikipedia.org/wiki/Model_Context_Protocol"
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "claim": "ChatGPT and Claude support adding remote MCP servers as custom connectors; ChatGPT availability depends on plan/workspace settings.",
+   "sources": [
+    "https://help.openai.com/en/articles/12584461",
+    "https://developers.openai.com/api/docs/guides/developer-mode.md",
+    "https://mcpservers.org/servers/valuedge-app-connect"
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "claim": "ValuEdge is listed in ChatGPT's app directory (Valuation & Portfolio Research) and its MCP endpoint is https://valuedge.app/mcp.",
+   "sources": [
+    "https://chatgpt.com/plugins/plugin_asdk_app_6aa3d8f77b608191b760aa5119fb20d3",
+    "https://mcpservers.org/servers/valuedge-app-connect",
+    "ValuEdge MCP server instructions (canonical endpoint)"
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "claim": "KO latest close $95.72 on 2026-12-04 (NYSE).",
+   "sources": [
+    "ValuEdge get_stock_quotes (fmp_eod_bulk_verified, latest_close, tradingDate 2026-12-04)",
+    "ValuEdge get_stock_valuation current_price 95.72"
+   ],
+   "checked": "2026-12-05",
+   "note": "Shown as connector output; external page cross-check (Fox Business, 5 Nov 2026 close 95.86) consistent with the level."
+  },
+  {
+   "claim": "KO blended fair value $81.58 = 0.45*75.09 + 0.55*86.89; MoS -17.33%; range 30.16-86.89; model agreement wide; confidence medium; WACC 6.54%; terminal growth 2%; revenue growth input -3.2%; discount-rate inputs dated 2026-07-01; internal DCF outlier, external DCF selected; P/E 28.15; historical reference P/E 25.21; forward EPS growth 9.7%; last_updated 2026-12-05.",
+   "sources": [
+    "ValuEdge get_stock_valuation KO, retrieved 2026-12-05T17:13Z (valuedge_canonical)"
+   ],
+   "checked": "2026-12-05",
+   "note": "Arithmetic re-computed: 0.45*75.09+0.55*86.89=81.58; (81.58-95.72)/81.58=-17.33%."
+  }
+ ],
+ "research": {
+  "date": "2026-12-05",
+  "demand_signals": [
+   "Google autocomplete for 'how to use chatgpt for stock' returned: trading, analysis, stocks, investing, market analysis, picking, research, prediction (WebFetch stored copy dated 2026-11-02)",
+   "Google autocomplete for 'chatgpt stock analysis' returned: prompt, free, prompt reddit, reddit, technical analysis, technical analysis prompt",
+   "YouTube autocomplete for 'chatgpt stock' returned: trading, stocks, analysis, trading bot, market; for 'claude stock': trading, stocks, market, analysis, screener, portfolio, agent"
+  ],
+  "volumes": "NOT AVAILABLE — Ahrefs API returned 'Insufficient plan'; vidIQ connector needs re-authentication. No volume or difficulty figures are claimed.",
+  "serp_gap": "Top results (Finimize, GeeksforGeeks, Pepperstone, NAGA, Dupple) are prompt lists that ask ChatGPT for numbers from memory or pasted text; only Intrinio (1 Aug 2026) covers connecting live data. None demonstrates a dated, sourced valuation with its uncertainty and assumptions on a real stock.",
+  "competitor_urls": [
+   "https://finimize.com/content/how-use-chatgpt-analyze-stock",
+   "https://www.geeksforgeeks.org/?p=1158052",
+   "https://pepperstone.com/en/insights/guides/automated-trading/how-to-use-chatgpt-in-trading",
+   "https://dupple.com/learn/how-to-use-chatgpt-for-stock-trading",
+   "https://intrinio.com/blog/how-to-connect-financial-data-to-chatgpt-for-better-stock-analysis"
+  ]
+ }
+}

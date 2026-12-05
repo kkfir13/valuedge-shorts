@@ -1,0 +1,36 @@
+How to use ChatGPT for stock analysis without made-up numbers: don't ask it to remember prices or financials. Connect it to a dated data source, then make it explain the valuation, show its assumptions, admit its uncertainty, and tell you what would change the conclusion.
+
+We run all five steps on Coca-Cola (KO) using data pulled through the ValuEdge connector on 5 Dec 2026.
+
+Chapters
+0:00 The short answer
+0:25 Why ChatGPT alone gets numbers wrong
+0:52 Step 1: Connect a data source
+1:35 Step 2: Ask for dated facts first
+2:06 Step 3: Make it explain the model
+2:52 Step 4: Ask where it's uncertain
+3:21 Step 5: Ask what would change the answer
+3:54 Five prompts to copy
+4:06 Try it yourself
+
+The five prompts
+1. Using the ValuEdge connector, give me [ticker]'s latest price, fair value estimate and margin of safety, with the date of each number. No opinions yet.
+2. Explain how the fair value was calculated and how each method is weighted.
+3. List the key assumptions and which ones move the value most.
+4. Where do the valuation methods disagree, and how wide is the range?
+5. What would have to be true for this conclusion to flip?
+Rule: every number should have a source and a date. If it doesn't, ask again.
+
+Data shown (ValuEdge connector, retrieved 5 Dec 2026): KO latest close $95.72 (4 Dec 2026, NYSE); blended fair value $81.58 = 45% DCF ($75.09) + 55% historical multiples ($86.89); margin of safety -17.3%; method range $30.16-$86.89, model agreement wide, confidence medium; WACC 6.54% (market inputs dated 1 Jul 2026), terminal growth 2%; P/E 28.2x vs historical reference 25.2x; forward EPS growth estimate 9.7% (a forecast).
+
+Try the same workflow in ChatGPT or Claude with the ValuEdge connector (read-only research, cannot trade):
+https://valuedge.app/mcp?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-05-chatgpt-stock-analysis
+
+Sources
+OpenAI Help Center, "Does ChatGPT tell the truth?": https://help.openai.com/en/articles/8313428
+Anthropic, "Introducing the Model Context Protocol" (25 Nov 2024): https://www.anthropic.com/news/model-context-protocol
+OpenAI, "Developer mode and MCP apps in ChatGPT": https://help.openai.com/en/articles/12584461
+
+Disclosure: ValuEdge makes this video and the connector shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Valuations are model estimates with stated uncertainty.
+
+#ChatGPT #StockAnalysis #Investing

@@ -1,0 +1,161 @@
+{
+ "about": "Content memory of the ValuEdge SEO/AEO video automation (seo/SEO.md). One object per video, newest last.",
+ "videos": [
+  {
+   "date": "2026-12-05",
+   "slug": "2026-12-05-chatgpt-stock-analysis",
+   "primary_keyword": "how to use chatgpt for stock analysis",
+   "secondary_keywords": [
+    "chatgpt stock analysis",
+    "chatgpt stock analysis prompt",
+    "claude stock analysis",
+    "connect financial data to chatgpt",
+    "chatgpt fair value"
+   ],
+   "intent": "informational / how-to, with tool-evaluation sub-intent",
+   "cluster": "AI Investing",
+   "title": "How to Use ChatGPT for Stock Analysis (With Real Data, Not Made-Up Numbers)",
+   "example_ticker": "KO",
+   "destination": "https://valuedge.app/mcp",
+   "utm_link": "https://valuedge.app/mcp?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-05-chatgpt-stock-analysis",
+   "destination_verified": false,
+   "destination_note": "Not fetchable from the 2026-12-05 session (valuedge.app blocked from the shell; WebFetch needed approval while the owner was away). Evidence it exists: ValuEdge MCP server instructions name https://valuedge.app/mcp as the canonical endpoint; mcpservers.org/servers/valuedge-app-connect shows its human-readable connect page. The next run must verify it before the 2026-12-07 08:30 slot and fix or delete the Buffer post if it fails.",
+   "research": {
+    "date": "2026-12-05",
+    "demand_signals": [
+     "Google autocomplete for 'how to use chatgpt for stock' returned: trading, analysis, stocks, investing, market analysis, picking, research, prediction (WebFetch stored copy dated 2026-11-02)",
+     "Google autocomplete for 'chatgpt stock analysis' returned: prompt, free, prompt reddit, reddit, technical analysis, technical analysis prompt",
+     "YouTube autocomplete for 'chatgpt stock' returned: trading, stocks, analysis, trading bot, market; for 'claude stock': trading, stocks, market, analysis, screener, portfolio, agent"
+    ],
+    "volumes": "NOT AVAILABLE — Ahrefs API returned 'Insufficient plan'; vidIQ connector needs re-authentication. No volume or difficulty figures are claimed.",
+    "serp_gap": "Top results (Finimize, GeeksforGeeks, Pepperstone, NAGA, Dupple) are prompt lists that ask ChatGPT for numbers from memory or pasted text; only Intrinio (1 Aug 2026) covers connecting live data. None demonstrates a dated, sourced valuation with its uncertainty and assumptions on a real stock.",
+    "competitor_urls": [
+     "https://finimize.com/content/how-use-chatgpt-analyze-stock",
+     "https://www.geeksforgeeks.org/?p=1158052",
+     "https://pepperstone.com/en/insights/guides/automated-trading/how-to-use-chatgpt-in-trading",
+     "https://dupple.com/learn/how-to-use-chatgpt-for-stock-trading",
+     "https://intrinio.com/blog/how-to-connect-financial-data-to-chatgpt-for-better-stock-analysis"
+    ]
+   },
+   "facts": [
+    {
+     "claim": "ChatGPT's models have a knowledge cutoff and can give confident but wrong answers; OpenAI advises verifying important information.",
+     "sources": [
+      "https://help.openai.com/en/articles/8313428"
+     ],
+     "checked": "2026-12-05"
+    },
+    {
+     "claim": "MCP is an open standard introduced by Anthropic on 25 Nov 2024 for connecting AI assistants to data sources.",
+     "sources": [
+      "https://www.anthropic.com/news/model-context-protocol",
+      "https://techcrunch.com/2024/11/25/anthropic-proposes-a-way-to-connect-data-to-ai-chatbots/",
+      "https://en.wikipedia.org/wiki/Model_Context_Protocol"
+     ],
+     "checked": "2026-12-05"
+    },
+    {
+     "claim": "ChatGPT and Claude support adding remote MCP servers as custom connectors; ChatGPT availability depends on plan/workspace settings.",
+     "sources": [
+      "https://help.openai.com/en/articles/12584461",
+      "https://developers.openai.com/api/docs/guides/developer-mode.md",
+      "https://mcpservers.org/servers/valuedge-app-connect"
+     ],
+     "checked": "2026-12-05"
+    },
+    {
+     "claim": "ValuEdge is listed in ChatGPT's app directory (Valuation & Portfolio Research) and its MCP endpoint is https://valuedge.app/mcp.",
+     "sources": [
+      "https://chatgpt.com/plugins/plugin_asdk_app_6aa3d8f77b608191b760aa5119fb20d3",
+      "https://mcpservers.org/servers/valuedge-app-connect",
+      "ValuEdge MCP server instructions (canonical endpoint)"
+     ],
+     "checked": "2026-12-05"
+    },
+    {
+     "claim": "KO latest close $95.72 on 2026-12-04 (NYSE).",
+     "sources": [
+      "ValuEdge get_stock_quotes (fmp_eod_bulk_verified, latest_close, tradingDate 2026-12-04)",
+      "ValuEdge get_stock_valuation current_price 95.72"
+     ],
+     "checked": "2026-12-05",
+     "note": "Shown as connector output; external page cross-check (Fox Business, 5 Nov 2026 close 95.86) consistent with the level."
+    },
+    {
+     "claim": "KO blended fair value $81.58 = 0.45*75.09 + 0.55*86.89; MoS -17.33%; range 30.16-86.89; model agreement wide; confidence medium; WACC 6.54%; terminal growth 2%; revenue growth input -3.2%; discount-rate inputs dated 2026-07-01; internal DCF outlier, external DCF selected; P/E 28.15; historical reference P/E 25.21; forward EPS growth 9.7%; last_updated 2026-12-05.",
+     "sources": [
+      "ValuEdge get_stock_valuation KO, retrieved 2026-12-05T17:13Z (valuedge_canonical)"
+     ],
+     "checked": "2026-12-05",
+     "note": "Arithmetic re-computed: 0.45*75.09+0.55*86.89=81.58; (81.58-95.72)/81.58=-17.33%."
+    }
+   ],
+   "transcript": "seo/published/2026-12-05-chatgpt-stock-analysis/transcript.txt",
+   "captions": "seo/published/2026-12-05-chatgpt-stock-analysis/captions.srt",
+   "qa": {
+    "slug": "2026-12-05-chatgpt-stock-analysis",
+    "duration_s": 265.97,
+    "size_mb": 10.1,
+    "resolution": "1920x1080",
+    "lufs": -14.4,
+    "black_segments": [],
+    "caption_words": 717,
+    "script_words": 717,
+    "chapters": [
+     [
+      "0:00",
+      "The short answer"
+     ],
+     [
+      "0:25",
+      "Why ChatGPT alone gets numbers wrong"
+     ],
+     [
+      "0:52",
+      "Step 1: Connect a data source"
+     ],
+     [
+      "1:35",
+      "Step 2: Ask for dated facts first"
+     ],
+     [
+      "2:06",
+      "Step 3: Make it explain the model"
+     ],
+     [
+      "2:52",
+      "Step 4: Ask where it's uncertain"
+     ],
+     [
+      "3:21",
+      "Step 5: Ask what would change the answer"
+     ],
+     [
+      "3:54",
+      "Five prompts to copy"
+     ],
+     [
+      "4:06",
+      "Try it yourself"
+     ]
+    ],
+    "chapters_ok": true,
+    "description_chars": 2451,
+    "voice": "kokoro af_heart",
+    "link": "https://valuedge.app/mcp?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-05-chatgpt-stock-analysis",
+    "pass": true
+   },
+   "buffer_post_id": "6b144b251c202fc1dc090458",
+   "slot": "2026-12-07T08:30:00+02:00",
+   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-05/2026-12-05-chatgpt-stock-analysis.mp4",
+   "status": "scheduled",
+   "youtube_url": null,
+   "metrics": {
+    "d7": null,
+    "d30": null,
+    "d90": null
+   },
+   "lessons": []
+  }
+ ]
+}

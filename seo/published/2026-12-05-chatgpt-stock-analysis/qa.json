@@ -1,0 +1,53 @@
+{
+ "slug": "2026-12-05-chatgpt-stock-analysis",
+ "duration_s": 265.97,
+ "size_mb": 10.1,
+ "resolution": "1920x1080",
+ "lufs": -14.4,
+ "black_segments": [],
+ "caption_words": 717,
+ "script_words": 717,
+ "chapters": [
+  [
+   "0:00",
+   "The short answer"
+  ],
+  [
+   "0:25",
+   "Why ChatGPT alone gets numbers wrong"
+  ],
+  [
+   "0:52",
+   "Step 1: Connect a data source"
+  ],
+  [
+   "1:35",
+   "Step 2: Ask for dated facts first"
+  ],
+  [
+   "2:06",
+   "Step 3: Make it explain the model"
+  ],
+  [
+   "2:52",
+   "Step 4: Ask where it's uncertain"
+  ],
+  [
+   "3:21",
+   "Step 5: Ask what would change the answer"
+  ],
+  [
+   "3:54",
+   "Five prompts to copy"
+  ],
+  [
+   "4:06",
+   "Try it yourself"
+  ]
+ ],
+ "chapters_ok": true,
+ "description_chars": 2451,
+ "voice": "kokoro af_heart",
+ "link": "https://valuedge.app/mcp?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-05-chatgpt-stock-analysis",
+ "pass": true
+}

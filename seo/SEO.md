@@ -1,0 +1,123 @@
+# ValuEdge SEO/AEO video playbook (daily, independent of the Shorts automation)
+
+One run = at most ONE evergreen, search-led explainer video (16:9, 1920x1080, as long as the question needs, usually
+3–6 min) published to the ValuEdge YouTube channel through Buffer. Goal: qualified users (connector installs, sign-ups,
+activation, paid plans), not views. Accuracy is the gate: a video that fails QA is not published; record the failure.
+
+## 0. Independence (hard rules)
+- Never edit `AGENT.md`, `posted.json`, `claims.json`, `scripts/`, `web/`, `slides/`, `make_video.py`, `audio_lib.py`,
+  `endcard.py`, `render.mjs`, `tools/` or the `media` branch. Read them only. Everything this automation owns lives in
+  `seo/` on `main` and on the orphan branch `seo-media`.
+- Never call ElevenLabs (its monthly characters belong to the Shorts). Voice = offline Kokoro `af_heart` via `seo/make_explainer.py`.
+- Buffer: YouTube channel only (Instagram/TikTok belong to the Shorts and the slideshow tasks). Never edit, move or
+  delete a post this automation did not create.
+- YouTube slot: **08:30 Asia/Jerusalem only** (owner's split, 2026-12-05: 08:30 = SEO, 16:30 = Shorts). Buffer allows
+  about 2 YouTube posts per rolling 24 h; `seo/yt_slot.py` picks the earliest free 08:30 slot and keeps the window at 2.
+- Buffer's plan holds at most 10 scheduled posts in total. If list_posts shows 10 scheduled, do not create a post; report it.
+- Commits to `main`: only files under `seo/`. Fetch + rebase before pushing (the Shorts runs push to `main` too).
+
+## 1. Start of run
+1. `bash setup.sh`. Read `seo/library.json` (every entry) and the last 15 entries of `posted.json` (to avoid topic overlap).
+2. Any library entry with `destination_verified: false` and a future slot: WebFetch its `destination`. If it loads the
+   expected page, set it true. If not, edit that Buffer post's link to a verified ValuEdge page (edit_post) or delete the
+   post if none verifies, and record it. Then: if today's date (Asia/Jerusalem) already has a library entry with status `scheduled` or `published`, do only step 9
+   (performance) and stop without a notification.
+3. Buffer: get_account (org "My Organization" 6a5caa4334586bfb2bb9043b) for currentTime; list_posts on the YouTube
+   channel (6afae6ebece6dfde5fe2e0fd; confirm with list_channels) with status scheduled, sending, sent and error,
+   createdAt from 3 days ago, plus every scheduled post. Save the JSON and run
+   `python3 seo/yt_slot.py <file> <currentTime>`. If the slot it returns is more than 48 h away, or a library entry is
+   already `ready`/`scheduled` for a future slot, do not produce a new video (no backlog): publish a `ready` one if its
+   slot is free, run step 9, report and stop.
+
+## 2. Keyword and opportunity research (real demand only — never invent volumes, difficulty or rankings)
+- Demand signals: Google and YouTube autocomplete through WebFetch
+  (`https://suggestqueries.google.com/complete/search?client=firefox&q=<seed>` and the same with `&ds=yt`), WebSearch
+  for the SERP, People-Also-Ask style questions, Reddit/forum phrasing, and competitor pages (read them).
+- Volumes/difficulty: try Ahrefs keywords-explorer-overview once (country us). On "Insufficient plan" or any error write
+  `"volumes": "NOT AVAILABLE — <reason>"`. vidIQ only if its tools are loaded. Google Trends only if it loads.
+- Clusters to grow (expand only with verified demand): AI investing (ChatGPT/Claude for stocks, AI stock research),
+  stock screening (AI/fundamental/undervalued screeners, screener vs scanner), valuation (intrinsic value, fair value,
+  DCF, margin of safety, finding undervalued stocks), technical analysis (AI TA, RSI, MACD, support/resistance),
+  backtesting (with ChatGPT, swing strategies), portfolio and ETF research, AI integrations (MCP, connectors, financial
+  data in ChatGPT/Claude).
+- Score 5–8 candidates: demand evidence, intent fit, commercial relevance to a ValuEdge feature, a gap in the current
+  top results (what nobody shows), ability to demonstrate it with real ValuEdge data, and cannibalization (step 3).
+  Record the evidence in the script's `research` block.
+
+## 3. Deduplication and cannibalization
+- One primary query per video. Never reuse a `primary_keyword` already in `seo/library.json`; never target a query whose
+  intent is the same as an existing entry's (e.g. "chatgpt stock analysis" vs "how to use chatgpt for stock analysis").
+  A new angle on a covered query must be a different intent (prompt list vs data connection vs specific metric).
+- Ticker-specific "[ticker] intrinsic value / fair value" intent belongs to the website's Valuation Lab ticker pages;
+  videos may use a ticker as an example but must not target that query.
+- Check `posted.json` stories (Shorts) so the SEO video does not repeat the same historical example.
+
+## 4. Script (`seo/scripts/<slug>.json`, slug = `<YYYY-MM-DD>-<short-keyword>`)
+Copy the structure of `seo/scripts/2026-12-05-chatgpt-stock-analysis.json` (scenes + beats + description + facts + research).
+- **Answer the query in the first two sentences** (AEO): the first chapter is "The short answer" and states the answer plainly.
+- Chapters (`chapter` on a beat): first at 0:00, at least 3, each at least 10 s. They become the YouTube chapters.
+- Information gain: run the method on real data from the ValuEdge connectors in this session (Quant_Stock_Research
+  get_stock_valuation / compare_stocks, Stock_Screener screen_stocks, Technical_Analysis get_stock_technicals,
+  ValuEdge/Trading_pilot preview_backtest or run_backtest, Stock_Market_News_Data get_stock_quotes). Show the returned
+  numbers with their dates and source on the slide (`source` line), plus the connector's own warnings and ranges.
+  Re-compute any arithmetic you show. Use a different example ticker from the last 5 library entries.
+- Never fabricate screenshots, UI, returns, testimonials or product features. This environment cannot open valuedge.app,
+  so no product screenshots: show connector output as data slides, labelled as such. Describe only features the
+  connectors or ValuEdge's own pages confirm.
+- Every external claim gets a `facts` entry with sources read this run (OpenAI/Anthropic docs, filings, academic or
+  institutional pages). Write for the ear: numbers as words in `text`, short sentences, every beat ends with . ! or ?
+- Disclosure line that ValuEdge makes the video and the tool; "not financial advice"; no buy/sell language, price
+  targets or return promises; no living people as characters; no hype or clickbait. 450–900 spoken words.
+- Title ≤ 90 chars, leading with the primary query in natural words. Description ≤ 4,900 chars: answer first, chapters
+  (`{CHAPTERS}`), copyable prompts or steps, data shown with dates, `{LINK}` (UTM added automatically:
+  `utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=<slug>`), sources, disclosure, ≤ 3 hashtags.
+- `destination`: the most relevant ValuEdge page for the topic. Verify it with WebFetch before publishing (it must load a
+  human-readable page about that feature). Known: `https://valuedge.app/mcp` (connector setup for ChatGPT/Claude).
+  If a feature page cannot be verified, fall back to a verified one; if none verifies, do not publish (record why).
+
+## 5. Build
+```bash
+python3 seo/make_explainer.py seo/scripts/<slug>.json --stills-only   # voice + slides + sheet, ~4 min
+#   open out/seo/<slug>/sheet.jpg and at least 3 slides at full size (work/seo/<slug>/slides/*.png) with Read
+python3 seo/make_explainer.py seo/scripts/<slug>.json                 # full MP4 + captions + QA, ~6 min
+```
+Slide types: answer, compare, list (dim_future), prompt, data (rows [label, value, note, "neg"|"hl"]), bars, cta, title.
+`reveal` on a beat = how many rows/items are visible. Look at every unique slide on the sheet: readable, nothing
+overlapping the bottom caption band, numbers identical to the connector output, no empty slide held for long.
+
+## 6. Quality gate (all must pass, else fix; if unfixable, do not publish and record `status: "failed"` + reason)
+`out/seo/<slug>/qa.json` `pass: true` (1920x1080, LUFS −16…−12, no black, caption words = spoken words, chapters valid,
+description ≤ 4,900 chars, file < 95 MB); every number on screen traced to a connector result or a source in `facts`;
+the answer is in the first 15 s; destination verified this run; title honest; no duplicate primary keyword; listen check:
+read `out/seo/<slug>/transcript.txt` once more against the slides for any misread number.
+
+## 7. Publish (YouTube only, regular video)
+1. `bash seo/push_media.sh <slug> <YYYY-MM-DD>` → raw URL. Check it with `curl -sI` (HTTP 200, video/mp4, right size).
+2. Re-run step 1.3 (`yt_slot.py`) and use its slot (08:30). Buffer create_post on the YouTube channel:
+   schedulingType "automatic", mode "customScheduled", dueAt = slot, text = description.txt,
+   assets = [{video: {url: raw URL, metadata: {thumbnailOffset: 2000}}}],
+   metadata.youtube = {type: "regularVideo", title, categoryId: "27", privacy: "public", madeForKids: false,
+   notifySubscribers: true}. One attempt plus at most one retry; never shareNow (it would break the 2-per-24 h window).
+3. get_post: confirm status scheduled, dueAt, the asset. Library entry status `scheduled` with the Buffer id. A later run
+   (or the 7-day review) sets `published` + the YouTube URL once Buffer reports it sent (get_post → externalLink if given;
+   otherwise record "YouTube URL not returned by Buffer").
+
+## 8. Record (`seo/library.json`, append one object) and commit
+date, slug, primary_keyword, secondary_keywords, intent, cluster, title, destination, utm_link, research (demand
+signals, volumes status, serp_gap, competitor urls), facts sources, transcript path, qa, buffer_post_id, slot,
+media_url, status, youtube_url, metrics {d7, d30, d90}. Commit `seo/` only:
+`git add seo && git commit -m "SEO video <slug>" && git pull --rebase && git push` (retry rebase once if rejected).
+
+## 9. Performance loop (every run)
+For each library entry 7, 30 and 90 days after its slot (± 2 days) with that checkpoint empty: Buffer get_post with
+includeMetrics (views/impressions/likes/comments if returned); the Drive analytics feed doc
+1aCUcVc4bsaB_ewI5tq6MZn_F4q9hJTYHQBXaR4E9Dr8 (read-only; use GA4/GSC numbers only if its fetch is < 72 h old, and look
+for utm_campaign=seo_aeo / utm_content=<slug>); Ahrefs gsc-* only if the plan allows. Record what was available and
+"DATA_UNAVAILABLE" for the rest; never estimate. AI-search citations only when directly observed (e.g. Ahrefs Brand Radar
+if available), never assumed. Use the patterns (clusters, title styles, lengths, destinations that convert) when
+choosing the next topic, and note the lesson in the entry.
+
+## 10. Report
+Short Hebrew summary + push notification: title, primary keyword and the demand evidence, the slot and Buffer status
+(never say "live" unless Buffer says sent), raw video URL, destination + UTM, QA result, what was verified and from
+where, any performance checkpoint recorded, and anything skipped or failed with the exact reason.

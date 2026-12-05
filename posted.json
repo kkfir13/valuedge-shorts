@@ -3357,5 +3357,72 @@
    "laundro:cut"
   ],
   "avg_shot_s": 1.87
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "2026-12-05-1743",
+  "title": "The Ride Was Already Over",
+  "yt_title": "Sweden's Favourite Pension Fund Was Up 534%. Then It Lost 69.5%",
+  "story": "Sweden's premium pension, autumn 2000: ~4 million people could pick funds from a 456-fund catalogue that printed past returns; massive ad campaign, two-thirds (66.9%) chose actively; most-picked fund aside from the default was Robur Aktiefond Contura (tech & health care, +534.2% over 5 years); 31 Oct 2000-31 Oct 2003 Contura -69.5%, average active portfolio -39.6%, default fund -29.9%. Lazy Lars (default) vs you; roller-coaster analogy (you board at the top); cart CRASHES into the buffer on 'three.'",
+  "theme": "performance chasing / buying past returns",
+  "sources": [
+   "https://www.exfalso.se/wp-content/uploads/2023/11/Cronqvist-Thaler-designchoices.pdf",
+   "https://magazine.uchicago.edu/0502/features/economics-print.shtml",
+   "https://www.ssa.gov/policy/docs/ssb/v65n4/v65n4p38.html",
+   "https://www.brookings.edu/articles/social-security-smorgasbord-lessons-from-swedens-individual-pension-accounts",
+   "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2015/09/WP2004-16.pdf",
+   "https://nber.org/system/files/working_papers/w25061/w25061.pdf",
+   "https://www.help.senate.gov/imo/media/doc/Agnew.pdf"
+  ],
+  "buffer": {
+   "instagram": "6b143af3d6128a66acbf686a",
+   "tiktok": "6b143af4d6128a66acbf68d6",
+   "youtube": "6b143af5a0f36ef161f4ab9f"
+  },
+  "scheduled": "2026-12-06T16:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir",
+  "voice_note": "ElevenLabs fallback: only 782 characters left this month (needed ~800 + 300 margin; resets 2026-12-17)",
+  "video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-05/2026-12-05-1743.mp4",
+  "cta": "Follow for the next true story.",
+  "sets": [
+   "autumn Swedish street of Falu-red cottages, white birches with orange leaves, blue mailbox; frame 0 the fat FUND CATALOGUE drops into the mailbox and the lid snaps (SWEDEN); dusk version; snowy 2003 version with the -69.5% statement; golden follow shot",
+   "your 2000 living room: orange sofa, coffee table with the live catalogue page (grey rows, gold CONTURA +534% row with ticks), fat CRT TV showing a CHOOSE! ad, then a rocketing 1995→2000 chart",
+   "Lazy Lars's birch garden: red cottage, striped deck chair, blank PENSION CHOICE form stamped DEFAULT; snowy 2003 version where Lars wakes (-29.9%)",
+   "amusement park (metaphor+analogy): a roller coaster shaped like the fund's price — long climb labelled 1995→2000 +534%, BOARD HERE station at the peak, steep drop, exit platform with cheering riders (Wheee!), cart CRASHES into the buffer on 'three.'; neon teaser, sunset, storm",
+   "navy scoreboard stage: two gold towers PICKERS vs DEFAULT sinking (OCT 2000 → OCT 2003, -39.6%)"
+  ],
+  "shots": [
+   "street:cut",
+   "living:whip",
+   "living:dissolve",
+   "park:smash",
+   "street:whip",
+   "street:cut",
+   "street:cut",
+   "living:dissolve",
+   "living:cut",
+   "living:whip",
+   "street:whip",
+   "garden:whip",
+   "garden:cut",
+   "living:whip",
+   "living:cut",
+   "living:whip",
+   "street:dissolve",
+   "park:zoom",
+   "park:cut",
+   "park:whip",
+   "park:cut",
+   "park:smash",
+   "street:whip",
+   "score:whip",
+   "garden:dissolve",
+   "park:dissolve",
+   "park:cut",
+   "street:cut"
+  ],
+  "avg_shot_s": 1.94,
+  "duration": 54.233333
  }
 ]

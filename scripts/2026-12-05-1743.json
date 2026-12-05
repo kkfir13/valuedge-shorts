@@ -1,0 +1,133 @@
+{
+  "slug": "2026-12-05-1743",
+  "title": "The Ride Was Already Over",
+  "film": true,
+  "seed": 57,
+  "narrator": "am_fenrir",
+  "speed": 1.0,
+  "beats": [
+    {
+      "text": "In Sweden, the most-picked pension fund had the best record in the catalogue."
+    },
+    {
+      "text": "That was the problem."
+    },
+    {
+      "text": "Autumn two thousand: about four million Swedes may pick their pension funds."
+    },
+    {
+      "text": "Your catalogue lists four hundred fifty-six funds and their past returns."
+    },
+    {
+      "text": "Ads say choose. Two in three do."
+    },
+    {
+      "text": "Lazy Lars next door ticks nothing and lands in the default."
+    },
+    {
+      "text": "You pick the star: Contura, tech and health care, up five hundred thirty-four percent in five years."
+    },
+    {
+      "text": "Three years later, who's worse off?"
+    },
+    {
+      "text": "You see, it's like boarding a roller coaster because the people getting off are screaming."
+    },
+    {
+      "text": "Their ride is over. Yours starts at the top."
+    },
+    {
+      "text": "By October two thousand three, Contura has lost sixty-nine and a half percent."
+    },
+    {
+      "text": "Active pickers are down almost forty percent. Lazy Lars, just under thirty.",
+      "twist": true
+    },
+    {
+      "text": "You bought the last five years. You got the next three.",
+      "finale": true
+    },
+    {
+      "text": "Follow for the next true story.",
+      "cta": true
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Sweden's premium pension (PPM) first fund choice took place in autumn 2000; about 4 million people could choose",
+      "sources": [
+        "https://www.ssa.gov/policy/docs/ssb/v65n4/v65n4p38.html",
+        "https://nber.org/system/files/working_papers/w25061/w25061.pdf",
+        "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2015/09/WP2004-16.pdf"
+      ]
+    },
+    {
+      "claim": "456 funds were available in 2000 (SSA/Brookings say 465, Sundén ~460); catalogue/booklet showed past returns",
+      "sources": [
+        "https://www.exfalso.se/wp-content/uploads/2023/11/Cronqvist-Thaler-designchoices.pdf",
+        "https://magazine.uchicago.edu/0502/features/economics-print.shtml",
+        "https://nber.org/system/files/working_papers/w25061/w25061.pdf",
+        "https://www.help.senate.gov/imo/media/doc/Agnew.pdf",
+        "https://www.ssa.gov/policy/docs/ssb/v65n4/v65n4p38.html"
+      ]
+    },
+    {
+      "claim": "Massive advertising campaign (government agency and fund companies) urged people to choose actively; ads on TV from late Aug 2000",
+      "sources": [
+        "https://www.exfalso.se/wp-content/uploads/2023/11/Cronqvist-Thaler-designchoices.pdf",
+        "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2015/09/WP2004-16.pdf",
+        "https://magazine.uchicago.edu/0502/features/economics-print.shtml",
+        "https://www.ssa.gov/policy/docs/ssb/v65n4/v65n4p38.html"
+      ]
+    },
+    {
+      "claim": "Two-thirds (66.9%) made an active choice; the rest went to the default fund",
+      "sources": [
+        "https://www.exfalso.se/wp-content/uploads/2023/11/Cronqvist-Thaler-designchoices.pdf",
+        "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2015/09/WP2004-16.pdf",
+        "https://nber.org/system/files/working_papers/w25061/w25061.pdf",
+        "https://www.ssa.gov/policy/docs/ssb/v65n4/v65n4p38.html"
+      ]
+    },
+    {
+      "claim": "Most popular fund aside from the default: Robur Aktiefond Contura, technology and health-care stocks, 534.2% over the previous five years (best 5-year record in the catalogue)",
+      "sources": [
+        "https://www.exfalso.se/wp-content/uploads/2023/11/Cronqvist-Thaler-designchoices.pdf",
+        "https://magazine.uchicago.edu/0502/features/economics-print.shtml",
+        "https://www.ssa.gov/policy/docs/ssb/v65n4/v65n4p38.html",
+        "https://www.help.senate.gov/imo/media/doc/Agnew.pdf"
+      ]
+    },
+    {
+      "claim": "Contura lost 69.5% in the three years after the launch (31 Oct 2000 - 31 Oct 2003)",
+      "sources": [
+        "https://www.exfalso.se/wp-content/uploads/2023/11/Cronqvist-Thaler-designchoices.pdf",
+        "https://magazine.uchicago.edu/0502/features/economics-print.shtml",
+        "https://www.help.senate.gov/imo/media/doc/Agnew.pdf"
+      ]
+    },
+    {
+      "claim": "Over the same three years the average actively chosen portfolio lost 39.6%, the default fund 29.9%",
+      "sources": [
+        "https://www.exfalso.se/wp-content/uploads/2023/11/Cronqvist-Thaler-designchoices.pdf",
+        "https://magazine.uchicago.edu/0502/features/economics-print.shtml",
+        "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2015/09/WP2004-16.pdf"
+      ]
+    },
+    {
+      "claim": "Invented for illustration: 'Lazy Lars' the neighbour and 'you' as an active chooser; roller-coaster analogy",
+      "sources": []
+    }
+  ],
+  "caption": "Autumn 2000: Sweden let about four million people pick their own pension funds from a catalogue of 456, with past returns printed next to each.\nThe favourite pick after the default, a tech and health-care fund, was up 534% in five years. Over the next three it lost 69.5%. Active pickers lost 39.6% on average; the default fund, 29.9%.\n\n#investing #stockmarkethistory #behavioralfinance #longterminvesting #indexinvesting\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "yt_title": "Sweden's Favourite Pension Fund Was Up 534%. Then It Lost 69.5%",
+  "sources": [
+    "https://www.exfalso.se/wp-content/uploads/2023/11/Cronqvist-Thaler-designchoices.pdf",
+    "https://magazine.uchicago.edu/0502/features/economics-print.shtml",
+    "https://www.ssa.gov/policy/docs/ssb/v65n4/v65n4p38.html",
+    "https://www.brookings.edu/articles/social-security-smorgasbord-lessons-from-swedens-individual-pension-accounts",
+    "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2015/09/WP2004-16.pdf",
+    "https://nber.org/system/files/working_papers/w25061/w25061.pdf",
+    "https://www.help.senate.gov/imo/media/doc/Agnew.pdf"
+  ]
+}

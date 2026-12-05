@@ -10,12 +10,13 @@
   "buffer_post_id": "6b1086a447f2388f26461223",
   "published_at": "2026-12-02T20:59Z",
   "stats": {
-   "views": 140,
+   "views": 141,
+   "reach": 138,
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 7.52,
-   "updated": "2026-12-03T19:28Z (Buffer metricsUpdatedAt, read 2026-12-04)"
+   "avg_watch_s": 7.42,
+   "updated": "2026-12-05T17:30Z (Buffer metricsUpdatedAt, read 2026-12-05 18:24Z)"
   }
  },
  {
@@ -70,7 +71,16 @@
   "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-03/2026-12-03-dow12/",
   "buffer_post_id": "6b11b4ca3f66c132899cf498",
   "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:28Z",
-  "published_at": "2026-12-03T18:28Z"
+  "published_at": "2026-12-03T18:28Z",
+  "stats": {
+   "views": 120,
+   "reach": 98,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_s": 4.89,
+   "updated": "2026-12-05T17:30Z (Buffer metricsUpdatedAt, read 2026-12-05 18:24Z)"
+  }
  },
  {
   "date": "2026-12-04",
@@ -125,6 +135,90 @@
   "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-04/2026-12-04-bestdays/",
   "buffer_post_id": "6b1306666a4ff8487fa40ca5",
   "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:30Z",
-  "published_at": "2026-12-04T18:28Z"
+  "published_at": "2026-12-04T18:28Z",
+  "stats": {
+   "views": 153,
+   "reach": "not reported",
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_s": 6.32,
+   "updated": "2026-12-05T17:30Z (Buffer metricsUpdatedAt, read 2026-12-05 18:24Z); <1 day old, early read"
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "2026-12-05-janitor",
+  "title": "He pumped gas and mopped floors. He died with almost $8 million (Ronald Read, 1921-2014)",
+  "format": "step story",
+  "hook": "he pumped gas and mopped floors.\nhe died with almost $8 million",
+  "slides": [
+   "he pumped gas and mopped floors.\nhe died with almost $8 million",
+   "ronald read: 25 years pumping gas,\n17 years as a janitor",
+   "a used car. a coat held\ntogether with safety pins",
+   "dividend stocks.\ndividends reinvested.\nheld for decades",
+   "he left 95 stocks. the certificates\nstood 5 inches high",
+   "almost $8 million. $4.8m to the\nhospital, $1.2m to the library",
+   "be honest: could you hold\none stock for 30 years?"
+  ],
+  "caption": "How a janitor became a millionaire investor: Ronald Read of Brattleboro, Vermont (1921-2014) pumped gas for about 25 years and worked 17 years as a janitor at J.C. Penney. He died in 2014 with an estate of nearly $8 million, mostly stocks: 95 of them, mostly dividend payers, many held for decades, dividends reinvested. He left $4.8 million to Brattleboro Memorial Hospital and $1.2 million to Brooks Memorial Library.\nEstate value as reported after his death; his yearly returns and how much he saved were never published. One investor's story, not a formula.\nCould you hold one stock for 30 years?\n\n#ronaldread #dividendinvesting #longterminvesting\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "facts": [
+   {
+    "claim": "Ronald Read, born 1921 in Dummerston, Vermont; died June 2, 2014 at 92",
+    "sources": [
+     "https://www.bostonglobe.com/business/2015/02/04/man-who-lived-modestly-leaves-millions-surprise-donations/TAKJB4oU0aTRmyAZnQVt8M/story.html (born 1921 Dummerston, died in June at 92)",
+     "https://www.nbcnews.com/news/us-news/vermont-ex-janitor-bequeaths-secret-millions-library-hospital-n301396 (died June 2, 2014)",
+     "https://www.cnbc.com/amp/2016/08/29/janitor-secretly-amassed-an-8-million-fortune.html (died 2014 at 92)"
+    ]
+   },
+   {
+    "claim": "About 25 years at a gas/service station, then 17 years as a janitor at J.C. Penney (retired 1997)",
+    "sources": [
+     "Boston Globe (above): about 25 years at a service station, 17 years as a janitor at the local J.C. Penney",
+     "https://ritholtz.com/2015/05/the-remarkable-life-and-lessons-of-ronald-read (Barry Ritholtz, Washington Post column): about 25 years at Haviland's service station, then janitor at J.C. Penney until 1997",
+     "https://en.wikipedia.org/wiki/Ronald_Read_(philanthropist) citing WSJ (Anna Prior, Mar 19 2015) and Brattleboro Reformer: 17 years at J.C. Penney"
+    ]
+   },
+   {
+    "claim": "Drove a second-hand (used) Toyota Yaris; held his coat together with safety pins",
+    "sources": [
+     "NBC News (above): second-hand Toyota Yaris",
+     "CNBC (above): second-hand Toyota Yaris; safety pins on his coat",
+     "Boston Globe (above): held his coat together with safety pins"
+    ]
+   },
+   {
+    "claim": "Bought dividend-paying stocks of companies he understood (avoided tech), reinvested dividends, held many for decades",
+    "sources": [
+     "Ritholtz (above): dividend payers, dividends reinvested into more shares, many held for decades",
+     "CNBC (above): dividend-paying blue chips held long term",
+     "Wikipedia citing WSJ: avoided technology, generous dividends reinvested"
+    ]
+   },
+   {
+    "claim": "At his death he owned 95 stocks; certificates in a safe deposit box made a stack five inches thick",
+    "sources": [
+     "Ritholtz (above): 95 stocks, five-inch-thick stack of stock certificates",
+     "CNBC (above): at least 95 stocks per WSJ",
+     "https://www.joshuakennon.com/janitor-ronald-read-leaves-behind-8000000-secret-fortune/: safe deposit box with a stack of stock certificates five inches thick",
+     "https://www.nasdaq.com/articles/9900-returns-lessons-millionaire-janitor/: 95 stocks"
+    ]
+   },
+   {
+    "claim": "Estate of nearly $8 million; $4.8 million to Brattleboro Memorial Hospital and $1.2 million to Brooks Memorial Library",
+    "sources": [
+     "NBC News (above): about $8 million; $4.8m hospital, $1.2m library",
+     "CNBC (above): about $8 million; $4.8m hospital, $1.2m library",
+     "Boston Globe (above): $4.8m hospital, $1.2m library",
+     "Ritholtz (above): nearly $8 million"
+    ]
+   }
+  ],
+  "set": "plank-walled Vermont woodshed kitchen: wood stove, firewood pile, coat on a peg, table with newspaper, small safe, certificate stack and coins; money bag on hook and $8M slides; one man in red flannel and blue cap who ages (young/grey/white)",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-05/2026-12-05-janitor/",
+  "buffer_post_id": "6b1457af1835e1e9e9d41949",
+  "status": "published (shareNow); Buffer status 'sending', 7 images, no error at 18:28Z",
+  "published_at": "2026-12-05T18:28Z",
+  "stats_note": "At publish: crashes (ranked list, $ and years) 141 views/7.4s avg; bestdays (myth vs data, $ amounts) 153/6.3s; dow12 (then vs now trivia) 120/4.9s, 1 like. Money-number posts hold attention longer; no comments on any yet."
  }
 ]

@@ -1,0 +1,145 @@
+{
+ "slug": "2026-12-06-0943",
+ "title": "The Coat-Check Ticket",
+ "film": true,
+ "seed": 11,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs had only 782 characters left this month (needs ~1,050 + 300 margin; resets 2026-12-17)",
+ "beats": [
+  {
+   "text": "The father of the index fund was offered the next big idea, and he said no."
+  },
+  {
+   "text": "Imagine it's the late eighties, at the American Stock Exchange."
+  },
+  {
+   "text": "Nate Most, seventy-four, once listened for submarines in the Navy."
+  },
+  {
+   "text": "Now he wants the whole stock market in one ticket."
+  },
+  {
+   "text": "But how do you fit five hundred companies into one ticket?"
+  },
+  {
+   "text": "You see, it's a coat check."
+  },
+  {
+   "text": "You hand over the coat, and the ticket can change hands."
+  },
+  {
+   "text": "Commodity traders did it with warehouse receipts. Nate's warehouse holds stocks."
+  },
+  {
+   "text": "He pitches Jack Bogle, the index fund king."
+  },
+  {
+   "text": "Bogle is polite, and firm. Trading all day just adds costs."
+  },
+  {
+   "text": "January, nineteen ninety-three. Nate, almost eighty, launches the Spider anyway."
+  },
+  {
+   "text": "Day one, about a million shares trade."
+  },
+  {
+   "text": "Today it's the most traded fund on Earth.",
+   "twist": true
+  },
+  {
+   "text": "People trade it all day long, exactly like Bogle said they would.",
+   "finale": true
+  },
+  {
+   "text": "Follow. Tomorrow's story is even stranger.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Nate Most worked at the American Stock Exchange (from 1976, head of new product development) and was 74 in February 1988, i.e. in his seventies in the late 1980s",
+   "sources": [
+    "https://www.institutionalinvestor.com/article/b14zb9jjc7wzv1/happy-20th-birthday-etfs-a-look-back-at-nate-most-and-his-novel-idea",
+    "https://www.investmentnews.com/mutual-funds/how-the-us-government-inadvertently-launched-the-etf-industry/66627",
+    "https://inte.etf.rlam.com/institutional/active-academy/a-brief-history-of-etfs/"
+   ]
+  },
+  {
+   "claim": "Most was a physicist who served in the US Navy as an acoustics/submarine specialist in WWII, then traded commodities (Pacific Commodities Exchange)",
+   "sources": [
+    "https://www.financial-planning.com/news/nate-most-creator-of-first-etf-dies-at-90",
+    "https://www.inkl.com/news/how-a-creative-physicist-dreamed-up-and-created-the-etf",
+    "https://inte.etf.rlam.com/institutional/active-academy/a-brief-history-of-etfs/"
+   ]
+  },
+  {
+   "claim": "The SEC's report on the October 1987 crash suggested a product for trading a basket of stocks, which inspired Most and Bloom",
+   "sources": [
+    "https://www.bloomberg.com/news/articles/2018-11-08/from-sketch-to-painting-how-the-sec-and-jack-bogle-helped-inspire-the-first-etf",
+    "https://www.investmentnews.com/mutual-funds/how-the-us-government-inadvertently-launched-the-etf-industry/66627",
+    "https://fhmagazine.org/financial-history-143-fall-2022/0907949001668081456/p24"
+   ]
+  },
+  {
+   "claim": "Most modelled the ETF on commodity warehouse receipts: goods stored in a warehouse, a tradable receipt represents them",
+   "sources": [
+    "https://www.institutionalinvestor.com/article/b14zb9jjc7wzv1/happy-20th-birthday-etfs-a-look-back-at-nate-most-and-his-novel-idea",
+    "https://www.investmentnews.com/mutual-funds/how-the-us-government-inadvertently-launched-the-etf-industry/66627",
+    "https://www.inkl.com/news/how-a-creative-physicist-dreamed-up-and-created-the-etf",
+    "https://inte.etf.rlam.com/institutional/active-academy/a-brief-history-of-etfs/"
+   ]
+  },
+  {
+   "claim": "Jack Bogle founded the first index fund for individual investors (First Index Investment Trust, 1976) and turned down Most's pitch, saying trading would add costs",
+   "sources": [
+    "https://www.institutionalinvestor.com/article/b14zb9jjc7wzv1/happy-20th-birthday-etfs-a-look-back-at-nate-most-and-his-novel-idea",
+    "https://www.inkl.com/news/how-a-creative-physicist-dreamed-up-and-created-the-etf",
+    "https://www.etfstream.com/news/jack-bogle-never-liked-etfs-heres-why",
+    "https://www.investmentnews.com/mutual-funds/how-the-us-government-inadvertently-launched-the-etf-industry/66627",
+    "https://fhmagazine.org/financial-history-143-fall-2022/0907949001668081456/p24"
+   ]
+  },
+  {
+   "claim": "SPDR (Standard & Poor's Depositary Receipts, nicknamed 'Spiders', ticker SPY) launched on the American Stock Exchange in January 1993 (seeded 22 Jan, first trade 29 Jan); Most was 79 (almost eighty)",
+   "sources": [
+    "https://www.etf.com/sections/news/spy-25-institutional-rock-star",
+    "https://inte.etf.rlam.com/institutional/active-academy/a-brief-history-of-etfs/",
+    "https://fhmagazine.org/financial-history-143-fall-2022/0907949001668081456/p24",
+    "https://www.institutionalinvestor.com/article/b14zb9jjc7wzv1/happy-20th-birthday-etfs-a-look-back-at-nate-most-and-his-novel-idea",
+    "https://www.financial-planning.com/news/nate-most-creator-of-first-etf-dies-at-90"
+   ]
+  },
+  {
+   "claim": "About one million shares traded on SPY's first day",
+   "sources": [
+    "https://www.etf.com/sections/news/spy-25-institutional-rock-star",
+    "https://inte.etf.rlam.com/institutional/active-academy/a-brief-history-of-etfs/",
+    "https://www.investmentnews.com/mutual-funds/how-the-us-government-inadvertently-launched-the-etf-industry/66627"
+   ]
+  },
+  {
+   "claim": "SPY is the world's most traded ETF / most traded security, with tens of billions of dollars traded a day ($50.3B average daily in H1 2026)",
+   "sources": [
+    "https://www.ssga.com/us/en/intermediary/insights/spy-liquidity-flexibility-to-navigate-any-market",
+    "https://www.ssga.com/us/en/individual/insights/how-spy-reinvented-investing-story-of-first-us-etf",
+    "https://www.etf.com/sections/news/spy-25-institutional-rock-star"
+   ]
+  }
+ ],
+ "caption": "1993: a physicist who once listened for submarines put the whole S&P 500 into one ticket you could buy in seconds, the first U.S. ETF.\nThe father of the index fund had turned him down: trading all day, he said, just adds costs. Today it's the world's most traded fund.\n\n#ETF #indexinvesting #stockmarkethistory #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Bogle Turned Down the First ETF. Today It's the Most Traded Fund on Earth",
+ "sources": [
+  "https://www.institutionalinvestor.com/article/b14zb9jjc7wzv1/happy-20th-birthday-etfs-a-look-back-at-nate-most-and-his-novel-idea",
+  "https://www.investmentnews.com/mutual-funds/how-the-us-government-inadvertently-launched-the-etf-industry/66627",
+  "https://www.financial-planning.com/news/nate-most-creator-of-first-etf-dies-at-90",
+  "https://www.inkl.com/news/how-a-creative-physicist-dreamed-up-and-created-the-etf",
+  "https://inte.etf.rlam.com/institutional/active-academy/a-brief-history-of-etfs/",
+  "https://www.etf.com/sections/news/spy-25-institutional-rock-star",
+  "https://fhmagazine.org/financial-history-143-fall-2022/0907949001668081456/p24",
+  "https://www.etfstream.com/news/jack-bogle-never-liked-etfs-heres-why",
+  "https://www.ssga.com/us/en/intermediary/insights/spy-liquidity-flexibility-to-navigate-any-market",
+  "https://www.ssga.com/us/en/individual/insights/how-spy-reinvented-investing-story-of-first-us-etf",
+  "https://www.bloomberg.com/news/articles/2018-11-08/from-sketch-to-painting-how-the-sec-and-jack-bogle-helped-inspire-the-first-etf"
+ ]
+}

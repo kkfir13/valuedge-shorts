@@ -1,0 +1,160 @@
+{
+ "slug": "2026-12-06-1743",
+ "title": "The Machine He Understood",
+ "film": true,
+ "seed": 13,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs had only 782 characters left this month (needs ~800 + 300 margin; resets 2026-12-17)",
+ "beats": [
+  {
+   "text": "Mark Twain said October is a dangerous month to speculate in stocks."
+  },
+  {
+   "text": "So are the other eleven."
+  },
+  {
+   "text": "Imagine you're Twain, in Hartford, in the eighteen seventies."
+  },
+  {
+   "text": "An agent offers you telephone shares. A whole hatful, for five hundred dollars."
+  },
+  {
+   "text": "You wave him off. No more wildcat speculation."
+  },
+  {
+   "text": "Then an inventor shows you a typesetting machine. Eighteen thousand parts."
+  },
+  {
+   "text": "You fall in love. It keeps breaking. You keep paying."
+  },
+  {
+   "text": "Why would a man who feared gambling bet everything on this?"
+  },
+  {
+   "text": "Three hundred thousand dollars later, a simpler rival wins."
+  },
+  {
+   "text": "By eighteen ninety-four, you're bankrupt."
+  },
+  {
+   "text": "You see, as a teenager, you set type by hand."
+  },
+  {
+   "text": "So this machine looks like a miracle."
+  },
+  {
+   "text": "Like a chef who knows chopping, falling for a forty-blade gadget."
+  },
+  {
+   "text": "The telephone, you didn't understand, so it looked like a gamble.",
+   "twist": true
+  },
+  {
+   "text": "The machine you understood felt safe. That was the gamble.",
+   "finale": true
+  },
+  {
+   "text": "Follow for one more true story tomorrow.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Twain's Pudd'nhead Wilson's Calendar: 'October. This is one of the peculiarly dangerous months to speculate in stocks in. The others are July, January, September, April, November, May, March, June, December, August, and February.' (1894, public domain)",
+   "sources": [
+    "https://standardebooks.org/ebooks/mark-twain/puddnhead-wilson/text/chapter-13",
+    "https://en.wikipedia.org/wiki/Mark_Twain_effect"
+   ]
+  },
+  {
+   "claim": "In Hartford in 1877 (Twain: '1877 or 78') an agent of Bell's telephone offered Twain stock; he could have 'a whole hatful for five hundred dollars'; Twain said he didn't want anything more to do with 'wildcat speculation' and declined",
+   "sources": [
+    "https://marktwainproject.org/writings/autobiography3/autobiography/autobio_dictations/autobio2_1906-05-24/",
+    "https://marktwainproject.org/writings/autobiography3/autobiography/autobio_dictations/autobio3_1907-03-27/",
+    "https://www.carsonnow.org/?p=4623",
+    "https://time.com/4297572/mark-twain-bad-business/"
+   ]
+  },
+  {
+   "claim": "James W. Paige's typesetting machine (Paige Compositor) had about 18,000 parts",
+   "sources": [
+    "https://www.marktwainproject.org/biographies/bio_paige_james.html",
+    "https://www.asme.org/about-asme/engineering-history/landmarks/11-paige-compositor",
+    "https://www.lindahall.org/about/news/scientist-of-the-day/mark-twain/",
+    "https://portside.org/node/40273/printable/print"
+   ]
+  },
+  {
+   "claim": "It weighed about four tons (surviving machine 9,000 lb; 'almost four tons')",
+   "sources": [
+    "https://www.lindahall.org/about/news/scientist-of-the-day/mark-twain/",
+    "https://time.com/4297572/mark-twain-bad-business/"
+   ]
+  },
+  {
+   "claim": "Twain backed it for more than a decade (about 13-14 years); it was unreliable and needed constant intervention",
+   "sources": [
+    "https://www.marktwainproject.org/biographies/bio_paige_james.html",
+    "https://time.com/4297572/mark-twain-bad-business/",
+    "https://www.lindahall.org/about/news/scientist-of-the-day/mark-twain/"
+   ]
+  },
+  {
+   "claim": "Twain put about $300,000 into it (Mark Twain Project: 'over $150,000')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paige_Compositor",
+    "https://www.lindahall.org/about/news/scientist-of-the-day/mark-twain/",
+    "https://www.carsonnow.org/?p=4623"
+   ]
+  },
+  {
+   "claim": "The simpler Linotype won the market",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paige_Compositor",
+    "https://portside.org/node/40273/printable/print"
+   ]
+  },
+  {
+   "claim": "Twain went bankrupt in 1894 (assignment filed April 1894); the compositor is called the cause of his bankruptcy",
+   "sources": [
+    "https://time.com/4297572/mark-twain-bad-business/",
+    "https://www.lindahall.org/about/news/scientist-of-the-day/mark-twain/"
+   ]
+  },
+  {
+   "claim": "As a teenager Clemens learned the printing trade and worked as a typesetter (1851, age ~15; trade acquired by 17)",
+   "sources": [
+    "https://historicmissourians.shsmo.org/?p=6213",
+    "https://www.britannica.com/biography/Mark-Twain/Apprenticeships",
+    "https://portside.org/node/40273/printable/print"
+   ]
+  },
+  {
+   "claim": "Interpretation (framed as the mechanism, not a quoted fact): his printing background made the machine look like a miracle; he called it 'a cunning devil, knowing more than any man that ever lived'",
+   "sources": [
+    "https://portside.org/node/40273/printable/print"
+   ]
+  },
+  {
+   "claim": "Invented for illustration: the agent's look, Cat the office cat, the chef analogy, the scenes and signs",
+   "sources": []
+  }
+ ],
+ "caption": "Mark Twain turned down telephone shares, \"a whole hatful for five hundred dollars\", because he was done with wildcat speculation.\nThen he poured about $300,000 into an 18,000-part typesetting machine he understood perfectly. By 1894 he was bankrupt.\n\n#stockmarkethistory #investing #behavioralfinance #longterminvesting #marktwain\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Mark Twain Said No to Telephone Shares. Then an 18,000-Part Machine Bankrupted Him",
+ "sources": [
+  "https://marktwainproject.org/writings/autobiography3/autobiography/autobio_dictations/autobio2_1906-05-24/",
+  "https://marktwainproject.org/writings/autobiography3/autobiography/autobio_dictations/autobio3_1907-03-27/",
+  "https://www.marktwainproject.org/biographies/bio_paige_james.html",
+  "https://www.asme.org/about-asme/engineering-history/landmarks/11-paige-compositor",
+  "https://www.lindahall.org/about/news/scientist-of-the-day/mark-twain/",
+  "https://en.wikipedia.org/wiki/Paige_Compositor",
+  "https://time.com/4297572/mark-twain-bad-business/",
+  "https://www.carsonnow.org/?p=4623",
+  "https://portside.org/node/40273/printable/print",
+  "https://standardebooks.org/ebooks/mark-twain/puddnhead-wilson/text/chapter-13",
+  "https://historicmissourians.shsmo.org/?p=6213",
+  "https://www.britannica.com/biography/Mark-Twain/Apprenticeships"
+ ]
+}

@@ -3567,5 +3567,78 @@
    "lab:cut"
   ],
   "avg_shot_s": 1.94
+ },
+ {
+  "date": "2026-12-06",
+  "slug": "2026-12-06-1743",
+  "title": "The Machine He Understood",
+  "yt_title": "Mark Twain Said No to Telephone Shares. Then an 18,000-Part Machine Bankrupted Him",
+  "story": "Mark Twain the investor: 'October is one of the peculiarly dangerous months to speculate in stocks… the others are' all eleven (Pudd'nhead Wilson, 1894); in Hartford ~1877 a Bell telephone agent offered him shares, 'a whole hatful for five hundred dollars', and he refused: no more 'wildcat speculation'; then he backed James Paige's typesetting machine (~18,000 parts, ~4 tons) for more than a decade, ~$300,000; the simpler Linotype won; bankrupt 1894. He'd set type by hand as a teenager, so the machine looked like a miracle (chef + 40-blade gadget analogy). Punch: the machine you understood felt safe; that was the gamble. Machine bursts apart on 'gamble.'",
+  "theme": "familiarity / complexity bias: the investment you understand too well feels safe",
+  "sources": [
+   "https://marktwainproject.org/writings/autobiography3/autobiography/autobio_dictations/autobio2_1906-05-24/",
+   "https://marktwainproject.org/writings/autobiography3/autobiography/autobio_dictations/autobio3_1907-03-27/",
+   "https://www.marktwainproject.org/biographies/bio_paige_james.html",
+   "https://www.asme.org/about-asme/engineering-history/landmarks/11-paige-compositor",
+   "https://www.lindahall.org/about/news/scientist-of-the-day/mark-twain/",
+   "https://en.wikipedia.org/wiki/Paige_Compositor",
+   "https://time.com/4297572/mark-twain-bad-business/",
+   "https://www.carsonnow.org/?p=4623",
+   "https://portside.org/node/40273/printable/print",
+   "https://standardebooks.org/ebooks/mark-twain/puddnhead-wilson/text/chapter-13",
+   "https://historicmissourians.shsmo.org/?p=6213",
+   "https://www.britannica.com/biography/Mark-Twain/Apprenticeships"
+  ],
+  "buffer": {
+   "instagram": "6b158d750b3f568c37bad8d2",
+   "tiktok": "6b158d7653f3e69d92cc1f4d",
+   "youtube": "6b158d7653f3e69d92cc1f81"
+  },
+  "scheduled": "2026-12-07T16:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir",
+  "voice_note": "ElevenLabs fallback: only 782 characters left this month (needs ~800 + 300 margin; resets 2026-12-17)",
+  "cta": "Follow for one more true story tomorrow.",
+  "sets": [
+   "Twain's lamp-lit Hartford study: dark-green wallpaper, billiard table, desk with green lamp, a wall flip calendar; frame 0 the SEPTEMBER page tears off to reveal OCTOBER, DANGER stamp, then all twelve months flip, each stamped DANGER; golden follow shot",
+   "Victorian Hartford street (cobbles, brick, autumn oaks, HARTFORD sign); stormy version where Twain sits on a suitcase, BANKRUPT · 1894",
+   "1870s newspaper office (THE DAILY NEWS): wooden box telephone on the desk, the agent in a bowler, his hat overflowing with SHARES certificates ($500); NO WILDCAT SPECULATION",
+   "Paige's brick workshop: the giant PAIGE COMPOSITOR with spinning brass/steel gears, keyboard, a hopper that swallows money bags; springs fly (CLUNK!), night-blue mystery orbit, piles of empty money bags (~$300,000); bursts apart on 'gamble.' (CLANG!)",
+   "navy stage: the sleek blue Linotype on a pedestal, WINS ribbon, confetti",
+   "1850s Missouri print shop: type case of letters, hand press, teen typesetter",
+   "Gadget Gus's restaurant kitchen (analogy): fast knife on carrots, a spinning forty-blade gadget",
+   "control room inside Twain's head (metaphor): left porthole TELEPHONE turns red GAMBLE, right porthole MACHINE turns green MIRACLE/SAFE"
+  ],
+  "shots": [
+   "study:cut",
+   "study:smash",
+   "study:cut",
+   "study:whip",
+   "street:whip",
+   "paper:whip",
+   "paper:cut",
+   "paper:smash",
+   "paper:cut",
+   "shop:whip",
+   "shop:zoom",
+   "shop:cut",
+   "shop:smash",
+   "shop:cut",
+   "shop:dissolve",
+   "shop:whip",
+   "shop:cut",
+   "rival:whip",
+   "street:smash",
+   "print:dissolve",
+   "print:cut",
+   "mind:zoom",
+   "kitchen:whip",
+   "kitchen:smash",
+   "mind:whip",
+   "mind:dissolve",
+   "shop:smash",
+   "study:cut"
+  ],
+  "avg_shot_s": 1.95
  }
 ]

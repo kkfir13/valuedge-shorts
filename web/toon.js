@@ -342,6 +342,13 @@ const faceSide = (p     , hx        , hy        , W        , expr      , lid    
 const BONNET = "#e9cf8f", BONNET_BRIM = "#d6b46a";
 /** parts of a hat that sit behind the head (bonnet) */
 const hatBehind = (p     , o        , H      , cx        , hc        , light        , thick        , ow        , side         ) => {
+  if (o.hat === "ghutra") { // Gulf headcloth: white cloth draped behind the head down to the shoulders
+    const col = o.cap || "#f6f6f2";
+    const bb = blobPts(cx - (side ? 14 : 0) * (H.a / 50), hc + 0.22 * H.b, { ...H, a: H.a * 1.24, b: H.b * 1.22, asym: 0, egg: 0.08, seed: H.seed + 5 });
+    p.shadedFill(bb, col, mul(col, SH_CLOTH), light, H.a * 1.2);
+    p.inkRing(bb, ow * 0.85, thick);
+    return;
+  }
   if (o.hat !== "bonnet") return;
   const bb = blobPts(cx - (side ? 12 : 0) * (H.a / 50), hc - 0.07 * 2 * H.b, { ...H, a: H.a * 1.17, b: H.b * 1.13, asym: 0, egg: 0.04, seed: H.seed + 3 });
   p.shadedFill(bb, BONNET, mul(BONNET, SH_CLOTH), light, H.a * 1.17);
@@ -377,8 +384,8 @@ const hatOn = (p     , o        , hp      , H      , cx        , hc        , lig
       const [tx, ty] = R([[cx, yb - ht - 6 * u]])[0];
       p.ell(tx, ty, 7 * u, 7 * u, "#2b7a4b", 2.5 * u); // green tuft
     }
-  } else if (o.hat === "cap" || o.hat === "hair" || o.hat === "beanie") {
-    const cut = crown + (o.hat === "cap" ? 0.3 : o.hat === "beanie" ? 0.4 : 0.42) * HH;
+  } else if (o.hat === "cap" || o.hat === "hair" || o.hat === "beanie" || o.hat === "ghutra") {
+    const cut = crown + (o.hat === "cap" ? 0.3 : o.hat === "beanie" ? 0.4 : o.hat === "ghutra" ? 0.34 : 0.42) * HH;
     const keep = (x        , y        ) => y < cut || (side && o.hat === "hair" && x < cx - 6 * u && y < hc + 0.42 * H.b);
     // start the arc at the first kept point after a dropped one, so the kept run is contiguous and the cut closes it
     const n = hp.length, startIdx = Math.max(0, hp.findIndex(([x, y], i) => keep(x, y) && !keep(hp[(i + n - 1) % n][0], hp[(i + n - 1) % n][1])));
@@ -389,13 +396,14 @@ const hatOn = (p     , o        , hp      , H      , cx        , hc        , lig
       const [x0, y0] = arc[arc.length - 1], [x1, y1] = arc[0];
       for (let i = 1; i < 6; i++) arc.push([x0 + ((x1 - x0) * i) / 6, y0 + ((y1 - y0) * i) / 6 + (i % 2 ? 4 * u : 0)]);
     }
-    const col = o.hat === "hair" ? o.hair : o.cap;
+    const col = o.hat === "hair" ? o.hair : o.hat === "ghutra" ? (o.cap || "#f6f6f2") : o.cap;
     p.shadedFill(arc, col, mul(col, SH_FELT), light, H.a, 0.35);
     p.poly(arc, null, ow);
     if (o.hat === "hair") {
       const s = side ? -1 : facing || 1;
       p.stroke([[cx + s * 10 * u, cut - 30 * u], [cx + s * 2 * u, cut - 12 * u]], 1.2 * u);
     }
+    if (o.hat === "ghutra") p.band([[cx - 44 * u, cut - 16 * u], [cx + 44 * u, cut - 16 * u]], o.agal || "#1d1a20", 6.5 * u, 1.6 * u, "round");
     if (o.hat === "beanie") {
       p.clip(arc, () => { for (let i = -6; i <= 6; i++) p.stroke([[cx + i * 9 * u, cut - 40 * u], [cx + i * 9 * u, cut + 4 * u]], 1.6 * u, shade(col, 0.8)); });
       p.band([[cx - 54 * u, cut - 2 * u], [cx + 54 * u, cut - 2 * u]], shade(col, 0.88), 11 * u, 2.2 * u, "round");

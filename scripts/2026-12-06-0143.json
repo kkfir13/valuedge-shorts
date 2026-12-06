@@ -1,0 +1,140 @@
+{
+  "slug": "2026-12-06-0143",
+  "title": "The Cheque From the Passport Office",
+  "film": true,
+  "seed": 7,
+  "narrator": "am_fenrir",
+  "speed": 1.0,
+  "beats": [
+    {
+      "text": "The world's third-biggest stock market once sat in a parking garage."
+    },
+    {
+      "text": "Kuwait, nineteen eighty-two. Traders shout prices between concrete pillars."
+    },
+    {
+      "text": "Imagine you're a passport office clerk, and you want in."
+    },
+    {
+      "text": "Banks won't lend for this. No problem."
+    },
+    {
+      "text": "You pay with a cheque dated months from now."
+    },
+    {
+      "text": "By then, your shares will be worth more."
+    },
+    {
+      "text": "Lucky Bader next door has a cheque book thicker than a phone book."
+    },
+    {
+      "text": "So where's all this money coming from?"
+    },
+    {
+      "text": "You see, it's poker night, and nobody brought cash."
+    },
+    {
+      "text": "Everyone plays with IOUs, everyone's winning, until one player wants cash tonight."
+    },
+    {
+      "text": "August, nineteen eighty-two. A dealer takes your cheque to the bank."
+    },
+    {
+      "text": "It bounces."
+    },
+    {
+      "text": "Every bank in Kuwait but one ends up technically insolvent."
+    },
+    {
+      "text": "Officials count about six thousand investors and ninety-four billion dollars of cheques.",
+      "twist": true
+    },
+    {
+      "text": "Every one of them was waiting for somebody else to pay first.",
+      "finale": true
+    },
+    {
+      "text": "Follow, and tomorrow I'll tell you another one.",
+      "cta": true
+    }
+  ],
+  "voice_note": "Kokoro am_fenrir: ElevenLabs had only 782 characters left this month (needs ~800 + 300 margin; resets 2026-12-17)",
+  "facts": [
+    {
+      "claim": "Souk al-Manakh, Kuwait's unofficial stock market, traded in an air-conditioned parking garage in Kuwait City",
+      "sources": [
+        "https://www.clevelandfed.org/publications/economic-commentary/2019/ec-201920-kuwait-souk-al-manakh",
+        "https://en.wikipedia.org/wiki/Souk_Al-Manakh_stock_market_crash"
+      ]
+    },
+    {
+      "claim": "At its peak it ranked third in the world (behind the U.S. and Japan) by traded capital / market capitalisation",
+      "sources": [
+        "https://www.clevelandfed.org/publications/economic-commentary/2019/ec-201920-kuwait-souk-al-manakh",
+        "https://en.wikipedia.org/wiki/Souk_Al-Manakh_stock_market_crash",
+        "https://www.thenationalnews.com/business/the-souk-al-manakh-kuwait-s-first-big-bubble-1.508174"
+      ]
+    },
+    {
+      "claim": "Banks were barred from lending for Souk trades; shares were bought with postdated cheques",
+      "sources": [
+        "https://www.clevelandfed.org/publications/economic-commentary/2019/ec-201920-kuwait-souk-al-manakh",
+        "https://en.wikipedia.org/wiki/Souk_Al-Manakh_stock_market_crash",
+        "https://countrystudies.us/persian-gulf-states/24.htm",
+        "https://sjsu.edu/faculty/watkins/kuwait.htm"
+      ]
+    },
+    {
+      "claim": "About 40 of its listed companies were based in other Gulf countries (neighbouring states)",
+      "sources": [
+        "https://www.clevelandfed.org/publications/economic-commentary/2019/ec-201920-kuwait-souk-al-manakh",
+        "https://en.wikipedia.org/wiki/Souk_Al-Manakh_stock_market_crash"
+      ]
+    },
+    {
+      "claim": "August 1982: a dealer presented a postdated cheque for payment and it bounced; it had been written by a Passport Office employee",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Souk_Al-Manakh_stock_market_crash",
+        "https://sjsu.edu/faculty/watkins/kuwait.htm",
+        "https://countrystudies.us/persian-gulf-states/24.htm",
+        "https://www.clevelandfed.org/publications/economic-commentary/2019/ec-201920-kuwait-souk-al-manakh"
+      ]
+    },
+    {
+      "claim": "Official count: worthless outstanding cheques worth the equivalent of about US$94 billion from about 6,000 investors",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Souk_Al-Manakh_stock_market_crash",
+        "https://countrystudies.us/persian-gulf-states/24.htm",
+        "https://www.clevelandfed.org/publications/economic-commentary/2019/ec-201920-kuwait-souk-al-manakh"
+      ]
+    },
+    {
+      "claim": "All Kuwaiti banks but one (National Bank of Kuwait) ended up technically insolvent",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Souk_Al-Manakh_stock_market_crash",
+        "https://countrystudies.us/persian-gulf-states/24.htm",
+        "https://www.clevelandfed.org/publications/economic-commentary/2019/ec-201920-kuwait-souk-al-manakh"
+      ]
+    },
+    {
+      "claim": "Year 1982 for the crash",
+      "sources": [
+        "https://www.clevelandfed.org/publications/economic-commentary/2019/ec-201920-kuwait-souk-al-manakh",
+        "https://en.wikipedia.org/wiki/Souk_Al-Manakh_stock_market_crash",
+        "https://countrystudies.us/persian-gulf-states/24.htm",
+        "https://www.thenationalnews.com/business/the-souk-al-manakh-kuwait-s-first-big-bubble-1.508174",
+        "https://www.merip.org/1986/03/hangover-time-in-the-gulf"
+      ]
+    }
+  ],
+  "caption": "1982: the world's third-biggest stock market traded in a parking garage in Kuwait City. Banks couldn't lend for it, so investors paid with postdated cheques.\nIn August a passport-office employee's cheque bounced. The official count: about $94 billion of cheques from about 6,000 investors, and all but one Kuwaiti bank technically insolvent.\n\n#stockmarkethistory #investing #bubble #leverage #longterminvesting\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "yt_title": "The World's 3rd-Biggest Stock Market Was a Parking Garage. Then One Cheque Bounced",
+  "sources": [
+    "https://www.clevelandfed.org/publications/economic-commentary/2019/ec-201920-kuwait-souk-al-manakh",
+    "https://en.wikipedia.org/wiki/Souk_Al-Manakh_stock_market_crash",
+    "https://countrystudies.us/persian-gulf-states/24.htm",
+    "https://sjsu.edu/faculty/watkins/kuwait.htm",
+    "https://www.thenationalnews.com/business/the-souk-al-manakh-kuwait-s-first-big-bubble-1.508174",
+    "https://www.merip.org/1986/03/hangover-time-in-the-gulf"
+  ]
+}

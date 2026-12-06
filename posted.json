@@ -3424,5 +3424,73 @@
   ],
   "avg_shot_s": 1.94,
   "duration": 54.233333
+ },
+ {
+  "date": "2026-12-06",
+  "slug": "2026-12-06-0143",
+  "title": "The Cheque From the Passport Office",
+  "yt_title": "The World's 3rd-Biggest Stock Market Was a Parking Garage. Then One Cheque Bounced",
+  "story": "Souk al-Manakh, Kuwait: unofficial stock market in an air-conditioned parking garage, at its peak 3rd in the world after the U.S. and Japan; banks barred from lending for it, so shares were bought with postdated cheques; Aug 1982 a dealer presented a passport-office employee's postdated cheque and it bounced; official count ~US$94bn of cheques from ~6,000 investors; all Kuwaiti banks but one technically insolvent. YOU = the clerk; Lucky Bader next door; poker-night IOU analogy; tower of cheques collapses on 'first.'",
+  "theme": "buying with money you don't have / postdated-cheque credit bubble",
+  "sources": [
+   "https://www.clevelandfed.org/publications/economic-commentary/2019/ec-201920-kuwait-souk-al-manakh",
+   "https://en.wikipedia.org/wiki/Souk_Al-Manakh_stock_market_crash",
+   "https://countrystudies.us/persian-gulf-states/24.htm",
+   "https://sjsu.edu/faculty/watkins/kuwait.htm",
+   "https://www.thenationalnews.com/business/the-souk-al-manakh-kuwait-s-first-big-bubble-1.508174",
+   "https://www.merip.org/1986/03/hangover-time-in-the-gulf"
+  ],
+  "buffer": {
+   "instagram": "6b14aa1a6f7991d6c5f7affc",
+   "tiktok": "6b14aa1a1c202fc1dc399998",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-07T00:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir",
+  "voice_note": "ElevenLabs fallback: only 782 characters left this month (needed ~800 + 300 margin; resets 2026-12-17)",
+  "video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-06/2026-12-06-0143.mp4",
+  "cta": "Follow, and tomorrow I'll tell you another one.",
+  "sets": [
+   "Souk al-Manakh parking-garage market: concrete pillars with yellow-black bases, parking lines, fluorescent tubes, striped barrier arm that flips up on frame 0, chalk TODAY'S PRICES board (GULF CO. A-E climbing), traders' desks, cheque book vs PHONE BOOK insert",
+   "1982 Kuwait seafront street: shop/adobe fronts with BANK signs, palms, the three Kuwait Towers on the skyline; stormy version where INSOLVENT pops over the banks (one STILL OK); golden follow shot",
+   "passport office: mint plaster, PASSPORTS sign, counter with passport stacks and a thumping stamp, SHARES SOAR! paper",
+   "marble bank hall: brass teller grille, NO LOANS; a cheque literally bounces on the checkered floor (BOUNCED stamp, BOING!); night version with an official counting cheque piles (6,000 INVESTORS)",
+   "lamp-lit poker room (analogy): round felt table, empty CASH tin, IOU slips piling up, cousin stands: 'Cash. Tonight.'",
+   "teal metaphor stage: a tower of giant cheques (DATE: LATER), AUGUST 1982 banner, $94 BILLION, investors in a ring pointing at each other; the tower collapses on 'first.'"
+  ],
+  "shots": [
+   "garage:cut",
+   "garage:whip",
+   "street:whip",
+   "garage:whip",
+   "garage:cut",
+   "passport:dissolve",
+   "passport:cut",
+   "bank:whip",
+   "passport:whip",
+   "garage:whip",
+   "garage:cut",
+   "garage:dissolve",
+   "street:whip",
+   "garage:cut",
+   "garage:whip",
+   "poker:whip",
+   "poker:cut",
+   "poker:dissolve",
+   "poker:cut",
+   "poker:smash",
+   "tower:zoom",
+   "bank:dissolve",
+   "bank:smash",
+   "street:whip",
+   "bank:whip",
+   "tower:whip",
+   "tower:dissolve",
+   "tower:cut",
+   "street:cut"
+  ],
+  "avg_shot_s": 1.9,
+  "duration": 55.2
  }
 ]

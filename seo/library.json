@@ -16,10 +16,10 @@
    "cluster": "AI Investing",
    "title": "How to Use ChatGPT for Stock Analysis (With Real Data)",
    "example_ticker": "KO",
-   "destination": "https://valuedge.app/mcp",
-   "utm_link": "https://valuedge.app/mcp?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-05-chatgpt-stock-analysis",
-   "destination_verified": false,
-   "destination_note": "Not fetchable from the 2026-12-05 session (valuedge.app blocked from the shell; WebFetch needed approval while the owner was away). Evidence it exists: ValuEdge MCP server instructions name https://valuedge.app/mcp as the canonical endpoint; mcpservers.org/servers/valuedge-app-connect shows its human-readable connect page. The next run must verify it before the 2026-12-07 08:30 slot and fix or delete the Buffer post if it fails.",
+   "destination": "https://valuedge.app/pricing",
+   "utm_link": "https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-05-chatgpt-stock-analysis",
+   "destination_verified": true,
+   "destination_note": "2026-12-06 run: https://valuedge.app/mcp still could not be fetched (WebFetch permission request withdrawn unanswered x2; shell blocked by proxy; not in the WebSearch index for site valuedge.app). Per SEO.md step 1.2 the Buffer post's UTM link was moved to https://valuedge.app/pricing, verified by WebFetch 2026-12-06 (human-readable 'Compare ValuEdge plans' page: Free/Lite/Premium/Unlimited, 'MCP limits' tab, connector notes). https://valuedge.app/mcp stays in the description as plain text labelled as the connector URL to add in ChatGPT/Claude (canonical endpoint per the ValuEdge MCP server instructions), and on the end card. Buffer edit_post 2026-12-06T03:09Z; status still scheduled for 2026-12-07 08:30 Asia/Jerusalem.",
    "research": {
     "date": "2026-12-05",
     "demand_signals": [
@@ -171,7 +171,13 @@
     "2026-12-05 owner: v1 (static slides, hard cuts, no music) was 'not good quality'. v2 rebuilt on the motion engine per the video/YouTube-SEO skills he supplied: hook in 3 s, answer in 15 s, typed prompts, real price chart, word-cued reveals, ducked music bed, title <= 60 chars, no recap, minimal end card."
    ],
    "thumbnail": "seo/published/2026-12-05-chatgpt-stock-analysis/thumbnail.jpg",
-   "version": 2
+   "version": 2,
+   "run_log": [
+    {
+     "date": "2026-12-06",
+     "note": "Destination fix (see destination_note). No new video: this entry is still scheduled for a future slot and the next free 08:30 slot (2026-12-08) is >48 h away. No performance checkpoint due."
+    }
+   ]
   }
  ]
 }

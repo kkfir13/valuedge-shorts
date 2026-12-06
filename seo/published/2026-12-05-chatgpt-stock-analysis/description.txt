@@ -22,8 +22,9 @@ Rule: every number should have a source and a date. If it doesn't, ask again.
 
 Data shown (ValuEdge connector, retrieved 5 Dec 2026): KO latest close $95.72 (4 Dec 2026, NYSE); 1-year price return +37.7% (4 Dec 2025 to 4 Dec 2026, split-adjusted closes, dividends excluded); blended fair value $81.58 = 45% DCF ($75.09) + 55% historical multiples ($86.89); margin of safety -17.3%; method range $30.16-$86.89, model agreement wide, confidence medium; WACC 6.54% (market inputs dated 1 Jul 2026), terminal growth 2%; P/E 28.2x vs historical reference 25.2x; forward EPS growth estimate 9.7% (a forecast).
 
-Try the same workflow in ChatGPT or Claude with the ValuEdge connector (read-only research, cannot trade):
-https://valuedge.app/mcp?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-05-chatgpt-stock-analysis
+Try the same workflow in ChatGPT or Claude with the ValuEdge connector (read-only research, cannot trade). Connector URL to add in ChatGPT or Claude: https://valuedge.app/mcp
+ValuEdge plans and connector limits:
+https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-05-chatgpt-stock-analysis
 
 Sources
 OpenAI Help Center, "Does ChatGPT tell the truth?": https://help.openai.com/en/articles/8313428

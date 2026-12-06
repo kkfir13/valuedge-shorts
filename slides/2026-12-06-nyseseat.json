@@ -1,0 +1,79 @@
+{
+ "slug": "2026-12-06-nyseseat",
+ "title": "1929: one seat on the NYSE cost $625,000. 13 years later: $17,000",
+ "film": "films/slides/2026-12-06-nyseseat.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "format": "then vs. now",
+ "slides": [
+  {
+   "text": "1929: one nyse seat\ncost $625,000.\n13 years later?"
+  },
+  {
+   "text": "1942: $17,000.\nthe same seat, 97% cheaper"
+  },
+  {
+   "text": "1999: $2.65 million"
+  },
+  {
+   "text": "december 2005: $4 million.\nthe all-time record"
+  },
+  {
+   "text": "2006: the seats were scrapped.\nholders got shares"
+  },
+  {
+   "text": "be honest: in 1942,\nwould you buy it?"
+  }
+ ],
+ "caption": "NYSE seat prices through history: $625,000 at the 1929 peak, $17,000 in 1942, $2.65 million in August 1999, and a record $4 million on Dec. 1, 2005. In 2006 the NYSE merged with Archipelago and became a public company, NYSE Group; its 1,366 seat holders became shareholders and seats gave way to trading licenses.\nNominal sale prices, not adjusted for inflation; 97% = $17,000 vs. $625,000.\nBe honest: in 1942, would you buy it?\n\n#stockmarkethistory #nyse #wallstreet\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "NYSE seat prices: $625,000 in 1929, $17,000 in 1942, $4 million in 2005",
+ "hook_alternatives": [
+  "one seat on wall street:\nfrom $17,000 to $4 million",
+  "in 1942 a seat on the nyse cost $17,000.\nguess 2005",
+  "what one seat on the stock exchange\ncost, 1929 to 2005",
+  "the best time to buy a nyse seat\nwas when nobody wanted one",
+  "the price of a seat on the nyse\nis a mood ring for the market",
+  "4 prices for one seat on wall street.\nthe lowest is the lesson",
+  "a $4 million seat\nthat nobody sat in"
+ ],
+ "facts": [
+  {
+   "claim": "A NYSE seat sold for a peak/record $625,000 in 1929",
+   "sources": [
+    "https://www.nber.org/papers/w11556.pdf (Davis, Neal & White, NBER WP 11556, 2005, 'The Highest Price Ever: The Great NYSE Seat Sale of 1928-1929': 'the 1929 high of $625,000')",
+    "https://www.forbes.com/forbes/1999/1011/6409121a.html (Forbes, 11 Oct 1999, 'End of an Era': 'From a peak of $625,000 in mid-1929')",
+    "https://www.fiendbear.com/bear1939.htm ('a peak price of $625,000 in 1929')"
+   ]
+  },
+  {
+   "claim": "In 1942 a NYSE seat sold for $17,000 (13 years after 1929; 1 - 17,000/625,000 = 97.3% lower)",
+   "sources": [
+    "Forbes 1999 (above): 'In 1942 ... a seat fetched only $17,000'",
+    "fiendbear.com 1939-1942 bear market page (above): 'A New York Stock Exchange seat was sold for a mere $17,000' at the 1942 bottom"
+   ]
+  },
+  {
+   "claim": "August 1999: a seat sold for $2.65 million (then a record)",
+   "sources": [
+    "NBER WP 11556 (above): highest price yet attained $2,650,000, paid on August 23, 1999",
+    "Forbes 1999 (above): '$2.65 million in August'"
+   ]
+  },
+  {
+   "claim": "Record seat price: $4 million on Dec. 1, 2005",
+   "sources": [
+    "https://mondovisione.com/media-and-resources/news/new-york-stock-exchange-ends-member-seat-sales-today-trading-license-auction-occ-2011124/ (NYSE announcement, Dec 2005: 'The highest price ever paid for a seat was $4 million on Dec. 1, 2005')",
+    "https://marketplace.org/2006/10/26/little-seat-exchange-history (Marketplace, 26 Oct 2006: 'The record was set last year, at $4 million')"
+   ]
+  },
+  {
+   "claim": "2006: seats ended when the NYSE merged with Archipelago and became public NYSE Group; the 1,366 seat holders became shareholders; trading licenses replaced seats",
+   "sources": [
+    "Mondo Visione / NYSE announcement (above): seat sales end; 1,366 seat holders become shareholders in NYSE Group, Inc. after the merger with Archipelago Holdings; trading licenses auctioned Jan 4, 2006",
+    "Marketplace 2006 (above): after the exchange went public earlier this year, the more than 1,300 members received cash and stock in the new company for their seats"
+   ]
+  }
+ ]
+}

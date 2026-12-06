@@ -11,12 +11,12 @@
   "published_at": "2026-12-02T20:59Z",
   "stats": {
    "views": 141,
-   "reach": 138,
+   "reach": 139,
    "reactions": 0,
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 7.42,
-   "updated": "2026-12-05T17:30Z (Buffer metricsUpdatedAt, read 2026-12-05 18:24Z)"
+   "updated": "2026-12-06T16:31Z (Buffer metricsUpdatedAt, read 2026-12-06 18:25Z)"
   }
  },
  {
@@ -73,13 +73,13 @@
   "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:28Z",
   "published_at": "2026-12-03T18:28Z",
   "stats": {
-   "views": 120,
-   "reach": 98,
+   "views": 121,
+   "reach": 120,
    "reactions": 1,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 4.89,
-   "updated": "2026-12-05T17:30Z (Buffer metricsUpdatedAt, read 2026-12-05 18:24Z)"
+   "avg_watch_s": 4.88,
+   "updated": "2026-12-06T16:31Z (Buffer metricsUpdatedAt, read 2026-12-06 18:25Z)"
   }
  },
  {
@@ -137,13 +137,13 @@
   "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:30Z",
   "published_at": "2026-12-04T18:28Z",
   "stats": {
-   "views": 153,
-   "reach": "not reported",
+   "views": 156,
+   "reach": 125,
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 6.32,
-   "updated": "2026-12-05T17:30Z (Buffer metricsUpdatedAt, read 2026-12-05 18:24Z); <1 day old, early read"
+   "avg_watch_s": 6.26,
+   "updated": "2026-12-06T16:31Z (Buffer metricsUpdatedAt, read 2026-12-06 18:25Z)"
   }
  },
  {
@@ -219,6 +219,74 @@
   "buffer_post_id": "6b1457af1835e1e9e9d41949",
   "status": "published (shareNow); Buffer status 'sending', 7 images, no error at 18:28Z",
   "published_at": "2026-12-05T18:28Z",
-  "stats_note": "At publish: crashes (ranked list, $ and years) 141 views/7.4s avg; bestdays (myth vs data, $ amounts) 153/6.3s; dow12 (then vs now trivia) 120/4.9s, 1 like. Money-number posts hold attention longer; no comments on any yet."
+  "stats_note": "At publish: crashes (ranked list, $ and years) 141 views/7.4s avg; bestdays (myth vs data, $ amounts) 153/6.3s; dow12 (then vs now trivia) 120/4.9s, 1 like. Money-number posts hold attention longer; no comments on any yet.",
+  "stats": {
+   "views": 139,
+   "reach": "not reported (Buffer shows 0)",
+   "reactions": 4,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_s": 9.07,
+   "updated": "2026-12-06T16:31Z (Buffer metricsUpdatedAt, read 2026-12-06 18:25Z); ~1 day old, early read"
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "slug": "2026-12-06-nyseseat",
+  "title": "1929: one seat on the NYSE cost $625,000. 13 years later: $17,000",
+  "format": "then vs. now",
+  "hook": "1929: one nyse seat\ncost $625,000.\n13 years later?",
+  "slides": [
+   "1929: one nyse seat\ncost $625,000.\n13 years later?",
+   "1942: $17,000.\nthe same seat, 97% cheaper",
+   "1999: $2.65 million",
+   "december 2005: $4 million.\nthe all-time record",
+   "2006: the seats were scrapped.\nholders got shares",
+   "be honest: in 1942,\nwould you buy it?"
+  ],
+  "caption": "NYSE seat prices through history: $625,000 at the 1929 peak, $17,000 in 1942, $2.65 million in August 1999, and a record $4 million on Dec. 1, 2005. In 2006 the NYSE merged with Archipelago and became a public company, NYSE Group; its 1,366 seat holders became shareholders and seats gave way to trading licenses.\nNominal sale prices, not adjusted for inflation; 97% = $17,000 vs. $625,000.\nBe honest: in 1942, would you buy it?\n\n#stockmarkethistory #nyse #wallstreet\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "tiktok_title": "NYSE seat prices: $625,000 in 1929, $17,000 in 1942, $4 million in 2005",
+  "facts": [
+   {
+    "claim": "A NYSE seat sold for a peak/record $625,000 in 1929",
+    "sources": [
+     "https://www.nber.org/papers/w11556.pdf (Davis, Neal & White, NBER WP 11556, 2005, 'The Highest Price Ever: The Great NYSE Seat Sale of 1928-1929': 'the 1929 high of $625,000')",
+     "https://www.forbes.com/forbes/1999/1011/6409121a.html (Forbes, 11 Oct 1999, 'End of an Era': 'From a peak of $625,000 in mid-1929')",
+     "https://www.fiendbear.com/bear1939.htm ('a peak price of $625,000 in 1929')"
+    ]
+   },
+   {
+    "claim": "In 1942 a NYSE seat sold for $17,000 (13 years after 1929; 1 - 17,000/625,000 = 97.3% lower)",
+    "sources": [
+     "Forbes 1999 (above): 'In 1942 ... a seat fetched only $17,000'",
+     "fiendbear.com 1939-1942 bear market page (above): 'A New York Stock Exchange seat was sold for a mere $17,000' at the 1942 bottom"
+    ]
+   },
+   {
+    "claim": "August 1999: a seat sold for $2.65 million (then a record)",
+    "sources": [
+     "NBER WP 11556 (above): highest price yet attained $2,650,000, paid on August 23, 1999",
+     "Forbes 1999 (above): '$2.65 million in August'"
+    ]
+   },
+   {
+    "claim": "Record seat price: $4 million on Dec. 1, 2005",
+    "sources": [
+     "https://mondovisione.com/media-and-resources/news/new-york-stock-exchange-ends-member-seat-sales-today-trading-license-auction-occ-2011124/ (NYSE announcement, Dec 2005: 'The highest price ever paid for a seat was $4 million on Dec. 1, 2005')",
+     "https://marketplace.org/2006/10/26/little-seat-exchange-history (Marketplace, 26 Oct 2006: 'The record was set last year, at $4 million')"
+    ]
+   },
+   {
+    "claim": "2006: seats ended when the NYSE merged with Archipelago and became public NYSE Group; the 1,366 seat holders became shareholders; trading licenses replaced seats",
+    "sources": [
+     "Mondo Visione / NYSE announcement (above): seat sales end; 1,366 seat holders become shareholders in NYSE Group, Inc. after the merger with Archipelago Holdings; trading licenses auctioned Jan 4, 2006",
+     "Marketplace 2006 (above): after the exchange went public earlier this year, the more than 1,300 members received cash and stock in the new company for their seats"
+    ]
+   }
+  ],
+  "set": "marble exchange hall, velvet member's chair on a gold plinth with a changing price tag; broker who ages (bowler -> white hair)",
+  "buffer_post_id": "6b15aab31c3199c0f2bf7d2a",
+  "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:34Z",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-06/2026-12-06-nyseseat/slide-01.jpg"
  }
 ]

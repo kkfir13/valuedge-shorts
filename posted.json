@@ -3677,5 +3677,40 @@
   "shots": 26,
   "avg_shot_s": 1.98,
   "duration_s": 51.6
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "2026-12-07-0943",
+  "title": "The Factory Never Missed the Penalty",
+  "story": "Edmans, Garcia & Norli, 'Sports Sentiment and Stock Returns' (Journal of Finance 2007): after a national team's World Cup elimination-stage loss, the home market's next-day abnormal return is about -49 bp (~half a percent); 1,162 national-team matches 1973-2004; stronger in small stocks; loss effect also after cricket, rugby, basketball; wins bring no matching rise.",
+  "theme": "investor mood / sentiment moves prices (soccer losses)",
+  "sources": [
+   "https://leeds-faculty.colorado.edu/garcia/paper91v32.pdf",
+   "https://econpapers.repec.org/RePEc:bla:jfinan:v:62:y:2007:i:4:p:1967-1998",
+   "https://repository.upenn.edu/fnce_papers/273",
+   "https://www.london.edu/think/football-result-markets",
+   "https://alphaarchitect.com/2014/06/world-cup-results-affect-stock-markets/"
+  ],
+  "buffer": {
+   "instagram": "6b166dee01dcd974a74dede0",
+   "tiktok": "6b166dee67d1011b3b3ac4cd",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-08T08:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs: only 782 characters left, resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "cta": "Follow for tomorrow's market mystery.",
+  "sets": [
+   "floodlit night stadium: penalty spot, goal with grid net, crowd stands in teal/orange, PENALTIES/KNOCKED OUT scoreboard; keeper saves on frame 0, ball kicked into orbit, winning goal with confetti",
+   "Benny's blue living room: orange sofa, TV showing the match, GO TEAM pennant; ball drops on his head (BONK) on the punch line; follow shot",
+   "cold morning city plaza: giant STOCK MARKET screen on a stand sliding red / flat NO RALLY line, newsstand KNOCKED OUT headline",
+   "the study's archive room: wall of 1,162 match cards, 1973-2004 sign, spinning globe, BIG vs SMALL red drop bars, cabinet with cricket/rugby/basketball balls under red arrows (basketball sags)",
+   "brick BIKE WORKS factory: conveyor of coloured bicycles, Rosa the welder, WORTH LESS? tag",
+   "bright Monday office: monitor email 'Benny, see me at ten.' shown red/shaking under a storm cloud vs calm in golden light",
+   "mind control room inside Benny's head (GLUM/CHEER signs) with a rain cloud and a red SELL lever"
+  ],
+  "shots": 27,
+  "avg_shot_s": 2.01,
+  "duration_s": 54.4
  }
 ]

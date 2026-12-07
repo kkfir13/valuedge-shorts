@@ -1,0 +1,44 @@
+{
+ "slug": "2026-12-07-0943",
+ "title": "The Factory Never Missed the Penalty",
+ "film": true,
+ "seed": 23,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (needs ~800 + 300 margin; resets 2026-12-17)",
+ "beats": [
+  {"text": "When your country gets knocked out of the World Cup, your stock market falls the next day."},
+  {"text": "Three finance researchers checked over a thousand national-team matches across three decades."},
+  {"text": "Imagine you're Benny, a fan with a small stock portfolio."},
+  {"text": "Penalty shootout. Your striker sends the ball into orbit."},
+  {"text": "You're out of the World Cup."},
+  {"text": "On average, the losing country's market drops about half a percent the next day."},
+  {"text": "Small companies fall hardest."},
+  {"text": "Why would a missed penalty make a bicycle factory worth less?"},
+  {"text": "You see, your team loses, and on Monday your boss's email sounds furious."},
+  {"text": "Same email. Different mood."},
+  {"text": "Prices are set by people, and people bring their mood to work."},
+  {"text": "The researchers saw it after cricket, rugby and basketball losses too."},
+  {"text": "And when your team wins? No matching rally.", "twist": true},
+  {"text": "The factory never missed a penalty. Its owners did.", "finale": true},
+  {"text": "Follow for tomorrow's market mystery.", "cta": true}
+ ],
+ "facts": [
+  {"claim": "Edmans, Garcia and Norli, 'Sports Sentiment and Stock Returns', Journal of Finance 62(4), 2007, pp. 1967-1998: a loss in the World Cup elimination stage leads to a next-day abnormal stock return of -49 basis points (about half a percent) in the losing country's market.", "sources": ["https://econpapers.repec.org/RePEc:bla:jfinan:v:62:y:2007:i:4:p:1967-1998", "https://repository.upenn.edu/fnce_papers/273", "https://www.london.edu/think/football-result-markets", "https://leeds-faculty.colorado.edu/garcia/paper91v32.pdf"]},
+  {"claim": "The study covered 1,162 international (national-team) soccer matches, 1973-2004 (three decades).", "sources": ["https://leeds-faculty.colorado.edu/garcia/paper91v32.pdf", "https://www.london.edu/think/football-result-markets", "https://alphaarchitect.com/2014/06/world-cup-results-affect-stock-markets/"]},
+  {"claim": "The loss effect is stronger in small stocks.", "sources": ["https://econpapers.repec.org/RePEc:bla:jfinan:v:62:y:2007:i:4:p:1967-1998", "https://www.london.edu/think/football-result-markets", "https://alphaarchitect.com/2014/06/world-cup-results-affect-stock-markets/"]},
+  {"claim": "A loss effect was also documented after international cricket, rugby and basketball games.", "sources": ["https://econpapers.repec.org/RePEc:bla:jfinan:v:62:y:2007:i:4:p:1967-1998", "https://repository.upenn.edu/fnce_papers/273", "https://alphaarchitect.com/2014/06/world-cup-results-affect-stock-markets/"]},
+  {"claim": "Wins produce no corresponding (statistically significant) rise.", "sources": ["https://leeds-faculty.colorado.edu/garcia/paper91v32.pdf", "https://www.london.edu/think/football-result-markets", "https://alphaarchitect.com/2014/06/world-cup-results-affect-stock-markets/"]},
+  {"claim": "The study's subject is investor mood: Edmans: 'football was just my measure of mood'.", "sources": ["https://www.london.edu/think/football-result-markets", "https://repository.upenn.edu/fnce_papers/273"]},
+  {"claim": "Benny, the shootout, the bicycle factory and the boss's email are invented illustrations framed with 'imagine'.", "sources": []}
+ ],
+ "caption": "When a national team is knocked out of the World Cup, its home stock market falls about half a percent the next day, on average.\nThat's what a Journal of Finance study of over a thousand national-team matches found. Small companies fell hardest. Wins brought no matching rally.\nThe businesses didn't change overnight. The mood did.\n\n#investing #behavioralfinance #stockmarket #longterminvesting #worldcup\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "When Your Team Gets Knocked Out, Your Stock Market Falls Too",
+ "sources": [
+  "https://leeds-faculty.colorado.edu/garcia/paper91v32.pdf",
+  "https://econpapers.repec.org/RePEc:bla:jfinan:v:62:y:2007:i:4:p:1967-1998",
+  "https://repository.upenn.edu/fnce_papers/273",
+  "https://www.london.edu/think/football-result-markets",
+  "https://alphaarchitect.com/2014/06/world-cup-results-affect-stock-markets/"
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "slug": "2026-12-07-1743",
+ "title": "You Bought the Water",
+ "film": true,
+ "seed": 41,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (needs ~830 + 300 margin; resets 2026-12-17)",
+ "beats": [
+  {
+   "text": "Andrew Carnegie helped create America's first billion-dollar company. He took none of its stock."
+  },
+  {
+   "text": "New York, nineteen hundred."
+  },
+  {
+   "text": "At a dinner, Charles Schwab pitches one giant steel company to J. P. Morgan."
+  },
+  {
+   "text": "Carnegie scribbles his price on a slip: nearly half a billion dollars."
+  },
+  {
+   "text": "Morgan says: I accept this price."
+  },
+  {
+   "text": "Then he hails Carnegie as the world's richest man."
+  },
+  {
+   "text": "Carnegie takes his share in bonds."
+  },
+  {
+   "text": "Imagine you're Hank, a clerk buying the stock at about fifty dollars."
+  },
+  {
+   "text": "Why would the seller skip America's hottest stock?"
+  },
+  {
+   "text": "You see, lend money to a food truck, and you get paid first."
+  },
+  {
+   "text": "Own the truck, and you get whatever's left."
+  },
+  {
+   "text": "What's left? Government investigators later valued the property at about half."
+  },
+  {
+   "text": "Critics called the rest water."
+  },
+  {
+   "text": "By nineteen-oh-four, your share sells below ten dollars."
+  },
+  {
+   "text": "Carnegie's bonds kept paying.",
+   "twist": true
+  },
+  {
+   "text": "Morgan bought the steel. You bought the water.",
+   "finale": true
+  },
+  {
+   "text": "Follow. There's another true one tomorrow.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "U.S. Steel (1901) was America's first billion-dollar corporation, capitalised at about $1.4 billion.",
+   "sources": [
+    "https://journals.psu.edu/pmhb/article/download/42841/42562",
+    "https://americanheritage.com/deal-century",
+    "https://globalfinancialdata.com/united-states-steel-the-first-billion-dollar-company",
+    "https://econlife.com/2023/12/selling-u-s-steel/",
+    "https://www.ebsco.com/research-starters/history/morgan-assembles-worlds-largest-corporation"
+   ]
+  },
+  {
+   "claim": "Carnegie's personal share of the sale was paid in (5% gold) bonds of the new corporation, not stock: about $218M (Berglund 1907), ~$226M (GFD), ~$230M (American Heritage).",
+   "sources": [
+    "https://historyofeconomicthought.mcmaster.ca/berglund/USSteel.pdf",
+    "https://americanheritage.com/mckinley-era-mega-merger",
+    "https://spectator.com/article/the-rise-and-fall-of-us-steel/"
+   ]
+  },
+  {
+   "claim": "December 12, 1900, University Club, New York: Charles Schwab's after-dinner speech, aimed at J. P. Morgan seated beside him, pitched one consolidated steel company.",
+   "sources": [
+    "https://journals.psu.edu/pmhb/article/download/42841/42562",
+    "https://americanheritage.com/deal-century",
+    "https://www.ebsco.com/research-starters/history/morgan-assembles-worlds-largest-corporation"
+   ]
+  },
+  {
+   "claim": "Carnegie wrote his price on a slip/sheet of paper (in blunt pencil), $480 million (final $492M incl. partners' shares) = nearly half a billion; Morgan: 'I accept this price.'",
+   "sources": [
+    "https://americanheritage.com/deal-century",
+    "https://americanheritage.com/mckinley-era-mega-merger",
+    "https://www.ebsco.com/research-starters/history/morgan-assembles-worlds-largest-corporation",
+    "https://journals.psu.edu/pmhb/article/download/42841/42562"
+   ]
+  },
+  {
+   "claim": "Morgan congratulated Carnegie on being the richest man in the world.",
+   "sources": [
+    "https://www.ebsco.com/research-starters/history/morgan-assembles-worlds-largest-corporation",
+    "https://spectator.com/article/the-rise-and-fall-of-us-steel/"
+   ]
+  },
+  {
+   "claim": "The common stock traded around $50 after the 1901 listing (offered at 38, rose to 55).",
+   "sources": [
+    "https://globalfinancialdata.com/united-states-steel-the-first-billion-dollar-company",
+    "https://econlife.com/2023/12/selling-u-s-steel/"
+   ]
+  },
+  {
+   "claim": "The Bureau of Corporations valued the tangible property at about $682 million, about half of the $1.4 billion capitalisation.",
+   "sources": [
+    "https://www.ebsco.com/research-starters/history/morgan-assembles-worlds-largest-corporation",
+    "https://econlife.com/2023/12/selling-u-s-steel/"
+   ]
+  },
+  {
+   "claim": "Critics called it watered stock / 'full of water'.",
+   "sources": [
+    "https://journals.psu.edu/pmhb/article/download/42841/42562",
+    "https://content.time.com/time/subscriber/article/0%2C33009%2C846295%2C00.html"
+   ]
+  },
+  {
+   "claim": "By 1904 U.S. Steel common sold below $10 (Time: as low as $3; GFD: below $10).",
+   "sources": [
+    "https://globalfinancialdata.com/united-states-steel-the-first-billion-dollar-company",
+    "https://content.time.com/time/subscriber/article/0%2C33009%2C846295%2C00.html"
+   ]
+  },
+  {
+   "claim": "Bonds are paid before stockholders (bond interest from earnings before dividends; the common dividend was cut in 1903 and passed in 1904 while the 7% preferred and bond interest were covered).",
+   "sources": [
+    "https://historyofeconomicthought.mcmaster.ca/berglund/USSteel.pdf",
+    "https://americanheritage.com/mckinley-era-mega-merger"
+   ]
+  },
+  {
+   "claim": "Hank and the food truck are invented illustrations framed with 'imagine' / 'you see'.",
+   "sources": []
+  }
+ ],
+ "caption": "1901: Andrew Carnegie sold his steel empire to J. P. Morgan for nearly half a billion dollars, and U.S. Steel became America's first billion-dollar company.\nCarnegie took his share in bonds, not stock. Government investigators later valued the property at about half the paper price. By 1904 the common stock sold below $10.\nLenders get paid first. Owners get what's left.\n\n#stockmarkethistory #investing #bonds #valueinvesting #longterminvesting\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Carnegie Sold His Steel Empire to Morgan and Took Bonds, Not Stock. Then the Stock Sank",
+ "sources": [
+  "https://americanheritage.com/deal-century",
+  "https://americanheritage.com/mckinley-era-mega-merger",
+  "https://www.ebsco.com/research-starters/history/morgan-assembles-worlds-largest-corporation",
+  "https://journals.psu.edu/pmhb/article/download/42841/42562",
+  "https://historyofeconomicthought.mcmaster.ca/berglund/USSteel.pdf",
+  "https://globalfinancialdata.com/united-states-steel-the-first-billion-dollar-company",
+  "https://econlife.com/2023/12/selling-u-s-steel/",
+  "https://content.time.com/time/subscriber/article/0%2C33009%2C846295%2C00.html",
+  "https://spectator.com/article/the-rise-and-fall-of-us-steel/"
+ ]
+}

@@ -3712,5 +3712,45 @@
   "shots": 27,
   "avg_shot_s": 2.01,
   "duration_s": 54.4
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "2026-12-07-1743",
+  "title": "You Bought the Water",
+  "yt_title": "Carnegie Sold His Steel Empire to Morgan and Took Bonds, Not Stock. Then the Stock Sank",
+  "story": "U.S. Steel 1901: Schwab's University Club pitch to Morgan (12 Dec 1900); Carnegie wrote his price on a slip ($480M, 'I accept this price'); Morgan hailed him as the world's richest man; Carnegie took his share (~$218-230M) in 5% gold bonds, not stock; U.S. Steel capitalised at ~$1.4B vs ~$682M tangible property (Bureau of Corporations) = 'watered stock'; common ~$50 in 1901, below $10 by 1904; bonds kept paying. Hank (clerk) and the taco truck (lender paid first, owner gets what's left) are illustrations. Punch: Morgan bought the steel. You bought the water.",
+  "theme": "stock vs bonds / who gets paid first; overcapitalised (watered) stock",
+  "sources": [
+   "https://americanheritage.com/deal-century",
+   "https://americanheritage.com/mckinley-era-mega-merger",
+   "https://www.ebsco.com/research-starters/history/morgan-assembles-worlds-largest-corporation",
+   "https://journals.psu.edu/pmhb/article/download/42841/42562",
+   "https://historyofeconomicthought.mcmaster.ca/berglund/USSteel.pdf",
+   "https://globalfinancialdata.com/united-states-steel-the-first-billion-dollar-company",
+   "https://econlife.com/2023/12/selling-u-s-steel/",
+   "https://content.time.com/time/subscriber/article/0%2C33009%2C846295%2C00.html",
+   "https://spectator.com/article/the-rise-and-fall-of-us-steel/"
+  ],
+  "buffer": {
+   "instagram": "6b16e1f56e5e5c3966106cc0",
+   "tiktok": "6b16e1f6d9995ed1b15727c0",
+   "youtube": "6b16e1f7d9995ed1b15727f9"
+  },
+  "scheduled": "2026-12-08T16:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs: only 782 characters left this month, resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "cta": "Follow. There's another true one tomorrow.",
+  "sets": [
+   "riverside Carnegie Steel mill at dusk: brick shed with a glowing doorway, three smokestacks, a ladle tipping molten steel into a mould on frame 0 (sparks), 1901 tag",
+   "University Club banquet hall: cream plaster, gold wainscot, red carpet, long white table, hanging gold lamps, UNIVERSITY CLUB sign; Schwab pitches, Morgan seated in top hat",
+   "golf green (meadow, mountains): flag pin, golf bag; Carnegie writes $480,000,000 on a slip; later holds up a GOLD BOND; golden-hour deck chair with coins stacking (INTEREST: PAID)",
+   "Morgan's black-panelled library: marble fireplace with fire, red rug, portrait, shelves; 'I accept this price.' bubble, handshake + confetti WORLD'S RICHEST MAN",
+   "1901 Broad Street curb market (cobbles, brick/shop fronts, BROAD ST. · 1901 sign) with a chalk U.S. STEEL price board on an easel: sunny $50, sunset NEWS: CARNEGIE TAKES BONDS, stormy 1904 rain UNDER $10, golden follow shot",
+   "sunny beach taco truck (analogy): orange TACOS truck, Tito the owner, coins fly to the lender first (PAID FIRST), owner left with one coin",
+   "navy metaphor stage: a giant glass tank labelled $1.4 BILLION on a pedestal; investigators watch steel ingots fill half (REAL PROPERTY ≈ HALF), the top floods with water (WATER); tank bursts on Hank on 'water.' (SPLASH!)"
+  ],
+  "opening": "frame 0: molten steel pouring from a tipping ladle at the mill",
+  "shots": 28,
+  "avg_shot_s": 1.98
  }
 ]

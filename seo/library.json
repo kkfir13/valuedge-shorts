@@ -176,6 +176,10 @@
     {
      "date": "2026-12-06",
      "note": "Destination fix (see destination_note). No new video: this entry is still scheduled for a future slot and the next free 08:30 slot (2026-12-08) is >48 h away. No performance checkpoint due."
+    },
+    {
+     "date": "2026-12-07",
+     "note": "Run 04:52 Asia/Jerusalem: Buffer get_post/list_posts shows this post still scheduled for 2026-12-07 08:30 (not yet sent), so no new video (SEO.md 1.3 no-backlog rule). yt_slot.py next free 08:30 slot = 2026-12-08T08:30+02:00. Buffer org total 8/10 scheduled. destination already verified (2026-12-06). No performance checkpoint due (d7 = 2026-12-14)."
     }
    ]
   }

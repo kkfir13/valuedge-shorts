@@ -3640,5 +3640,42 @@
    "study:cut"
   ],
   "avg_shot_s": 1.95
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "2026-12-07-0143",
+  "title": "The Railroad That Printed Itself",
+  "story": "Erie War 1868: Vanderbilt buys Erie shares to take control; directors Drew/Fisk/Gould turn $5M of convertible bonds into 50,000 new shares and sell them to him; a judge's injunction; they flee to Taylor's Hotel, Jersey City with ~$6M in cash; the settlement returns most of Vanderbilt's money out of the Erie's own treasury (Adams: ~$9M drawn).",
+  "theme": "share dilution / printing new stock",
+  "sources": [
+   "https://www.buysidedigest.com/wp-content/uploads/2024/08/A-Chapter-of-Erie-Charles-Francis-Adam.pdf",
+   "https://erenow.org/biographies/the-first-tycoon/16.php",
+   "https://americanheritage.com/business-scandal",
+   "https://historycollection.com/blood-money-and-railroads-how-americas-most-powerful-titans-waged-the-shocking-erie-war/",
+   "https://www.wikiwand.com/en/articles/Erie_War",
+   "https://gutenberg.org/cache/epub/66148/pg66148-images.html"
+  ],
+  "buffer": {
+   "instagram": "6b15fbfaae5ec0475a7e022b",
+   "tiktok": "6b15fbfbe154bdb5d4353361",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-08T00:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs: only 782 characters left, resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "cta": "Follow for tomorrow's true market story.",
+  "sets": [
+   "Vanderbilt's oxblood Wall Street office: BUY board on the back wall, desk with a cash stack that slams down on frame 0, share certificates raining onto him, night version with a heap of certificates",
+   "prairie railway line: green ERIE locomotive with a red cab whose funnel spews share certificates instead of smoke; little wooden station platform with an ERIE RAILWAY sign (golden, Patient Pete with his one share; follow shot)",
+   "Erie boardroom: navy wallpaper, long green-baize table, three directors, a brass BONDS IN / SHARES OUT machine spraying certificates, an ERIE TREASURY chest whose bags fly to the Commodore; danger-red empty chest",
+   "courtroom with book walls, tall bench, wigged judge, gavel bang STOP!",
+   "foggy night Hudson: dock, moored ship, rowboat with cash bales and the three directors",
+   "Taylor's Hotel, Jersey City at night: brick, yellow doors, gas lamps, pyramid of cash bales with Fisk on top",
+   "neon pizzeria sidewalk (analogy): PIZZA bulb sign, checkered round table, pizza cut 8 then 16, Pete with a skinny slice",
+   "green stage (metaphor): giant ERIE RAILWAY pie whose cuts multiply; Pete's slice eaten from both sides (CHOMP!)"
+  ],
+  "shots": 26,
+  "avg_shot_s": 1.98,
+  "duration_s": 51.6
  }
 ]

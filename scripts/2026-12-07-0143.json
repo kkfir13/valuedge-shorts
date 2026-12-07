@@ -1,0 +1,46 @@
+{
+ "slug": "2026-12-07-0143",
+ "title": "The Railroad That Printed Itself",
+ "film": true,
+ "seed": 17,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs had only 782 characters left this month (needs ~850 + 300 margin; resets 2026-12-17)",
+ "beats": [
+  {"text": "One of America's richest men tried to buy a railroad. It printed more of itself."},
+  {"text": "New York, eighteen sixty-eight. You're Cornelius Vanderbilt, the Commodore."},
+  {"text": "You want the Erie Railway, so you buy every share."},
+  {"text": "So the directors turn bonds into fifty thousand brand-new shares."},
+  {"text": "And sell them straight to you."},
+  {"text": "A judge says stop. So they flee to a Jersey City hotel with six million dollars in cash."},
+  {"text": "How do you buy a company that can print itself?"},
+  {"text": "You see, a share is a slice of a pie."},
+  {"text": "Cut the pizza into sixteen slices, not eight. Every slice gets thinner."},
+  {"text": "Same pie. Smaller bites."},
+  {"text": "In the end, the Commodore gets most of his money back."},
+  {"text": "Now imagine Patient Pete, a quiet Erie shareholder."},
+  {"text": "That deal was paid from the Erie's own treasury.", "twist": true},
+  {"text": "Pete's slice paid for both sides of the war.", "finale": true},
+  {"text": "Follow for tomorrow's true market story.", "cta": true}
+ ],
+ "facts": [
+  {"claim": "In 1868 Cornelius Vanderbilt ('the Commodore') tried to gain control of the Erie Railway by buying its shares (the Erie War).", "sources": ["https://erenow.org/biographies/the-first-tycoon/16.php", "https://americanheritage.com/business-scandal", "https://www.wikiwand.com/en/articles/Erie_War"]},
+  {"claim": "Vanderbilt was one of the richest men in America.", "sources": ["https://americanheritage.com/business-scandal", "https://erenow.org/biographies/the-first-tycoon/16.php"]},
+  {"claim": "Erie directors (Drew, Fisk, Gould) issued $5 million of convertible bonds, exchanged for 50,000 new shares that were thrown on the market to Vanderbilt's buyers.", "sources": ["https://www.buysidedigest.com/wp-content/uploads/2024/08/A-Chapter-of-Erie-Charles-Francis-Adam.pdf", "https://historycollection.com/blood-money-and-railroads-how-americas-most-powerful-titans-waged-the-shocking-erie-war/", "https://erenow.org/biographies/the-first-tycoon/16.php"]},
+  {"claim": "Judge George G. Barnard's injunction/court orders; the directors fled across the Hudson to Jersey City, headquartering at Taylor's Hotel ('Fort Taylor').", "sources": ["https://erenow.org/biographies/the-first-tycoon/16.php", "https://historycollection.com/blood-money-and-railroads-how-americas-most-powerful-titans-waged-the-shocking-erie-war/"]},
+  {"claim": "They carried about six million dollars in cash/greenbacks (Adams: 'six millions of dollars in greenbacks'; American Heritage: 'six million dollars—in cash').", "sources": ["https://www.buysidedigest.com/wp-content/uploads/2024/08/A-Chapter-of-Erie-Charles-Francis-Adam.pdf", "https://americanheritage.com/business-scandal"]},
+  {"claim": "Vanderbilt settled and got most of his money back (Gould 'returned most of the money'; Vanderbilt 'settled for getting his money back').", "sources": ["https://www.wikiwand.com/en/articles/Erie_War", "https://americanheritage.com/business-scandal", "https://erenow.org/biographies/the-first-tycoon/16.php"]},
+  {"claim": "The settlement was paid out of the Erie company's own treasury (Adams: some $9,000,000 in cash drawn from the treasury; Stiles: the Erie bought 50,000 shares back from Vanderbilt at 70 for $3.5 million; 'Poor Erie had to foot the bill').", "sources": ["https://www.buysidedigest.com/wp-content/uploads/2024/08/A-Chapter-of-Erie-Charles-Francis-Adam.pdf", "https://erenow.org/biographies/the-first-tycoon/16.php", "https://gutenberg.org/cache/epub/66148/pg66148-images.html"]},
+  {"claim": "Patient Pete is an invented illustrative small shareholder, framed with 'imagine'.", "sources": []}
+ ],
+ "caption": "1868: Cornelius Vanderbilt tried to buy control of the Erie Railway, share by share.\nThe directors answered by turning bonds into fifty thousand new shares and selling them to him. Then they fled to Jersey City with about six million dollars in cash.\nThe peace deal was paid from the Erie's own treasury.\n\n#stockmarkethistory #dilution #investing #longterminvesting #valueinvesting\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Vanderbilt Tried to Buy a Railroad. It Printed More Shares.",
+ "sources": [
+  "https://www.buysidedigest.com/wp-content/uploads/2024/08/A-Chapter-of-Erie-Charles-Francis-Adam.pdf",
+  "https://erenow.org/biographies/the-first-tycoon/16.php",
+  "https://americanheritage.com/business-scandal",
+  "https://historycollection.com/blood-money-and-railroads-how-americas-most-powerful-titans-waged-the-shocking-erie-war/",
+  "https://www.wikiwand.com/en/articles/Erie_War",
+  "https://gutenberg.org/cache/epub/66148/pg66148-images.html"
+ ]
+}

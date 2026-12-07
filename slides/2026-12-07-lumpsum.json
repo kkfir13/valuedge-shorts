@@ -1,0 +1,77 @@
+{
+ "slug": "2026-12-07-lumpsum",
+ "title": "All at once, or bit by bit? 50 years of data on lump sum vs. cost averaging",
+ "film": "films/slides/2026-12-07-lumpsum.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "format": "myth vs. data",
+ "slides": [
+  {
+   "text": "all at once,\nor bit by bit?\n50 years of data picked a side"
+  },
+  {
+   "text": "all at once won\nabout 2 times out of 3"
+  },
+  {
+   "text": "why? markets mostly rose,\nand waiting cash sat out"
+  },
+  {
+   "text": "drip it in slower,\nand it lost even more often"
+  },
+  {
+   "text": "the other third?\nbit by bit won when\nmarkets fell right after"
+  },
+  {
+   "text": "be honest:\nall at once or bit by bit?"
+  }
+ ],
+ "caption": "Lump sum vs. dollar-cost averaging: investing all at once beat spreading it out about two-thirds of the time (Vanguard, global stocks 1976-2026: 67% of one-year periods vs. a 3-month split; 68% in its 2023 study). A 6-month split lost more often than a 3-month one, and cost averaging came out ahead mainly when markets fell soon after the start.\nPast data, not a guarantee; one-year comparisons, all-stock portfolio, uninvested cash earning 0%.\nBe honest: all at once or bit by bit?\n\n#dollarcostaveraging #lumpsum #longterminvesting\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "Lump sum vs dollar-cost averaging: all at once won about 2 times in 3",
+ "hook_alternatives": [
+  "you get $100,000 to invest.\nall at once or bit by bit?",
+  "dollar-cost averaging feels safer.\n50 years of data disagree",
+  "\"i'll ease in slowly.\"\nwhat 50 years of data say",
+  "all in today, or a bit each month?\nthe data has an answer",
+  "the safest-feeling way to invest\nlost 2 times out of 3",
+  "drip it in or dump it in?\nvanguard ran 50 years of data",
+  "waiting for a better entry point\ncost you more often than not"
+ ],
+ "facts": [
+  {
+   "claim": "Investing all at once (lump sum) beat cost averaging about two-thirds of the time (Vanguard 2026: 67%, MSCI World 1976-2026, 590 rolling one-year windows, all-equity, lump sum vs. 3-month split, uninvested cash at 0%); '50 years of data' = 1976-2026",
+   "sources": [
+    "https://corporate.vanguard.com/content/dam/corp/research/pdf/lump_sum_vs_cost_averaging.pdf (Vanguard research, Dec 2026, Finlay & Zorn, 'Lump-sum versus cost averaging: Don't let the decision become the cost': 'money invested all at once outperformed cost-averaging strategies about two-thirds of the time (67%)'; MSCI World 1976 to 2026, 590 rolling windows)",
+    "https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf (Vanguard, Feb 2023, Finlay & Zorn: 'outperforming 68% of the time', MSCI World 1976-2022; 'roughly two-thirds of the time')",
+    "https://benefitspro.com/2012/10/31/lump-sum-investing-vs-dollar-cost-averaging (BenefitsPro, 31 Oct 2012, on Vanguard's 2012 study: 'Lump-sum investing outperforms dollar-cost averaging two-thirds of the time')",
+    "https://monevator.com/lump-sum-investing-versus-drip-feeding/ (Monevator: lump sum beat drip-feeding about two-thirds of the time in the US and UK, per Vanguard)",
+    "https://ofdollarsanddata.com/lump-sum-investing/ (Nick Maggiulli, 19 Feb 2019: Vanguard found 68%; his own 60/40 test 1960-2018 'strikingly similar')"
+   ]
+  },
+  {
+   "claim": "Why: money waiting in cash misses the market's usual rise (lost risk premium); markets rose more often than not",
+   "sources": [
+    "Vanguard 2023 (above): 'This relationship is easily explained by lost risk premium'; 'The months spent partly in cash represent lost risk premium'",
+    "ofdollarsanddata.com (above): lump sum usually wins because markets generally rise over time; 'DCA beats Lump Sum when buying into a falling market'"
+   ]
+  },
+  {
+   "claim": "Spreading the money over a longer period lost more often (U.S.: lump sum won 66.4% vs. a 3-month split and 72.4% vs. a 6-month split; 12-month DCA lost 80% of the time in a 60/40 test, 5-year 95%)",
+   "sources": [
+    "Vanguard Dec 2026 (above), hit-ratio table: U.S. 1979-2026 66.4% (3-month) vs 72.4% (6-month); U.K. 65.9% vs 71.0%; Australia 64.2% vs 70.6%",
+    "ofdollarsanddata.com (above): 12-month DCA, 60/40, 1960-2018: 'DCA underperforms Lump Sum 80% of the time'; 5-year DCA: 95%",
+    "Vanguard 2023 (above): 'the six-month CA strategy yields $1,491 less than the LS strategy' vs $504 less for three months"
+   ]
+  },
+  {
+   "claim": "In the remaining roughly one-third, cost averaging won, mainly when markets fell soon after the start",
+   "sources": [
+    "Vanguard Dec 2026 (above): 'lump-sum investing outperforms in all but the worst outcomes'; from the March 2000 and October 2007 peaks 'cost averaging finished ahead of a lump sum in each'",
+    "Vanguard 2023 (above): 'the CA period can safeguard in extreme down markets but hinders portfolio growth in the best up markets'",
+    "ofdollarsanddata.com (above): 'DCA beats Lump Sum when buying into a falling market'",
+    "monevator.com (above): drip-feeding wins when the market falls during the installment period"
+   ]
+  }
+ ]
+}

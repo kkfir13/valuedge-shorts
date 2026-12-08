@@ -1,0 +1,94 @@
+{
+ "slug": "2026-12-08-templeton",
+ "title": "1939: John Templeton borrowed $10,000 to buy 104 stocks under $1",
+ "film": "films/slides/2026-12-08-templeton.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "format": "step story",
+ "slides": [
+  {
+   "text": "1939, war in europe.\nhe borrowed $10,000\nfor stocks under $1",
+   "position": "top"
+  },
+  {
+   "text": "john templeton, 26.\n100 shares each\nof stocks at $1 or less",
+   "position": "top"
+  },
+  {
+   "text": "104 companies.\n34 already bankrupt",
+   "position": "top"
+  },
+  {
+   "text": "then he held on\nfor a few years",
+   "position": "top"
+  },
+  {
+   "text": "only 4 went to zero.\nbig profits on\nthe other 100",
+   "position": "top"
+  },
+  {
+   "text": "be honest:\nwould you have\nbought in 1939?",
+   "position": "top"
+  }
+ ],
+ "caption": "How John Templeton bought 104 stocks under $1 in 1939: as war broke out in Europe, the 26-year-old borrowed $10,000 and bought 100 shares each of 104 companies selling at $1 a share or less, 34 of them in bankruptcy. A few years later only four had turned out worthless, and he made large profits on the other 100.\nAs reported in his 2008 obituaries and by the Templeton Foundation; his exact sale proceeds are not given there. Bought with borrowed money: history, not a plan to copy.\nBe honest: would you have bought in 1939?\n\n#johntempleton #valueinvesting #stockmarkethistory\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "John Templeton 1939: borrowed $10,000, bought 104 stocks under $1",
+ "hook_alternatives": [
+  "34 of the companies he bought\nwere already bankrupt",
+  "he bought 104 stocks\nnobody wanted. in 1939",
+  "war, panic, $1 stocks.\nwhat a 26-year-old did in 1939",
+  "the week war broke out,\nhe went shopping for stocks",
+  "he borrowed $10,000\nto buy every stock under $1",
+  "everyone was selling in 1939.\none 26-year-old was buying",
+  "\"100 shares of everything\nunder $1, please\""
+ ],
+ "facts": [
+  {
+   "claim": "In 1939, when war began in Europe, Templeton (born 29 Nov 1912, so 26) borrowed $10,000",
+   "sources": [
+    "https://www.startribune.com/legendary-investor-templeton-dead-at-95/24090479/ (AP obituary, 9 Jul 2008: 'In 1939, the 26-year-old investor borrowed $10,000 and bought 100 shares each in 104 companies')",
+    "https://www.irishtimes.com/news/investment-guru-once-dubbed-the-greatest-global-stock-picker-1.944579 (Irish Times obituary 2008: born 29 Nov 1912; borrowed $10,000 when Hitler invaded Poland in 1939)",
+    "https://www.templeton.org/?p=87638 (Templeton Foundation: 'When war began in Europe in 1939, he borrowed money to buy 100 shares each in 104 companies')"
+   ]
+  },
+  {
+   "claim": "He bought 100 shares each of 104 companies selling at $1 a share or less",
+   "sources": [
+    "Star Tribune/AP 2008 (above): '104 companies that were selling at $1 a share or less'",
+    "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter (Morningstar: '100 shares each in 104 companies selling at $1 per share or less')",
+    "https://www.fool.com/investing/how-to-invest/famous-investors/john-templeton (Motley Fool: 100 shares in 104 companies trading for less than $1 on the NYSE)",
+    "https://247wallst.com/investing/2026/10/03/in-1939-as-war-broke-out-in-europe-he-told-his-broker-buy-me-100-of-everything-below-1-a-share-over-the-next-7-decades-john-templetons-philosophy-that-the-time-of-maximum-pessimism-is-t/ (24/7 Wall St: order 'everything below $1 a share', 104 companies)"
+   ]
+  },
+  {
+   "claim": "34 of the 104 companies were in bankruptcy",
+   "sources": [
+    "Templeton Foundation (above): 'including 34 companies that were in bankruptcy'",
+    "Morningstar (above): 'including 34 companies that were in bankruptcy'",
+    "Motley Fool (above): 'including 34 that were in bankruptcy'"
+   ]
+  },
+  {
+   "claim": "He held them a few years (average about four)",
+   "sources": [
+    "Star Tribune/AP 2008 (above): 'A few years later, he made large profits'",
+    "Morningstar (above): sold 'a few years later'",
+    "Motley Fool (above): 'average holding period of four years'"
+   ]
+  },
+  {
+   "claim": "Only four turned out worthless; large profits on the other 100",
+   "sources": [
+    "Star Tribune/AP 2008 (above): 'he made large profits on 100 of the companies; four turned out to be worthless'",
+    "Templeton Foundation (above): 'Only four turned out to be worthless, and he turned large profits on the others'",
+    "Irish Times 2008 (above): all but four of the stocks made a profit"
+   ]
+  }
+ ],
+ "dropped": [
+  "$40,000 sale price four years later (only 24/7 Wall St citing kingswell.io; Motley Fool's 'around 400%' does not match exactly)",
+  "lender = his former boss (one source only)"
+ ]
+}

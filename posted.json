@@ -3752,5 +3752,42 @@
   "opening": "frame 0: molten steel pouring from a tipping ladle at the mill",
   "shots": 28,
   "avg_shot_s": 1.98
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "2026-12-08-0143",
+  "title": "The Machines Came Back",
+  "yt_title": "1961's Hottest Stock Sold Bowling Machines on Credit. Then It Had to Take the Alleys Back",
+  "story": "1961 bowling boom: the automatic pinsetter made bowling a national rage; Brunswick sold pinsetters to alley owners on credit (installment plan); sales $33M (1954) -> $422M (1961); boom ended 1962 (overbuilding), stock $75 (1961) -> $13 (1962); owners couldn't pay, repossessions, Brunswick took over 100+ bowling centers (131 by 1964). Lenny and the lemonade stand are illustrations. Punch: Brunswick hadn't really sold those machines. It had lent them. Strike on 'them.'",
+  "theme": "sales on credit / vendor financing: record revenue that isn't cash",
+  "sources": [
+   "https://www.brunswick.com/our-company/our-history",
+   "https://americanbusinesshistory.org/billiards-bowling-and-boating-175-years-of-brunswick/",
+   "https://www.law.cornell.edu/supremecourt/text/429/477",
+   "https://money.cnn.com/magazines/fsb/fsb_archive/2003/04/01/341001/",
+   "https://www.encyclopedia.com/books/politics-and-business-magazines/brunswick-corporation",
+   "https://time.com/archive/6871495/wall-street-one-hectic-week",
+   "https://time.com/archive/6621625/corporations-the-automatic-pin-boy"
+  ],
+  "buffer": {
+   "instagram": "6b175474b97aa26dc90e878a",
+   "tiktok": "6b17547500ca2cb88c406c89",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-09T00:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs: only 782 characters left, resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "cta": "Follow. Tomorrow's story is even stranger.",
+  "sets": [
+   "1961 bowling alley LENNY'S LANES: teal panel walls, orange-and-cream striped masking unit with lane numbers, five maple lanes with pins, orange carpet; ball rolls down lane 3 and STRIKE on frame 0; day, night (empty) and warm follow shot",
+   "pinsetter room behind the pins: brick factory, metal frame, orange PINSETTER housing, a deck lowering ten pins, spinning gears",
+   "1961 suburban strip of rival bowling alleys (BOWL, BOWL-A-RAMA, STRIKE) with Lenny's bulb sign, GRAND OPENING sign, pastel cars; dusk, neon, night with CLOSED tags, storm with a TAKEN BACK banner",
+   "company's sunny glass HQ: SALES 1954 -> 1961 green 3D bar chart, wall map ALLEYS WE OWN filling with dots, keys",
+   "broker's office: blue wallpaper, BRUNSWICK price board green line up / red crash $75 -> $13, office and storm light",
+   "sunny meadow lemonade stand (analogy): LEMONADE 25c, Penny lends Tommy the quarter",
+   "plum metaphor stage: gold SALES tower shooting up with IOU slips falling, empty glass CASH box ($0)"
+  ],
+  "shots": 27,
+  "avg_shot_s": 2.08
  }
 ]

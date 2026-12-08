@@ -1,0 +1,122 @@
+{
+ "slug": "2026-12-08-0143",
+ "title": "The Machines Came Back",
+ "film": true,
+ "seed": 43,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~800 + 300 margin needed; resets 2026-12-17)",
+ "beats": [
+  {
+   "text": "In nineteen sixty-one, America's hottest stock made bowling machines."
+  },
+  {
+   "text": "A machine set up the pins by itself, and America went bowling."
+  },
+  {
+   "text": "Imagine you're Lenny, opening a shiny new alley."
+  },
+  {
+   "text": "Brunswick sells you the pinsetters, pay later, a little each month."
+  },
+  {
+   "text": "Sales jump from thirty-three million dollars to four hundred twenty-two million."
+  },
+  {
+   "text": "Your town gets more lanes than people free on Tuesday night."
+  },
+  {
+   "text": "In nineteen sixty-two, the stock falls from seventy-five dollars to thirteen."
+  },
+  {
+   "text": "Record sales. So why the crash?"
+  },
+  {
+   "text": "You see, picture a lemonade stand that lends each customer the quarter."
+  },
+  {
+   "text": "Booming sales. Empty cash box."
+  },
+  {
+   "text": "Then the bowlers stop coming. Lenny can't pay, and neither can alley after alley."
+  },
+  {
+   "text": "Brunswick takes back the machines, then whole bowling centers."
+  },
+  {
+   "text": "Soon it owns over a hundred bowling alleys.",
+   "twist": true
+  },
+  {
+   "text": "Brunswick hadn't really sold those machines. It had lent them.",
+   "finale": true
+  },
+  {
+   "text": "Follow. Tomorrow's story is even stranger.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The automatic pinsetter's success made bowling a national rage in the late 1950s and sent Brunswick's stock soaring (AMF's pinspotter, the 'automatic pin boy', came first).",
+   "sources": [
+    "https://www.brunswick.com/our-company/our-history",
+    "https://americanbusinesshistory.org/billiards-bowling-and-boating-175-years-of-brunswick/",
+    "https://time.com/archive/6621625/corporations-the-automatic-pin-boy",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/brunswick-corporation"
+   ]
+  },
+  {
+   "claim": "Brunswick sold its pinsetters to alley owners on credit / the installment plan (AMF leased its machines).",
+   "sources": [
+    "https://money.cnn.com/magazines/fsb/fsb_archive/2003/04/01/341001/",
+    "https://www.law.cornell.edu/supremecourt/text/429/477",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/brunswick-corporation"
+   ]
+  },
+  {
+   "claim": "Brunswick's sales rose from $33 million in 1954 to $422 million in 1961.",
+   "sources": [
+    "https://americanbusinesshistory.org/billiards-bowling-and-boating-175-years-of-brunswick/",
+    "https://money.cnn.com/magazines/fsb/fsb_archive/2003/04/01/341001/",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/brunswick-corporation"
+   ]
+  },
+  {
+   "claim": "The bowling boom ended in 1962; Brunswick's stock fell from $75 in 1961 to $13 in 1962 (Time, June 1, 1962: Brunswick and AMF at half or less of their 1961 highs).",
+   "sources": [
+    "https://www.brunswick.com/our-company/our-history",
+    "https://americanbusinesshistory.org/billiards-bowling-and-boating-175-years-of-brunswick/",
+    "https://time.com/archive/6871495/wall-street-one-hectic-week"
+   ]
+  },
+  {
+   "claim": "Overbuilding / market saturation in 1962; alley owners couldn't pay for pinsetters bought on credit; repossessions rose sharply (300 pinsetters in 1961 to 5,996 in 1965).",
+   "sources": [
+    "https://money.cnn.com/magazines/fsb/fsb_archive/2003/04/01/341001/",
+    "https://americanbusinesshistory.org/billiards-bowling-and-boating-175-years-of-brunswick/",
+    "https://www.law.cornell.edu/supremecourt/text/429/477",
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/brunswick-corporation"
+   ]
+  },
+  {
+   "claim": "Brunswick ended up owning defaulting bowling centers: took possession of 131 centers as payment for equipment in 1964 (company history); acquired 222 centers (Supreme Court, Brunswick v. Pueblo Bowl-O-Mat, 1977).",
+   "sources": [
+    "https://www.brunswick.com/our-company/our-history",
+    "https://www.law.cornell.edu/supremecourt/text/429/477"
+   ]
+  }
+ ],
+ "illustrative": "Lenny, his twenty-lane alley, his town and the lemonade stand are invented illustrations ('Imagine you're Lenny', 'picture a lemonade stand').",
+ "caption": "1961: the hottest stock in America made bowling machines. Brunswick sold its automatic pinsetters to alley owners on credit, and sales rose from $33 million to $422 million in seven years.\nThen America ran out of bowlers. The owners couldn't pay, the stock fell from $75 to $13, and Brunswick ended up owning more than a hundred alleys.\nA sale on credit isn't cash yet.\n\n#stockmarkethistory #investing #valueinvesting #longterminvesting #bubbles\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1961's Hottest Stock Sold Bowling Machines on Credit. Then It Had to Take the Alleys Back",
+ "sources": [
+  "https://www.brunswick.com/our-company/our-history",
+  "https://americanbusinesshistory.org/billiards-bowling-and-boating-175-years-of-brunswick/",
+  "https://www.law.cornell.edu/supremecourt/text/429/477",
+  "https://money.cnn.com/magazines/fsb/fsb_archive/2003/04/01/341001/",
+  "https://www.encyclopedia.com/books/politics-and-business-magazines/brunswick-corporation",
+  "https://time.com/archive/6871495/wall-street-one-hectic-week",
+  "https://time.com/archive/6621625/corporations-the-automatic-pin-boy"
+ ]
+}

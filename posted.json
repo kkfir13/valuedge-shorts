@@ -3789,5 +3789,48 @@
   ],
   "shots": 27,
   "avg_shot_s": 2.08
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "2026-12-08-0943",
+  "title": "The Deck Never Charged a Fee",
+  "yt_title": "1932: Wall Street's Forecasters vs. a Shuffled Deck of Cards. The Cards Won",
+  "story": "Alfred Cowles 3rd (Colorado Springs investment service) dropped his own forecasting after the 1929 crash and tested ~7,500 recommendations of 16 services, 24 publications (1928-32) and W. P. Hamilton's 90 calls (45 right/45 wrong) against card-drawn random forecasters; read 31 Dec 1932, Econometrica 1933",
+  "theme": "market forecasters vs pure chance",
+  "sources": [
+   "https://economics.yale.edu/sites/default/files/2022-08/cowles-forecasters33.pdf",
+   "https://cowles.yale.edu/archives/people/cowles",
+   "https://www.coloradocollege.edu/academics/dept/mathcs/dept-history/topics/cowles.html",
+   "https://faculty1.coloradocollege.edu/~bloevy/CCReader/CC-Reader-012-Kapuria-Foreman-Cowles.pdf",
+   "https://novelinvestor.com/seeking-the-elusive-market-oracle/?nb=1",
+   "https://www.indexologyblog.com/2013/12/19/eighty-one-years-later/",
+   "https://psmag.com/?p=36174",
+   "https://en.wikipedia.org/wiki/Alfred_Cowles"
+  ],
+  "buffer": {
+   "instagram": "6b17be51c8c88b0e286581fc",
+   "tiktok": "6b17be51c8c88b0e28658236",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-09T08:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs: only 782 characters left, resets 2026-12-17)",
+  "video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-08/2026-12-08-0943.mp4",
+  "mode": "film",
+  "era": "1928-1932",
+  "duration": 57.3,
+  "cta": "Follow, and tomorrow I'll tell you another one.",
+  "sets": [
+   "burgundy New Year's Eve 1932 meeting hall: green-felt card table with three top-hatted experts, chalk EXPERTS vs CARDS scoreboard under a RESULTS cover, gold garlands, lectern; an ace flies across the hall and slaps the felt on frame 0; giant card slams down FREE! on the punch line",
+   "snowy Colorado Springs street (brick/victorian, cobbles, white peaks) with the COWLES & CO. storefront",
+   "Cowles's blue-wallpaper office: desk sign FORECASTS flips to CLOSED, CRASH! paper in storm light, tip sheets raining onto the desk, lamplit night, golden follow shot",
+   "records room with book walls: 7,500 TIPS counter, wall of 16 tip-sheet mastheads, 24-magazine tower",
+   "1920s newspaper EDITOR's office: typewriter, editorials flying, balance scale 45 RIGHT / 45 WRONG",
+   "sunny fairground coin-toss crowd under a striped tent (analogy): Lucky Lou's five heads, Tip-Sheet Ted 'A genius!'",
+   "teal metaphor stage: five cardboard fake forecasters at numbered podiums fed BUY/SELL/HOLD cards from a giant cascading deck"
+  ],
+  "shots": 26,
+  "avg_shot_s": 2.2,
+  "lufs": "-14.5"
  }
 ]

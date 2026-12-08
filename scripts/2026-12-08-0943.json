@@ -1,0 +1,152 @@
+{
+ "slug": "2026-12-08-0943",
+ "title": "The Deck Never Charged a Fee",
+ "film": true,
+ "seed": 943,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~790 + 300 margin needed; resets 2026-12-17)",
+ "illustrative": "Tip-Sheet Ted, the coin-flip contest and the shapes of the scenes are invented illustrations ('You see, picture...'); Cowles's office, study numbers and the card draws are documented.",
+ "beats": [
+  {
+   "text": "Wall Street's experts once lost to a shuffled deck of cards."
+  },
+  {
+   "text": "Imagine you're Alfred Cowles, running an investment service in Colorado Springs."
+  },
+  {
+   "text": "After the crash of twenty-nine, you shut down your own forecasts."
+  },
+  {
+   "text": "Then you collect everyone else's."
+  },
+  {
+   "text": "Seven thousand five hundred tips from sixteen advisory services."
+  },
+  {
+   "text": "Twenty-four financial publications."
+  },
+  {
+   "text": "Wall Street Journal editor William Hamilton: ninety calls."
+  },
+  {
+   "text": "Forty-five right. Forty-five wrong."
+  },
+  {
+   "text": "So were the winners skilled, or lucky?"
+  },
+  {
+   "text": "You see, picture a hundred people flipping coins."
+  },
+  {
+   "text": "Someone flips five heads straight. Tip-Sheet Ted calls him a genius."
+  },
+  {
+   "text": "So you build fake forecasters."
+  },
+  {
+   "text": "You shuffle numbered cards and draw their bets at random."
+  },
+  {
+   "text": "On New Year's Eve, nineteen thirty-two, you reveal the results."
+  },
+  {
+   "text": "The shuffled cards beat the publications.",
+   "twist": true
+  },
+  {
+   "text": "The best experts? No better than luck. The deck just never charged a fee.",
+   "finale": true
+  },
+  {
+   "text": "Follow, and tomorrow I'll tell you another one.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Alfred Cowles 3rd (1891-1984) headed an investment service / Cowles and Company in Colorado Springs",
+   "sources": [
+    "https://www.coloradocollege.edu/academics/dept/mathcs/dept-history/topics/cowles.html",
+    "https://faculty1.coloradocollege.edu/~bloevy/CCReader/CC-Reader-012-Kapuria-Foreman-Cowles.pdf",
+    "https://en.wikipedia.org/wiki/Alfred_Cowles",
+    "https://cowles.yale.edu/archives/people/cowles"
+   ]
+  },
+  {
+   "claim": "After the 1929 crash and the widespread failure of forecasts, he discontinued his own forecasting service (Wikipedia: closed his market-forecast newsletter in 1931, telling subscribers he did not know enough to predict)",
+   "sources": [
+    "https://faculty1.coloradocollege.edu/~bloevy/CCReader/CC-Reader-012-Kapuria-Foreman-Cowles.pdf",
+    "https://en.wikipedia.org/wiki/Alfred_Cowles",
+    "https://www.coloradocollege.edu/academics/dept/mathcs/dept-history/topics/cowles.html"
+   ]
+  },
+  {
+   "claim": "He studied about 7,500 recommendations of 16 financial services (Jan 1928 - July 1932)",
+   "sources": [
+    "https://economics.yale.edu/sites/default/files/2022-08/cowles-forecasters33.pdf",
+    "https://novelinvestor.com/seeking-the-elusive-market-oracle/?nb=1",
+    "https://www.indexologyblog.com/2013/12/19/eighty-one-years-later/"
+   ]
+  },
+  {
+   "claim": "And the forecasts of 24 financial publications, Jan 1928 - June 1932 (about four and a half years)",
+   "sources": [
+    "https://economics.yale.edu/sites/default/files/2022-08/cowles-forecasters33.pdf",
+    "https://novelinvestor.com/seeking-the-elusive-market-oracle/?nb=1",
+    "https://faculty1.coloradocollege.edu/~bloevy/CCReader/CC-Reader-012-Kapuria-Foreman-Cowles.pdf",
+    "https://psmag.com/?p=36174"
+   ]
+  },
+  {
+   "claim": "William Peter Hamilton (Wall Street Journal editorials, Dow Theory) made 90 changes of position over 26 years: 45 right, 45 wrong",
+   "sources": [
+    "https://economics.yale.edu/sites/default/files/2022-08/cowles-forecasters33.pdf",
+    "https://novelinvestor.com/seeking-the-elusive-market-oracle/?nb=1",
+    "https://econwpa.ub.uni-muenchen.de/econ-wp/get/papers/0412/0412009.pdf"
+   ]
+  },
+  {
+   "claim": "Cowles built random forecasting records by shuffling and drawing numbered cards (dates of changes) and a deck of policy cards",
+   "sources": [
+    "https://economics.yale.edu/sites/default/files/2022-08/cowles-forecasters33.pdf",
+    "https://psmag.com/?p=36174"
+   ]
+  },
+  {
+   "claim": "The paper was read on December 31, 1932 at a joint meeting of the Econometric Society and the American Statistical Association (Cincinnati); printed in Econometrica July 1933",
+   "sources": [
+    "https://cowles.yale.edu/archives/people/cowles",
+    "https://www.indexologyblog.com/2013/12/19/eighty-one-years-later/"
+   ]
+  },
+  {
+   "claim": "The 24 publications as a group did worse than the random (card-drawn) records; shuffling cards gave a better record than the professionals",
+   "sources": [
+    "https://economics.yale.edu/sites/default/files/2022-08/cowles-forecasters33.pdf",
+    "https://psmag.com/?p=36174"
+   ]
+  },
+  {
+   "claim": "The best records were little if any better than pure chance / could not be attributed to skill",
+   "sources": [
+    "https://economics.yale.edu/sites/default/files/2022-08/cowles-forecasters33.pdf",
+    "https://novelinvestor.com/seeking-the-elusive-market-oracle/?nb=1",
+    "https://www.indexologyblog.com/2013/12/19/eighty-one-years-later/",
+    "https://faculty1.coloradocollege.edu/~bloevy/CCReader/CC-Reader-012-Kapuria-Foreman-Cowles.pdf"
+   ]
+  }
+ ],
+ "caption": "1932: after the crash, Alfred Cowles shut down his own market-forecast service and tested everyone else's instead: about 7,500 tips from 16 advisory services, 24 financial publications, and Wall Street Journal editor William Hamilton's 90 market calls (45 right, 45 wrong).\nThen he built fake forecasters from shuffled cards. The cards beat the publications, and the best experts were no better than luck.\n\n#stockmarkethistory #investing #valueinvesting #longterminvesting #marketforecasts\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1932: Wall Street's Forecasters vs. a Shuffled Deck of Cards. The Cards Won",
+ "sources": [
+  "https://economics.yale.edu/sites/default/files/2022-08/cowles-forecasters33.pdf",
+  "https://cowles.yale.edu/archives/people/cowles",
+  "https://www.coloradocollege.edu/academics/dept/mathcs/dept-history/topics/cowles.html",
+  "https://faculty1.coloradocollege.edu/~bloevy/CCReader/CC-Reader-012-Kapuria-Foreman-Cowles.pdf",
+  "https://novelinvestor.com/seeking-the-elusive-market-oracle/?nb=1",
+  "https://www.indexologyblog.com/2013/12/19/eighty-one-years-later/",
+  "https://psmag.com/?p=36174",
+  "https://en.wikipedia.org/wiki/Alfred_Cowles"
+ ]
+}

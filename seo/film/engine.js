@@ -99,7 +99,8 @@
     const xs = d.closes, n = xs.length, lo = Math.min(...xs, d.fv) - 4, hi = Math.max(...xs, d.fv) + 4;
     const cw = 1500, ch = 430, X = (i) => (i / (n - 1)) * cw, Y = (v) => ch - ((v - lo) / (hi - lo)) * ch;
     let path = ""; xs.forEach((v, i) => path += (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1));
-    const ticks = []; for (let v = Math.ceil(lo / 10) * 10; v <= hi; v += 10) ticks.push(v);
+    const tstep = [10, 20, 25, 50, 100, 200, 250, 500, 1000].find((k) => (hi - lo) / k <= 8) || 1000;
+    const ticks = []; for (let v = Math.ceil(lo / tstep) * tstep; v <= hi; v += tstep) ticks.push(v);
     const el = $(`<div class="scene"><div class="cam">${head(d)}<div class="chartbox"><svg width="${cw + 120}" height="${ch + 50}" viewBox="-80 -10 ${cw + 120} ${ch + 50}">
       ${ticks.map((v) => `<line x1="0" x2="${cw}" y1="${Y(v)}" y2="${Y(v)}" class="grid"/><text x="-16" y="${Y(v) + 8}" class="tick" text-anchor="end">$${v}</text>`).join("")}
       <text x="0" y="${ch + 40}" class="tick">${esc(d.from_label)}</text><text x="${cw}" y="${ch + 40}" class="tick" text-anchor="end">${esc(d.to_label)}</text>
@@ -135,10 +136,10 @@
     const lo = d.axis[0], hi = d.axis[1], P = (v) => ((v - lo) / (hi - lo)) * 100;
     const el = $(`<div class="scene"><div class="cam">${head(d)}<div class="range">
       <div class="axis"></div><div class="band" style="left:${P(d.low)}%;width:${P(d.high) - P(d.low)}%"></div>
-      <div class="mk lowk" style="left:${P(d.low)}%"><b>$${d.low.toFixed(2)}</b><span>${esc(d.low_label)}</span></div>
-      <div class="mk highk" style="left:${P(d.high)}%"><b>$${d.high.toFixed(2)}</b><span>${esc(d.high_label)}</span></div>
-      <div class="pin fvk" style="left:${P(d.fv)}%"><i></i><b>$${d.fv.toFixed(2)}</b><span>${esc(d.fv_label)}</span></div>
-      <div class="pin pxk" style="left:${P(d.price)}%"><i></i><b>$${d.price.toFixed(2)}</b><span>${esc(d.price_label)}</span></div>
+      <div class="mk lowk" style="left:${P(d.low)}%"><b>$${d.low.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</b><span>${esc(d.low_label)}</span></div>
+      <div class="mk highk" style="left:${P(d.high)}%"><b>$${d.high.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</b><span>${esc(d.high_label)}</span></div>
+      <div class="pin fvk" style="left:${P(d.fv)}%"><i></i><b>$${d.fv.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</b><span>${esc(d.fv_label)}</span></div>
+      <div class="pin pxk" style="left:${P(d.price)}%"><i></i><b>$${d.price.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</b><span>${esc(d.price_label)}</span></div>
       </div><table class="facts">${d.rows.map((r) => `<tr><td>${esc(r.label)}</td><td class="v">${esc(r.value)}</td><td class="nt">${esc(r.note || "")}</td></tr>`).join("")}</table></div>
       ${d.source ? `<div class="src">${esc(d.source)}</div>` : ""}</div>`);
     const band = el.querySelector(".band"), mks = [...el.querySelectorAll(".mk")], fv = el.querySelector(".fvk"), px = el.querySelector(".pxk"), trs = [...el.querySelectorAll(".facts tr")], box = el.querySelector(".range");

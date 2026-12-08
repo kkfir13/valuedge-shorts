@@ -1,0 +1,659 @@
+{
+ "slug": "2026-12-08-find-undervalued-stocks",
+ "title": "How to Find Undervalued Stocks (and Avoid Value Traps)",
+ "primary_keyword": "how to find undervalued stocks",
+ "secondary_keywords": [
+  "undervalued stocks screener",
+  "margin of safety",
+  "value trap",
+  "intrinsic value screener",
+  "how to tell if a stock is undervalued"
+ ],
+ "intent": "informational / how-to, with tool-evaluation sub-intent (screener)",
+ "cluster": "Valuation / Stock screening",
+ "destination": "https://valuedge.app/features/intrinsic-value/screener",
+ "destination_label": "ValuEdge Intrinsic Value Screener feature page",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "steps": 5,
+ "thumbnail_s": 0.8,
+ "lead_s": 0.9,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "title": "The biggest discount on my screen was a warning.",
+   "left": {
+    "label": "Screener said",
+    "value": "89.9%",
+    "lines": [
+     "Margin of safety · Celestica (CLS)",
+     "Fair value $1,872.68 vs price $188.73"
+    ]
+   },
+   "right": {
+    "label": "Inside the estimate",
+    "value": "$96.63",
+    "lines": [
+     "Value from multiples alone",
+     "Below the $188.73 price"
+    ]
+   }
+  },
+  "answer": {
+   "type": "answer",
+   "kicker": "The short answer",
+   "text": "An undervalued stock trades below a careful estimate of what the business is worth.",
+   "items": [
+    {
+     "text": "Estimate the value",
+     "at": [
+      1,
+      1
+     ]
+    },
+    {
+     "text": "Screen for a margin of safety",
+     "at": [
+      1,
+      4
+     ]
+    },
+    {
+     "text": "Check what drives the estimate",
+     "at": [
+      1,
+      10
+     ]
+    },
+    {
+     "text": "Ask why it's cheap",
+     "at": [
+      1,
+      15
+     ]
+    },
+    {
+     "text": "Check your filters' blind spots",
+     "at": [
+      1,
+      20
+     ]
+    }
+   ]
+  },
+  "mos": {
+   "type": "list",
+   "kicker": "Step 1 · Estimate the value",
+   "title": "Fair value and margin of safety",
+   "items": [
+    {
+     "text": "Fair value: what the business is worth",
+     "small": "From future cash flows (DCF) or from the multiples similar stocks trade at",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "text": "Margin of safety = (fair value − price) ÷ fair value",
+     "small": "Term coined by Graham & Dodd, Security Analysis (1934)",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "text": "Example: worth $100, priced at $70 → 30%",
+     "small": "Illustration, not a real stock",
+     "at": [
+      3,
+      0
+     ]
+    },
+    {
+     "text": "The cushion only helps if the estimate is right",
+     "small": "So the next steps test the estimate",
+     "at": [
+      4,
+      0
+     ]
+    }
+   ]
+  },
+  "screen": {
+   "type": "prompt",
+   "kicker": "Step 2 · Screen for a discount",
+   "title": "Find stocks below their estimate",
+   "prompt": "Screen NYSE and NASDAQ stocks: margin of safety at least 20%, profitable, positive free cash flow, debt-to-equity at most 1. Sort by margin of safety.",
+   "result_label": "ValuEdge screener returned · top 4 of 10 · 8 Dec 2026",
+   "rows": [
+    {
+     "label": "Celestica (CLS)",
+     "value": "89.9%",
+     "note": "Fair value $1,872.68 · price $188.73",
+     "at": [
+      2,
+      7
+     ]
+    },
+    {
+     "label": "Hafnia (HAFN)",
+     "value": "79.9%",
+     "note": "Fair value $46.79 · price $9.40",
+     "at": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Lincoln National (LNC)",
+     "value": "79.9%",
+     "note": "Fair value $193.78 · price $38.95",
+     "at": [
+      3,
+      3
+     ]
+    },
+    {
+     "label": "Globant (GLOB)",
+     "value": "74.5%",
+     "note": "Fair value $180.82 · price $46.14",
+     "at": [
+      3,
+      8
+     ]
+    }
+   ],
+   "source": "Data: ValuEdge screener (screen_stocks), retrieved 8 Dec 2026. Bounded 60-candidate window, NYSE/NASDAQ, market cap ≥ $300M. Not a full-market scan, not a recommendation."
+  },
+  "p3": {
+   "type": "prompt",
+   "kicker": "Step 3 · Check what drives the estimate",
+   "title": "Open the estimate before you trust it",
+   "prompt": "Break down Celestica's fair value: which models, which weights, and which assumptions drive it?"
+  },
+  "blend": {
+   "type": "bars",
+   "kicker": "Step 3 · Check what drives the estimate",
+   "title": "How Celestica's $1,872.68 is built",
+   "bars": [
+    {
+     "label": "Cash flow (DCF) · 40%",
+     "value": 4536.75,
+     "display": "$4,536.75",
+     "at": [
+      0,
+      7
+     ]
+    },
+    {
+     "label": "Multiples · 60%",
+     "value": 96.63,
+     "display": "$96.63",
+     "at": [
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Blended fair value",
+     "value": 1872.68,
+     "display": "$1,872.68",
+     "cls": "hl",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Latest price",
+     "value": 188.73,
+     "display": "$188.73",
+     "cls": "px",
+     "at": [
+      2,
+      13
+     ]
+    }
+   ],
+   "formula": "0.40 × $4,536.75 + 0.60 × $96.63 = $1,872.68",
+   "formula_at": [
+    2,
+    4
+   ],
+   "source": "Data: ValuEdge connector (get_stock_valuation, CLS), retrieved 8 Dec 2026. Model estimates, not price targets."
+  },
+  "assump": {
+   "type": "prompt",
+   "kicker": "Step 3 · The assumption behind it",
+   "title": "One input does the heavy lifting",
+   "prompt": "Which assumption drives the cash flow value, and how confident is the model?",
+   "result_label": "Connector returned · CLS · 8 Dec 2026",
+   "rows": [
+    {
+     "label": "Revenue growth assumed",
+     "value": "93.8%",
+     "note": "Analysts' next-12-month estimate",
+     "at": [
+      1,
+      5
+     ]
+    },
+    {
+     "label": "DCF vs. multiples",
+     "value": "4,595% apart",
+     "note": "Material disagreement",
+     "at": [
+      2,
+      2
+     ]
+    },
+    {
+     "label": "Model confidence",
+     "value": "Low",
+     "cls": "neg",
+     "at": [
+      2,
+      15
+     ]
+    }
+   ],
+   "source": "Data: ValuEdge connector (get_stock_valuation, CLS) assumptions and confidence reasons, retrieved 8 Dec 2026."
+  },
+  "range": {
+   "type": "range",
+   "kicker": "Step 3 · See the whole range",
+   "title": "One number hides a huge range",
+   "axis": [
+    0,
+    4800
+   ],
+   "low": 96.63,
+   "high": 4536.75,
+   "fv": 1872.68,
+   "price": 188.73,
+   "low_label": "multiples",
+   "high_label": "cash flow",
+   "fv_label": "blended estimate",
+   "price_label": "latest price",
+   "band_at": [
+    0,
+    5
+   ],
+   "fv_at": [
+    0,
+    13
+   ],
+   "price_at": [
+    1,
+    1
+   ],
+   "rows": [
+    {
+     "label": "Read it as",
+     "value": "One big assumption",
+     "note": "Not a free 90% discount",
+     "at": [
+      1,
+      12
+     ]
+    }
+   ],
+   "source": "Data: ValuEdge connector fair-value range for CLS, retrieved 8 Dec 2026."
+  },
+  "p4": {
+   "type": "prompt",
+   "kicker": "Step 4 · Ask why it's cheap",
+   "title": "Prices usually fall for a reason",
+   "prompt": "Why is this stock cheap? What does the market know that the model doesn't?"
+  },
+  "chart": {
+   "type": "chart",
+   "kicker": "Step 4 · Ask why it's cheap",
+   "title": "Intuit: price vs. today's fair value estimate",
+   "closes_file": "seo/data/INTU-1Y-2026-12-07.json",
+   "fv": 836.92,
+   "fv_label": "Today's fair value estimate $836.92",
+   "price_label": "$273.77 · 7 Dec 2026",
+   "from_label": "Dec 2025",
+   "to_label": "Dec 2026",
+   "price_at": [
+    0,
+    19
+   ],
+   "fv_at": [
+    1,
+    1
+   ],
+   "draw_s": 3.0,
+   "source": "Daily closes, split-adjusted, 5 Dec 2025 – 7 Dec 2026 (ValuEdge market data): −59.0% price change. Fair value: get_stock_valuation, 8 Dec 2026."
+  },
+  "intu": {
+   "type": "prompt",
+   "kicker": "Step 4 · Ask why it's cheap",
+   "title": "What the estimate assumes",
+   "prompt": "What does that fair value assume about Intuit's future valuation?",
+   "result_label": "Connector returned · INTU · 8 Dec 2026",
+   "rows": [
+    {
+     "label": "Multiples-based value (55%)",
+     "value": "$1,063.05",
+     "note": "Assumes past multiples return",
+     "at": [
+      0,
+      8
+     ]
+    },
+    {
+     "label": "P/E today",
+     "value": "15.6×",
+     "note": "Trailing",
+     "cls": "px",
+     "at": [
+      1,
+      14
+     ]
+    },
+    {
+     "label": "Historical average P/E",
+     "value": "60.3×",
+     "note": "In the same data",
+     "at": [
+      1,
+      22
+     ]
+    }
+   ],
+   "source": "Data: ValuEdge connector (get_stock_valuation, INTU), retrieved 8 Dec 2026. Blend: 0.45 × $560.54 DCF + 0.55 × $1,063.05 multiples."
+  },
+  "p5": {
+   "type": "prompt",
+   "kicker": "Step 5 · Check your filters' blind spots",
+   "title": "What the debt filter missed",
+   "prompt": "Which results passed my debt filter only because of a quirk in the data?",
+   "result_label": "Screener fundamentals · 8 Dec 2026",
+   "rows": [
+    {
+     "label": "Papa John's (PZZA) debt/equity",
+     "value": "−2.05",
+     "note": "Negative equity, not low debt",
+     "cls": "neg",
+     "at": [
+      1,
+      8
+     ]
+    },
+    {
+     "label": "Embecta (EMBC) debt/equity",
+     "value": "−2.62",
+     "note": "Negative equity, not low debt",
+     "cls": "neg",
+     "at": [
+      1,
+      11
+     ]
+    },
+    {
+     "label": "Net debt ÷ EBITDA",
+     "value": "3.9× / 4.2×",
+     "note": "PZZA / EMBC",
+     "at": [
+      2,
+      14
+     ]
+    },
+    {
+     "label": "PZZA payout ratio",
+     "value": "178%",
+     "note": "Dividends above earnings",
+     "at": [
+      3,
+      6
+     ]
+    }
+   ],
+   "source": "Data: ValuEdge screener fundamentals (screen_stocks), retrieved 8 Dec 2026."
+  },
+  "end": {
+   "type": "end",
+   "line": "Screen for a discount. Then prove it.",
+   "url": "valuedge.app · Intrinsic value screener",
+   "fine": "Research only. Not financial advice."
+  }
+ },
+ "beats": [
+  {
+   "text": "I screened for undervalued stocks, and the biggest discount on the list was almost ninety percent.",
+   "scene": "hook",
+   "chapter": "The short answer"
+  },
+  {
+   "text": "Look inside that estimate, and it falls apart. Here's how to find undervalued stocks without falling for that.",
+   "scene": "hook"
+  },
+  {
+   "text": "The short answer: an undervalued stock trades below a careful estimate of what the business is worth.",
+   "scene": "answer"
+  },
+  {
+   "text": "So estimate the value, screen for a margin of safety, check what drives the estimate, ask why it's cheap, and check your filters' blind spots.",
+   "scene": "answer"
+  },
+  {
+   "text": "Step one. Start with an estimate of what the business is worth, its fair value.",
+   "scene": "mos",
+   "chapter": "Step 1: Estimate value and margin of safety",
+   "step": 1
+  },
+  {
+   "text": "You can get it from future cash flows, called a discounted cash flow model, or from the multiples that similar stocks trade at.",
+   "scene": "mos"
+  },
+  {
+   "text": "The gap between that value and the price is the margin of safety, a term Benjamin Graham and David Dodd coined in their nineteen thirty-four book, Security Analysis.",
+   "scene": "mos"
+  },
+  {
+   "text": "If a stock is worth a hundred dollars and trades at seventy, the margin of safety is thirty percent.",
+   "scene": "mos"
+  },
+  {
+   "text": "But that cushion only protects you if the estimate is right. Keep that in mind.",
+   "scene": "mos"
+  },
+  {
+   "text": "Step two. Use a screener to find stocks trading below their estimate, and add a few quality filters to skip the obvious junk.",
+   "scene": "screen",
+   "chapter": "Step 2: Screen for a discount",
+   "step": 2
+  },
+  {
+   "text": "Here I asked the ValuEdge screener for a margin of safety of at least twenty percent, a profit, positive free cash flow, and moderate debt.",
+   "scene": "screen"
+  },
+  {
+   "text": "It returned ten stocks. At the top, Celestica, with a margin of safety of almost ninety percent.",
+   "scene": "screen"
+  },
+  {
+   "text": "Then Hafnia and Lincoln National near eighty, and Globant near seventy-five.",
+   "scene": "screen"
+  },
+  {
+   "text": "Every one of the ten looks like a bargain. That's exactly when to slow down.",
+   "scene": "screen"
+  },
+  {
+   "text": "Step three. Ask what's inside the estimate before you trust it.",
+   "scene": "p3",
+   "chapter": "Step 3: Check what drives the estimate",
+   "step": 3
+  },
+  {
+   "text": "Celestica's fair value blends two models. The cash flow model says about four thousand five hundred dollars a share, with forty percent of the weight.",
+   "scene": "blend"
+  },
+  {
+   "text": "The multiples model says about ninety-seven dollars, with the other sixty percent.",
+   "scene": "blend"
+  },
+  {
+   "text": "Blend them and you get about eighteen hundred and seventy dollars, against a price of about one hundred and eighty-nine.",
+   "scene": "blend"
+  },
+  {
+   "text": "So the whole discount comes from the cash flow model. On multiples alone, the stock trades above its estimate.",
+   "scene": "blend"
+  },
+  {
+   "text": "Then ask which assumption drives it.",
+   "scene": "assump"
+  },
+  {
+   "text": "The cash flow model assumes revenue grows about ninety-four percent, taken from analysts' next-twelve-month estimates.",
+   "scene": "assump"
+  },
+  {
+   "text": "The two models disagree by more than forty-five times, and the tool rates its own confidence as low.",
+   "scene": "assump"
+  },
+  {
+   "text": "Put on a line, the estimates run from about ninety-seven dollars to about four thousand five hundred.",
+   "scene": "range"
+  },
+  {
+   "text": "The price sits near the bottom. A ninety percent discount usually means one very big assumption, not a free lunch.",
+   "scene": "range"
+  },
+  {
+   "text": "Step four. Ask why the stock is cheap. Prices usually fall for a reason.",
+   "scene": "p4",
+   "chapter": "Step 4: Ask why it's cheap",
+   "step": 4
+  },
+  {
+   "text": "Take Intuit, number ten on the list. Over the past year its price fell about fifty-nine percent, to about two hundred and seventy-four dollars.",
+   "scene": "chart"
+  },
+  {
+   "text": "The model's fair value is about eight hundred and thirty-seven, so the screen calls it deeply undervalued.",
+   "scene": "chart"
+  },
+  {
+   "text": "But most of that value comes from a multiples model worth about one thousand and sixty-three dollars a share.",
+   "scene": "intu"
+  },
+  {
+   "text": "It assumes Intuit trades back toward its past valuation. Its price-to-earnings ratio is about sixteen today, against a historical average of about sixty in the same data.",
+   "scene": "intu"
+  },
+  {
+   "text": "Maybe the market is wrong. Or maybe those old multiples won't come back. Find out which before you call it a bargain.",
+   "scene": "intu"
+  },
+  {
+   "text": "Step five. Check what your filters missed.",
+   "scene": "p5",
+   "chapter": "Step 5: Check your filters' blind spots",
+   "step": 5
+  },
+  {
+   "text": "I asked for debt-to-equity of one or less. Papa John's and Embecta both passed, with negative ratios.",
+   "scene": "p5"
+  },
+  {
+   "text": "That's not low debt. Their equity is negative, so the ratio flips sign. Their net debt is about four times their yearly EBITDA.",
+   "scene": "p5"
+  },
+  {
+   "text": "And Papa John's is paying out more in dividends than it earns.",
+   "scene": "p5"
+  },
+  {
+   "text": "A screen gives you a list to research, not a list to buy.",
+   "scene": "p5"
+  },
+  {
+   "text": "To run the same screen and look inside each estimate, try the ValuEdge intrinsic value screener. The link is in the description.",
+   "scene": "end",
+   "chapter": "Try it yourself"
+  },
+  {
+   "text": "ValuEdge made this video and the tool. It's research, not advice, and nothing here says to buy or sell any stock.",
+   "scene": "end"
+  }
+ ],
+ "description": "How to find undervalued stocks: estimate fair value, screen for a margin of safety, then check what drives the estimate and why the stock is cheap before you trust the discount.\n\nWe run a real screen with the ValuEdge screener (data retrieved 8 Dec 2026) and open up the results, so every number on screen has a date and a source.\n\nChapters\n{CHAPTERS}\n\nThe five steps\n1. Estimate fair value (DCF or multiples). Margin of safety = (fair value - price) / fair value.\n2. Screen for a discount plus basic quality: margin of safety at least 20%, profitable, positive free cash flow, debt-to-equity at most 1.\n3. Open the estimate: which models, which weights, which assumption drives it, how wide is the range?\n4. Ask why it's cheap: what does the market know that the model doesn't?\n5. Check your filters' blind spots: negative equity can pass a debt filter.\n\nData shown (ValuEdge, retrieved 8 Dec 2026; bounded 60-candidate screen of NYSE/NASDAQ stocks with market cap of at least $300M, not a full-market scan): top results by margin of safety: Celestica (CLS) 89.9%, Hafnia (HAFN) 79.9%, Lincoln National (LNC) 79.9%, Globant (GLOB) 74.5%. CLS fair value $1,872.68 = 40% DCF ($4,536.75) + 60% multiples ($96.63) vs price $188.73; DCF assumes 93.8% revenue growth (analyst next-12-month estimate); model confidence low. INTU price $273.77 (7 Dec 2026), -59.0% from 5 Dec 2025 (split-adjusted closes); fair value $836.92 = 45% DCF ($560.54) + 55% multiples ($1,063.05); P/E 15.6x vs historical average 60.3x in the same data. PZZA and EMBC passed the debt filter with negative debt-to-equity (-2.05, -2.62) because their equity is negative; net debt/EBITDA 3.9x and 4.2x; PZZA payout ratio 178%.\n\nTry the same screen and look inside each estimate (ValuEdge intrinsic value screener):\n{LINK}\n\nSources\nMargin of safety, Graham and Dodd, Security Analysis (1934): https://en.wikipedia.org/wiki/Margin_of_safety_(financial)\nValuEdge screener and valuation data via the ValuEdge connector, retrieved 8 Dec 2026.\n\nDisclosure: ValuEdge makes this video and the screener shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Fair values are model estimates with stated uncertainty.\n\n#UndervaluedStocks #ValueInvesting #StockMarket",
+ "facts": [
+  {
+   "claim": "Benjamin Graham and David Dodd coined 'margin of safety' in Security Analysis (1934); it is the difference between intrinsic value and market price.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Margin_of_safety_(financial)"
+   ],
+   "checked": "2026-12-08"
+  },
+  {
+   "claim": "ValuEdge screener custom screen (minMarginOfSafety 0.20, profitableOnly, positive FCF, debtEquityMax 1, sort marginOfSafety desc; NYSE/NASDAQ, mcap>=$300M, bounded 60-candidate window, rawTotal 60, 10 returned): CLS MoS 89.92% FV 1872.68 px 188.73; HAFN 79.91% FV 46.79 px 9.40; LNC 79.90% FV 193.78 px 38.95; GLOB 74.48% FV 180.82 px 46.14; ... INTU 10th 67.28%. All ten capitulationDetected true.",
+   "sources": [
+    "ValuEdge Stock_Screener screen_stocks, retrieved 2026-12-08T03:09:45Z (valuedge_canonical)"
+   ],
+   "checked": "2026-12-08"
+  },
+  {
+   "claim": "CLS fair value 1872.68 = 0.40*4536.75 (internal DCF, low confidence) + 0.60*96.63 (historical multiples); range 96.63-4536.75; DCF revenue growth assumption 93.8% (analyst_ntm_calendar_weighted); WACC 10.08%; confidence low; DCF vs multiples differ 4595%; current price 188.73.",
+   "sources": [
+    "ValuEdge Quant_Stock_Research get_stock_valuation CLS, retrieved 2026-12-08T03:10:05Z"
+   ],
+   "checked": "2026-12-08",
+   "note": "Recomputed: 0.4*4536.75+0.6*96.63=1872.68; (4536.75-96.63)/96.63=45.95x=4595%; (1872.68-188.73)/1872.68=89.92%; multiples 96.63 < price 188.73."
+  },
+  {
+   "claim": "INTU fair value 836.92 = 0.45*560.54 (DCF, external leg selected) + 0.55*1063.05 (historical multiples); current P/E 15.61; historical average P/E 60.34; confidence low; price 273.77.",
+   "sources": [
+    "ValuEdge Quant_Stock_Research get_stock_valuation INTU, retrieved 2026-12-08T03:10:07Z"
+   ],
+   "checked": "2026-12-08",
+   "note": "Recomputed 0.45*560.54+0.55*1063.05=836.92; multiples share 584.68/836.92=70% ('most of that value')."
+  },
+  {
+   "claim": "INTU close 667.37 on 2025-12-05 to 273.77 on 2026-12-07 = -58.98% (split-adjusted); every 1Y close (max 670.26) below 836.92.",
+   "sources": [
+    "ValuEdge get_historical_stock_prices INTU 1Y, retrieved 2026-12-08T03:10:40Z (priceReturnPercent -58.978); series in seo/data/INTU-1Y-2026-12-07.json"
+   ],
+   "checked": "2026-12-08"
+  },
+  {
+   "claim": "PZZA debt/equity -2.05, net debt/EBITDA 3.85, payout ratio 1.777, ROE negative (negative equity, pbRatio -1.53); EMBC debt/equity -2.62, net debt/EBITDA 4.20 (pbRatio -0.79). Both passed debtEquityMax 1; tool docs: 'Negative equity can produce a negative ratio; this condition alone does not establish low debt.'",
+   "sources": [
+    "ValuEdge screen_stocks fundamentals, retrieved 2026-12-08T03:09:45Z",
+    "screen_stocks tool schema description for debtEquityMax"
+   ],
+   "checked": "2026-12-08"
+  }
+ ],
+ "research": {
+  "date": "2026-12-08",
+  "demand_signals": [
+   "WebSearch SERP for 'how to find undervalued stocks' is filled with pages built for this exact query: Entrepreneur, Stash, DBS, Investing.com Academy, Benzinga, IG, SoFi, Motley Fool, Forex.com, Dhan, Briefing.com (16 results, 2026-12-08)",
+   "WebSearch for 'how to find undervalued stocks youtube video' returned video pages on the topic (Dailymotion, AJ Bell video '5 secrets to finding cheap stocks fast', YouTube summarizer page 'how to find undervalued stocks using P/E ratios', Joseph Carlson Show episode)",
+   "Related query 'margin of safety stocks how to calculate' has its own SERP of dedicated pages (Wikipedia, Fool, Wall Street Prep, CFI, SoFi)",
+   "ValuEdge's own site has an 'Intrinsic Value Screener for Undervalued Stocks' page and a blog post 'find undervalued stocks without spreadsheets' (site: search 2026-12-08)"
+  ],
+  "volumes": "NOT AVAILABLE — Ahrefs keywords-explorer-overview returned 'Insufficient plan' (2026-12-08); Google/YouTube autocomplete could not be fetched this run (WebFetch permission requests for suggestqueries.google.com withdrawn unanswered; shell blocked by proxy 403). No volume or difficulty figures are claimed.",
+  "serp_gap": "SoFi and Investing.com Academy (read 2026-12-08) give ratio checklists and mention value traps in general terms, but show no real, dated screener output and never open a fair value estimate to show which assumption drives it; neither covers filter blind spots such as negative equity passing a debt-to-equity filter.",
+  "competitor_urls": [
+   "https://www.sofi.com/learn/content/how-to-find-undervalued-stocks/",
+   "https://www.investing.com/academy/trading/how-to-identify-undervalued-stocks/",
+   "https://www.fool.com/the-ascent/buying-stocks/articles/heres-how-to-tell-if-stocks-are-undervalued/",
+   "https://www.entrepreneur.com/finance/how-to-find-undervalued-stocks/432518",
+   "https://benzinga.com/money/how-to-find-undervalued-stocks"
+  ],
+  "candidates_scored": [
+   "how to find undervalued stocks — strongest: broad evergreen SERP, direct fit to the Intrinsic Value Screener, demonstrable with live screen data, no overlap with library (chosen)",
+   "margin of safety (stocks) — good definitional demand, folded in as step 1 / secondary keyword",
+   "ai stock screener — fits product, but autocomplete evidence unavailable this run; keep for a later run",
+   "how to calculate intrinsic value — high demand but ValuEdge blog already targets it on the web; later video with a DCF walk-through",
+   "value trap — secondary keyword here"
+  ]
+ }
+}

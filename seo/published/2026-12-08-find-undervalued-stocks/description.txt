@@ -1,0 +1,32 @@
+How to find undervalued stocks: estimate fair value, screen for a margin of safety, then check what drives the estimate and why the stock is cheap before you trust the discount.
+
+We run a real screen with the ValuEdge screener (data retrieved 8 Dec 2026) and open up the results, so every number on screen has a date and a source.
+
+Chapters
+0:00 The short answer
+0:29 Step 1: Estimate value and margin of safety
+1:03 Step 2: Screen for a discount
+1:36 Step 3: Check what drives the estimate
+2:38 Step 4: Ask why it's cheap
+3:23 Step 5: Check your filters' blind spots
+3:48 Try it yourself
+
+The five steps
+1. Estimate fair value (DCF or multiples). Margin of safety = (fair value - price) / fair value.
+2. Screen for a discount plus basic quality: margin of safety at least 20%, profitable, positive free cash flow, debt-to-equity at most 1.
+3. Open the estimate: which models, which weights, which assumption drives it, how wide is the range?
+4. Ask why it's cheap: what does the market know that the model doesn't?
+5. Check your filters' blind spots: negative equity can pass a debt filter.
+
+Data shown (ValuEdge, retrieved 8 Dec 2026; bounded 60-candidate screen of NYSE/NASDAQ stocks with market cap of at least $300M, not a full-market scan): top results by margin of safety: Celestica (CLS) 89.9%, Hafnia (HAFN) 79.9%, Lincoln National (LNC) 79.9%, Globant (GLOB) 74.5%. CLS fair value $1,872.68 = 40% DCF ($4,536.75) + 60% multiples ($96.63) vs price $188.73; DCF assumes 93.8% revenue growth (analyst next-12-month estimate); model confidence low. INTU price $273.77 (7 Dec 2026), -59.0% from 5 Dec 2025 (split-adjusted closes); fair value $836.92 = 45% DCF ($560.54) + 55% multiples ($1,063.05); P/E 15.6x vs historical average 60.3x in the same data. PZZA and EMBC passed the debt filter with negative debt-to-equity (-2.05, -2.62) because their equity is negative; net debt/EBITDA 3.9x and 4.2x; PZZA payout ratio 178%.
+
+Try the same screen and look inside each estimate (ValuEdge intrinsic value screener):
+https://valuedge.app/features/intrinsic-value/screener?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-08-find-undervalued-stocks
+
+Sources
+Margin of safety, Graham and Dodd, Security Analysis (1934): https://en.wikipedia.org/wiki/Margin_of_safety_(financial)
+ValuEdge screener and valuation data via the ValuEdge connector, retrieved 8 Dec 2026.
+
+Disclosure: ValuEdge makes this video and the screener shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Fair values are model estimates with stated uncertainty.
+
+#UndervaluedStocks #ValueInvesting #StockMarket

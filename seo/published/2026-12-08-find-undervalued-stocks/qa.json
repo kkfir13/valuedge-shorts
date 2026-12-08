@@ -1,0 +1,55 @@
+{
+ "slug": "2026-12-08-find-undervalued-stocks",
+ "duration_s": 246.47,
+ "size_mb": 34.1,
+ "resolution": "1920x1080",
+ "fps": 30,
+ "lufs": -14.7,
+ "true_peak_dbfs": -1.1,
+ "black_segments": [],
+ "caption_words": 668,
+ "script_words": 668,
+ "chapters": [
+  [
+   "0:00",
+   "The short answer"
+  ],
+  [
+   "0:29",
+   "Step 1: Estimate value and margin of safety"
+  ],
+  [
+   "1:03",
+   "Step 2: Screen for a discount"
+  ],
+  [
+   "1:36",
+   "Step 3: Check what drives the estimate"
+  ],
+  [
+   "2:38",
+   "Step 4: Ask why it's cheap"
+  ],
+  [
+   "3:23",
+   "Step 5: Check your filters' blind spots"
+  ],
+  [
+   "3:48",
+   "Try it yourself"
+  ]
+ ],
+ "chapters_ok": true,
+ "title_chars": 54,
+ "keyword_in_description_first_160": true,
+ "description_chars": 2633,
+ "longest_scene_s": 34.0,
+ "thumbnail_offset_ms": 800,
+ "voice": "kokoro af_heart",
+ "link": "https://valuedge.app/features/intrinsic-value/screener?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-08-find-undervalued-stocks",
+ "mix": {
+  "premix_lufs": -18.22
+ },
+ "pass": true,
+ "audio_fix": "First mix measured -14.0 LUFS / -0.7 dBTP (fails <= -0.9). Audio re-encoded with volume -0.7 dB (AAC 192k, video stream copied): -14.7 LUFS / -1.1 dBTP, re-measured with ffmpeg ebur128."
+}

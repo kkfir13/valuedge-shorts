@@ -1,0 +1,73 @@
+I screened for undervalued stocks, and the biggest discount on the list was almost ninety percent.
+
+Look inside that estimate, and it falls apart. Here's how to find undervalued stocks without falling for that.
+
+The short answer: an undervalued stock trades below a careful estimate of what the business is worth.
+
+So estimate the value, screen for a margin of safety, check what drives the estimate, ask why it's cheap, and check your filters' blind spots.
+
+Step one. Start with an estimate of what the business is worth, its fair value.
+
+You can get it from future cash flows, called a discounted cash flow model, or from the multiples that similar stocks trade at.
+
+The gap between that value and the price is the margin of safety, a term Benjamin Graham and David Dodd coined in their nineteen thirty-four book, Security Analysis.
+
+If a stock is worth a hundred dollars and trades at seventy, the margin of safety is thirty percent.
+
+But that cushion only protects you if the estimate is right. Keep that in mind.
+
+Step two. Use a screener to find stocks trading below their estimate, and add a few quality filters to skip the obvious junk.
+
+Here I asked the ValuEdge screener for a margin of safety of at least twenty percent, a profit, positive free cash flow, and moderate debt.
+
+It returned ten stocks. At the top, Celestica, with a margin of safety of almost ninety percent.
+
+Then Hafnia and Lincoln National near eighty, and Globant near seventy-five.
+
+Every one of the ten looks like a bargain. That's exactly when to slow down.
+
+Step three. Ask what's inside the estimate before you trust it.
+
+Celestica's fair value blends two models. The cash flow model says about four thousand five hundred dollars a share, with forty percent of the weight.
+
+The multiples model says about ninety-seven dollars, with the other sixty percent.
+
+Blend them and you get about eighteen hundred and seventy dollars, against a price of about one hundred and eighty-nine.
+
+So the whole discount comes from the cash flow model. On multiples alone, the stock trades above its estimate.
+
+Then ask which assumption drives it.
+
+The cash flow model assumes revenue grows about ninety-four percent, taken from analysts' next-twelve-month estimates.
+
+The two models disagree by more than forty-five times, and the tool rates its own confidence as low.
+
+Put on a line, the estimates run from about ninety-seven dollars to about four thousand five hundred.
+
+The price sits near the bottom. A ninety percent discount usually means one very big assumption, not a free lunch.
+
+Step four. Ask why the stock is cheap. Prices usually fall for a reason.
+
+Take Intuit, number ten on the list. Over the past year its price fell about fifty-nine percent, to about two hundred and seventy-four dollars.
+
+The model's fair value is about eight hundred and thirty-seven, so the screen calls it deeply undervalued.
+
+But most of that value comes from a multiples model worth about one thousand and sixty-three dollars a share.
+
+It assumes Intuit trades back toward its past valuation. Its price-to-earnings ratio is about sixteen today, against a historical average of about sixty in the same data.
+
+Maybe the market is wrong. Or maybe those old multiples won't come back. Find out which before you call it a bargain.
+
+Step five. Check what your filters missed.
+
+I asked for debt-to-equity of one or less. Papa John's and Embecta both passed, with negative ratios.
+
+That's not low debt. Their equity is negative, so the ratio flips sign. Their net debt is about four times their yearly EBITDA.
+
+And Papa John's is paying out more in dividends than it earns.
+
+A screen gives you a list to research, not a list to buy.
+
+To run the same screen and look inside each estimate, try the ValuEdge intrinsic value screener. The link is in the description.
+
+ValuEdge made this video and the tool. It's research, not advice, and nothing here says to buy or sell any stock.

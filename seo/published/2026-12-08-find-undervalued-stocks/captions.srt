@@ -1,0 +1,496 @@
+1
+00:00:01,150 --> 00:00:03,270
+I screened for undervalued stocks,
+
+2
+00:00:03,130 --> 00:00:05,079
+and the biggest discount on the
+
+3
+00:00:04,939 --> 00:00:06,929
+list was almost ninety percent.
+
+4
+00:00:07,369 --> 00:00:09,062
+Look inside that estimate,
+
+5
+00:00:08,922 --> 00:00:10,212
+and it falls apart.
+
+6
+00:00:10,072 --> 00:00:11,995
+Here's how to find undervalued
+
+7
+00:00:11,855 --> 00:00:13,933
+stocks without falling for that.
+
+8
+00:00:14,173 --> 00:00:15,381
+The short answer:
+
+9
+00:00:15,241 --> 00:00:17,993
+an undervalued stock trades below a careful
+
+10
+00:00:17,853 --> 00:00:20,408
+estimate of what the business is worth.
+
+11
+00:00:20,648 --> 00:00:22,160
+So estimate the value,
+
+12
+00:00:22,020 --> 00:00:24,010
+screen for a margin of safety,
+
+13
+00:00:23,870 --> 00:00:25,920
+check what drives the estimate,
+
+14
+00:00:25,780 --> 00:00:27,113
+ask why it's cheap,
+
+15
+00:00:26,973 --> 00:00:30,313
+and check your filters' blind spots. Step one.
+
+16
+00:00:30,173 --> 00:00:31,799
+Start with an estimate of
+
+17
+00:00:31,659 --> 00:00:33,400
+what the business is worth,
+
+18
+00:00:33,260 --> 00:00:34,355
+its fair value.
+
+19
+00:00:34,595 --> 00:00:36,901
+You can get it from future cash flows,
+
+20
+00:00:36,761 --> 00:00:38,956
+called a discounted cash flow model,
+
+21
+00:00:38,816 --> 00:00:40,456
+or from the multiples that
+
+22
+00:00:40,316 --> 00:00:41,885
+similar stocks trade at.
+
+23
+00:00:42,125 --> 00:00:44,385
+The gap between that value and the
+
+24
+00:00:44,245 --> 00:00:46,263
+price is the margin of safety,
+
+25
+00:00:46,123 --> 00:00:48,565
+a term Benjamin Graham and David Dodd
+
+26
+00:00:48,425 --> 00:00:51,170
+coined in their nineteen thirty-four book,
+
+27
+00:00:51,030 --> 00:00:52,361
+Security Analysis.
+
+28
+00:00:52,601 --> 00:00:54,005
+If a stock is worth a
+
+29
+00:00:53,865 --> 00:00:56,245
+hundred dollars and trades at seventy,
+
+30
+00:00:56,105 --> 00:00:58,583
+the margin of safety is thirty percent.
+
+31
+00:00:58,823 --> 00:01:00,889
+But that cushion only protects you
+
+32
+00:01:00,749 --> 00:01:02,321
+if the estimate is right.
+
+33
+00:01:02,181 --> 00:01:04,375
+Keep that in mind. Step two.
+
+34
+00:01:04,235 --> 00:01:05,727
+Use a screener to find
+
+35
+00:01:05,587 --> 00:01:07,902
+stocks trading below their estimate,
+
+36
+00:01:07,762 --> 00:01:09,666
+and add a few quality filters
+
+37
+00:01:09,526 --> 00:01:11,234
+to skip the obvious junk.
+
+38
+00:01:11,474 --> 00:01:14,161
+Here I asked the ValuEdge screener for a
+
+39
+00:01:14,021 --> 00:01:16,957
+margin of safety of at least twenty percent,
+
+40
+00:01:16,817 --> 00:01:19,131
+a profit, positive free cash flow,
+
+41
+00:01:18,991 --> 00:01:20,351
+and moderate debt.
+
+42
+00:01:20,591 --> 00:01:22,266
+It returned ten stocks.
+
+43
+00:01:22,126 --> 00:01:23,738
+At the top, Celestica,
+
+44
+00:01:23,598 --> 00:01:25,273
+with a margin of safety
+
+45
+00:01:25,133 --> 00:01:26,977
+of almost ninety percent.
+
+46
+00:01:27,217 --> 00:01:30,058
+Then Hafnia and Lincoln National near eighty,
+
+47
+00:01:29,918 --> 00:01:31,919
+and Globant near seventy-five.
+
+48
+00:01:32,159 --> 00:01:33,459
+Every one of the ten
+
+49
+00:01:33,319 --> 00:01:34,674
+looks like a bargain.
+
+50
+00:01:34,534 --> 00:01:37,619
+That's exactly when to slow down. Step three.
+
+51
+00:01:37,479 --> 00:01:39,292
+Ask what's inside the estimate
+
+52
+00:01:39,152 --> 00:01:40,466
+before you trust it.
+
+53
+00:01:40,706 --> 00:01:43,226
+Celestica's fair value blends two models.
+
+54
+00:01:43,086 --> 00:01:45,266
+The cash flow model says about four
+
+55
+00:01:45,126 --> 00:01:47,476
+thousand five hundred dollars a share,
+
+56
+00:01:47,336 --> 00:01:49,443
+with forty percent of the weight.
+
+57
+00:01:49,683 --> 00:01:52,752
+The multiples model says about ninety-seven dollars,
+
+58
+00:01:52,612 --> 00:01:54,450
+with the other sixty percent.
+
+59
+00:01:54,690 --> 00:01:56,400
+Blend them and you get about
+
+60
+00:01:56,260 --> 00:01:58,457
+eighteen hundred and seventy dollars,
+
+61
+00:01:58,317 --> 00:01:59,810
+against a price of about
+
+62
+00:01:59,670 --> 00:02:01,420
+one hundred and eighty-nine.
+
+63
+00:02:01,660 --> 00:02:03,378
+So the whole discount comes
+
+64
+00:02:03,238 --> 00:02:04,843
+from the cash flow model.
+
+65
+00:02:04,703 --> 00:02:05,971
+On multiples alone,
+
+66
+00:02:05,831 --> 00:02:08,096
+the stock trades above its estimate.
+
+67
+00:02:08,336 --> 00:02:10,328
+Then ask which assumption drives it.
+
+68
+00:02:10,568 --> 00:02:12,361
+The cash flow model assumes
+
+69
+00:02:12,221 --> 00:02:14,782
+revenue grows about ninety-four percent,
+
+70
+00:02:14,642 --> 00:02:17,774
+taken from analysts' next-twelve-month estimates.
+
+71
+00:02:18,014 --> 00:02:19,734
+The two models disagree by
+
+72
+00:02:19,594 --> 00:02:21,372
+more than forty-five times,
+
+73
+00:02:21,232 --> 00:02:22,718
+and the tool rates its
+
+74
+00:02:22,578 --> 00:02:24,104
+own confidence as low.
+
+75
+00:02:24,344 --> 00:02:25,352
+Put on a line,
+
+76
+00:02:25,212 --> 00:02:28,247
+the estimates run from about ninety-seven dollars
+
+77
+00:02:28,107 --> 00:02:30,428
+to about four thousand five hundred.
+
+78
+00:02:30,668 --> 00:02:32,734
+The price sits near the bottom.
+
+79
+00:02:32,594 --> 00:02:34,780
+A ninety percent discount usually
+
+80
+00:02:34,640 --> 00:02:36,645
+means one very big assumption,
+
+81
+00:02:36,505 --> 00:02:38,802
+not a free lunch. Step four.
+
+82
+00:02:38,662 --> 00:02:40,467
+Ask why the stock is cheap.
+
+83
+00:02:40,327 --> 00:02:43,685
+Prices usually fall for a reason. Take Intuit,
+
+84
+00:02:43,545 --> 00:02:45,120
+number ten on the list.
+
+85
+00:02:44,980 --> 00:02:46,496
+Over the past year its
+
+86
+00:02:46,356 --> 00:02:48,709
+price fell about fifty-nine percent,
+
+87
+00:02:48,569 --> 00:02:51,560
+to about two hundred and seventy-four dollars.
+
+88
+00:02:51,800 --> 00:02:53,339
+The model's fair value is
+
+89
+00:02:53,199 --> 00:02:55,383
+about eight hundred and thirty-seven,
+
+90
+00:02:55,243 --> 00:02:57,737
+so the screen calls it deeply undervalued.
+
+91
+00:02:57,977 --> 00:03:00,055
+But most of that value comes from
+
+92
+00:02:59,915 --> 00:03:02,505
+a multiples model worth about one thousand
+
+93
+00:03:02,365 --> 00:03:04,426
+and sixty-three dollars a share.
+
+94
+00:03:04,666 --> 00:03:06,758
+It assumes Intuit trades back
+
+95
+00:03:06,618 --> 00:03:08,515
+toward its past valuation.
+
+96
+00:03:08,375 --> 00:03:11,899
+Its price-to-earnings ratio is about sixteen today,
+
+97
+00:03:11,759 --> 00:03:14,371
+against a historical average of about
+
+98
+00:03:14,231 --> 00:03:15,973
+sixty in the same data.
+
+99
+00:03:16,213 --> 00:03:17,851
+Maybe the market is wrong.
+
+100
+00:03:17,711 --> 00:03:20,404
+Or maybe those old multiples won't come back.
+
+101
+00:03:20,264 --> 00:03:21,847
+Find out which before you
+
+102
+00:03:21,707 --> 00:03:22,941
+call it a bargain.
+
+103
+00:03:23,181 --> 00:03:25,544
+Step five. Check what your filters missed.
+
+104
+00:03:25,784 --> 00:03:28,783
+I asked for debt-to-equity of one or less.
+
+105
+00:03:28,643 --> 00:03:31,242
+Papa John's and Embecta both passed,
+
+106
+00:03:31,102 --> 00:03:32,745
+with negative ratios.
+
+107
+00:03:32,985 --> 00:03:34,404
+That's not low debt.
+
+108
+00:03:34,264 --> 00:03:35,988
+Their equity is negative,
+
+109
+00:03:35,848 --> 00:03:37,511
+so the ratio flips sign.
+
+110
+00:03:37,371 --> 00:03:38,973
+Their net debt is about
+
+111
+00:03:38,833 --> 00:03:40,962
+four times their yearly EBITDA.
+
+112
+00:03:41,202 --> 00:03:42,890
+And Papa John's is paying out
+
+113
+00:03:42,750 --> 00:03:44,633
+more in dividends than it earns.
+
+114
+00:03:44,873 --> 00:03:47,033
+A screen gives you a list to research,
+
+115
+00:03:46,893 --> 00:03:48,058
+not a list to buy.
+
+116
+00:03:48,298 --> 00:03:49,882
+To run the same screen
+
+117
+00:03:49,742 --> 00:03:51,828
+and look inside each estimate,
+
+118
+00:03:51,688 --> 00:03:54,527
+try the ValuEdge intrinsic value screener.
+
+119
+00:03:54,387 --> 00:03:56,576
+The link is in the description.
+
+120
+00:03:56,816 --> 00:03:58,762
+ValuEdge made this video and
+
+121
+00:03:58,622 --> 00:04:00,319
+the tool. It's research,
+
+122
+00:04:00,179 --> 00:04:01,066
+not advice,
+
+123
+00:04:00,926 --> 00:04:02,623
+and nothing here says to
+
+124
+00:04:02,483 --> 00:04:04,095
+buy or sell any stock.
+

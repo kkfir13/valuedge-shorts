@@ -160,8 +160,8 @@
    "buffer_post_id": "6b144b251c202fc1dc090458",
    "slot": "2026-12-07T08:30:00+02:00",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-05/2026-12-05-chatgpt-stock-analysis-v2.mp4",
-   "status": "scheduled",
-   "youtube_url": null,
+   "status": "published",
+   "youtube_url": "https://www.youtube.com/watch?v=Sa-4pi3E-pA",
    "metrics": {
     "d7": null,
     "d30": null,
@@ -180,6 +180,194 @@
     {
      "date": "2026-12-07",
      "note": "Run 04:52 Asia/Jerusalem: Buffer get_post/list_posts shows this post still scheduled for 2026-12-07 08:30 (not yet sent), so no new video (SEO.md 1.3 no-backlog rule). yt_slot.py next free 08:30 slot = 2026-12-08T08:30+02:00. Buffer org total 8/10 scheduled. destination already verified (2026-12-06). No performance checkpoint due (d7 = 2026-12-14)."
+    },
+    {
+     "date": "2026-12-08",
+     "note": "Buffer get_post: status sent, sentAt 2026-12-07T06:30:27Z, externalLink https://www.youtube.com/watch?v=Sa-4pi3E-pA. Status set to published. No performance checkpoint due (d7 = 2026-12-14)."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "slug": "2026-12-08-find-undervalued-stocks",
+   "primary_keyword": "how to find undervalued stocks",
+   "secondary_keywords": [
+    "undervalued stocks screener",
+    "margin of safety",
+    "value trap",
+    "intrinsic value screener",
+    "how to tell if a stock is undervalued"
+   ],
+   "intent": "informational / how-to, with tool-evaluation sub-intent (screener)",
+   "cluster": "Valuation / Stock screening",
+   "title": "How to Find Undervalued Stocks (and Avoid Value Traps)",
+   "example_tickers": [
+    "CLS",
+    "INTU",
+    "PZZA",
+    "EMBC"
+   ],
+   "destination": "https://valuedge.app/features/intrinsic-value/screener",
+   "utm_link": "https://valuedge.app/features/intrinsic-value/screener?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-08-find-undervalued-stocks",
+   "destination_verified": true,
+   "destination_note": "2026-12-08: WebFetch of https://valuedge.app/features/intrinsic-value/screener (URL from a site:valuedge.app WebSearch result) loaded a human-readable page 'Intrinsic Value Screener for Undervalued Stocks | ValuEdge' (headings: What is an intrinsic value stock screener?, What do the five ValuEdge Quant scores mean?; 'No signup required to build a screen'). Direct WebFetch of valuedge.app URLs not returned by a search (/pricing, /) needed an unanswerable permission prompt this run; URLs that appear in WebSearch results fetch fine.",
+   "research": {
+    "date": "2026-12-08",
+    "demand_signals": [
+     "WebSearch SERP for 'how to find undervalued stocks' is filled with pages built for this exact query: Entrepreneur, Stash, DBS, Investing.com Academy, Benzinga, IG, SoFi, Motley Fool, Forex.com, Dhan, Briefing.com (16 results, 2026-12-08)",
+     "WebSearch for 'how to find undervalued stocks youtube video' returned video pages on the topic (Dailymotion, AJ Bell video '5 secrets to finding cheap stocks fast', YouTube summarizer page 'how to find undervalued stocks using P/E ratios', Joseph Carlson Show episode)",
+     "Related query 'margin of safety stocks how to calculate' has its own SERP of dedicated pages (Wikipedia, Fool, Wall Street Prep, CFI, SoFi)",
+     "ValuEdge's own site has an 'Intrinsic Value Screener for Undervalued Stocks' page and a blog post 'find undervalued stocks without spreadsheets' (site: search 2026-12-08)"
+    ],
+    "volumes": "NOT AVAILABLE — Ahrefs keywords-explorer-overview returned 'Insufficient plan' (2026-12-08); Google/YouTube autocomplete could not be fetched this run (WebFetch permission requests for suggestqueries.google.com withdrawn unanswered; shell blocked by proxy 403). No volume or difficulty figures are claimed.",
+    "serp_gap": "SoFi and Investing.com Academy (read 2026-12-08) give ratio checklists and mention value traps in general terms, but show no real, dated screener output and never open a fair value estimate to show which assumption drives it; neither covers filter blind spots such as negative equity passing a debt-to-equity filter.",
+    "competitor_urls": [
+     "https://www.sofi.com/learn/content/how-to-find-undervalued-stocks/",
+     "https://www.investing.com/academy/trading/how-to-identify-undervalued-stocks/",
+     "https://www.fool.com/the-ascent/buying-stocks/articles/heres-how-to-tell-if-stocks-are-undervalued/",
+     "https://www.entrepreneur.com/finance/how-to-find-undervalued-stocks/432518",
+     "https://benzinga.com/money/how-to-find-undervalued-stocks"
+    ],
+    "candidates_scored": [
+     "how to find undervalued stocks — strongest: broad evergreen SERP, direct fit to the Intrinsic Value Screener, demonstrable with live screen data, no overlap with library (chosen)",
+     "margin of safety (stocks) — good definitional demand, folded in as step 1 / secondary keyword",
+     "ai stock screener — fits product, but autocomplete evidence unavailable this run; keep for a later run",
+     "how to calculate intrinsic value — high demand but ValuEdge blog already targets it on the web; later video with a DCF walk-through",
+     "value trap — secondary keyword here"
+    ]
+   },
+   "facts": [
+    {
+     "claim": "Benjamin Graham and David Dodd coined 'margin of safety' in Security Analysis (1934); it is the difference between intrinsic value and market price.",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Margin_of_safety_(financial)"
+     ],
+     "checked": "2026-12-08"
+    },
+    {
+     "claim": "ValuEdge screener custom screen (minMarginOfSafety 0.20, profitableOnly, positive FCF, debtEquityMax 1, sort marginOfSafety desc; NYSE/NASDAQ, mcap>=$300M, bounded 60-candidate window, rawTotal 60, 10 returned): CLS MoS 89.92% FV 1872.68 px 188.73; HAFN 79.91% FV 46.79 px 9.40; LNC 79.90% FV 193.78 px 38.95; GLOB 74.48% FV 180.82 px 46.14; ... INTU 10th 67.28%. All ten capitulationDetected true.",
+     "sources": [
+      "ValuEdge Stock_Screener screen_stocks, retrieved 2026-12-08T03:09:45Z (valuedge_canonical)"
+     ],
+     "checked": "2026-12-08"
+    },
+    {
+     "claim": "CLS fair value 1872.68 = 0.40*4536.75 (internal DCF, low confidence) + 0.60*96.63 (historical multiples); range 96.63-4536.75; DCF revenue growth assumption 93.8% (analyst_ntm_calendar_weighted); WACC 10.08%; confidence low; DCF vs multiples differ 4595%; current price 188.73.",
+     "sources": [
+      "ValuEdge Quant_Stock_Research get_stock_valuation CLS, retrieved 2026-12-08T03:10:05Z"
+     ],
+     "checked": "2026-12-08",
+     "note": "Recomputed: 0.4*4536.75+0.6*96.63=1872.68; (4536.75-96.63)/96.63=45.95x=4595%; (1872.68-188.73)/1872.68=89.92%; multiples 96.63 < price 188.73."
+    },
+    {
+     "claim": "INTU fair value 836.92 = 0.45*560.54 (DCF, external leg selected) + 0.55*1063.05 (historical multiples); current P/E 15.61; historical average P/E 60.34; confidence low; price 273.77.",
+     "sources": [
+      "ValuEdge Quant_Stock_Research get_stock_valuation INTU, retrieved 2026-12-08T03:10:07Z"
+     ],
+     "checked": "2026-12-08",
+     "note": "Recomputed 0.45*560.54+0.55*1063.05=836.92; multiples share 584.68/836.92=70% ('most of that value')."
+    },
+    {
+     "claim": "INTU close 667.37 on 2025-12-05 to 273.77 on 2026-12-07 = -58.98% (split-adjusted); every 1Y close (max 670.26) below 836.92.",
+     "sources": [
+      "ValuEdge get_historical_stock_prices INTU 1Y, retrieved 2026-12-08T03:10:40Z (priceReturnPercent -58.978); series in seo/data/INTU-1Y-2026-12-07.json"
+     ],
+     "checked": "2026-12-08"
+    },
+    {
+     "claim": "PZZA debt/equity -2.05, net debt/EBITDA 3.85, payout ratio 1.777, ROE negative (negative equity, pbRatio -1.53); EMBC debt/equity -2.62, net debt/EBITDA 4.20 (pbRatio -0.79). Both passed debtEquityMax 1; tool docs: 'Negative equity can produce a negative ratio; this condition alone does not establish low debt.'",
+     "sources": [
+      "ValuEdge screen_stocks fundamentals, retrieved 2026-12-08T03:09:45Z",
+      "screen_stocks tool schema description for debtEquityMax"
+     ],
+     "checked": "2026-12-08"
+    }
+   ],
+   "transcript": "seo/published/2026-12-08-find-undervalued-stocks/transcript.txt",
+   "captions": "seo/published/2026-12-08-find-undervalued-stocks/captions.srt",
+   "qa": {
+    "slug": "2026-12-08-find-undervalued-stocks",
+    "duration_s": 246.47,
+    "size_mb": 34.1,
+    "resolution": "1920x1080",
+    "fps": 30,
+    "lufs": -14.7,
+    "true_peak_dbfs": -1.1,
+    "black_segments": [],
+    "caption_words": 668,
+    "script_words": 668,
+    "chapters": [
+     [
+      "0:00",
+      "The short answer"
+     ],
+     [
+      "0:29",
+      "Step 1: Estimate value and margin of safety"
+     ],
+     [
+      "1:03",
+      "Step 2: Screen for a discount"
+     ],
+     [
+      "1:36",
+      "Step 3: Check what drives the estimate"
+     ],
+     [
+      "2:38",
+      "Step 4: Ask why it's cheap"
+     ],
+     [
+      "3:23",
+      "Step 5: Check your filters' blind spots"
+     ],
+     [
+      "3:48",
+      "Try it yourself"
+     ]
+    ],
+    "chapters_ok": true,
+    "title_chars": 54,
+    "keyword_in_description_first_160": true,
+    "description_chars": 2633,
+    "longest_scene_s": 34.0,
+    "thumbnail_offset_ms": 800,
+    "voice": "kokoro af_heart",
+    "link": "https://valuedge.app/features/intrinsic-value/screener?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-08-find-undervalued-stocks",
+    "mix": {
+     "premix_lufs": -18.22
+    },
+    "pass": true,
+    "audio_fix": "First mix measured -14.0 LUFS / -0.7 dBTP (fails <= -0.9). Audio re-encoded with volume -0.7 dB (AAC 192k, video stream copied): -14.7 LUFS / -1.1 dBTP, re-measured with ffmpeg ebur128."
+   },
+   "quality_gate": {
+    "qa_pass": true,
+    "numbers_traced": "every on-screen number traced to screen_stocks / get_stock_valuation / get_historical_stock_prices results retrieved 2026-12-08 03:09-03:10Z (see facts; arithmetic recomputed) or to the illustrative $100/$70 example labelled on screen",
+    "answer_in_first_15s": "short answer spoken from 14.2 s",
+    "listen_check": "transcript read against slides; numbers spoken as rounded words match on-screen values. Human ear-check of voice/music still worth doing."
+   },
+   "buffer_post_id": "6b177950ca111b1e8726953f",
+   "slot": "2026-12-08T08:30:00+02:00",
+   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-08/2026-12-08-find-undervalued-stocks.mp4",
+   "media_check": "curl -sI 2026-12-08: HTTP 200, content-length 34119994 (matches local file); Buffer asset durationMs 246467",
+   "thumbnail": "seo/published/2026-12-08-find-undervalued-stocks/thumbnail.jpg",
+   "thumbnail_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/main/seo/published/2026-12-08-find-undervalued-stocks/thumbnail.jpg",
+   "status": "scheduled",
+   "youtube_url": null,
+   "metrics": {
+    "d7": null,
+    "d30": null,
+    "d90": null
+   },
+   "lessons": [
+    "Engine tweaks this run: adaptive chart tick step (prices > $100 gave a tick every $10), comma-formatted range labels, tighter bar spacing so a 4-bar scene's formula no longer overlaps the source line.",
+    "First mix came out at -0.7 dBTP (gate <= -0.9); fixed by re-encoding audio at -0.7 dB. audio.py may need a lower true-peak target.",
+    "YouTube descriptions cannot contain < or >; write 'at least' / 'at most' instead of >= / <=."
+   ],
+   "run_log": [
+    {
+     "date": "2026-12-08",
+     "note": "Run 04:52-05:30 Asia/Jerusalem. yt_slot.py: 2026-12-08T08:30+02:00 free (1 YouTube post in 24 h before, 1 after). Org scheduled posts 7/10 before create. Ahrefs: Insufficient plan. Google/YouTube autocomplete unreachable (permission prompt / proxy)."
     }
    ]
   }

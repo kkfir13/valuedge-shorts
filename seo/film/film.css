@@ -75,9 +75,9 @@ tr.neg td.v{color:#f0907f}
 .dot{fill:#f2b25c;stroke:#0b1413;stroke-width:4}.ptxt{fill:#f2b25c;font-size:34px;font-weight:800;font-family:Inter}
 /* bars */
 .bars{margin-top:6px}
-.bar{display:flex;align-items:center;margin:26px 0;padding:8px 0}
+.bar{display:flex;align-items:center;margin:16px 0;padding:6px 0}
 .bar .l{width:560px;font-size:40px;color:#cfdad8}
-.bar .t{flex:1;height:70px;position:relative;background:#122120;border-radius:8px;overflow:hidden}
+.bar .t{flex:1;height:62px;position:relative;background:#122120;border-radius:8px;overflow:hidden}
 .bar .f{position:absolute;left:0;top:0;bottom:0;background:#2e6b57;border-radius:8px}
 .bar.hl .f{background:#5fd3a5}.bar.px .f{background:#f2b25c}
 .bar .val{width:240px;text-align:right;font-size:48px;font-weight:800;font-variant-numeric:tabular-nums}

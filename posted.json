@@ -3832,5 +3832,45 @@
   "shots": 26,
   "avg_shot_s": 2.2,
   "lufs": "-14.5"
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "2026-12-08-1743",
+  "title": "They Were Refunds",
+  "yt_title": "The Match King Paid 20% Dividends. The Auditors Found Where the Money Came From",
+  "story": "Ivar Kreuger, the Match King: his group made about two thirds of the world's matches; governments borrowed from him for match monopolies (France $75M, Germany $125M); Kreuger & Toll paid dividends of 20%+ ; he died in Paris 12 Mar 1932; Price Waterhouse found forged Italian government bonds and that the group paid in dividends more than four times what it earned (Senate testimony; 151 MSEK earned vs 668 MSEK paid 1917-32), out of contributed capital. Gus, his cigars, 'you' and the buddy with ten dollars are illustrations. Punch: Those fat dividends weren't profits. They were refunds.",
+  "theme": "dividends paid out of capital / payout vs real earnings",
+  "sources": [
+   "https://time.com/archive/6750538/business-finance-greatest-crook",
+   "https://fortune.com/1933/05/01/a-3-part-series-on-the-life-and-death-of-ivar-kreuger",
+   "https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/8/36875/files/2017/12/Kramer-Previts-Kreuger-and-IMCO-11ir31c.pdf",
+   "https://en.wikipedia.org/wiki/Ivar_Kreuger",
+   "https://en.wikipedia.org/wiki/Kreuger_%26_Toll",
+   "https://www.kpbs.org/news/2009/05/26/bernie-madoff-meet-ivar-krueger"
+  ],
+  "buffer": {
+   "instagram": "6b1831c2618abf9020ba2ead",
+   "tiktok": "6b1831cb618abf9020ba3298",
+   "youtube": "6b1831cc618abf9020ba32ec"
+  },
+  "scheduled": "2026-12-09T16:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs: only 782 characters left, resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-08/2026-12-08-1743.mp4",
+  "mode": "film",
+  "cta": "Follow for one more true story tomorrow.",
+  "sets": [
+   "Swedish match factory 'MATCH WORKS · SWEDEN': brick hall, conveyor of yellow MATCHES boxes, crates, a giant striker box on a table; a giant match strikes and flares on frame 0, coins burst out (DIVIDEND); globe on a pedestal (2/3 OF THE WORLD'S MATCHES); night version with a 1¢ box",
+   "marble MINISTRY OF FINANCE hall: checkered floor, red carpet, long signing table, three diplomats (top hat/bowler), money bags slide across (LOANS), MATCH MONOPOLY scroll, 'Deal!'",
+   "sunny 1920s American front porch (plaster house, porch deck, blue GUS mailbox, small table): cheques rain into Gus's arms, 20% +, cigar lit with a cheque 'Plenty more!'; sunset twist PROFIT?/NOT PROFIT; giant rubber stamp slams REFUND on the cheque; golden follow shot",
+   "rainy Paris night street (shop/brick, cobbles, lamp posts, PARIS sign): one lit window at the end goes dark on 'dies' (PARIS · MARCH 1932)",
+   "mustard-wallpaper auditors' room (AUDIT · 1932): two green-visor accountants swing open a giant LEDGER; ornate ITALIAN GOVERNMENT BOND rises, FORGED stamp",
+   "lake dock at golden hour (analogy): you and your buddy, $10 bill flies over, two $1 bills come back (WEEK 1/2, INTEREST!), buddy turns out empty pockets 'All gone!' $0",
+   "ochre metaphor stage: red KREUGER & TOLL money machine with a NEW MONEY funnel and a DIVIDENDS chute, investors' coins loop in and back out; EARNED (1×) vs PAID OUT (4× +) bars"
+  ],
+  "shots": 26,
+  "avg_shot_s": 2.0,
+  "duration": 52.033333
  }
 ]

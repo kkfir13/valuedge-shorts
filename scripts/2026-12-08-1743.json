@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-08-1743",
+  "title": "They Were Refunds",
+  "film": true,
+  "seed": 1743,
+  "narrator": "am_fenrir",
+  "speed": 1.0,
+  "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~800 + 300 margin needed; resets 2026-12-17)",
+  "illustrative": "Gus the neighbour, his cigars, the buddy-and-ten-dollars analogy and the shapes of the scenes are invented illustrations ('Imagine', 'You see, lend a buddy'); Kreuger's match share, the loans for monopolies, the 20%+ dividends, his death in March 1932, the forged Italian bonds and the payout of more than four times earnings are documented.",
+  "beats": [
+    {"text": "The fattest dividend in your portfolio was paid with your own money."},
+    {"text": "It's the roaring twenties, and you own a piece of Ivar Kreuger's match empire."},
+    {"text": "His factories make two thirds of the world's matches."},
+    {"text": "Whole countries borrow his money and give him their match monopolies."},
+    {"text": "His company pays dividends of twenty percent and more."},
+    {"text": "Your neighbor Gus lights his cigars with the dividend checks."},
+    {"text": "So how do penny matches pay that much?"},
+    {"text": "In March nineteen thirty-two, Kreuger dies, and accountants open his books."},
+    {"text": "They find forged Italian bonds."},
+    {"text": "You see, lend a buddy ten dollars, and every week he hands you two back."},
+    {"text": "Feels like interest, until the ten is gone."},
+    {"text": "Kreuger's group paid out more than four times what it earned."},
+    {"text": "The rest was the investors' own money."},
+    {"text": "Those fat dividends weren't profits.", "twist": true},
+    {"text": "They were refunds.", "finale": true},
+    {"text": "Follow for one more true story tomorrow.", "cta": true}
+  ],
+  "facts": [
+    {"claim": "Ivar Kreuger's match group made about two thirds (two thirds to three quarters) of the world's matches", "sources": ["https://fortune.com/1933/05/01/a-3-part-series-on-the-life-and-death-of-ivar-kreuger", "https://en.wikipedia.org/wiki/Ivar_Kreuger"]},
+    {"claim": "Governments (e.g. France $75M 1927, Germany $125M 1929, Poland, Hungary...) borrowed from Kreuger in exchange for match monopolies", "sources": ["https://en.wikipedia.org/wiki/Ivar_Kreuger", "https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/8/36875/files/2017/12/Kramer-Previts-Kreuger-and-IMCO-11ir31c.pdf", "https://www.kpbs.org/news/2009/05/26/bernie-madoff-meet-ivar-krueger"]},
+    {"claim": "Kreuger & Toll paid dividends of 20 per cent or more (Fortune: 1917-1924; a '25% dividend record' advertised to American buyers)", "sources": ["https://fortune.com/1933/05/01/a-3-part-series-on-the-life-and-death-of-ivar-kreuger", "https://en.wikipedia.org/wiki/Ivar_Kreuger"]},
+    {"claim": "Kreuger died in Paris on 12 March 1932; Price, Waterhouse & Co. audited the books afterwards", "sources": ["https://time.com/archive/6750538/business-finance-greatest-crook", "https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/8/36875/files/2017/12/Kramer-Previts-Kreuger-and-IMCO-11ir31c.pdf", "https://en.wikipedia.org/wiki/Ivar_Kreuger"]},
+    {"claim": "Kreuger had forged Italian government bonds (signatures forged)", "sources": ["https://time.com/archive/6750538/business-finance-greatest-crook", "https://fortune.com/1933/05/01/a-3-part-series-on-the-life-and-death-of-ivar-kreuger"]},
+    {"claim": "The group paid in dividends more than four times what it earned (Senate testimony of George O. May, Price Waterhouse; 1943 summary: real profits 151 MSEK vs 668 MSEK paid to share and debenture owners 1917-1932)", "sources": ["https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/8/36875/files/2017/12/Kramer-Previts-Kreuger-and-IMCO-11ir31c.pdf", "https://en.wikipedia.org/wiki/Kreuger_%26_Toll"]},
+    {"claim": "Dividends and interest were paid out of contributed capital (investors' own money / new investors)", "sources": ["https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/8/36875/files/2017/12/Kramer-Previts-Kreuger-and-IMCO-11ir31c.pdf", "https://fortune.com/1933/05/01/a-3-part-series-on-the-life-and-death-of-ivar-kreuger", "https://time.com/archive/6750538/business-finance-greatest-crook"]}
+  ],
+  "caption": "The 1920s: Ivar Kreuger's match empire made about two thirds of the world's matches, lent money to whole countries for match monopolies, and paid dividends of twenty percent and more.\nAfter he died in 1932, the auditors found forged Italian bonds and a group that had paid out more than four times what it earned. The rest was the investors' own money.\nA dividend is only as real as the profit behind it.\n\n#stockmarkethistory #dividends #valueinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "yt_title": "The Match King Paid 20% Dividends. The Auditors Found Where the Money Came From",
+  "sources": [
+    "https://time.com/archive/6750538/business-finance-greatest-crook",
+    "https://fortune.com/1933/05/01/a-3-part-series-on-the-life-and-death-of-ivar-kreuger",
+    "https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/8/36875/files/2017/12/Kramer-Previts-Kreuger-and-IMCO-11ir31c.pdf",
+    "https://en.wikipedia.org/wiki/Ivar_Kreuger",
+    "https://en.wikipedia.org/wiki/Kreuger_%26_Toll",
+    "https://www.kpbs.org/news/2009/05/26/bernie-madoff-meet-ivar-krueger"
+  ]
+}

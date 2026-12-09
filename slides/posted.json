@@ -16,7 +16,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 7.42,
-   "updated": "2026-12-08T14:33Z (Buffer metricsUpdatedAt, read 2026-12-08 18:25Z)"
+   "updated": "2026-12-09T13:34Z (Buffer metricsUpdatedAt, read 2026-12-09 18:25Z)"
   }
  },
  {
@@ -79,7 +79,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 4.88,
-   "updated": "2026-12-08T14:33Z (Buffer metricsUpdatedAt, read 2026-12-08 18:25Z)"
+   "updated": "2026-12-09T13:34Z (Buffer metricsUpdatedAt, read 2026-12-09 18:25Z)"
   }
  },
  {
@@ -143,7 +143,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 6.26,
-   "updated": "2026-12-08T14:33Z (Buffer metricsUpdatedAt, read 2026-12-08 18:25Z)"
+   "updated": "2026-12-09T13:34Z (Buffer metricsUpdatedAt, read 2026-12-09 18:25Z)"
   }
  },
  {
@@ -221,13 +221,13 @@
   "published_at": "2026-12-05T18:28Z",
   "stats_note": "At publish: crashes (ranked list, $ and years) 141 views/7.4s avg; bestdays (myth vs data, $ amounts) 153/6.3s; dow12 (then vs now trivia) 120/4.9s, 1 like. Money-number posts hold attention longer; no comments on any yet.",
   "stats": {
-   "views": 141,
+   "views": 142,
    "reach": 117,
    "reactions": 5,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 8.9,
-   "updated": "2026-12-08T14:33Z (Buffer metricsUpdatedAt, read 2026-12-08 18:25Z)"
+   "avg_watch_s": 8.85,
+   "updated": "2026-12-09T13:34Z (Buffer metricsUpdatedAt, read 2026-12-09 18:25Z)"
   }
  },
  {
@@ -290,12 +290,12 @@
   "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-06/2026-12-06-nyseseat/slide-01.jpg",
   "stats": {
    "views": 133,
-   "reach": "not reported (Buffer shows 0)",
+   "reach": 129,
    "reactions": 1,
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 3.6,
-   "updated": "2026-12-08T14:33Z (Buffer metricsUpdatedAt, read 2026-12-08 18:25Z)"
+   "updated": "2026-12-09T13:34Z (Buffer metricsUpdatedAt, read 2026-12-09 18:25Z)"
   }
  },
  {
@@ -354,7 +354,15 @@
   "buffer_post_id": "6b16fb78fe1b18a6f1a80ee9",
   "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:31Z",
   "stats_note": "top 3 by views (2-14 d): bestdays 156 (myth vs data), crashes 141 (ranked list), janitor 140 (step story, best watch 8.96 s, 4 likes); bottom: dow12 121 (then vs now, 4.88 s); nyseseat (then vs now, 1 d) 132 views, 3.62 s. Money-outcome formats beat trivia then-vs-now; 0 comments on all.",
-  "stats": null
+  "stats": {
+   "views": 157,
+   "reach": 103,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_s": 3.04,
+   "updated": "2026-12-09T13:34Z (Buffer metricsUpdatedAt, read 2026-12-09 18:25Z)"
+  }
  },
  {
   "date": "2026-12-08",
@@ -417,5 +425,116 @@
   "buffer_post_id": "6b184c128266066a956542c0",
   "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:28Z",
   "set": "1939 study at night (library room, desk, globe, phone, coin stack); one young investor"
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "2026-12-09-zerostocks",
+  "title": "4 giant stocks, shareholders got $0: GM, WorldCom, Lehman, Enron",
+  "format": "ranked list with numbers",
+  "hook": "4 giant stocks.\nshareholders: $0.\nfastest: 15 months",
+  "slides": [
+   "4 giant stocks.\nshareholders: $0.\nfastest: 15 months",
+   "general motors:\n$93 in april 2000.\nbankrupt june 2009",
+   "worldcom:\n$64 in june 1999.\nbankrupt july 2002",
+   "lehman brothers:\n$86 in 2007.\nbankrupt sept 2008",
+   "enron, 15 months:\n$90 in aug 2000.\nbankrupt dec 2001",
+   "every one of them:\nshareholders got\nnothing",
+   "be honest:\nhow many stocks\ndo you own?"
+  ],
+  "caption": "Famous stocks that went to zero: General Motors ($93 in April 2000, bankrupt June 2009), WorldCom ($64 in June 1999, bankrupt July 2002), Lehman Brothers ($86 in 2007, bankrupt September 2008) and Enron (about $90 in August 2000, bankrupt December 2001). In all four bankruptcies, common shareholders got nothing.\nNominal share prices at their highs, cents dropped, as reported at the time; 15 months = Enron's August 2000 high to its December 2001 filing. History, not a prediction about any company today.\nBe honest: how many stocks do you own?\n\n#stockmarkethistory #enron #diversification\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "tiktok_title": "Famous stocks that went to zero: GM, WorldCom, Lehman, Enron",
+  "facts": [
+   {
+    "claim": "GM stock record high about $93.62-93.63 in April 2000",
+    "sources": [
+     "https://money.cnn.com/2009/05/13/news/companies/gm_stock/ (CNN 2009: 'peaked on April 28, 2000, when it closed at $93.625')",
+     "https://www.industryweek.com/the-economy/article/21942985/general-motors-stock-skids-to-1950s-level (IndustryWeek: 'record high of $93.62 on April 24, 2000')",
+     "https://money.cnn.com/2009/05/29/news/companies/GM_stock/index.htm (CNN: closed at $93.63, April 28, 2000)"
+    ]
+   },
+   {
+    "claim": "GM filed for bankruptcy June 1, 2009 (stock closed at 75 cents)",
+    "sources": [
+     "https://www.benzinga.com/markets/18/06/11814018/this-day-in-market-history-general-motors-declares-bankruptcy (filed Chapter 11 June 1, 2009; closed at 75 cents)",
+     "https://www.kiplinger.com/features/archives/2009/06/gm_bankruptcy_investors.html (June 1 bankruptcy; closed at 75 cents)"
+    ]
+   },
+   {
+    "claim": "Old GM shareholders got nothing",
+    "sources": [
+     "Kiplinger 2009 (above): 'current shareholders in GM will be wiped out; the stock becomes worthless'",
+     "https://www.pbs.org/newshour/economy/gm-worthless-to-record-breaking (PBS: GM told investors its old stock was 'worthless')",
+     "https://www.sec.gov/investor/alerts/bankruptcygmalert.htm (SEC: shares should not be read as having any value)"
+    ]
+   },
+   {
+    "claim": "WorldCom peaked at $64 (64.50) in June 1999",
+    "sources": [
+     "https://www.pbs.org/newshour/economy/business-july-dec02-worldcom_07-2 (PBS NewsHour 2002: 'had spiked to $64 in 1999')",
+     "https://www.foxnews.com/story/worldcom-timeline.amp (Fox timeline: 'June 21, 1999: WorldCom stock peaks at $64.50')",
+     "https://www.pbs.org/wgbh/pages/frontline/shows/wallstreet/wcom/cron.html (Frontline: 'June 1999 peak')"
+    ]
+   },
+   {
+    "claim": "WorldCom filed for bankruptcy July 21, 2002",
+    "sources": [
+     "https://www.fool.com/investing/general/2013/07/21/the-100-billion-bankruptcy.aspx (Motley Fool: July 21, 2002)",
+     "Fox timeline (above): 'July 21: WorldCom files for Chapter 11'"
+    ]
+   },
+   {
+    "claim": "WorldCom shareholders got nothing",
+    "sources": [
+     "https://moneyweek.com/503978/great-frauds-in-history-bernard-ebbers-and-worldcom (MoneyWeek: 'Share-holders were completely wiped out')",
+     "https://money.cnn.com/2004/04/20/technology/mci_bankruptcy/index.htm (CNN 2004: existing shares 'are now worthless')"
+    ]
+   },
+   {
+    "claim": "Lehman stock about $86 in 2007 (52-week high $86.18; $86 in Feb 2007)",
+    "sources": [
+     "https://corporatefinanceinstitute.com/resources/capital_markets/lehman-brothers/ (CFI: '$86 a share in February 2007')",
+     "https://247wallst.com/banking-finance-and-taxes/2007/09/18/lehman-defying/ (24/7 Wall St, Sep 2007: 52-week range $49.06 to $86.18)",
+     "https://www.library.hbs.edu/hc/lehman/exhibition/bankruptcy (HBS: plunged over 90% since February 2007)"
+    ]
+   },
+   {
+    "claim": "Lehman filed for bankruptcy September 15, 2008",
+    "sources": [
+     "HBS Baker Library (above): Monday, September 15, 2008",
+     "CFI (above): by September 15, 2008"
+    ]
+   },
+   {
+    "claim": "Lehman shareholders got nothing",
+    "sources": [
+     "https://www.marketplace.org/2008/12/12/trading-lehman/ (Marketplace: 'Shareholders have been wiped out')",
+     "https://www.axios.com/2018/09/16/lehman-brothers-collapse-2008-financial-crisis (Axios: Lehman 'going to zero', shareholders lost their money)"
+    ]
+   },
+   {
+    "claim": "Enron about $90 in (Aug/mid) 2000",
+    "sources": [
+     "https://www.britannica.com/event/Enron-scandal/Downfall-and-bankruptcy (Britannica: high of $90 per share in mid-2000)",
+     "https://www.shortform.com/blog/enron-stock-price-history/ (Shortform: reached 90 in Aug 2000)"
+    ]
+   },
+   {
+    "claim": "Enron filed for bankruptcy December 2, 2001; about 15 months after the August 2000 high",
+    "sources": [
+     "Britannica (above): December 2, 2001",
+     "Shortform (above): 'On Sunday, December 2, Enron filed for bankruptcy'"
+    ]
+   },
+   {
+    "claim": "Enron shareholders got nothing",
+    "sources": [
+     "https://www.heraldnet.com/business/enron-bankruptcy-plan-wins-approval/ (AP 2004: 'Shareholders will get nothing')",
+     "https://www.pbs.org/newshour/economy/business-july-dec03-enron_07-11 (PBS 2003: owners of Enron's common stock 'would get nothing under the plan')"
+    ]
+   }
+  ],
+  "buffer_post_id": "6b199ff908e9220ac46bf651",
+  "status": "published (shareNow); Buffer status 'sending', 7 images, no error at 18:38Z",
+  "stats": null
  }
 ]

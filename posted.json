@@ -3912,5 +3912,43 @@
   "shots": 29,
   "avg_shot_s": 1.88,
   "duration": 54.566667
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "2026-12-09-0943",
+  "title": "Worse Than Zero",
+  "yt_title": "1878: Bank Shareholders Got a Bill for £2,750 a Share. Zero Would Have Been Better",
+  "story": "City of Glasgow Bank, 1878: 133 branches, 12% dividend announced June 1878; closed in October 1878; balance sheets falsified, deficiency over £5 million; unlimited-liability shareholders called for £500 per share (Nov 1878) and £2,250 more (April 1879); most ruined; Companies Act 1879 capped liability (reserve liability). Hamish the grocer, Mrs Mac, Rab and the co-signing analogy are illustrations. Punch: Today, the worst a share can do is hit zero. In Glasgow, zero was the happy ending. Platform crashes on 'ending.'",
+  "theme": "unlimited vs limited liability: losing more than you invested",
+  "sources": [
+   "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/cityofglasgowbank",
+   "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2015/desperate-adventures-and-men-of-straw-the-failure-of-city-of-glasgow.pdf",
+   "https://en.wikipedia.org/wiki/City_of_Glasgow_Bank",
+   "https://electricscotland.com/hiStory/banking/chapter25.htm",
+   "https://archive.spectator.co.uk/article/12th-april-1879/2/the-last-hope-of-the-unfortunate-trustees-who-happ",
+   "https://researchonline.lse.ac.uk/id/eprint/121956"
+  ],
+  "buffer": {
+   "instagram": "6b190e1515c75033616e60f9",
+   "tiktok": "6b190e1b7d652fbdc825f5e4",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-10T08:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs: only 782 characters left, resets 2026-12-17)",
+  "video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-09/2026-12-09-0943.mp4",
+  "mode": "film",
+  "cta": "Follow. There's a stranger one tomorrow.",
+  "sets": [
+   "Hamish's 1878 Glasgow grocery: olive wallpaper, plank counter, shelves of tins, barrels, OATS/TEA/SUGAR crates, HAMISH · GROCER sign, framed share on the wall; frame 0 an envelope swoops in from the door to the counter (BILL); storm-light version with WORTHLESS stamp and liquidators' letters hitting Hamish; golden follow shot",
+   "grey Glasgow street of brick/victorian fronts on cobbles ending at the marble CITY OF GLASGOW BANK front with columns and a great door; cold day stroll, storm morning crowd, door slams shut (CLOSED, SLAM!)",
+   "marble banking hall: chequered floor, columns, teller counter with coin stack (12% DIVIDEND), wall map of Scotland filling with 133 red branch dots",
+   "lamplit back office: black stove with fire, the bank's ledger frying in a pan (COOKED BOOKS), ledger page £5,000,000 + SHORT",
+   "Rab's blue parlour (analogy): tartan rug, fireplace, candle, 'Just sign here.', loan paper LIMIT: NONE",
+   "deep-green metaphor stage: giant value gauge (+ / £0 / −£500 / −£2,750), Hamish's platform dragged down by a chained BANK DEBTS safe, other shareholders' platforms plunge (RUINED), steel LIMIT beam slides in (1879, CAPPED), today's share stops at £0; sepia 1878 finale where the platform crashes to −£2,750"
+  ],
+  "shots": 27,
+  "avg_shot_s": 1.85,
+  "duration": 50.0
  }
 ]

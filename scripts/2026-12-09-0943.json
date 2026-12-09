@@ -1,0 +1,151 @@
+{
+ "slug": "2026-12-09-0943",
+ "title": "Worse Than Zero",
+ "film": true,
+ "seed": 943,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~770 + 300 margin needed; resets 2026-12-17)",
+ "illustrative": "Hamish the grocer, his bragging, the co-signing analogy and the shapes of the scenes are invented illustrations; the bank, Glasgow 1878, 133 branches, the 12% dividend of June 1878, the October 1878 closure, falsified balance sheets, the deficiency of over £5 million, unlimited liability, the calls of £500 and £2,250 per share, the ruin of most shareholders and the 1879 Companies Act cap (reserve liability) are documented.",
+ "beats": [
+  {
+   "text": "Imagine a bank share that sends you a bill."
+  },
+  {
+   "text": "Glasgow, eighteen seventy-eight. You're Hamish, a grocer holding City of Glasgow Bank shares."
+  },
+  {
+   "text": "A hundred and thirty-three branches. A twelve percent dividend."
+  },
+  {
+   "text": "Hamish brags so much, customers pay him to stop."
+  },
+  {
+   "text": "Then, one October morning, the doors stay shut."
+  },
+  {
+   "text": "The books were cooked. Over five million pounds short."
+  },
+  {
+   "text": "Worthless shares. So what's worse than zero?"
+  },
+  {
+   "text": "A letter. Pay five hundred pounds for every share you own."
+  },
+  {
+   "text": "Then another. Two thousand two hundred and fifty more."
+  },
+  {
+   "text": "You see, it's like co-signing a friend's loan with no limit."
+  },
+  {
+   "text": "The bank's debts were the shareholders' debts."
+  },
+  {
+   "text": "Most of them were ruined."
+  },
+  {
+   "text": "The next year, a new law capped what shareholders could owe."
+  },
+  {
+   "text": "Today, the worst a share can do is hit zero.",
+   "twist": true
+  },
+  {
+   "text": "In Glasgow, zero was the happy ending.",
+   "finale": true
+  },
+  {
+   "text": "Follow. There's a stranger one tomorrow.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "City of Glasgow Bank failed in October 1878 (closure decided 1 Oct, announced 2 Oct)",
+   "sources": [
+    "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/cityofglasgowbank",
+    "https://en.wikipedia.org/wiki/City_of_Glasgow_Bank",
+    "https://electricscotland.com/hiStory/banking/chapter25.htm"
+   ]
+  },
+  {
+   "claim": "133 branches (June 1878)",
+   "sources": [
+    "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/cityofglasgowbank",
+    "https://en.wikipedia.org/wiki/City_of_Glasgow_Bank"
+   ]
+  },
+  {
+   "claim": "12 per cent dividend announced June 1878",
+   "sources": [
+    "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/cityofglasgowbank",
+    "https://en.wikipedia.org/wiki/City_of_Glasgow_Bank"
+   ]
+  },
+  {
+   "claim": "Balance sheets falsified; manager and a director jailed 18 months, five directors 8 months",
+   "sources": [
+    "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2015/desperate-adventures-and-men-of-straw-the-failure-of-city-of-glasgow.pdf",
+    "https://en.wikipedia.org/wiki/City_of_Glasgow_Bank",
+    "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/cityofglasgowbank"
+   ]
+  },
+  {
+   "claim": "Deficiency over £5 million (£5.19m) after capital wiped out",
+   "sources": [
+    "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2015/desperate-adventures-and-men-of-straw-the-failure-of-city-of-glasgow.pdf",
+    "https://electricscotland.com/hiStory/banking/chapter25.htm",
+    "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/cityofglasgowbank"
+   ]
+  },
+  {
+   "claim": "Shareholders had unlimited liability",
+   "sources": [
+    "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2015/desperate-adventures-and-men-of-straw-the-failure-of-city-of-glasgow.pdf",
+    "https://electricscotland.com/hiStory/banking/chapter25.htm",
+    "https://archive.spectator.co.uk/article/12th-april-1879/2/the-last-hope-of-the-unfortunate-trustees-who-happ"
+   ]
+  },
+  {
+   "claim": "First call £500 per share (per cent on capital stock)",
+   "sources": [
+    "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2015/desperate-adventures-and-men-of-straw-the-failure-of-city-of-glasgow.pdf",
+    "https://electricscotland.com/hiStory/banking/chapter25.htm"
+   ]
+  },
+  {
+   "claim": "Second call £2,250 per share (April 1879)",
+   "sources": [
+    "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2015/desperate-adventures-and-men-of-straw-the-failure-of-city-of-glasgow.pdf",
+    "https://archive.spectator.co.uk/article/12th-april-1879/2/the-last-hope-of-the-unfortunate-trustees-who-happ"
+   ]
+  },
+  {
+   "claim": "Most shareholders ruined (all but 254 per Wikipedia; Spectator: most faced ruin; BoE: only a third could pay the first call)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/City_of_Glasgow_Bank",
+    "https://archive.spectator.co.uk/article/12th-april-1879/2/the-last-hope-of-the-unfortunate-trustees-who-happ",
+    "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2015/desperate-adventures-and-men-of-straw-the-failure-of-city-of-glasgow.pdf"
+   ]
+  },
+  {
+   "claim": "Companies Act 1879 introduced reserve liability capping shareholder liability; paved way for limited liability",
+   "sources": [
+    "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2015/desperate-adventures-and-men-of-straw-the-failure-of-city-of-glasgow.pdf",
+    "https://researchonline.lse.ac.uk/id/eprint/121956",
+    "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/cityofglasgowbank"
+   ]
+  }
+ ],
+ "caption": "Glasgow, 1878: the City of Glasgow Bank had 133 branches and had just paid a 12% dividend. In October its doors stayed shut, its books cooked and over £5 million missing.\nIts shareholders had unlimited liability: the liquidators asked them for £500 a share, then £2,250 more. Most were ruined.\nThe next year a new law capped what shareholders could owe.\n\n#stockmarkethistory #investinghistory #longterminvesting #valueinvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1878: Bank Shareholders Got a Bill for £2,750 a Share. Zero Would Have Been Better",
+ "sources": [
+  "https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/cityofglasgowbank",
+  "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2015/desperate-adventures-and-men-of-straw-the-failure-of-city-of-glasgow.pdf",
+  "https://en.wikipedia.org/wiki/City_of_Glasgow_Bank",
+  "https://electricscotland.com/hiStory/banking/chapter25.htm",
+  "https://archive.spectator.co.uk/article/12th-april-1879/2/the-last-hope-of-the-unfortunate-trustees-who-happ",
+  "https://researchonline.lse.ac.uk/id/eprint/121956"
+ ]
+}

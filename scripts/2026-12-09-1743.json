@@ -1,0 +1,44 @@
+{
+ "slug": "2026-12-09-1743",
+ "title": "Out When They Hear It",
+ "film": true,
+ "seed": 1743,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~830 + 300 margin needed; resets 2026-12-17)",
+ "illustrative": "Lefty the driller, the insider in the pinstripe suit, Mrs Penny the seller, the classroom and the shapes of the scenes are invented illustrations; Texas Gulf Sulphur's November 1963 discovery hole near Timmins, Ontario (copper and zinc), the concealment of the hole, insiders buying stock at around twenty dollars, the April 1964 statement playing down the rumours, the April 16, 1964 announcement to reporters, the price above fifty-eight dollars within a month, the 1968 appeals-court 'disclose or abstain' rule and the insider who ordered after the announcement but before the news reached the Dow Jones ticker are documented.",
+ "beats": [
+  {"text": "Imagine pulling a fortune out of a hole, with one rule: tell no one."},
+  {"text": "Nineteen sixty-three, near Timmins, Ontario. A mining company's drill comes up full of copper and zinc."},
+  {"text": "The crew hides the hole."},
+  {"text": "But the men who know start buying the stock at about twenty dollars."},
+  {"text": "In April, the company plays down the rumours."},
+  {"text": "Four days later, it tells reporters: a giant strike."},
+  {"text": "Within a month: fifty-eight."},
+  {"text": "So where's the crime? Their company, their hole."},
+  {"text": "You see, it's a test where one kid saw the answer sheet."},
+  {"text": "Every share they buy comes from someone who didn't."},
+  {"text": "In nineteen sixty-eight, a court made the rule: tell everyone, or don't trade."},
+  {"text": "It even judged one insider who ordered right after the announcement, before the news hit the ticker.", "twist": true},
+  {"text": "Too early. News isn't out when you say it. It's out when they hear it.", "finale": true},
+  {"text": "Follow. I've got another one tomorrow.", "cta": true}
+ ],
+ "facts": [
+  {"claim": "Texas Gulf Sulphur drilled the discovery hole K-55-1 near Timmins, Ontario, in November 1963 (8-12 Nov); the core showed copper and zinc (and silver)", "sources": ["https://law.justia.com/cases/federal/appellate-courts/F2/401/833/324140", "https://republicofmining.com/2014/04/16/big-ore-find-saved-timmins-50-years-ago-by-jeff-labine-timmins-daily-press-april-15-2014", "https://sechistorical.org/museum/galleries/it/takeCommand_c.php"]},
+  {"claim": "The results were kept secret and the hole was concealed (court: hole concealed, a barren core drilled off the anomaly; Timmins Daily Press: drill holes covered with trees)", "sources": ["https://law.justia.com/cases/federal/appellate-courts/F2/401/833/324140", "https://republicofmining.com/2014/04/16/big-ore-find-saved-timmins-50-years-ago-by-jeff-labine-timmins-daily-press-april-15-2014", "https://en.wikipedia.org/wiki/SEC_v._Texas_Gulf_Sulphur_Co."]},
+  {"claim": "Insiders who knew bought TGS stock and calls (Nov 1963 - Mar 1964), most purchases at around $20 (close 17 3/8 on 8 Nov 1963)", "sources": ["https://law.justia.com/cases/federal/appellate-courts/F2/401/833/324140", "https://sechistorical.org/museum/galleries/it/takeCommand_c.php", "https://en.wikipedia.org/wiki/SEC_v._Texas_Gulf_Sulphur_Co."]},
+  {"claim": "On 12 April 1964 the company issued a statement playing down / disclaiming the rumours ('gloomy', more drilling required)", "sources": ["https://law.justia.com/cases/federal/appellate-courts/F2/401/833/324140", "https://sechistorical.org/museum/galleries/it/takeCommand_c.php", "https://en.wikipedia.org/wiki/SEC_v._Texas_Gulf_Sulphur_Co."]},
+  {"claim": "On 16 April 1964 (four days later) the company read a statement to the financial press at about 10:00 a.m. announcing a major strike; it reached the Dow Jones ticker at 10:54 a.m.", "sources": ["https://law.justia.com/cases/federal/appellate-courts/F2/401/833/324140", "https://en.wikipedia.org/wiki/SEC_v._Texas_Gulf_Sulphur_Co.", "https://republicofmining.com/2014/04/16/big-ore-find-saved-timmins-50-years-ago-by-jeff-labine-timmins-daily-press-april-15-2014"]},
+  {"claim": "Within a month the stock was above $58 (58 1/4 on 15 May 1964)", "sources": ["https://law.justia.com/cases/federal/appellate-courts/F2/401/833/324140", "https://sechistorical.org/museum/galleries/it/takeCommand_c.php"]},
+  {"claim": "In 1968 (13 Aug) the Second Circuit adopted 'disclose or abstain': anyone with material inside information must disclose it or abstain from trading", "sources": ["https://law.justia.com/cases/federal/appellate-courts/F2/401/833/324140", "https://sechistorical.org/museum/galleries/it/takeCommand_c.php", "https://en.wikipedia.org/wiki/SEC_v._Texas_Gulf_Sulphur_Co."]},
+  {"claim": "One insider placed an order after the announcement but before the news reached the Dow Jones ticker; the court held he should have waited until the news could reach investors", "sources": ["https://law.justia.com/cases/federal/appellate-courts/F2/401/833/324140", "https://en.wikipedia.org/wiki/SEC_v._Texas_Gulf_Sulphur_Co."]}
+ ],
+ "caption": "November 1963, near Timmins, Ontario: one drill hole came up full of copper and zinc. The company hid it, and insiders bought the stock at around $20.\nApril 16, 1964: the strike was announced. Within a month the stock was above $58.\nIn 1968 a court set the rule: tell everyone, or don't trade.\n\n#stockmarkethistory #insidertrading #investinghistory #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1963: A Secret Drill Hole, Insiders Buying at $20, and the Rule Wall Street Still Trades By",
+ "sources": [
+  "https://law.justia.com/cases/federal/appellate-courts/F2/401/833/324140",
+  "https://sechistorical.org/museum/galleries/it/takeCommand_c.php",
+  "https://en.wikipedia.org/wiki/SEC_v._Texas_Gulf_Sulphur_Co.",
+  "https://republicofmining.com/2014/04/16/big-ore-find-saved-timmins-50-years-ago-by-jeff-labine-timmins-daily-press-april-15-2014"
+ ]
+}

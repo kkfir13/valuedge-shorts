@@ -3950,5 +3950,41 @@
   "shots": 27,
   "avg_shot_s": 1.85,
   "duration": 50.0
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "2026-12-09-1743",
+  "title": "Out When They Hear It",
+  "yt_title": "1963: A Secret Drill Hole, Insiders Buying at $20, and the Rule Wall Street Still Trades By",
+  "story": "Texas Gulf Sulphur: Nov 1963 discovery hole K-55-1 near Timmins, Ontario (copper, zinc); results kept secret, hole concealed (covered with trees / barren decoy core); insiders bought stock and calls at ~$20 (17 3/8 on 8 Nov 1963); 12 Apr 1964 statement played down rumours; 16 Apr 1964 ~10:00 announcement to press, Dow Jones ticker 10:54; $58 1/4 by 15 May 1964; 2d Cir. 13 Aug 1968 'disclose or abstain', insider Coates ordered ~10:20 before the ticker = too early. Lefty the driller, the pinstripe insider, Mrs Penny, the classroom are illustrations. Punch: News isn't out when you say it. It's out when they hear it. Payoff: sound ring hits the shareholders on 'it.' (HEARD!)",
+  "theme": "insider trading / information asymmetry (disclose or abstain)",
+  "sources": [
+   "https://law.justia.com/cases/federal/appellate-courts/F2/401/833/324140",
+   "https://sechistorical.org/museum/galleries/it/takeCommand_c.php",
+   "https://en.wikipedia.org/wiki/SEC_v._Texas_Gulf_Sulphur_Co.",
+   "https://republicofmining.com/2014/04/16/big-ore-find-saved-timmins-50-years-ago-by-jeff-labine-timmins-daily-press-april-15-2014"
+  ],
+  "buffer": {
+   "instagram": "6b1981751ca894dfa266aa40",
+   "tiktok": "6b19817d49a267daca789ed6",
+   "youtube": "6b19817ed3bc4fc2a6043248"
+  },
+  "scheduled": "2026-12-10T16:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs: only 782 characters left, resets 2026-12-17)",
+  "video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-09/2026-12-09-1743.mp4",
+  "mode": "film",
+  "cta": "Follow. I've got another one tomorrow.",
+  "sets": [
+   "northern-Ontario bush drill site: red derrick, engine shed, core boxes of copper/zinc rods, pines, KEEP OUT sign; frame 0 a copper core rockets up out of the derrick into Lefty's hands; cut pines dragged over the hole (HIDDEN); golden evening; golden follow shot",
+   "1964 brokerage office: green wallpaper, chalk quote board TEXAS GULF SULPHUR $20 -> $58, desk with phone and green lamp, pinstripe insider 'Buy! Buy!'",
+   "hotel press room: red wallpaper, PRESS CONFERENCE banner, podium, TIMMINS map with a red X, wall clock 10:00, ticker machine under a glass dome (10:54), wall phone where the insider orders at 10:20",
+   "1960s classroom (analogy): TEST blackboard, kids at desks, Ziggy peeks at the teacher's ANSWERS sheet",
+   "wood-panelled COURT OF APPEALS · 1968: judge behind the bench, gavel slams OR DON'T TRADE!",
+   "violet metaphor stage: giant gold megaphone THE NEWS, shareholders on pedestals, a belt carries their shares to the insider nearest the megaphone; a gold sound ring travels and hits them on 'hear it.' (HEARD!)"
+  ],
+  "shots": 27,
+  "avg_shot_s": 1.91,
+  "duration": 51.7
  }
 ]

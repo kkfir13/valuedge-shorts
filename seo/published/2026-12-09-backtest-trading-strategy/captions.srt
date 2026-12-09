@@ -1,0 +1,416 @@
+1
+00:00:01,150 --> 00:00:03,058
+This trading strategy won eighty
+
+2
+00:00:02,918 --> 00:00:04,291
+percent of its trades,
+
+3
+00:00:04,151 --> 00:00:05,523
+and it still made less
+
+4
+00:00:05,383 --> 00:00:07,170
+than just buying and holding.
+
+5
+00:00:07,610 --> 00:00:09,923
+Here's how to backtest a trading strategy
+
+6
+00:00:09,783 --> 00:00:11,566
+so the numbers don't fool you.
+
+7
+00:00:11,806 --> 00:00:13,109
+The short answer:
+
+8
+00:00:12,969 --> 00:00:15,048
+a backtest runs exact trading
+
+9
+00:00:14,908 --> 00:00:16,469
+rules on past prices,
+
+10
+00:00:16,329 --> 00:00:18,343
+with costs, and compares the
+
+11
+00:00:18,203 --> 00:00:20,192
+result with simply holding.
+
+12
+00:00:20,432 --> 00:00:22,885
+So write rules a computer can follow,
+
+13
+00:00:22,745 --> 00:00:24,773
+add costs and realistic fills,
+
+14
+00:00:24,633 --> 00:00:26,416
+compare with buy and hold,
+
+15
+00:00:26,276 --> 00:00:27,512
+count the trades,
+
+16
+00:00:27,372 --> 00:00:29,804
+and test on data you didn't tune on.
+
+17
+00:00:30,044 --> 00:00:30,776
+Step one.
+
+18
+00:00:30,636 --> 00:00:32,314
+Write rules so exact that
+
+19
+00:00:32,174 --> 00:00:34,089
+a computer could follow them,
+
+20
+00:00:33,949 --> 00:00:35,549
+with no judgment calls.
+
+21
+00:00:35,789 --> 00:00:38,822
+The example uses the relative strength index,
+
+22
+00:00:38,682 --> 00:00:40,520
+a momentum gauge from zero
+
+23
+00:00:40,380 --> 00:00:41,840
+to a hundred that J.
+
+24
+00:00:41,700 --> 00:00:45,087
+Welles Wilder published in nineteen seventy-eight.
+
+25
+00:00:45,327 --> 00:00:47,456
+Buy when it drops below thirty,
+
+26
+00:00:47,316 --> 00:00:48,947
+often read as oversold.
+
+27
+00:00:48,807 --> 00:00:51,161
+Sell when it climbs above seventy.
+
+28
+00:00:51,401 --> 00:00:53,923
+Orders fill at the next day's open,
+
+29
+00:00:53,783 --> 00:00:54,915
+on the S and P
+
+30
+00:00:54,775 --> 00:00:56,437
+five hundred ETF, SPY,
+
+31
+00:00:56,297 --> 00:00:58,686
+from the end of twenty twenty-one
+
+32
+00:00:58,546 --> 00:01:01,174
+to early December twenty twenty-six.
+
+33
+00:01:01,414 --> 00:01:02,685
+Step two. Add costs,
+
+34
+00:01:02,545 --> 00:01:04,299
+and never let a trade fill at
+
+35
+00:01:04,159 --> 00:01:06,169
+a price you couldn't have gotten.
+
+36
+00:01:06,409 --> 00:01:06,876
+Here,
+
+37
+00:01:06,736 --> 00:01:08,566
+each signal comes on the close
+
+38
+00:01:08,426 --> 00:01:10,092
+and fills at the next open,
+
+39
+00:01:09,952 --> 00:01:12,203
+with a small commission and slippage.
+
+40
+00:01:12,443 --> 00:01:13,606
+With those costs,
+
+41
+00:01:13,466 --> 00:01:16,220
+the strategy turned ten thousand dollars into
+
+42
+00:01:16,080 --> 00:01:19,062
+about fourteen thousand seven hundred and ninety,
+
+43
+00:01:18,922 --> 00:01:20,807
+up about forty-eight percent.
+
+44
+00:01:21,047 --> 00:01:22,507
+Raise the costs and it
+
+45
+00:01:22,367 --> 00:01:24,573
+still made about forty-six percent,
+
+46
+00:01:24,433 --> 00:01:27,081
+because it traded only a handful of times.
+
+47
+00:01:27,321 --> 00:01:28,543
+One more detail:
+
+48
+00:01:28,403 --> 00:01:30,578
+these prices exclude dividends,
+
+49
+00:01:30,438 --> 00:01:32,741
+for the strategy and for holding,
+
+50
+00:01:32,601 --> 00:01:34,459
+so the comparison is fair,
+
+51
+00:01:34,319 --> 00:01:37,611
+but neither is a total return. Step three.
+
+52
+00:01:37,471 --> 00:01:40,083
+Compare with the simplest alternative:
+
+53
+00:01:39,943 --> 00:01:42,532
+buying SPY on day one and holding it.
+
+54
+00:01:42,772 --> 00:01:46,450
+Holding ended near fifteen thousand three hundred dollars,
+
+55
+00:01:46,310 --> 00:01:47,890
+up fifty-three percent.
+
+56
+00:01:47,750 --> 00:01:51,169
+The strategy ended about five hundred dollars behind.
+
+57
+00:01:51,408 --> 00:01:52,218
+To be fair,
+
+58
+00:01:52,078 --> 00:01:53,781
+its worst drop was smaller,
+
+59
+00:01:53,641 --> 00:01:56,389
+about twenty-one percent against twenty-five.
+
+60
+00:01:56,628 --> 00:01:58,625
+And it was invested only about
+
+61
+00:01:58,485 --> 00:02:00,661
+thirty-seven percent of the time.
+
+62
+00:02:00,521 --> 00:02:02,098
+Less risk, less return.
+
+63
+00:02:01,958 --> 00:02:04,720
+That's the real trade-off. Step four.
+
+64
+00:02:04,580 --> 00:02:07,418
+Count the trades before you trust any percentage.
+
+65
+00:02:07,658 --> 00:02:09,749
+That eighty percent win rate comes
+
+66
+00:02:09,609 --> 00:02:11,421
+from just five closed trades:
+
+67
+00:02:11,281 --> 00:02:13,021
+four winners and one loser.
+
+68
+00:02:13,261 --> 00:02:14,689
+The single best trade,
+
+69
+00:02:14,549 --> 00:02:18,161
+from September twenty twenty-two to June twenty twenty-three,
+
+70
+00:02:18,021 --> 00:02:20,009
+made thirty-seven percent of all
+
+71
+00:02:19,869 --> 00:02:21,897
+the profits from winning trades.
+
+72
+00:02:22,137 --> 00:02:23,745
+Five trades can't tell you
+
+73
+00:02:23,605 --> 00:02:25,103
+whether an edge is real,
+
+74
+00:02:24,963 --> 00:02:27,426
+and the tool's own warning says the same.
+
+75
+00:02:27,666 --> 00:02:28,420
+Step five.
+
+76
+00:02:28,280 --> 00:02:29,761
+Test on data you didn't
+
+77
+00:02:29,621 --> 00:02:31,197
+use to choose the rules.
+
+78
+00:02:31,437 --> 00:02:33,165
+Split the same test in two.
+
+79
+00:02:33,025 --> 00:02:34,470
+From the end of twenty
+
+80
+00:02:34,330 --> 00:02:36,739
+twenty-one through twenty twenty-three,
+
+81
+00:02:36,599 --> 00:02:38,951
+the strategy made twenty-five percent,
+
+82
+00:02:38,811 --> 00:02:40,806
+while holding was roughly flat.
+
+83
+00:02:41,046 --> 00:02:42,526
+Test only that stretch,
+
+84
+00:02:42,386 --> 00:02:43,866
+and it looks brilliant.
+
+85
+00:02:43,726 --> 00:02:45,429
+From twenty twenty-four on,
+
+86
+00:02:45,289 --> 00:02:46,880
+it made eighteen percent,
+
+87
+00:02:46,740 --> 00:02:48,650
+while holding made fifty-four.
+
+88
+00:02:48,890 --> 00:02:51,043
+A rule that shines in one stretch
+
+89
+00:02:50,903 --> 00:02:53,114
+and lags in the next isn't proven.
+
+90
+00:02:52,974 --> 00:02:55,226
+It's a hypothesis to keep testing.
+
+91
+00:02:55,466 --> 00:02:57,535
+And a backtest is a simulation,
+
+92
+00:02:57,395 --> 00:02:58,439
+not a promise.
+
+93
+00:02:58,299 --> 00:03:00,891
+Past results don't predict future ones.
+
+94
+00:03:01,131 --> 00:03:03,493
+ValuEdge's backtesting is in beta
+
+95
+00:03:03,353 --> 00:03:04,996
+on the Unlimited plan,
+
+96
+00:03:04,856 --> 00:03:07,087
+and eligible trial accounts can
+
+97
+00:03:06,947 --> 00:03:08,198
+run a few tests.
+
+98
+00:03:08,058 --> 00:03:10,354
+Details are on the pricing page,
+
+99
+00:03:10,214 --> 00:03:12,159
+linked in the description.
+
+100
+00:03:12,399 --> 00:03:14,338
+ValuEdge made this video and
+
+101
+00:03:14,198 --> 00:03:15,890
+the tool. It's research,
+
+102
+00:03:15,750 --> 00:03:16,635
+not advice,
+
+103
+00:03:16,495 --> 00:03:18,186
+and nothing here says to
+
+104
+00:03:18,046 --> 00:03:19,592
+buy or sell anything.
+

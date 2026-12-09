@@ -104,7 +104,9 @@ def main():
             for x in node: resolve(x, sc)
     for sc in scenes:
         resolve(sc["data"], sc)
-        if sc["data"].get("closes_file"): sc["data"]["closes"] = json.load(open(os.path.join(ROOT, sc["data"]["closes_file"])))["closes"]
+        if sc["data"].get("closes_file"):
+            cf = json.load(open(os.path.join(ROOT, sc["data"]["closes_file"]))); sc["data"]["closes"] = cf["closes"]
+            if sc["data"].get("closes2_key"): sc["data"]["closes2"] = cf[sc["data"]["closes2_key"]]  # optional second series (e.g. buy and hold)
     for j, s in enumerate(scenes): s["end"] = scenes[j + 1]["start"] if j + 1 < len(scenes) else end + 1
     chapters[0]["t"] = 0.0
     logo = "data:image/png;base64," + base64.b64encode(open(os.path.join(ROOT, "assets", "avatar.png"), "rb").read()).decode()

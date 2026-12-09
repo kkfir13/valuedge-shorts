@@ -1,0 +1,509 @@
+{
+ "slug": "2026-12-09-backtest-trading-strategy",
+ "title": "How to Backtest a Trading Strategy (Real SPY Example)",
+ "primary_keyword": "how to backtest a trading strategy",
+ "secondary_keywords": [
+  "backtesting trading strategy",
+  "rsi strategy backtest",
+  "backtest vs buy and hold",
+  "out-of-sample test trading strategy",
+  "backtest a trading strategy with chatgpt"
+ ],
+ "intent": "informational / how-to, with tool-evaluation sub-intent (backtester)",
+ "cluster": "Backtesting",
+ "destination": "https://valuedge.app/pricing",
+ "destination_label": "ValuEdge pricing page (Backtesting Expert beta on Unlimited; trial backtests via the Trading connector)",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "steps": 5,
+ "thumbnail_s": 0.8,
+ "lead_s": 0.9,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "title": "80% winning trades. Still behind buy and hold.",
+   "left": {
+    "label": "Win rate",
+    "value": "80%",
+    "lines": [
+     "RSI strategy on SPY · 5 closed trades",
+     "31 Dec 2021 – 4 Dec 2026"
+    ]
+   },
+   "right": {
+    "label": "Total return",
+    "value": "+47.9%",
+    "lines": [
+     "Buy and hold: +53.0%",
+     "Same period, same price data"
+    ]
+   }
+  },
+  "answer": {
+   "type": "answer",
+   "kicker": "The short answer",
+   "text": "A backtest runs exact rules on past prices, with costs, and compares the result with simply holding.",
+   "items": [
+    {
+     "text": "Write exact rules",
+     "at": [
+      1,
+      1
+     ]
+    },
+    {
+     "text": "Add costs and realistic fills",
+     "at": [
+      1,
+      7
+     ]
+    },
+    {
+     "text": "Compare with buy and hold",
+     "at": [
+      1,
+      12
+     ]
+    },
+    {
+     "text": "Count the trades",
+     "at": [
+      1,
+      17
+     ]
+    },
+    {
+     "text": "Test on data you didn't tune on",
+     "at": [
+      1,
+      21
+     ]
+    }
+   ]
+  },
+  "rules": {
+   "type": "prompt",
+   "kicker": "Step 1 · Write exact rules",
+   "title": "Rules a computer can follow",
+   "prompt": "Backtest SPY over five years: buy at the next open when RSI crosses below 30, sell at the next open when it crosses above 70. Start with $10,000.",
+   "result_label": "Rules as the backtester ran them · SPY",
+   "rows": [
+    {
+     "label": "Buy when RSI crosses below",
+     "value": "30",
+     "note": "Commonly read as oversold",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Sell when RSI crosses above",
+     "value": "70",
+     "note": "Commonly read as overbought",
+     "at": [
+      2,
+      10
+     ]
+    },
+    {
+     "label": "Orders fill at",
+     "value": "Next open",
+     "note": "Signal on the close",
+     "at": [
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Trading days tested",
+     "value": "1,237",
+     "note": "31 Dec 2021 – 4 Dec 2026",
+     "at": [
+      3,
+      16
+     ]
+    }
+   ],
+   "source": "RSI: J. Welles Wilder (1978); 70/30 levels per StockCharts ChartSchool. Data: ValuEdge run_backtest SPY, retrieved 9 Dec 2026. Simulation only."
+  },
+  "costs": {
+   "type": "prompt",
+   "kicker": "Step 2 · Add costs and realistic fills",
+   "title": "Charge yourself what trading costs",
+   "prompt": "Charge 1 bp commission and 5 bps slippage. Then rerun with 5 bps commission and 10 bps slippage.",
+   "result_label": "Backtester returned · SPY · $10,000 start",
+   "rows": [
+    {
+     "label": "Total return, base costs",
+     "value": "+47.9%",
+     "note": "Ending value $14,789",
+     "at": [
+      2,
+      17
+     ]
+    },
+    {
+     "label": "Total return, higher costs",
+     "value": "+46.4%",
+     "note": "5 bps commission + 10 bps slippage",
+     "at": [
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Price data",
+     "value": "Split-adjusted",
+     "note": "Dividends excluded, for both strategy and holding",
+     "at": [
+      4,
+      3
+     ]
+    }
+   ],
+   "source": "Data: ValuEdge backtest (run_backtest, SPY), retrieved 9 Dec 2026. Test 31 Dec 2021 – 4 Dec 2026, 1,237 sessions. Split-adjusted prices, dividends excluded. Simulation only."
+  },
+  "chart": {
+   "type": "chart",
+   "kicker": "Step 3 · Compare with buy and hold",
+   "title": "$10,000: RSI strategy vs. buy and hold",
+   "closes_file": "seo/data/SPY-rsi-backtest-2026-12-04.json",
+   "closes2_key": "buy_and_hold",
+   "fv": 10000,
+   "fv_label": "Start $10,000",
+   "price_label": "RSI strategy $14,789",
+   "label2": "Buy and hold $15,298",
+   "from_label": "Dec 2021",
+   "to_label": "Dec 2026",
+   "fv_at": [
+    0,
+    0
+   ],
+   "s2_at": [
+    0,
+    7
+   ],
+   "label2_at": [
+    1,
+    0
+   ],
+   "price_at": [
+    1,
+    11
+   ],
+   "draw_s": 3.0,
+   "source": "Equity curves as returned by the ValuEdge backtester (sampled points), retrieved 9 Dec 2026. Split-adjusted prices, dividends excluded.",
+   "legend": true
+  },
+  "fair": {
+   "type": "bars",
+   "kicker": "Step 3 · Compare with buy and hold",
+   "title": "To be fair: less risk, less time in the market",
+   "bars": [
+    {
+     "label": "Worst drop · RSI strategy",
+     "value": 20.7,
+     "display": "20.7%",
+     "at": [
+      0,
+      8
+     ]
+    },
+    {
+     "label": "Worst drop · buy and hold",
+     "value": 25.4,
+     "display": "25.4%",
+     "cls": "px",
+     "at": [
+      0,
+      11
+     ]
+    },
+    {
+     "label": "Time invested · RSI strategy",
+     "value": 36.9,
+     "display": "36.9%",
+     "cls": "hl",
+     "at": [
+      1,
+      5
+     ]
+    }
+   ],
+   "source": "Max drawdown and exposure: ValuEdge run_backtest SPY, retrieved 9 Dec 2026."
+  },
+  "trades": {
+   "type": "prompt",
+   "kicker": "Step 4 · Count the trades",
+   "title": "How many trades is that based on?",
+   "prompt": "How many closed trades is this result based on, and how much came from the best one?",
+   "result_label": "Backtester returned · SPY · closed trades",
+   "rows": [
+    {
+     "label": "Win rate",
+     "value": "80%",
+     "note": "4 winners, 1 loser",
+     "at": [
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Closed trades",
+     "value": "5",
+     "note": "Plus 1 open since 23 Nov 2026",
+     "at": [
+      1,
+      8
+     ]
+    },
+    {
+     "label": "Best trade's share of winning profits",
+     "value": "37%",
+     "note": "Sep 2022 – Jun 2023 · +18.7%",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Tool's warning",
+     "value": "Too few trades",
+     "note": "Not evidence of an enduring edge",
+     "cls": "neg",
+     "at": [
+      3,
+      0
+     ]
+    }
+   ],
+   "source": "Data: ValuEdge backtest (run_backtest, SPY), retrieved 9 Dec 2026. Test 31 Dec 2021 – 4 Dec 2026, 1,237 sessions. Split-adjusted prices, dividends excluded. Simulation only."
+  },
+  "holdout": {
+   "type": "prompt",
+   "kicker": "Step 5 · Test on data you didn't tune on",
+   "title": "Split the test in two",
+   "prompt": "Split the test at 2 Jan 2024. Start each half fresh with $10,000 and compare both with buy and hold.",
+   "result_label": "Backtester returned · RSI strategy on SPY · each half starts with $10,000",
+   "rows": [
+    {
+     "label": "Dec 2021 – Dec 2023",
+     "value": "+25.0%",
+     "note": "Buy and hold −0.1%",
+     "at": [
+      1,
+      6
+     ]
+    },
+    {
+     "label": "Jan 2024 – Dec 2026",
+     "value": "+18.3%",
+     "note": "Buy and hold +54.1%",
+     "cls": "neg",
+     "at": [
+      2,
+      8
+     ]
+    }
+   ],
+   "source": "Data: ValuEdge run_backtest validation split (development vs. holdout), retrieved 9 Dec 2026. Simulation only; past results don't predict future ones."
+  },
+  "end": {
+   "type": "end",
+   "line": "Test the rules. Then test the test.",
+   "url": "valuedge.app · Backtesting (beta)",
+   "fine": "Research only. Not financial advice. Past results don't predict future ones."
+  }
+ },
+ "beats": [
+  {
+   "text": "This trading strategy won eighty percent of its trades, and it still made less than just buying and holding.",
+   "scene": "hook",
+   "chapter": "The short answer"
+  },
+  {
+   "text": "Here's how to backtest a trading strategy so the numbers don't fool you.",
+   "scene": "hook"
+  },
+  {
+   "text": "The short answer: a backtest runs exact trading rules on past prices, with costs, and compares the result with simply holding.",
+   "scene": "answer"
+  },
+  {
+   "text": "So write rules a computer can follow, add costs and realistic fills, compare with buy and hold, count the trades, and test on data you didn't tune on.",
+   "scene": "answer"
+  },
+  {
+   "text": "Step one. Write rules so exact that a computer could follow them, with no judgment calls.",
+   "scene": "rules",
+   "chapter": "Step 1: Write exact rules",
+   "step": 1
+  },
+  {
+   "text": "The example uses the relative strength index, a momentum gauge from zero to a hundred that J. Welles Wilder published in nineteen seventy-eight.",
+   "scene": "rules"
+  },
+  {
+   "text": "Buy when it drops below thirty, often read as oversold. Sell when it climbs above seventy.",
+   "scene": "rules"
+  },
+  {
+   "text": "Orders fill at the next day's open, on the S and P five hundred ETF, SPY, from the end of twenty twenty-one to early December twenty twenty-six.",
+   "scene": "rules"
+  },
+  {
+   "text": "Step two. Add costs, and never let a trade fill at a price you couldn't have gotten.",
+   "scene": "costs",
+   "chapter": "Step 2: Add costs and realistic fills",
+   "step": 2
+  },
+  {
+   "text": "Here, each signal comes on the close and fills at the next open, with a small commission and slippage.",
+   "scene": "costs"
+  },
+  {
+   "text": "With those costs, the strategy turned ten thousand dollars into about fourteen thousand seven hundred and ninety, up about forty-eight percent.",
+   "scene": "costs"
+  },
+  {
+   "text": "Raise the costs and it still made about forty-six percent, because it traded only a handful of times.",
+   "scene": "costs"
+  },
+  {
+   "text": "One more detail: these prices exclude dividends, for the strategy and for holding, so the comparison is fair, but neither is a total return.",
+   "scene": "costs"
+  },
+  {
+   "text": "Step three. Compare with the simplest alternative: buying SPY on day one and holding it.",
+   "scene": "chart",
+   "chapter": "Step 3: Compare with buy and hold",
+   "step": 3
+  },
+  {
+   "text": "Holding ended near fifteen thousand three hundred dollars, up fifty-three percent. The strategy ended about five hundred dollars behind.",
+   "scene": "chart"
+  },
+  {
+   "text": "To be fair, its worst drop was smaller, about twenty-one percent against twenty-five.",
+   "scene": "fair"
+  },
+  {
+   "text": "And it was invested only about thirty-seven percent of the time. Less risk, less return. That's the real trade-off.",
+   "scene": "fair"
+  },
+  {
+   "text": "Step four. Count the trades before you trust any percentage.",
+   "scene": "trades",
+   "chapter": "Step 4: Count the trades",
+   "step": 4
+  },
+  {
+   "text": "That eighty percent win rate comes from just five closed trades: four winners and one loser.",
+   "scene": "trades"
+  },
+  {
+   "text": "The single best trade, from September twenty twenty-two to June twenty twenty-three, made thirty-seven percent of all the profits from winning trades.",
+   "scene": "trades"
+  },
+  {
+   "text": "Five trades can't tell you whether an edge is real, and the tool's own warning says the same.",
+   "scene": "trades"
+  },
+  {
+   "text": "Step five. Test on data you didn't use to choose the rules.",
+   "scene": "holdout",
+   "chapter": "Step 5: Test on data you didn't tune on",
+   "step": 5
+  },
+  {
+   "text": "Split the same test in two. From the end of twenty twenty-one through twenty twenty-three, the strategy made twenty-five percent, while holding was roughly flat.",
+   "scene": "holdout"
+  },
+  {
+   "text": "Test only that stretch, and it looks brilliant. From twenty twenty-four on, it made eighteen percent, while holding made fifty-four.",
+   "scene": "holdout"
+  },
+  {
+   "text": "A rule that shines in one stretch and lags in the next isn't proven. It's a hypothesis to keep testing.",
+   "scene": "holdout"
+  },
+  {
+   "text": "And a backtest is a simulation, not a promise. Past results don't predict future ones.",
+   "scene": "holdout"
+  },
+  {
+   "text": "ValuEdge's backtesting is in beta on the Unlimited plan, and eligible trial accounts can run a few tests. Details are on the pricing page, linked in the description.",
+   "scene": "end",
+   "chapter": "Try it yourself"
+  },
+  {
+   "text": "ValuEdge made this video and the tool. It's research, not advice, and nothing here says to buy or sell anything.",
+   "scene": "end"
+  }
+ ],
+ "description": "How to backtest a trading strategy: write exact rules, add costs and realistic fills, compare with buy and hold, count the trades, and test on data you didn't tune on.\n\nWe run a real backtest of a classic RSI strategy on SPY with the ValuEdge backtester (data retrieved 9 Dec 2026), so every number on screen has a date and a source.\n\nChapters\n{CHAPTERS}\n\nThe five steps\n1. Write rules a computer can follow: entry, exit, when orders fill, which security, which dates, starting cash.\n2. Add costs and realistic fills: signal on the close, fill at the next open, commission and slippage. Rerun with higher costs.\n3. Compare with buy and hold over the same period and the same price data, and look at the worst drop and time invested, not only the return.\n4. Count the trades: a win rate from a handful of trades is not evidence of an edge.\n5. Test on data you didn't use to choose the rules (a holdout period).\n\nThe example (ValuEdge backtester, SPY, 31 Dec 2021 to 4 Dec 2026, 1,237 trading days; split-adjusted prices, dividends excluded for both strategy and buy and hold; $10,000 start):\nRules: buy at the next open when RSI crosses below 30, sell at the next open when RSI crosses above 70.\nCosts 1 bp commission + 5 bps slippage: strategy +47.9% ($14,789) vs buy and hold +53.0% ($15,298). With 5 bps commission + 10 bps slippage: +46.4%.\nMax drawdown 20.7% vs 25.4%; invested 36.9% of the time.\n5 closed trades, 4 winners (80% win rate); the best trade (Sep 2022 to Jun 2023, +18.7%) made 37% of the profits from winning trades; one position open since 23 Nov 2026.\nSplit test (each half starts with $10,000): 31 Dec 2021 to 29 Dec 2023 strategy +25.0% vs buy and hold -0.1%; 2 Jan 2024 to 4 Dec 2026 strategy +18.3% vs buy and hold +54.1%.\n\nBacktesting on ValuEdge (Backtesting Expert, beta, on the Unlimited plan; eligible trial accounts can run a limited number of tests through the Trading connector). Plans and limits:\n{LINK}\n\nSources\nRSI, J. Welles Wilder, New Concepts in Technical Trading Systems (1978); 70/30 levels: https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-strength-index-rsi\nBacktest results: ValuEdge run_backtest via the ValuEdge connector, retrieved 9 Dec 2026.\n\nDisclosure: ValuEdge makes this video and the backtester shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Backtests are simulations; past results don't predict future results.\n\n#Backtesting #TradingStrategy #StockMarket",
+ "facts": [
+  {
+   "claim": "RSI was developed by J. Welles Wilder (New Concepts in Technical Trading Systems, 1978); oscillates between 0 and 100; above 70 generally read as overbought, below 30 as oversold.",
+   "sources": [
+    "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-strength-index-rsi",
+    "https://Www.Wikipedia.org/wiki/Relative_strength_index"
+   ],
+   "checked": "2026-12-09"
+  },
+  {
+   "claim": "SPY rsi_reversion backtest (entry Wilder RSI crosses below 30, exit crosses above 70; signal on completed close, fill next open; commission 1 bps, slippage 5 bps; $10,000; all cash, fractional shares; split-adjusted prices excluding dividends; test 2021-12-31 to 2026-12-04, 1,237 of 1,260 requested sessions, partial coverage): total return 47.89% (ending 14,789.38) vs buy and hold 52.98% (15,298.20); max drawdown 20.73% vs 25.36%; exposure 36.94%; 5 closed trades, 1 loss, win rate 80%; largest trade profit share 37.39%; open trade entered 2026-11-23; cost stress (5 bps commission, 10 bps slippage) total return 46.44%.",
+   "sources": [
+    "ValuEdge run_backtest SPY, run_id 7da62888-7a43-4327-91e3-f759a67eb902, retrieved 2026-12-09T03:05:06Z (valuedge_canonical); saved in seo/data/SPY-rsi-backtest-2026-12-04.json"
+   ],
+   "checked": "2026-12-09",
+   "note": "Recomputed: 14789.38/10000-1=47.89%; 15298.2/10000-1=52.98%; difference $508.82; winning trades 1832.87+843.92+1188.2+1036.88=4901.87, best 1832.87=37.39%; best trade 2022-09-26 to 2023-06-13 +18.66%."
+  },
+  {
+   "claim": "Validation split at 2024-01-02, each period starting with $10,000: development 2021-12-31 to 2023-12-29 strategy +24.97% vs buy and hold -0.13%; holdout 2024-01-02 to 2026-12-04 strategy +18.34% (2 closed trades + open) vs buy and hold +54.11%.",
+   "sources": [
+    "ValuEdge run_backtest SPY robustness.validation, retrieved 2026-12-09T03:05:06Z"
+   ],
+   "checked": "2026-12-09"
+  },
+  {
+   "claim": "Tool warnings: partial coverage (1,237 of 1,260 sessions, not a full 5-year backtest); research simulation only; split-adjusted prices exclude cash dividends, not total returns; 'Statistics on few closed trades are not evidence of an enduring edge.'",
+   "sources": [
+    "ValuEdge run_backtest SPY warnings, retrieved 2026-12-09"
+   ],
+   "checked": "2026-12-09"
+  },
+  {
+   "claim": "ValuEdge pricing page: 'Backtesting Expert (beta)' included on Unlimited only; 'Eligible signup Trial accounts using the dedicated Trading connector can request up to 15 previews and 5 distinct backtests using verified cached daily history (1- or 3-year tests).'",
+   "sources": [
+    "https://valuedge.app/pricing (WebFetch 2026-12-09)"
+   ],
+   "checked": "2026-12-09"
+  }
+ ],
+ "research": {
+  "date": "2026-12-09",
+  "demand_signals": [
+   "WebSearch SERP for 'how to backtest a trading strategy' (2026-12-09) is filled with pages built for this exact query: CMC Markets, Interactive Brokers Campus, TradingView idea 'How to Backtest a Trading Strategy', IQ Option blog, babypips guide, capital.com, Money Crashers, DEV Community 'How to backtest a trading strategy without lying to yourself', Binance Square, Indeed",
+   "WebSearch for 'how to backtest a trading strategy with chatgpt' returns dedicated pages and a video (DailyForex/MENAFN, FXStreet 'I let ChatGPT backtest my trading strategy' video, R-bloggers, TradeZella 'How AI tools like ChatGPT and Claude handle backtesting', Quantpedia x3, Finbold, Forex Tester 'AI backtesting with ChatGPT and Claude')",
+   "Backtesting is one of the playbook's named clusters (SEO.md step 2) and maps to the ValuEdge Backtesting Expert (beta) shown on the pricing page"
+  ],
+  "volumes": "NOT AVAILABLE — Ahrefs plan returned 'Insufficient plan' on previous runs (2026-12-05, 2026-12-08) and was not retried; Google/YouTube autocomplete via suggestqueries.google.com needed an unanswerable permission prompt this run (withdrawn). No volume or difficulty figures are claimed.",
+  "serp_gap": "CMC Markets and babypips (read 2026-12-09) explain the steps in general terms but show no dated backtest, no cost figures applied to results, no buy-and-hold comparison and no out-of-sample split; babypips' example has six undated trades. Nobody shows a real strategy that wins 80% of trades and still trails buy and hold, or a holdout that reverses the in-sample result.",
+  "competitor_urls": [
+   "https://www.cmcmarkets.com/en/trading-strategy/backtesting",
+   "https://www.babypips.com/trading/backtesting-trading-strategy-guide",
+   "https://www.interactivebrokers.com/campus/ibkr-quant-news/backtesting-how-to-backtest-analysis-strategy-and-more-2/",
+   "https://dev.to/compoundpulse/how-to-backtest-a-trading-strategy-without-lying-to-yourself-320b",
+   "https://www.tradezella.com/blog/chatgpt-claude-backtesting"
+  ],
+  "candidates_scored": [
+   "how to track congress stock trades — strong SERP (Pineify, Finbold, Unusual Whales, Benzinga; guides show no dated filings or measured lag) and a ValuEdge page (valuedge.app/features/whale-tracker), but the Congress & Insider connector needed re-authentication this run, so no real data could be shown; keep for a later run",
+   "how to backtest a trading strategy — broad evergreen SERP, real ValuEdge backtest available, clear gap (no dated results/costs/benchmark/holdout in top guides), no library overlap (chosen)",
+   "how to calculate intrinsic value — strong SERP (Fool, CFI, Wall Street Prep) but close to the 2026-12-08 valuation video; later with a DCF walk-through",
+   "rsi indicator explained — secondary here; a dedicated TA video later with the Technical Analysis connector",
+   "backtest a trading strategy with chatgpt — folded in as a secondary keyword (same core intent)"
+  ]
+ }
+}

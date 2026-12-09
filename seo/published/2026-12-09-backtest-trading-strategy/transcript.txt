@@ -1,0 +1,55 @@
+This trading strategy won eighty percent of its trades, and it still made less than just buying and holding.
+
+Here's how to backtest a trading strategy so the numbers don't fool you.
+
+The short answer: a backtest runs exact trading rules on past prices, with costs, and compares the result with simply holding.
+
+So write rules a computer can follow, add costs and realistic fills, compare with buy and hold, count the trades, and test on data you didn't tune on.
+
+Step one. Write rules so exact that a computer could follow them, with no judgment calls.
+
+The example uses the relative strength index, a momentum gauge from zero to a hundred that J. Welles Wilder published in nineteen seventy-eight.
+
+Buy when it drops below thirty, often read as oversold. Sell when it climbs above seventy.
+
+Orders fill at the next day's open, on the S and P five hundred ETF, SPY, from the end of twenty twenty-one to early December twenty twenty-six.
+
+Step two. Add costs, and never let a trade fill at a price you couldn't have gotten.
+
+Here, each signal comes on the close and fills at the next open, with a small commission and slippage.
+
+With those costs, the strategy turned ten thousand dollars into about fourteen thousand seven hundred and ninety, up about forty-eight percent.
+
+Raise the costs and it still made about forty-six percent, because it traded only a handful of times.
+
+One more detail: these prices exclude dividends, for the strategy and for holding, so the comparison is fair, but neither is a total return.
+
+Step three. Compare with the simplest alternative: buying SPY on day one and holding it.
+
+Holding ended near fifteen thousand three hundred dollars, up fifty-three percent. The strategy ended about five hundred dollars behind.
+
+To be fair, its worst drop was smaller, about twenty-one percent against twenty-five.
+
+And it was invested only about thirty-seven percent of the time. Less risk, less return. That's the real trade-off.
+
+Step four. Count the trades before you trust any percentage.
+
+That eighty percent win rate comes from just five closed trades: four winners and one loser.
+
+The single best trade, from September twenty twenty-two to June twenty twenty-three, made thirty-seven percent of all the profits from winning trades.
+
+Five trades can't tell you whether an edge is real, and the tool's own warning says the same.
+
+Step five. Test on data you didn't use to choose the rules.
+
+Split the same test in two. From the end of twenty twenty-one through twenty twenty-three, the strategy made twenty-five percent, while holding was roughly flat.
+
+Test only that stretch, and it looks brilliant. From twenty twenty-four on, it made eighteen percent, while holding made fifty-four.
+
+A rule that shines in one stretch and lags in the next isn't proven. It's a hypothesis to keep testing.
+
+And a backtest is a simulation, not a promise. Past results don't predict future ones.
+
+ValuEdge's backtesting is in beta on the Unlimited plan, and eligible trial accounts can run a few tests. Details are on the pricing page, linked in the description.
+
+ValuEdge made this video and the tool. It's research, not advice, and nothing here says to buy or sell anything.

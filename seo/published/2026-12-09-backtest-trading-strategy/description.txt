@@ -1,0 +1,37 @@
+How to backtest a trading strategy: write exact rules, add costs and realistic fills, compare with buy and hold, count the trades, and test on data you didn't tune on.
+
+We run a real backtest of a classic RSI strategy on SPY with the ValuEdge backtester (data retrieved 9 Dec 2026), so every number on screen has a date and a source.
+
+Chapters
+0:00 The short answer
+0:30 Step 1: Write exact rules
+1:01 Step 2: Add costs and realistic fills
+1:36 Step 3: Compare with buy and hold
+2:03 Step 4: Count the trades
+2:27 Step 5: Test on data you didn't tune on
+3:01 Try it yourself
+
+The five steps
+1. Write rules a computer can follow: entry, exit, when orders fill, which security, which dates, starting cash.
+2. Add costs and realistic fills: signal on the close, fill at the next open, commission and slippage. Rerun with higher costs.
+3. Compare with buy and hold over the same period and the same price data, and look at the worst drop and time invested, not only the return.
+4. Count the trades: a win rate from a handful of trades is not evidence of an edge.
+5. Test on data you didn't use to choose the rules (a holdout period).
+
+The example (ValuEdge backtester, SPY, 31 Dec 2021 to 4 Dec 2026, 1,237 trading days; split-adjusted prices, dividends excluded for both strategy and buy and hold; $10,000 start):
+Rules: buy at the next open when RSI crosses below 30, sell at the next open when RSI crosses above 70.
+Costs 1 bp commission + 5 bps slippage: strategy +47.9% ($14,789) vs buy and hold +53.0% ($15,298). With 5 bps commission + 10 bps slippage: +46.4%.
+Max drawdown 20.7% vs 25.4%; invested 36.9% of the time.
+5 closed trades, 4 winners (80% win rate); the best trade (Sep 2022 to Jun 2023, +18.7%) made 37% of the profits from winning trades; one position open since 23 Nov 2026.
+Split test (each half starts with $10,000): 31 Dec 2021 to 29 Dec 2023 strategy +25.0% vs buy and hold -0.1%; 2 Jan 2024 to 4 Dec 2026 strategy +18.3% vs buy and hold +54.1%.
+
+Backtesting on ValuEdge (Backtesting Expert, beta, on the Unlimited plan; eligible trial accounts can run a limited number of tests through the Trading connector). Plans and limits:
+https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-09-backtest-trading-strategy
+
+Sources
+RSI, J. Welles Wilder, New Concepts in Technical Trading Systems (1978); 70/30 levels: https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-strength-index-rsi
+Backtest results: ValuEdge run_backtest via the ValuEdge connector, retrieved 9 Dec 2026.
+
+Disclosure: ValuEdge makes this video and the backtester shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Backtests are simulations; past results don't predict future results.
+
+#Backtesting #TradingStrategy #StockMarket

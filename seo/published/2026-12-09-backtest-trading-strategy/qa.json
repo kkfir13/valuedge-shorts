@@ -1,0 +1,54 @@
+{
+ "slug": "2026-12-09-backtest-trading-strategy",
+ "duration_s": 201.97,
+ "size_mb": 26.8,
+ "resolution": "1920x1080",
+ "fps": 30,
+ "lufs": -14.0,
+ "true_peak_dbfs": -1.1,
+ "black_segments": [],
+ "caption_words": 534,
+ "script_words": 534,
+ "chapters": [
+  [
+   "0:00",
+   "The short answer"
+  ],
+  [
+   "0:30",
+   "Step 1: Write exact rules"
+  ],
+  [
+   "1:01",
+   "Step 2: Add costs and realistic fills"
+  ],
+  [
+   "1:36",
+   "Step 3: Compare with buy and hold"
+  ],
+  [
+   "2:03",
+   "Step 4: Count the trades"
+  ],
+  [
+   "2:27",
+   "Step 5: Test on data you didn't tune on"
+  ],
+  [
+   "3:01",
+   "Try it yourself"
+  ]
+ ],
+ "chapters_ok": true,
+ "title_chars": 53,
+ "keyword_in_description_first_160": true,
+ "description_chars": 2878,
+ "longest_scene_s": 35.3,
+ "thumbnail_offset_ms": 800,
+ "voice": "kokoro af_heart",
+ "link": "https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-09-backtest-trading-strategy",
+ "mix": {
+  "premix_lufs": -18.26
+ },
+ "pass": true
+}

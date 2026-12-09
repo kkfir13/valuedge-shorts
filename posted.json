@@ -3872,5 +3872,45 @@
   "shots": 26,
   "avg_shot_s": 2.0,
   "duration": 52.033333
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "2026-12-09-0143",
+  "title": "Every Year It Looked Too Late",
+  "yt_title": "Coca-Cola Halved in Its First Year. In 1938 Investors Said It Was Too Late",
+  "story": "Coca-Cola stock: public in 1919 at $40, $19.50 by end of 1920 (sugar trouble); Fortune 1938: serious investors keep concluding they are looking too late; one 1919 share with dividends reinvested $3,277 at end-1938, a fresh $40 in 1938 grew to $25,000 by 1993, the 1919 share to more than $2.1M. Walt, his hat, the soda jerk and the snowball are illustrations. Punch: Every year, it looked too late. Every year, it was early.",
+  "theme": "too late / bad first year vs long compounding of one share",
+  "sources": [
+   "https://berkshirehathaway.com/letters/1993.html",
+   "https://www.coca-colacompany.com/content/dam/journey/us/en/our-company/shareowner-services/ko-stock-growth.pdf",
+   "https://www.dividendgrowthinvestor.com/2019/12/how-to-turn-40-into-18-million.html",
+   "https://gurufocus.com/news/169784/the-cocacola-company-19201924",
+   "https://g.foolcdn.com/DuelingFools/1999/DuelingFools990421cola001.htm",
+   "https://11alive.com/article/news/coca-cola-went-public-100-years-ago-one-share-bought-in-1919-would-make-you-a-multimillionaire-today/85-f886a1ec-5fbe-4617-acb8-094692de8a8d"
+  ],
+  "buffer": {
+   "instagram": "6b189fb8545de439139a327e",
+   "tiktok": "6b189fbddb94c08c06d81988",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-10T00:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs: only 782 characters left, resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-09/2026-12-09-0143.mp4",
+  "mode": "film",
+  "cta": "Follow for tomorrow's true market story.",
+  "sets": [
+   "1919 Atlanta soda fountain: marble counter, red stools, cola glasses, back bar of bottles, SODA FOUNTAIN · ATLANTA sign, wall calendar; frame 0 a soda glass slides down the counter with a share certificate; sunset calendar racing 1920-1990 stamped TOO LATE, a giant stamp slams EARLY!; golden follow shot",
+   "1919 Atlanta brick/victorian street on cobbles: sunny stroll (ATLANTA · 1919), then storm with a chalk COLA CO. SHARES board $40 -> $19.50; Walt sprints off and leaves his bowler hanging in the air (SOLD!)",
+   "sugar wharf: dock, ship, stacked SUGAR crates, docker, price arrows zigzag",
+   "1938 skyline plaza with a green newsstand (NEWS · MAGAZINES): certificates fan 1 -> 25 SHARES, coin stack $3,277, top-hatted serious investor reads BUSINESS · 1938 'the cola record' and says 'Too late.'",
+   "long snowy hill (analogy): a boy pats a tiny snowball; camera follows it rolling down, growing (LONG HILL)",
+   "navy metaphor stage: $40 coin on a pedestal (1938: $40), green tower shoots to $25,000 +, 1919 certificate glowing on a pedestal, gold-and-cash mountain $2,100,000 +"
+  ],
+  "opening": "soda glass sliding down a marble counter with a share certificate under it",
+  "shots": 29,
+  "avg_shot_s": 1.88,
+  "duration": 54.566667
  }
 ]

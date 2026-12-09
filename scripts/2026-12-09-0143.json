@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-09-0143",
+  "title": "Every Year It Looked Too Late",
+  "film": true,
+  "seed": 143,
+  "narrator": "am_fenrir",
+  "speed": 1.0,
+  "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~830 + 300 margin needed; resets 2026-12-17)",
+  "illustrative": "Walt the brother-in-law, his hat, the snowball analogy and the shapes of the scenes are invented illustrations; the 1919 listing at $40, the $19.50 year-end 1920 price, the sugar trouble of 1920, the 1938 Fortune remark, the $3,277 (1938), the more-than-$25,000 from $40 invested in 1938 and the more-than-$2.1 million (1993, dividends reinvested) are documented.",
+  "beats": [
+    {"text": "You buy a hot new stock. A year later, it's worth half."},
+    {"text": "It's nineteen nineteen, and Coca-Cola just went public at forty dollars a share."},
+    {"text": "Sugar prices go haywire."},
+    {"text": "By late nineteen twenty, it's nineteen dollars fifty."},
+    {"text": "Your brother-in-law Walt sells so fast he forgets his hat."},
+    {"text": "Jump to nineteen thirty-eight."},
+    {"text": "Your one share, dividends reinvested, is worth three thousand two hundred seventy-seven dollars."},
+    {"text": "A business magazine says serious investors keep studying Coca-Cola's record and deciding they're too late."},
+    {"text": "So were they?"},
+    {"text": "You see, a snowball doesn't care how small it starts."},
+    {"text": "It only cares how long the hill is."},
+    {"text": "Forty fresh dollars put in that year grew past twenty-five thousand by nineteen ninety-three."},
+    {"text": "Your original share? Over two point one million dollars."},
+    {"text": "Every year, it looked too late.", "twist": true},
+    {"text": "Every year, it was early.", "finale": true},
+    {"text": "Follow for tomorrow's true market story.", "cta": true}
+  ],
+  "facts": [
+    {"claim": "Coca-Cola went public in 1919 at $40 a share (year-end 1919 close $40.00; 26 Aug 1919 per Atlanta History Center)", "sources": ["https://berkshirehathaway.com/letters/1993.html", "https://www.coca-colacompany.com/content/dam/journey/us/en/our-company/shareowner-services/ko-stock-growth.pdf", "https://11alive.com/article/news/coca-cola-went-public-100-years-ago-one-share-bought-in-1919-would-make-you-a-multimillionaire-today/85-f886a1ec-5fbe-4617-acb8-094692de8a8d", "https://www.dividendgrowthinvestor.com/2019/12/how-to-turn-40-into-18-million.html"]},
+    {"claim": "By the end of 1920 the stock was down more than 50%, to $19.50", "sources": ["https://berkshirehathaway.com/letters/1993.html", "https://www.coca-colacompany.com/content/dam/journey/us/en/our-company/shareowner-services/ko-stock-growth.pdf", "https://www.dividendgrowthinvestor.com/2019/12/how-to-turn-40-into-18-million.html"]},
+    {"claim": "Sugar trouble in 1920: investor fears over sugar prices; the 1920 annual report wrote down $2.2 million on the decline in market value of inventory (sugar etc.)", "sources": ["https://www.dividendgrowthinvestor.com/2019/12/how-to-turn-40-into-18-million.html", "https://gurufocus.com/news/169784/the-cocacola-company-19201924"]},
+    {"claim": "One 1919 share with dividends reinvested was worth $3,277 at the end of 1938 (25 shares at $132.25)", "sources": ["https://berkshirehathaway.com/letters/1993.html", "https://www.coca-colacompany.com/content/dam/journey/us/en/our-company/shareowner-services/ko-stock-growth.pdf"]},
+    {"claim": "Fortune, 1938: 'Several times every year a weighty and serious investor looks long and with profound respect at Coca-Cola's record, but comes regretfully to the conclusion that he is looking too late.'", "sources": ["https://berkshirehathaway.com/letters/1993.html", "https://g.foolcdn.com/DuelingFools/1999/DuelingFools990421cola001.htm", "https://theinvestmentsblog.blogspot.com/2010/04/fortune-on-coca-cola.html?m=0"]},
+    {"claim": "A fresh $40 invested in 1938 would have grown to $25,000 by year-end 1993 (company table: $2,105,809 / $3,277 x $40 = about $25,700)", "sources": ["https://berkshirehathaway.com/letters/1993.html", "https://www.coca-colacompany.com/content/dam/journey/us/en/our-company/shareowner-services/ko-stock-growth.pdf"]},
+    {"claim": "At year-end 1993 the single 1919 share with dividends reinvested was worth more than $2.1 million ($2,105,809; 47,189 shares)", "sources": ["https://berkshirehathaway.com/letters/1993.html", "https://www.coca-colacompany.com/content/dam/journey/us/en/our-company/shareowner-services/ko-stock-growth.pdf"]}
+  ],
+  "caption": "1919: Coca-Cola went public at $40 a share. By the end of 1920 it was $19.50.\nIn 1938 a business magazine wrote that serious investors kept studying its record and deciding they were looking too late.\nOne 1919 share, dividends reinvested: $3,277 in 1938, more than $2.1 million by 1993.\n\n#stockmarkethistory #compounding #longterminvesting #valueinvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "yt_title": "Coca-Cola Halved in Its First Year. In 1938 Investors Said It Was Too Late",
+  "sources": [
+    "https://berkshirehathaway.com/letters/1993.html",
+    "https://www.coca-colacompany.com/content/dam/journey/us/en/our-company/shareowner-services/ko-stock-growth.pdf",
+    "https://www.dividendgrowthinvestor.com/2019/12/how-to-turn-40-into-18-million.html",
+    "https://gurufocus.com/news/169784/the-cocacola-company-19201924",
+    "https://g.foolcdn.com/DuelingFools/1999/DuelingFools990421cola001.htm",
+    "https://11alive.com/article/news/coca-cola-went-public-100-years-ago-one-share-bought-in-1919-would-make-you-a-multimillionaire-today/85-f886a1ec-5fbe-4617-acb8-094692de8a8d"
+  ]
+}

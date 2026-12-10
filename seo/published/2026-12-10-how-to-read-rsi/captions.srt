@@ -1,0 +1,436 @@
+1
+00:00:01,150 --> 00:00:03,466
+On May eighth, twenty twenty-six,
+
+2
+00:00:03,326 --> 00:00:05,707
+Apple's RSI crossed above seventy,
+
+3
+00:00:05,567 --> 00:00:07,603
+the classic overbought line.
+
+4
+00:00:08,043 --> 00:00:10,321
+Over the next three and a half weeks,
+
+5
+00:00:10,181 --> 00:00:11,840
+it climbed about seven and
+
+6
+00:00:11,700 --> 00:00:13,021
+a half percent more.
+
+7
+00:00:12,881 --> 00:00:14,412
+Here's how to read RSI.
+
+8
+00:00:14,652 --> 00:00:16,293
+The short answer: RSI,
+
+9
+00:00:16,153 --> 00:00:18,185
+the relative strength index,
+
+10
+00:00:18,045 --> 00:00:20,600
+compares a stock's recent gains with
+
+11
+00:00:20,460 --> 00:00:22,493
+its recent losses on a scale
+
+12
+00:00:22,353 --> 00:00:24,230
+from zero to one hundred.
+
+13
+00:00:24,470 --> 00:00:27,128
+Above seventy, gains have dominated.
+
+14
+00:00:26,988 --> 00:00:28,965
+Below thirty, losses have.
+
+15
+00:00:28,825 --> 00:00:31,211
+It measures momentum, not value,
+
+16
+00:00:31,071 --> 00:00:32,708
+and it isn't a buy or
+
+17
+00:00:32,568 --> 00:00:34,381
+sell signal on its own.
+
+18
+00:00:34,621 --> 00:00:36,392
+So learn what it measures,
+
+19
+00:00:36,252 --> 00:00:37,359
+read the zones,
+
+20
+00:00:37,219 --> 00:00:39,896
+expect extremes to last in strong trends,
+
+21
+00:00:39,756 --> 00:00:41,286
+check the trend first,
+
+22
+00:00:41,146 --> 00:00:44,029
+and confirm before you act. Step one.
+
+23
+00:00:43,889 --> 00:00:46,720
+Know what RSI actually measures. J.
+
+24
+00:00:46,580 --> 00:00:50,104
+Welles Wilder published it in nineteen seventy-eight.
+
+25
+00:00:49,964 --> 00:00:51,922
+Take the last fourteen days,
+
+26
+00:00:51,782 --> 00:00:53,113
+average the gains,
+
+27
+00:00:52,973 --> 00:00:54,657
+and average the losses.
+
+28
+00:00:54,897 --> 00:00:56,496
+Divide one by the other,
+
+29
+00:00:56,356 --> 00:00:58,248
+and squeeze the result onto a
+
+30
+00:00:58,108 --> 00:01:00,156
+scale from zero to one hundred.
+
+31
+00:01:00,396 --> 00:01:03,053
+More gains than losses pushes RSI up.
+
+32
+00:01:02,913 --> 00:01:04,908
+More losses pushes it down.
+
+33
+00:01:04,768 --> 00:01:07,067
+Fifty means they're in balance.
+
+34
+00:01:07,307 --> 00:01:09,480
+Ask for it with a date attached.
+
+35
+00:01:09,340 --> 00:01:11,637
+Apple's fourteen-day RSI was about
+
+36
+00:01:11,497 --> 00:01:13,547
+fifty-five on December eighth,
+
+37
+00:01:13,407 --> 00:01:14,881
+in the neutral zone.
+
+38
+00:01:15,121 --> 00:01:18,089
+We recomputed it from the daily closing prices,
+
+39
+00:01:17,949 --> 00:01:19,739
+and got the same fifty-five
+
+40
+00:01:19,599 --> 00:01:21,488
+point four. Step two.
+
+41
+00:01:21,348 --> 00:01:22,524
+Read the zones.
+
+42
+00:01:22,764 --> 00:01:26,104
+Wilder treated readings above seventy as overbought,
+
+43
+00:01:25,964 --> 00:01:27,955
+and below thirty as oversold.
+
+44
+00:01:28,195 --> 00:01:30,545
+Overbought only means recent gains
+
+45
+00:01:30,405 --> 00:01:32,312
+have far outweighed losses.
+
+46
+00:01:32,172 --> 00:01:34,648
+It describes the last fourteen days,
+
+47
+00:01:34,508 --> 00:01:37,242
+not the next fourteen. Step three.
+
+48
+00:01:37,102 --> 00:01:39,871
+Expect extremes to last in a strong trend.
+
+49
+00:01:40,111 --> 00:01:41,789
+Here's Apple this spring.
+
+50
+00:01:41,649 --> 00:01:42,677
+On May eighth,
+
+51
+00:01:42,537 --> 00:01:44,511
+its RSI crossed above seventy,
+
+52
+00:01:44,371 --> 00:01:45,931
+with the stock at about
+
+53
+00:01:45,791 --> 00:01:48,219
+two hundred and ninety-three dollars.
+
+54
+00:01:48,459 --> 00:01:49,601
+If you had read that
+
+55
+00:01:49,461 --> 00:01:50,459
+as a sell signal,
+
+56
+00:01:50,319 --> 00:01:52,453
+you would have watched it keep climbing.
+
+57
+00:01:52,693 --> 00:01:54,829
+From May eighth to June second,
+
+58
+00:01:54,689 --> 00:01:56,575
+RSI was at seventy or above
+
+59
+00:01:56,435 --> 00:01:58,945
+on sixteen of seventeen trading days,
+
+60
+00:01:58,805 --> 00:02:01,792
+and peaked near eighty on May twenty-eighth.
+
+61
+00:02:02,032 --> 00:02:03,059
+By June second,
+
+62
+00:02:02,919 --> 00:02:04,333
+the stock was up about
+
+63
+00:02:04,193 --> 00:02:05,774
+seven and a half percent,
+
+64
+00:02:05,634 --> 00:02:07,919
+at three hundred and fifteen dollars.
+
+65
+00:02:08,159 --> 00:02:09,476
+Then momentum faded,
+
+66
+00:02:09,336 --> 00:02:10,876
+and by June ninth it was
+
+67
+00:02:10,736 --> 00:02:12,933
+back below where the reading began.
+
+68
+00:02:13,173 --> 00:02:15,567
+So RSI described the momentum correctly.
+
+69
+00:02:15,427 --> 00:02:16,997
+It just couldn't tell you
+
+70
+00:02:16,857 --> 00:02:18,411
+when the move would end.
+
+71
+00:02:18,651 --> 00:02:19,368
+Step four.
+
+72
+00:02:19,228 --> 00:02:21,820
+Check the trend before you judge the reading.
+
+73
+00:02:22,060 --> 00:02:23,309
+On December eighth,
+
+74
+00:02:23,169 --> 00:02:25,248
+Apple closed fifteen percent above
+
+75
+00:02:25,108 --> 00:02:26,855
+its two hundred day average,
+
+76
+00:02:26,715 --> 00:02:28,517
+and its fifty day average was
+
+77
+00:02:28,377 --> 00:02:30,053
+above the two hundred day.
+
+78
+00:02:30,293 --> 00:02:31,939
+In uptrends like that,
+
+79
+00:02:31,799 --> 00:02:34,557
+analyst Constance Brown found RSI tends
+
+80
+00:02:34,417 --> 00:02:36,849
+to swing between forty and ninety,
+
+81
+00:02:36,709 --> 00:02:40,603
+not thirty and seventy. Apple fits. Since July,
+
+82
+00:02:40,463 --> 00:02:42,367
+its RSI has ranged from
+
+83
+00:02:42,227 --> 00:02:44,905
+about forty to about seventy-two.
+
+84
+00:02:45,145 --> 00:02:46,378
+So in an uptrend,
+
+85
+00:02:46,238 --> 00:02:48,260
+watch the forty to fifty zone,
+
+86
+00:02:48,120 --> 00:02:50,142
+which Brown treats as support,
+
+87
+00:02:50,002 --> 00:02:53,128
+instead of waiting for thirty. Step five.
+
+88
+00:02:52,988 --> 00:02:54,620
+Confirm before you act,
+
+89
+00:02:54,480 --> 00:02:57,209
+because the line alone isn't a strategy.
+
+90
+00:02:57,449 --> 00:02:59,094
+In our backtest video,
+
+91
+00:02:58,954 --> 00:03:01,124
+buying SPY when RSI fell below
+
+92
+00:03:00,984 --> 00:03:03,873
+thirty and selling above seventy returned
+
+93
+00:03:03,733 --> 00:03:06,728
+about forty-eight percent over five years.
+
+94
+00:03:06,968 --> 00:03:09,249
+Simply holding returned fifty-three.
+
+95
+00:03:09,109 --> 00:03:11,507
+And that strategy's eighty percent win
+
+96
+00:03:11,367 --> 00:03:13,456
+rate came from just five trades.
+
+97
+00:03:13,696 --> 00:03:15,660
+Use RSI to describe momentum.
+
+98
+00:03:15,520 --> 00:03:17,847
+Then check the trend, the business,
+
+99
+00:03:17,707 --> 00:03:19,650
+and the price you're paying.
+
+100
+00:03:19,890 --> 00:03:24,231
+ValuEdge's technical analysis connector returns dated RSI,
+
+101
+00:03:24,091 --> 00:03:26,438
+moving averages and trend data
+
+102
+00:03:26,298 --> 00:03:28,289
+inside ChatGPT or Claude.
+
+103
+00:03:28,149 --> 00:03:31,351
+It uses your account's research allowance,
+
+104
+00:03:31,211 --> 00:03:34,310
+and plans are linked in the description.
+
+105
+00:03:34,550 --> 00:03:36,490
+ValuEdge made this video and
+
+106
+00:03:36,350 --> 00:03:38,041
+the tool. It's research,
+
+107
+00:03:37,901 --> 00:03:38,786
+not advice,
+
+108
+00:03:38,646 --> 00:03:40,338
+and nothing here says to
+
+109
+00:03:40,198 --> 00:03:41,743
+buy or sell anything.
+

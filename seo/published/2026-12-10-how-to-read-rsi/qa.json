@@ -1,0 +1,54 @@
+{
+ "slug": "2026-12-10-how-to-read-rsi",
+ "duration_s": 224.1,
+ "size_mb": 28.3,
+ "resolution": "1920x1080",
+ "fps": 30,
+ "lufs": -14.0,
+ "true_peak_dbfs": -1.2,
+ "black_segments": [],
+ "caption_words": 569,
+ "script_words": 569,
+ "chapters": [
+  [
+   "0:00",
+   "The short answer"
+  ],
+  [
+   "0:43",
+   "Step 1: Know what RSI measures"
+  ],
+  [
+   "1:20",
+   "Step 2: Read the 70 and 30 zones"
+  ],
+  [
+   "1:36",
+   "Step 3: Overbought can stay overbought"
+  ],
+  [
+   "2:18",
+   "Step 4: Check the trend first"
+  ],
+  [
+   "2:52",
+   "Step 5: Don't trade the line alone"
+  ],
+  [
+   "3:19",
+   "Try it yourself"
+  ]
+ ],
+ "chapters_ok": true,
+ "title_chars": 50,
+ "keyword_in_description_first_160": true,
+ "description_chars": 2940,
+ "longest_scene_s": 33.7,
+ "thumbnail_offset_ms": 800,
+ "voice": "kokoro af_heart",
+ "link": "https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-10-how-to-read-rsi",
+ "mix": {
+  "premix_lufs": -18.22
+ },
+ "pass": true
+}

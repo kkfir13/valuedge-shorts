@@ -1,0 +1,63 @@
+On May eighth, twenty twenty-six, Apple's RSI crossed above seventy, the classic overbought line.
+
+Over the next three and a half weeks, it climbed about seven and a half percent more. Here's how to read RSI.
+
+The short answer: RSI, the relative strength index, compares a stock's recent gains with its recent losses on a scale from zero to one hundred.
+
+Above seventy, gains have dominated. Below thirty, losses have. It measures momentum, not value, and it isn't a buy or sell signal on its own.
+
+So learn what it measures, read the zones, expect extremes to last in strong trends, check the trend first, and confirm before you act.
+
+Step one. Know what RSI actually measures.
+
+J. Welles Wilder published it in nineteen seventy-eight. Take the last fourteen days, average the gains, and average the losses.
+
+Divide one by the other, and squeeze the result onto a scale from zero to one hundred.
+
+More gains than losses pushes RSI up. More losses pushes it down. Fifty means they're in balance.
+
+Ask for it with a date attached. Apple's fourteen-day RSI was about fifty-five on December eighth, in the neutral zone.
+
+We recomputed it from the daily closing prices, and got the same fifty-five point four.
+
+Step two. Read the zones.
+
+Wilder treated readings above seventy as overbought, and below thirty as oversold.
+
+Overbought only means recent gains have far outweighed losses. It describes the last fourteen days, not the next fourteen.
+
+Step three. Expect extremes to last in a strong trend.
+
+Here's Apple this spring. On May eighth, its RSI crossed above seventy, with the stock at about two hundred and ninety-three dollars.
+
+If you had read that as a sell signal, you would have watched it keep climbing.
+
+From May eighth to June second, RSI was at seventy or above on sixteen of seventeen trading days, and peaked near eighty on May twenty-eighth.
+
+By June second, the stock was up about seven and a half percent, at three hundred and fifteen dollars.
+
+Then momentum faded, and by June ninth it was back below where the reading began.
+
+So RSI described the momentum correctly. It just couldn't tell you when the move would end.
+
+Step four. Check the trend before you judge the reading.
+
+On December eighth, Apple closed fifteen percent above its two hundred day average, and its fifty day average was above the two hundred day.
+
+In uptrends like that, analyst Constance Brown found RSI tends to swing between forty and ninety, not thirty and seventy.
+
+Apple fits. Since July, its RSI has ranged from about forty to about seventy-two.
+
+So in an uptrend, watch the forty to fifty zone, which Brown treats as support, instead of waiting for thirty.
+
+Step five. Confirm before you act, because the line alone isn't a strategy.
+
+In our backtest video, buying SPY when RSI fell below thirty and selling above seventy returned about forty-eight percent over five years.
+
+Simply holding returned fifty-three. And that strategy's eighty percent win rate came from just five trades.
+
+Use RSI to describe momentum. Then check the trend, the business, and the price you're paying.
+
+ValuEdge's technical analysis connector returns dated RSI, moving averages and trend data inside ChatGPT or Claude. It uses your account's research allowance, and plans are linked in the description.
+
+ValuEdge made this video and the tool. It's research, not advice, and nothing here says to buy or sell anything.

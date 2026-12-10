@@ -523,8 +523,8 @@
    "slot": "2026-12-09T08:30:00+02:00",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-09/2026-12-09-backtest-trading-strategy.mp4",
    "media_check": "curl -sI 2026-12-09: HTTP/2 200, content-length 26756122 (= local file); content-type application/octet-stream (GitHub raw)",
-   "status": "scheduled",
-   "youtube_url": null,
+   "status": "published",
+   "youtube_url": "https://www.youtube.com/watch?v=yK1iQgNDdlA",
    "metrics": {
     "d7": null,
     "d30": null,
@@ -535,7 +535,142 @@
    "lessons": [
     "Congress & Insider connector needed re-authentication on 2026-12-09, so the 'how to track congress stock trades' candidate (strong SERP, ValuEdge page /features/whale-tracker) was deferred.",
     "WebFetch of valuedge.app works only for URLs returned by WebSearch; suggestqueries autocomplete is blocked by unanswerable permission prompts."
-   ]
+   ],
+   "published_note": "2026-12-10 run: Buffer get_post status sent, sentAt 2026-12-09T06:30:15Z, externalLink returned."
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "2026-12-10-how-to-read-rsi",
+   "primary_keyword": "how to read rsi",
+   "secondary_keywords": [
+    "rsi indicator explained",
+    "rsi overbought oversold",
+    "rsi 70 30",
+    "rsi in an uptrend",
+    "how to use rsi"
+   ],
+   "intent": "informational / how-to (technical indicator), with tool sub-intent (technical analysis connector)",
+   "cluster": "Technical analysis",
+   "title": "How to Read the RSI Indicator (Real Apple Example)",
+   "example_ticker": "AAPL",
+   "destination": "https://valuedge.app/pricing",
+   "utm_link": "https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-10-how-to-read-rsi",
+   "destination_verified": true,
+   "destination_note": "2026-12-10: no ValuEdge technical-analysis feature page found by site search; /features/capitulation-finder (oversold screener) loaded only metadata via WebFetch (client-rendered), so not used. WebFetch of https://valuedge.app/pricing (URL returned by WebSearch) loaded a human-readable plans page (Free, Lite, Premium, Unlimited); it does not mention technical analysis, so the description only says the TA connector uses the account research allowance (per the connector's own tool description) and links plans and limits.",
+   "research": {
+    "date": "2026-12-10",
+    "demand_signals": [
+     "WebSearch SERP for 'how to read RSI indicator' (2026-12-10) is filled with pages built for this exact query: Britannica Money, Seeking Alpha 'RSI Indicator: Meaning & Calculation', TradingView ideas 'How to Read the RSI Indicator' (x2), FXStreet 'Mastering the RSI: how to read it correctly', PrimeXBT 'RSI Indicator: How to Read It the Right Way', FXEmpire 'RSI indicator explained ... in 2026', Oanda, Interactive Brokers Campus, Bybit, Binance Square",
+     "Technical analysis (RSI, MACD, support/resistance) is a named cluster in SEO.md step 2 and maps to the ValuEdge Technical Analysis connector; the 2026-12-09 run listed 'rsi indicator explained' as a planned dedicated TA video",
+     "WebSearch 'how to find support and resistance levels' also has a dedicated SERP (IG, CoinGecko, Benzinga, Dhan) — kept as a later TA candidate"
+    ],
+    "volumes": "NOT AVAILABLE — Ahrefs returned 'Insufficient plan' on earlier runs (not retried); Google/YouTube autocomplete via suggestqueries.google.com could not be fetched this run (WebFetch permission request withdrawn unanswered; shell blocked by proxy 403). No volume or difficulty figures are claimed.",
+    "serp_gap": "Top RSI guides (StockCharts, FXStreet, PrimeXBT) explain 70/30 and say RSI can stay overbought, but none shows a dated, recomputed RSI on a real stock with what the price did next, or checks a live reading against the trend (200-day average, Brown's 40–90 uptrend range) with sourced numbers.",
+    "competitor_urls": [
+     "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-strength-index-rsi",
+     "https://www.fxstreet.com/amp/education/mastering-the-relative-strength-index-rsi-how-to-read-it-correctly-202505091407",
+     "https://primexbt.com/for-traders/rsi-indicator-how-to-read-it-the-right-way/",
+     "https://seekingalpha.com/article/4518407-rsi-indicator-meaning-and-calculation",
+     "https://fxempire.com/education/article/rsi-indicator-explained-how-to-read-momentum-and-time-trades-in-2026-1602255"
+    ],
+    "candidates_scored": [
+     "how to track congress stock trades — strong SERP (Yahoo, Benzinga, Pineify, Finbold, Unusual Whales, Quiver) and a ValuEdge page (features/whale-tracker), but the Congress & Insider connector again needs re-authentication (2026-12-10), so no real data could be shown; keep for a later run",
+     "how to read rsi — dedicated SERP, TA connector data available and RSI recomputed to match it, no library overlap (12-09 used RSI only as a backtest rule; different intent) (chosen)",
+     "how to find support and resistance levels — dedicated SERP; AAPL advanced zones unavailable in the connector today (advanced status 'verified_history_not_available'); later",
+     "how to calculate intrinsic value — strong SERP but close to the 12-08 valuation video; later with a DCF walk-through"
+    ]
+   },
+   "facts": [
+    {
+     "claim": "RSI developed by J. Welles Wilder, featured in New Concepts in Technical Trading Systems (1978); RSI = 100 - 100/(1+RS), RS = average gain / average loss; default 14 periods; Wilder smoothing (prev x 13 + current)/14; overbought above 70, oversold below 30.",
+     "sources": [
+      "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-strength-index-rsi (WebFetch 2026-12-10)"
+     ],
+     "checked": "2026-12-10"
+    },
+    {
+     "claim": "'Momentum oscillators can become overbought (oversold) and remain so in a strong up (down) trend.' Constance Brown (Technical Analysis for the Trading Professional): RSI tends to fluctuate between 40 and 90 in a bull market with 40-50 acting as support, 10-60 in a bear market with 50-60 as resistance.",
+     "sources": [
+      "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-strength-index-rsi (WebFetch 2026-12-10)"
+     ],
+     "checked": "2026-12-10"
+    },
+    {
+     "claim": "AAPL technicals as of 2026-12-08: rsi14 55.4133, sma200 307.82985, sma50 345.178, priceVsSma200 +15.0148%, sma50Vs200State above; priceBasis split_adjusted; daily/EOD.",
+     "sources": [
+      "ValuEdge get_stock_technicals AAPL, retrieved 2026-12-10T02:59:11Z (valuedge_canonical, calculatedAt 2026-12-09T18:05:49Z)"
+     ],
+     "checked": "2026-12-10",
+     "note": "354.05/307.82985-1 = 15.01%, consistent with the 8 Dec close."
+    },
+    {
+     "claim": "AAPL daily closes 2025-12-09 to 2026-12-09 (split-adjusted): 8 Dec 2026 $354.05; 8 May 2026 $293.05; 2 Jun $315.20; 9 Jun $290.55.",
+     "sources": [
+      "ValuEdge get_historical_stock_prices AAPL 1Y, retrieved 2026-12-10T02:59:23Z; saved in seo/data/AAPL-rsi-1Y-2026-12-09.json"
+     ],
+     "checked": "2026-12-10"
+    },
+    {
+     "claim": "RSI(14) computed from those closes with Wilder smoothing: 8 Dec 2026 55.41 (= ValuEdge 55.4133); 7 May 69.34, 8 May 72.97 (cross above 70); 16 of 17 sessions 8 May-2 Jun at >=70 (only 1 Jun 67.18 below); peak 80.05 on 28 May; since 1 Jul min 40.22 (12 Aug), max 71.66 (17 Jul).",
+     "sources": [
+      "Computation in this run from seo/data/AAPL-rsi-1Y-2026-12-09.json (full_1y)"
+     ],
+     "checked": "2026-12-10",
+     "note": "Price changes: 315.20/293.05-1 = +7.56%; 290.55/293.05-1 = -0.85%. Series starts 2025-12-09 so early-January RSI values are in warm-up and are not used on screen; May onward is >100 bars in and the 8 Dec value matches ValuEdge exactly."
+    },
+    {
+     "claim": "SPY RSI 30/70 backtest: +47.9% vs buy and hold +53.0%, 31 Dec 2021 - 4 Dec 2026, 5 closed trades, 80% win rate.",
+     "sources": [
+      "seo/library.json entry 2026-12-09-backtest-trading-strategy (ValuEdge run_backtest, run_id 7da62888-7a43-4327-91e3-f759a67eb902, retrieved 2026-12-09)"
+     ],
+     "checked": "2026-12-10"
+    },
+    {
+     "claim": "Technical Analysis connector requires ValuEdge OAuth and uses one unit of the account research/valuation allowance; same plan limits on web and MCP. ValuEdge connectors work in ChatGPT and Claude as custom MCP connectors.",
+     "sources": [
+      "ValuEdge Technical Analysis MCP tool description (get_stock_technicals)",
+      "seo/library.json 2026-12-05 facts (help.openai.com/en/articles/12584461; ChatGPT app directory listing)"
+     ],
+     "checked": "2026-12-10"
+    },
+    {
+     "claim": "ValuEdge pricing page is a human-readable plans page (Free, Lite, Premium, Unlimited).",
+     "sources": [
+      "https://valuedge.app/pricing (WebFetch 2026-12-10, URL from WebSearch)"
+     ],
+     "checked": "2026-12-10"
+    }
+   ],
+   "transcript": "seo/published/2026-12-10-how-to-read-rsi/transcript.txt",
+   "thumbnail": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/main/seo/published/2026-12-10-how-to-read-rsi/thumbnail.jpg",
+   "qa": {
+    "duration_s": 224.1,
+    "size_mb": 28.3,
+    "resolution": "1920x1080",
+    "lufs": -14.0,
+    "true_peak_dbfs": -1.2,
+    "black_segments": [],
+    "caption_words": 569,
+    "script_words": 569,
+    "chapters_ok": true,
+    "title_chars": 50,
+    "keyword_in_description_first_160": true,
+    "description_chars": 2940,
+    "longest_scene_s": 33.7,
+    "pass": true
+   },
+   "qa_manual": "Answer starts 14.65 s; every on-screen number traced (facts); RSI recomputed (Wilder 14) from ValuEdge closes matched ValuEdge rsi14 55.4133 on 2026-12-08; early-Jan RSI (warm-up) deliberately not used; transcript re-read against slides; human ear-check of Kokoro voice/music still recommended.",
+   "buffer_post_id": "6b1a1dcee61d3cb91f2d45f7",
+   "slot": "2026-12-10T08:30:00+02:00",
+   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-10/2026-12-10-how-to-read-rsi.mp4",
+   "status": "scheduled",
+   "youtube_url": null,
+   "metrics": {
+    "d7": null,
+    "d30": null,
+    "d90": null
+   },
+   "run_notes": "Congress & Insider connector needed re-authentication again (2026-12-10) so 'how to track congress stock trades' stayed deferred. Performance checkpoints: none due this run (first d7 = 2026-12-14 for the 12-05 video)."
   }
  ]
 }

@@ -1,0 +1,567 @@
+{
+ "slug": "2026-12-10-how-to-read-rsi",
+ "title": "How to Read the RSI Indicator (Real Apple Example)",
+ "primary_keyword": "how to read rsi",
+ "secondary_keywords": [
+  "rsi indicator explained",
+  "rsi overbought oversold",
+  "rsi 70 30",
+  "rsi in an uptrend",
+  "how to use rsi"
+ ],
+ "intent": "informational / how-to (technical indicator), with tool sub-intent (technical analysis connector)",
+ "cluster": "Technical analysis",
+ "destination": "https://valuedge.app/pricing",
+ "destination_label": "ValuEdge pricing page (plans and research allowance; the Technical Analysis connector uses the account research allowance)",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "steps": 5,
+ "thumbnail_s": 0.8,
+ "lead_s": 0.9,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "title": "RSI said overbought. Apple kept climbing.",
+   "left": {
+    "label": "Apple's RSI, 8 May 2026",
+    "value": "73",
+    "lines": [
+     "Crossed above 70",
+     "14-day RSI · AAPL"
+    ]
+   },
+   "right": {
+    "label": "Price, by 2 June",
+    "value": "+7.6%",
+    "lines": [
+     "$293.05 → $315.20",
+     "RSI 70+ on 16 of 17 days"
+    ]
+   }
+  },
+  "answer": {
+   "type": "answer",
+   "kicker": "The short answer",
+   "text": "RSI compares recent gains with recent losses on a 0–100 scale. Read it as momentum, inside the trend.",
+   "items": [
+    {
+     "text": "Know what it measures",
+     "at": [
+      2,
+      1
+     ]
+    },
+    {
+     "text": "Read the 70 and 30 zones",
+     "at": [
+      2,
+      5
+     ]
+    },
+    {
+     "text": "Expect extremes to last in strong trends",
+     "at": [
+      2,
+      8
+     ]
+    },
+    {
+     "text": "Check the trend first",
+     "at": [
+      2,
+      15
+     ]
+    },
+    {
+     "text": "Confirm before you act",
+     "at": [
+      2,
+      19
+     ]
+    }
+   ]
+  },
+  "formula": {
+   "type": "list",
+   "kicker": "Step 1 · Know what it measures",
+   "title": "How RSI is built",
+   "items": [
+    {
+     "text": "Average gain and average loss, last 14 days",
+     "small": "Wilder's default period (1978)",
+     "at": [
+      1,
+      8
+     ]
+    },
+    {
+     "text": "RSI = 100 − 100 ÷ (1 + avg gain ÷ avg loss)",
+     "small": "Smoothed: each new day gets a 1/14 weight",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "text": "50 = gains and losses in balance",
+     "small": "Higher: gains dominate · lower: losses dominate",
+     "at": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  "now": {
+   "type": "prompt",
+   "kicker": "Step 1 · Know what it measures",
+   "title": "Ask for RSI with a date attached",
+   "prompt": "What is Apple's 14-day RSI, and what date is the data from?",
+   "result_label": "Technical data returned · AAPL",
+   "rows": [
+    {
+     "label": "14-day RSI",
+     "value": "55.4",
+     "note": "Data as of 8 Dec 2026",
+     "at": [
+      0,
+      9
+     ]
+    },
+    {
+     "label": "Close that day",
+     "value": "$354.05",
+     "note": "Split-adjusted",
+     "at": [
+      0,
+      13
+     ]
+    },
+    {
+     "label": "Zone",
+     "value": "Neutral",
+     "note": "Between 30 and 70",
+     "at": [
+      0,
+      16
+     ]
+    },
+    {
+     "label": "Recomputed from daily closes",
+     "value": "55.4",
+     "note": "Wilder method · same result",
+     "at": [
+      1,
+      0
+     ]
+    }
+   ],
+   "source": "ValuEdge get_stock_technicals AAPL (technicalAsOf 8 Dec 2026), retrieved 10 Dec 2026. Recomputation: RSI(14), Wilder method, computed from ValuEdge daily closes (split-adjusted), retrieved 10 Dec 2026; matches ValuEdge's 55.4 on 8 Dec."
+  },
+  "zones": {
+   "type": "list",
+   "kicker": "Step 2 · Read the 70 and 30 zones",
+   "title": "What the zones mean",
+   "items": [
+    {
+     "text": "Above 70: overbought",
+     "small": "Gains have far outweighed losses",
+     "at": [
+      1,
+      4
+     ]
+    },
+    {
+     "text": "Below 30: oversold",
+     "small": "Losses have far outweighed gains",
+     "at": [
+      1,
+      9
+     ]
+    },
+    {
+     "text": "A description of the last 14 days",
+     "small": "Not a forecast, and not a buy or sell signal",
+     "at": [
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  "chart": {
+   "type": "chart",
+   "kicker": "Step 3 · Overbought can stay overbought",
+   "title": "Apple, spring 2026: RSI crossed 70 on 8 May",
+   "closes_file": "seo/data/AAPL-rsi-1Y-2026-12-09.json",
+   "fv": 293.05,
+   "fv_label": "RSI crossed 70 · $293.05 (8 May)",
+   "price_label": "$290.55 · 9 Jun",
+   "from_label": "1 Apr 2026",
+   "to_label": "9 Jun 2026",
+   "fv_at": [
+    1,
+    4
+   ],
+   "price_at": [
+    2,
+    0
+   ],
+   "draw_s": 3.0,
+   "source": "Daily closes, split-adjusted, 1 Apr – 9 Jun 2026 (ValuEdge market data, retrieved 10 Dec 2026). RSI(14), Wilder method, computed from ValuEdge daily closes (split-adjusted), retrieved 10 Dec 2026; matches ValuEdge's 55.4 on 8 Dec."
+  },
+  "spring": {
+   "type": "prompt",
+   "kicker": "Step 3 · Overbought can stay overbought",
+   "title": "What happened after the overbought reading",
+   "prompt": "Show Apple's 14-day RSI and closing price from 8 May to 9 June 2026.",
+   "result_label": "Computed from ValuEdge daily closes · AAPL",
+   "rows": [
+    {
+     "label": "Days at RSI 70 or above",
+     "value": "16 of 17",
+     "note": "8 May – 2 Jun",
+     "at": [
+      0,
+      12
+     ]
+    },
+    {
+     "label": "Peak RSI",
+     "value": "80.1",
+     "note": "28 May",
+     "at": [
+      0,
+      19
+     ]
+    },
+    {
+     "label": "Price on 2 Jun",
+     "value": "+7.6%",
+     "note": "$315.20, from $293.05",
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Price on 9 Jun",
+     "value": "−0.9%",
+     "note": "$290.55, below the start",
+     "cls": "neg",
+     "at": [
+      2,
+      4
+     ]
+    }
+   ],
+   "source": "RSI(14), Wilder method, computed from ValuEdge daily closes (split-adjusted), retrieved 10 Dec 2026; matches ValuEdge's 55.4 on 8 Dec. Price changes from the 8 May close."
+  },
+  "trend": {
+   "type": "prompt",
+   "kicker": "Step 4 · Check the trend first",
+   "title": "Same RSI, different trend, different meaning",
+   "prompt": "Is Apple above its 200-day average, and where has its RSI ranged since July?",
+   "result_label": "ValuEdge technicals + RSI recomputed from its closes · AAPL",
+   "rows": [
+    {
+     "label": "Price vs. 200-day average",
+     "value": "+15.0%",
+     "note": "8 Dec 2026",
+     "at": [
+      1,
+      4
+     ]
+    },
+    {
+     "label": "50-day vs. 200-day average",
+     "value": "Above",
+     "note": "8 Dec 2026",
+     "at": [
+      1,
+      15
+     ]
+    },
+    {
+     "label": "Uptrend RSI range (Brown)",
+     "value": "40 – 90",
+     "note": "Per StockCharts ChartSchool",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Apple's RSI since 1 Jul",
+     "value": "40.2 – 71.7",
+     "note": "Low 12 Aug · high 17 Jul",
+     "at": [
+      3,
+      0
+     ]
+    }
+   ],
+   "source": "ValuEdge get_stock_technicals AAPL (technicalAsOf 8 Dec 2026), retrieved 10 Dec 2026. Range since 1 Jul: RSI(14), Wilder method, computed from ValuEdge daily closes (split-adjusted), retrieved 10 Dec 2026; matches ValuEdge's 55.4 on 8 Dec. Brown's ranges: Technical Analysis for the Trading Professional, via StockCharts ChartSchool."
+  },
+  "confirm": {
+   "type": "bars",
+   "kicker": "Step 5 · Don't trade the line alone",
+   "title": "RSI rules alone vs. simply holding (SPY)",
+   "bars": [
+    {
+     "label": "Buy below 30, sell above 70",
+     "value": 47.9,
+     "display": "+47.9%",
+     "at": [
+      1,
+      15
+     ]
+    },
+    {
+     "label": "Buy and hold",
+     "value": 53.0,
+     "display": "+53.0%",
+     "cls": "px",
+     "at": [
+      2,
+      0
+     ]
+    }
+   ],
+   "source": "ValuEdge run_backtest SPY, 31 Dec 2021 – 4 Dec 2026, costs included, split-adjusted prices excluding dividends, retrieved 9 Dec 2026. Simulation only; 5 closed trades."
+  },
+  "end": {
+   "type": "end",
+   "line": "Read the momentum. Then read the trend.",
+   "url": "valuedge.app · Technical analysis",
+   "fine": "Research only. Not financial advice. Past results don't predict future ones."
+  }
+ },
+ "beats": [
+  {
+   "text": "On May eighth, twenty twenty-six, Apple's RSI crossed above seventy, the classic overbought line.",
+   "scene": "hook",
+   "chapter": "The short answer"
+  },
+  {
+   "text": "Over the next three and a half weeks, it climbed about seven and a half percent more. Here's how to read RSI.",
+   "scene": "hook"
+  },
+  {
+   "text": "The short answer: RSI, the relative strength index, compares a stock's recent gains with its recent losses on a scale from zero to one hundred.",
+   "scene": "answer"
+  },
+  {
+   "text": "Above seventy, gains have dominated. Below thirty, losses have. It measures momentum, not value, and it isn't a buy or sell signal on its own.",
+   "scene": "answer"
+  },
+  {
+   "text": "So learn what it measures, read the zones, expect extremes to last in strong trends, check the trend first, and confirm before you act.",
+   "scene": "answer"
+  },
+  {
+   "text": "Step one. Know what RSI actually measures.",
+   "scene": "formula",
+   "chapter": "Step 1: Know what RSI measures",
+   "step": 1
+  },
+  {
+   "text": "J. Welles Wilder published it in nineteen seventy-eight. Take the last fourteen days, average the gains, and average the losses.",
+   "scene": "formula"
+  },
+  {
+   "text": "Divide one by the other, and squeeze the result onto a scale from zero to one hundred.",
+   "scene": "formula"
+  },
+  {
+   "text": "More gains than losses pushes RSI up. More losses pushes it down. Fifty means they're in balance.",
+   "scene": "formula"
+  },
+  {
+   "text": "Ask for it with a date attached. Apple's fourteen-day RSI was about fifty-five on December eighth, in the neutral zone.",
+   "scene": "now"
+  },
+  {
+   "text": "We recomputed it from the daily closing prices, and got the same fifty-five point four.",
+   "scene": "now"
+  },
+  {
+   "text": "Step two. Read the zones.",
+   "scene": "zones",
+   "chapter": "Step 2: Read the 70 and 30 zones",
+   "step": 2
+  },
+  {
+   "text": "Wilder treated readings above seventy as overbought, and below thirty as oversold.",
+   "scene": "zones"
+  },
+  {
+   "text": "Overbought only means recent gains have far outweighed losses. It describes the last fourteen days, not the next fourteen.",
+   "scene": "zones"
+  },
+  {
+   "text": "Step three. Expect extremes to last in a strong trend.",
+   "scene": "chart",
+   "chapter": "Step 3: Overbought can stay overbought",
+   "step": 3
+  },
+  {
+   "text": "Here's Apple this spring. On May eighth, its RSI crossed above seventy, with the stock at about two hundred and ninety-three dollars.",
+   "scene": "chart"
+  },
+  {
+   "text": "If you had read that as a sell signal, you would have watched it keep climbing.",
+   "scene": "chart"
+  },
+  {
+   "text": "From May eighth to June second, RSI was at seventy or above on sixteen of seventeen trading days, and peaked near eighty on May twenty-eighth.",
+   "scene": "spring"
+  },
+  {
+   "text": "By June second, the stock was up about seven and a half percent, at three hundred and fifteen dollars.",
+   "scene": "spring"
+  },
+  {
+   "text": "Then momentum faded, and by June ninth it was back below where the reading began.",
+   "scene": "spring"
+  },
+  {
+   "text": "So RSI described the momentum correctly. It just couldn't tell you when the move would end.",
+   "scene": "spring"
+  },
+  {
+   "text": "Step four. Check the trend before you judge the reading.",
+   "scene": "trend",
+   "chapter": "Step 4: Check the trend first",
+   "step": 4
+  },
+  {
+   "text": "On December eighth, Apple closed fifteen percent above its two hundred day average, and its fifty day average was above the two hundred day.",
+   "scene": "trend"
+  },
+  {
+   "text": "In uptrends like that, analyst Constance Brown found RSI tends to swing between forty and ninety, not thirty and seventy.",
+   "scene": "trend"
+  },
+  {
+   "text": "Apple fits. Since July, its RSI has ranged from about forty to about seventy-two.",
+   "scene": "trend"
+  },
+  {
+   "text": "So in an uptrend, watch the forty to fifty zone, which Brown treats as support, instead of waiting for thirty.",
+   "scene": "trend"
+  },
+  {
+   "text": "Step five. Confirm before you act, because the line alone isn't a strategy.",
+   "scene": "confirm",
+   "chapter": "Step 5: Don't trade the line alone",
+   "step": 5
+  },
+  {
+   "text": "In our backtest video, buying SPY when RSI fell below thirty and selling above seventy returned about forty-eight percent over five years.",
+   "scene": "confirm"
+  },
+  {
+   "text": "Simply holding returned fifty-three. And that strategy's eighty percent win rate came from just five trades.",
+   "scene": "confirm"
+  },
+  {
+   "text": "Use RSI to describe momentum. Then check the trend, the business, and the price you're paying.",
+   "scene": "confirm"
+  },
+  {
+   "text": "ValuEdge's technical analysis connector returns dated RSI, moving averages and trend data inside ChatGPT or Claude. It uses your account's research allowance, and plans are linked in the description.",
+   "scene": "end",
+   "chapter": "Try it yourself"
+  },
+  {
+   "text": "ValuEdge made this video and the tool. It's research, not advice, and nothing here says to buy or sell anything.",
+   "scene": "end"
+  }
+ ],
+ "description": "How to read RSI: the relative strength index compares recent gains with recent losses on a 0–100 scale. Read it as momentum, inside the trend, with a real Apple example.\n\nEvery number on screen comes from ValuEdge market and technical data (retrieved 10 Dec 2026), with dates.\n\nChapters\n{CHAPTERS}\n\nThe five steps\n1. Know what RSI measures: average gain vs. average loss over the last 14 days (Wilder's default), RSI = 100 − 100 ÷ (1 + avg gain ÷ avg loss). 50 = balanced.\n2. Read the zones: above 70 overbought, below 30 oversold (Wilder). A description of the last 14 days, not a forecast.\n3. Expect extremes to last in strong trends: momentum oscillators can stay overbought in an uptrend.\n4. Check the trend first: in uptrends RSI tends to range 40–90, in downtrends 10–60 (Constance Brown).\n5. Confirm before you act: RSI rules alone are not a strategy.\n\nPrompts used\n\"What is Apple's 14-day RSI, and what date is the data from?\"\n\"Show Apple's 14-day RSI and closing price from 8 May to 9 June 2026.\"\n\"Is Apple above its 200-day average, and where has its RSI ranged since July?\"\n\nData shown (AAPL, split-adjusted daily closes, ValuEdge, retrieved 10 Dec 2026; RSI 14 computed with Wilder smoothing and checked against ValuEdge's own value):\n8 Dec 2026: RSI 55.4, close $354.05, price 15.0% above the 200-day average, 50-day average above the 200-day.\n8 May 2026: RSI crossed above 70 (73.0) at $293.05. RSI was 70+ on 16 of 17 sessions to 2 Jun, peak 80.1 on 28 May. 2 Jun: $315.20 (+7.6%). 9 Jun: $290.55 (−0.9% vs. 8 May).\nSince 1 Jul 2026: RSI ranged 40.2 (12 Aug) to 71.7 (17 Jul).\nSPY backtest (ValuEdge, 31 Dec 2021 – 4 Dec 2026, costs included, dividends excluded): buy below RSI 30, sell above 70: +47.9% vs. buy and hold +53.0%; 5 closed trades.\n\nValuEdge's Technical Analysis connector works in ChatGPT and Claude and uses your account's research allowance. Plans and limits:\n{LINK}\n\nSources\nRSI: J. Welles Wilder, New Concepts in Technical Trading Systems (1978); formula, 70/30 levels, trend behaviour and Constance Brown's ranges: https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-strength-index-rsi\nMarket and technical data: ValuEdge connectors (get_stock_technicals, get_historical_stock_prices), retrieved 10 Dec 2026. Backtest: ValuEdge run_backtest, retrieved 9 Dec 2026.\n\nDisclosure: ValuEdge makes this video and the tools shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Past results don't predict future results.\n\n#RSI #TechnicalAnalysis #StockMarket",
+ "facts": [
+  {
+   "claim": "RSI developed by J. Welles Wilder, featured in New Concepts in Technical Trading Systems (1978); RSI = 100 - 100/(1+RS), RS = average gain / average loss; default 14 periods; Wilder smoothing (prev x 13 + current)/14; overbought above 70, oversold below 30.",
+   "sources": [
+    "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-strength-index-rsi (WebFetch 2026-12-10)"
+   ],
+   "checked": "2026-12-10"
+  },
+  {
+   "claim": "'Momentum oscillators can become overbought (oversold) and remain so in a strong up (down) trend.' Constance Brown (Technical Analysis for the Trading Professional): RSI tends to fluctuate between 40 and 90 in a bull market with 40-50 acting as support, 10-60 in a bear market with 50-60 as resistance.",
+   "sources": [
+    "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-strength-index-rsi (WebFetch 2026-12-10)"
+   ],
+   "checked": "2026-12-10"
+  },
+  {
+   "claim": "AAPL technicals as of 2026-12-08: rsi14 55.4133, sma200 307.82985, sma50 345.178, priceVsSma200 +15.0148%, sma50Vs200State above; priceBasis split_adjusted; daily/EOD.",
+   "sources": [
+    "ValuEdge get_stock_technicals AAPL, retrieved 2026-12-10T02:59:11Z (valuedge_canonical, calculatedAt 2026-12-09T18:05:49Z)"
+   ],
+   "checked": "2026-12-10",
+   "note": "354.05/307.82985-1 = 15.01%, consistent with the 8 Dec close."
+  },
+  {
+   "claim": "AAPL daily closes 2025-12-09 to 2026-12-09 (split-adjusted): 8 Dec 2026 $354.05; 8 May 2026 $293.05; 2 Jun $315.20; 9 Jun $290.55.",
+   "sources": [
+    "ValuEdge get_historical_stock_prices AAPL 1Y, retrieved 2026-12-10T02:59:23Z; saved in seo/data/AAPL-rsi-1Y-2026-12-09.json"
+   ],
+   "checked": "2026-12-10"
+  },
+  {
+   "claim": "RSI(14) computed from those closes with Wilder smoothing: 8 Dec 2026 55.41 (= ValuEdge 55.4133); 7 May 69.34, 8 May 72.97 (cross above 70); 16 of 17 sessions 8 May-2 Jun at >=70 (only 1 Jun 67.18 below); peak 80.05 on 28 May; since 1 Jul min 40.22 (12 Aug), max 71.66 (17 Jul).",
+   "sources": [
+    "Computation in this run from seo/data/AAPL-rsi-1Y-2026-12-09.json (full_1y)"
+   ],
+   "checked": "2026-12-10",
+   "note": "Price changes: 315.20/293.05-1 = +7.56%; 290.55/293.05-1 = -0.85%. Series starts 2025-12-09 so early-January RSI values are in warm-up and are not used on screen; May onward is >100 bars in and the 8 Dec value matches ValuEdge exactly."
+  },
+  {
+   "claim": "SPY RSI 30/70 backtest: +47.9% vs buy and hold +53.0%, 31 Dec 2021 - 4 Dec 2026, 5 closed trades, 80% win rate.",
+   "sources": [
+    "seo/library.json entry 2026-12-09-backtest-trading-strategy (ValuEdge run_backtest, run_id 7da62888-7a43-4327-91e3-f759a67eb902, retrieved 2026-12-09)"
+   ],
+   "checked": "2026-12-10"
+  },
+  {
+   "claim": "Technical Analysis connector requires ValuEdge OAuth and uses one unit of the account research/valuation allowance; same plan limits on web and MCP. ValuEdge connectors work in ChatGPT and Claude as custom MCP connectors.",
+   "sources": [
+    "ValuEdge Technical Analysis MCP tool description (get_stock_technicals)",
+    "seo/library.json 2026-12-05 facts (help.openai.com/en/articles/12584461; ChatGPT app directory listing)"
+   ],
+   "checked": "2026-12-10"
+  },
+  {
+   "claim": "ValuEdge pricing page is a human-readable plans page (Free, Lite, Premium, Unlimited).",
+   "sources": [
+    "https://valuedge.app/pricing (WebFetch 2026-12-10, URL from WebSearch)"
+   ],
+   "checked": "2026-12-10"
+  }
+ ],
+ "research": {
+  "date": "2026-12-10",
+  "demand_signals": [
+   "WebSearch SERP for 'how to read RSI indicator' (2026-12-10) is filled with pages built for this exact query: Britannica Money, Seeking Alpha 'RSI Indicator: Meaning & Calculation', TradingView ideas 'How to Read the RSI Indicator' (x2), FXStreet 'Mastering the RSI: how to read it correctly', PrimeXBT 'RSI Indicator: How to Read It the Right Way', FXEmpire 'RSI indicator explained ... in 2026', Oanda, Interactive Brokers Campus, Bybit, Binance Square",
+   "Technical analysis (RSI, MACD, support/resistance) is a named cluster in SEO.md step 2 and maps to the ValuEdge Technical Analysis connector; the 2026-12-09 run listed 'rsi indicator explained' as a planned dedicated TA video",
+   "WebSearch 'how to find support and resistance levels' also has a dedicated SERP (IG, CoinGecko, Benzinga, Dhan) — kept as a later TA candidate"
+  ],
+  "volumes": "NOT AVAILABLE — Ahrefs returned 'Insufficient plan' on earlier runs (not retried); Google/YouTube autocomplete via suggestqueries.google.com could not be fetched this run (WebFetch permission request withdrawn unanswered; shell blocked by proxy 403). No volume or difficulty figures are claimed.",
+  "serp_gap": "Top RSI guides (StockCharts, FXStreet, PrimeXBT) explain 70/30 and say RSI can stay overbought, but none shows a dated, recomputed RSI on a real stock with what the price did next, or checks a live reading against the trend (200-day average, Brown's 40–90 uptrend range) with sourced numbers.",
+  "competitor_urls": [
+   "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-strength-index-rsi",
+   "https://www.fxstreet.com/amp/education/mastering-the-relative-strength-index-rsi-how-to-read-it-correctly-202505091407",
+   "https://primexbt.com/for-traders/rsi-indicator-how-to-read-it-the-right-way/",
+   "https://seekingalpha.com/article/4518407-rsi-indicator-meaning-and-calculation",
+   "https://fxempire.com/education/article/rsi-indicator-explained-how-to-read-momentum-and-time-trades-in-2026-1602255"
+  ],
+  "candidates_scored": [
+   "how to track congress stock trades — strong SERP (Yahoo, Benzinga, Pineify, Finbold, Unusual Whales, Quiver) and a ValuEdge page (features/whale-tracker), but the Congress & Insider connector again needs re-authentication (2026-12-10), so no real data could be shown; keep for a later run",
+   "how to read rsi — dedicated SERP, TA connector data available and RSI recomputed to match it, no library overlap (12-09 used RSI only as a backtest rule; different intent) (chosen)",
+   "how to find support and resistance levels — dedicated SERP; AAPL advanced zones unavailable in the connector today (advanced status 'verified_history_not_available'); later",
+   "how to calculate intrinsic value — strong SERP but close to the 12-08 valuation video; later with a DCF walk-through"
+  ]
+ }
+}

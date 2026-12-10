@@ -1,0 +1,41 @@
+How to read RSI: the relative strength index compares recent gains with recent losses on a 0–100 scale. Read it as momentum, inside the trend, with a real Apple example.
+
+Every number on screen comes from ValuEdge market and technical data (retrieved 10 Dec 2026), with dates.
+
+Chapters
+0:00 The short answer
+0:43 Step 1: Know what RSI measures
+1:20 Step 2: Read the 70 and 30 zones
+1:36 Step 3: Overbought can stay overbought
+2:18 Step 4: Check the trend first
+2:52 Step 5: Don't trade the line alone
+3:19 Try it yourself
+
+The five steps
+1. Know what RSI measures: average gain vs. average loss over the last 14 days (Wilder's default), RSI = 100 − 100 ÷ (1 + avg gain ÷ avg loss). 50 = balanced.
+2. Read the zones: above 70 overbought, below 30 oversold (Wilder). A description of the last 14 days, not a forecast.
+3. Expect extremes to last in strong trends: momentum oscillators can stay overbought in an uptrend.
+4. Check the trend first: in uptrends RSI tends to range 40–90, in downtrends 10–60 (Constance Brown).
+5. Confirm before you act: RSI rules alone are not a strategy.
+
+Prompts used
+"What is Apple's 14-day RSI, and what date is the data from?"
+"Show Apple's 14-day RSI and closing price from 8 May to 9 June 2026."
+"Is Apple above its 200-day average, and where has its RSI ranged since July?"
+
+Data shown (AAPL, split-adjusted daily closes, ValuEdge, retrieved 10 Dec 2026; RSI 14 computed with Wilder smoothing and checked against ValuEdge's own value):
+8 Dec 2026: RSI 55.4, close $354.05, price 15.0% above the 200-day average, 50-day average above the 200-day.
+8 May 2026: RSI crossed above 70 (73.0) at $293.05. RSI was 70+ on 16 of 17 sessions to 2 Jun, peak 80.1 on 28 May. 2 Jun: $315.20 (+7.6%). 9 Jun: $290.55 (−0.9% vs. 8 May).
+Since 1 Jul 2026: RSI ranged 40.2 (12 Aug) to 71.7 (17 Jul).
+SPY backtest (ValuEdge, 31 Dec 2021 – 4 Dec 2026, costs included, dividends excluded): buy below RSI 30, sell above 70: +47.9% vs. buy and hold +53.0%; 5 closed trades.
+
+ValuEdge's Technical Analysis connector works in ChatGPT and Claude and uses your account's research allowance. Plans and limits:
+https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-10-how-to-read-rsi
+
+Sources
+RSI: J. Welles Wilder, New Concepts in Technical Trading Systems (1978); formula, 70/30 levels, trend behaviour and Constance Brown's ranges: https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/relative-strength-index-rsi
+Market and technical data: ValuEdge connectors (get_stock_technicals, get_historical_stock_prices), retrieved 10 Dec 2026. Backtest: ValuEdge run_backtest, retrieved 9 Dec 2026.
+
+Disclosure: ValuEdge makes this video and the tools shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Past results don't predict future results.
+
+#RSI #TechnicalAnalysis #StockMarket

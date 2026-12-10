@@ -4092,5 +4092,74 @@
    "floor:cut"
   ],
   "avg_shot_s": 2.04
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "2026-12-10-1743",
+  "title": "The Crash Put It on Sale",
+  "yt_title": "1929: \"$15 a Month Makes You Rich.\" Then the Crash. Graham Checked the Math in 1949",
+  "story": "John J. Raskob (GM finance executive) told the Ladies' Home Journal in August 1929 'Everybody Ought to Be Rich': $15 a month in good common stocks would be at least $80,000 in twenty years. The Dow peaked at 381 (Sept 3, 1929) and closed at 41 on July 8, 1932 (-89%). In The Intelligent Investor (1949) Benjamin Graham calculated the plan would have been worth about $8,500 at the start of 1949 against about $3,600 paid in, and called it a case for buying regularly in good and bad markets (Siegel: just under $9,000). Frank the mechanic, the fish-wrap neighbour, the apple stall and the SALE stage are illustrations. Punch: The crash didn't break your plan. It put the shares on sale. Payoff: a giant SALE tag slams onto the share stack on 'sale.' (ON SALE!)",
+  "theme": "dollar-cost averaging through the 1929 crash / mocked forecast vs. actual result",
+  "sources": [
+   "https://old.teachingamericanhistory.org/document/everybody-ought-to-be-rich/",
+   "https://novelinvestor.com/raskobs-folly-optimism-fails",
+   "https://www.historynewsnetwork.org/article/179707",
+   "https://pinankb.github.io/theavidread.github.io/Books pdf/The Intelligent Investor By Benjamin Graham.pdf",
+   "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+   "https://moneyweek.com/328900/8-july-1932-the-dow-jones-industrial-average-hits-rock-bottom",
+   "https://www.investing.com/analysis/book-review:-everybody-ought-to-be-rich-165785",
+   "https://business.columbia.edu/heilbrunn/about/valueinvestinghistory",
+   "https://dividendgrowthinvestor.com/2020/03/everybody-ought-to-be-rich.html"
+  ],
+  "buffer": {
+   "instagram": "6b1ad51dc5714f8d6e1b82dc",
+   "tiktok": "6b1ad525c5714f8d6e1b831f",
+   "youtube": "6b1ad526c5714f8d6e1b83df"
+  },
+  "scheduled": "2026-12-11T16:30:00+02:00",
+  "retry": null,
+  "video": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-10/2026-12-10-1743.mp4",
+  "voice": "kokoro am_fenrir (ElevenLabs: only 782 characters left this month, resets 2026-12-17)",
+  "mode": "film",
+  "era": "1929-1949",
+  "cta": "Follow for tomorrow's true market story.",
+  "sets": [
+   "1929 Manhattan street (brick/shop/victorian fronts) with a green newsstand (NEWS · MAGAZINES) whose cover reads AUGUST 1929 / EVERYBODY OUGHT TO BE RICH / $15 A MONTH; frame 0 a magazine spins down from the sky and the camera rushes to the stand; storm version with a CRASH! poster; cold version with a FRESH FISH cart where the neighbour wraps fish in the RICH cover ('Nice paper!')",
+   "Raskob's walnut-panelled office: skyline window with towers, desk with coin stack, green chalkboard $15 / MONTH x 20 YEARS = $80,000 with confetti",
+   "Frank's brick garage (FRANK'S GARAGE): dark car, tool wall, workbench with a glass STOCKS jar filling with coins, calendar AUG 1929 -> JUL 1932 (night); golden follow shot",
+   "Graham's 1949 lamp-lit library study: desk, adding machine spitting paper tape, blackboard $15 A MONTH 1929-1949 / PAID IN $3,600 / WORTH $8,500, small vs big cash piles",
+   "open-air cobbled market (analogy): striped-awning apple stall, crates of red apples, price sign 10¢ -> 2¢ CHEAP!, a paper bag filling with apples",
+   "indigo metaphor stage: giant THE DOW chart (381 -> 41, crash years shaded, gold buy dots), coin chute, a SHARES certificate stack shooting up on a gold pedestal, grey CRASH cloud, giant red SALE tag on a rope slamming down on 'sale.' (ON SALE!)"
+  ],
+  "shots": [
+   "street:cut",
+   "office:whip",
+   "office:cut",
+   "office:dissolve",
+   "street:whip",
+   "office:dissolve",
+   "office:cut",
+   "garage:whip",
+   "garage:cut",
+   "street:smash",
+   "stage:whip",
+   "stage:cut",
+   "street:dissolve",
+   "garage:dissolve",
+   "study:flash",
+   "study:cut",
+   "market:whip",
+   "market:cut",
+   "market:cut",
+   "stage:zoom",
+   "stage:cut",
+   "study:dissolve",
+   "study:cut",
+   "stage:whip",
+   "stage:cut",
+   "garage:cut"
+  ],
+  "avg_shot_s": 2.15,
+  "duration": 55.833333
  }
 ]

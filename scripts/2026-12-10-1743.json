@@ -1,0 +1,131 @@
+{
+ "slug": "2026-12-10-1743",
+ "title": "The Crash Put It on Sale",
+ "film": true,
+ "seed": 1743,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~800 + 300 margin needed; resets 2026-12-17)",
+ "illustrative": "Frank the mechanic, his neighbours wrapping fish in the magazine, the apple-market analogy and the metaphor stage are invented illustrations. Raskob's August 1929 Ladies' Home Journal interview and its $15-a-month / $80,000 promise, the 1929 crash and the Dow's 89% fall by July 1932, and Benjamin Graham's own 1949 calculation (about $8,500 from about $3,600 paid in) are documented.",
+ "beats": [
+  {
+   "text": "In nineteen twenty-nine, a millionaire promised you'd get rich on fifteen dollars a month."
+  },
+  {
+   "text": "General Motors' John Raskob told a magazine: everybody ought to be rich."
+  },
+  {
+   "text": "Fifteen a month in good stocks, and in twenty years, eighty thousand dollars."
+  },
+  {
+   "text": "Imagine you're Frank, a mechanic, and you sign up."
+  },
+  {
+   "text": "Then the crash."
+  },
+  {
+   "text": "By nineteen thirty-two, the Dow is down almost ninety percent."
+  },
+  {
+   "text": "Your neighbours wrap fish in that magazine."
+  },
+  {
+   "text": "So what if you just keep paying?"
+  },
+  {
+   "text": "In nineteen forty-nine, value investing pioneer Benjamin Graham ran the numbers."
+  },
+  {
+   "text": "You see, it's like buying apples with one coin every week."
+  },
+  {
+   "text": "When they're cheap, the coin fills the whole bag."
+  },
+  {
+   "text": "Your crash years were cheap apples: fifteen dollars bought far more shares."
+  },
+  {
+   "text": "Graham's answer: about eighty-five hundred dollars, on thirty-six hundred paid in.",
+   "twist": true
+  },
+  {
+   "text": "The crash didn't break your plan. It put the shares on sale.",
+   "finale": true
+  },
+  {
+   "text": "Follow for tomorrow's true market story.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "John J. Raskob's interview 'Everybody Ought to Be Rich' (with Samuel Crowther) ran in the Ladies' Home Journal in August 1929",
+   "sources": [
+    "https://old.teachingamericanhistory.org/document/everybody-ought-to-be-rich/",
+    "https://novelinvestor.com/raskobs-folly-optimism-fails",
+    "https://www.historynewsnetwork.org/article/179707"
+   ]
+  },
+  {
+   "claim": "Raskob was a General Motors finance executive (GM board 1915, finance committee chairman) and a wealthy du Pont/GM executive who built the Empire State Building (1879-1950)",
+   "sources": [
+    "https://www.investing.com/analysis/book-review:-everybody-ought-to-be-rich-165785",
+    "https://pinankb.github.io/theavidread.github.io/Books pdf/The Intelligent Investor By Benjamin Graham.pdf",
+    "https://novelinvestor.com/raskobs-folly-optimism-fails"
+   ]
+  },
+  {
+   "claim": "His plan: save $15 a month, invest it in good common stocks, and after twenty years have at least $80,000 (income ~$400 a month)",
+   "sources": [
+    "https://old.teachingamericanhistory.org/document/everybody-ought-to-be-rich/",
+    "https://novelinvestor.com/raskobs-folly-optimism-fails",
+    "https://www.historynewsnetwork.org/article/179707",
+    "https://pinankb.github.io/theavidread.github.io/Books pdf/The Intelligent Investor By Benjamin Graham.pdf"
+   ]
+  },
+  {
+   "claim": "The Dow peaked at 381.17 on Sept 3, 1929; the crash came in October 1929; by July 8, 1932 the Dow closed at 41.22, 89% below its peak",
+   "sources": [
+    "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+    "https://moneyweek.com/328900/8-july-1932-the-dow-jones-industrial-average-hits-rock-bottom",
+    "https://novelinvestor.com/raskobs-folly-optimism-fails"
+   ]
+  },
+  {
+   "claim": "Benjamin Graham (The Intelligent Investor, 1949, Introduction) calculated that the $15-a-month plan in the Dow stocks from 1929 would have been worth about $8,500 at the beginning of 1949, against contributions of about $3,600; Siegel (Zweig footnote) just under $9,000; Petersen's backtest $9,952 on $3,675 to Dec 1949",
+   "sources": [
+    "https://pinankb.github.io/theavidread.github.io/Books pdf/The Intelligent Investor By Benjamin Graham.pdf",
+    "https://novelinvestor.com/raskobs-folly-optimism-fails",
+    "https://dividendgrowthinvestor.com/2020/03/everybody-ought-to-be-rich.html"
+   ]
+  },
+  {
+   "claim": "Graham called the result a persuasive case for buying common stocks regularly in good and bad markets (dollar-cost averaging); the crash years bought shares far cheaper (Dow 381 -> 41)",
+   "sources": [
+    "https://pinankb.github.io/theavidread.github.io/Books pdf/The Intelligent Investor By Benjamin Graham.pdf",
+    "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+    "https://moneyweek.com/328900/8-july-1932-the-dow-jones-industrial-average-hits-rock-bottom"
+   ]
+  },
+  {
+   "claim": "Graham and Dodd are regarded as the pioneers of value investing",
+   "sources": [
+    "https://business.columbia.edu/heilbrunn/about/valueinvestinghistory",
+    "https://en.wikipedia.org/wiki/Benjamin_Graham"
+   ]
+  }
+ ],
+ "caption": "August 1929: GM's John Raskob promised that $15 a month in good stocks would grow to $80,000 in twenty years. Weeks later, the crash.\nIn 1949 Benjamin Graham ran the numbers: not $80,000, but about $8,500 from $3,600 paid in, because the crash years bought shares cheap.\n\n#stockmarkethistory #dollarcostaveraging #valueinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1929: \"$15 a Month Makes You Rich.\" Then the Crash. Graham Checked the Math in 1949",
+ "sources": [
+  "https://old.teachingamericanhistory.org/document/everybody-ought-to-be-rich/",
+  "https://novelinvestor.com/raskobs-folly-optimism-fails",
+  "https://www.historynewsnetwork.org/article/179707",
+  "https://pinankb.github.io/theavidread.github.io/Books pdf/The Intelligent Investor By Benjamin Graham.pdf",
+  "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+  "https://moneyweek.com/328900/8-july-1932-the-dow-jones-industrial-average-hits-rock-bottom",
+  "https://www.investing.com/analysis/book-review:-everybody-ought-to-be-rich-165785",
+  "https://business.columbia.edu/heilbrunn/about/valueinvestinghistory",
+  "https://dividendgrowthinvestor.com/2020/03/everybody-ought-to-be-rich.html"
+ ]
+}

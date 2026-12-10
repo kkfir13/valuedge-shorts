@@ -3986,5 +3986,46 @@
   "shots": 27,
   "avg_shot_s": 1.91,
   "duration": 51.7
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "2026-12-10-0143",
+  "title": "The People Who Stayed Got the Boat",
+  "yt_title": "1972-84: Teledyne Bought Back 85% of Its Own Shares. Holders Made 3,000%",
+  "story": "Henry Singleton's Teledyne (founded California 1960; Singleton a 1939 Putnam math champion): used its highly valued 1960s stock to buy over a hundred companies; price collapsed in the early 1970s; eight tender offers 1972-1984 bought back more than 85% of the shares (last at $200 in 1984); holders from the first 1972 offer gained about 3,000%. Dot the shareholder, the brokers, the eight friends with their fishing boat and the TELEDYNE boat stage are illustrations. Punch: The people who sold him their seats got cash. The people who stayed got the boat. Payoff: a golden net of fish slams onto the deck on 'boat.' (ALL YOURS!)",
+  "theme": "share buybacks: issuing stock when dear, buying it back when cheap",
+  "sources": [
+   "https://fortune.com/2012/11/21/beating-the-market-by-buying-back-stock",
+   "https://novelinvestor.com/the-teledyne-buyback-effect/?nb=1",
+   "https://www.gurufocus.com/news/145705/the-singular-henry-singleton",
+   "https://en.wikipedia.org/wiki/Henry_Earl_Singleton",
+   "https://encyclopedia.com/books/politics-and-business-magazines/teledyne-inc",
+   "https://content.time.com/time/subscriber/article/0,33009,844041,00.html"
+  ],
+  "buffer": {
+   "instagram": "6b19f2c5d456f1c6e62f47a1",
+   "tiktok": "6b19f2caffb6fd582ec75382",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-11T00:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs: only 782 characters left, resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-10/2026-12-10-0143.mp4",
+  "mode": "film",
+  "cta": "Follow for one more true story tomorrow.",
+  "sets": [
+   "palm-lined 1960 California street with a low modern TELEDYNE building and sign; frame 0 a red car zooms up the street toward camera (ONE BOSS), the sign drops into place with sparks",
+   "Henry's office: cream plaster, chalk blackboard (equations, STOCK = $, WE BUY YOUR SHARES, tally of 8 offers 1972->1984), desk with growing stack of new certificates, BOUGHT BACK bin",
+   "California desert with palms: 18 little sawtooth factories pop out of the sand (100+)",
+   "brick Wall Street (WALL ST sign) with a TELEDYNE quote board: sunny brokers in love ('Love it!', hearts, $15->$65), then 1970s storm $40->$8 CRASH!",
+   "Dot's 1970s orange kitchen: checker floor, yellow table, letter WE BUY YOUR SHARES lands ('He wants them back?'), golden-hour +3,000%",
+   "lake (analogy): eight friends seated in one long blue fishing boat, three walk off along the shore waving (Bye!), fish crate tag flips ÷8 -> ÷5; golden follow shot with Dot on the shore",
+   "teal metaphor stage: red TELEDYNE boat with 10 coloured seats (=shares) and a 1972 flag on a pool; seats vanish as Henry buys them, Dot's coin stack grows; sellers with money bags (CASH); golden net of fish slams onto the deck on 'boat.' (ALL YOURS!)"
+  ],
+  "opening": "red car zooming up a palm-lined California street toward the camera",
+  "shots": 26,
+  "avg_shot_s": 2.07,
+  "duration": 53.7
  }
 ]

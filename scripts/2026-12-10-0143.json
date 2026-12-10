@@ -1,0 +1,128 @@
+{
+ "slug": "2026-12-10-0143",
+ "title": "The People Who Stayed Got the Boat",
+ "film": true,
+ "seed": 143,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~730 + 300 margin needed; resets 2026-12-17)",
+ "illustrative": "Henry's office, the lake, the fishing boat, the eight friends, Dot the shareholder who keeps her share and the shapes of the scenes are invented illustrations; Teledyne's 1960 founding in California by Henry Singleton (a 1939 Putnam mathematics competition winner), its use of its high-priced 1960s stock to buy more than a hundred companies, the early-1970s price collapse, the eight tender offers from 1972 to 1984, the retirement of more than 85% of its shares and the roughly 3,000% gain for holders from the first buyback are documented.",
+ "beats": [
+  {
+   "text": "One boss made his shareholders rich by cutting his company into fewer pieces."
+  },
+  {
+   "text": "California, nineteen sixty. Henry Singleton, a math champion, starts Teledyne."
+  },
+  {
+   "text": "Wall Street adores his stock, so Henry spends it like cash."
+  },
+  {
+   "text": "He buys over a hundred companies with brand new shares."
+  },
+  {
+   "text": "Then the seventies hit, and the price crashes."
+  },
+  {
+   "text": "Henry does something strange. He offers to buy your shares back."
+  },
+  {
+   "text": "Eight offers in twelve years."
+  },
+  {
+   "text": "How do fewer shares make you richer?"
+  },
+  {
+   "text": "You see, picture eight friends sharing one fishing boat."
+  },
+  {
+   "text": "Three sell out. Same boat, same fish, fewer splits."
+  },
+  {
+   "text": "Every share he bought made yours own more profit."
+  },
+  {
+   "text": "By nineteen eighty-four, more than four in five shares are gone."
+  },
+  {
+   "text": "Holders from the first offer are up about three thousand percent.",
+   "twist": true
+  },
+  {
+   "text": "The people who sold him their seats got cash. The people who stayed got the boat.",
+   "finale": true
+  },
+  {
+   "text": "Follow for one more true story tomorrow.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Henry Singleton co-founded Teledyne (first called Instrument Systems) in California (Beverly Hills / Los Angeles) in 1960",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Earl_Singleton",
+    "https://encyclopedia.com/books/politics-and-business-magazines/teledyne-inc",
+    "https://content.time.com/time/subscriber/article/0,33009,844041,00.html",
+    "https://www.gurufocus.com/news/145705/the-singular-henry-singleton"
+   ]
+  },
+  {
+   "claim": "Singleton was a mathematics champion: on the MIT team that won the 1939 William Lowell Putnam competition, named a Putnam Fellow",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Earl_Singleton",
+    "https://www.gurufocus.com/news/145705/the-singular-henry-singleton"
+   ]
+  },
+  {
+   "claim": "In the 1960s Teledyne's stock was highly valued and Singleton used it as currency, issuing new shares to buy more than a hundred companies (about 130; Wikipedia: 34 by 1965 plus about 90 more in the 1960s)",
+   "sources": [
+    "https://fortune.com/2012/11/21/beating-the-market-by-buying-back-stock",
+    "https://novelinvestor.com/the-teledyne-buyback-effect/?nb=1",
+    "https://www.gurufocus.com/news/145705/the-singular-henry-singleton",
+    "https://en.wikipedia.org/wiki/Henry_Earl_Singleton"
+   ]
+  },
+  {
+   "claim": "In the early 1970s the stock collapsed (about $40 to under $8; P/E fell below 10)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Henry_Earl_Singleton",
+    "https://novelinvestor.com/the-teledyne-buyback-effect/?nb=1",
+    "https://fortune.com/2012/11/21/beating-the-market-by-buying-back-stock"
+   ]
+  },
+  {
+   "claim": "From 1972 to 1984 Teledyne made eight tender offers to buy back its shares",
+   "sources": [
+    "https://novelinvestor.com/the-teledyne-buyback-effect/?nb=1",
+    "https://www.gurufocus.com/news/145705/the-singular-henry-singleton"
+   ]
+  },
+  {
+   "claim": "By 1984 (last offer at $200, May 1984) Teledyne had bought back more than 85% of its shares (about 90% counting open-market purchases)",
+   "sources": [
+    "https://fortune.com/2012/11/21/beating-the-market-by-buying-back-stock",
+    "https://novelinvestor.com/the-teledyne-buyback-effect/?nb=1",
+    "https://www.gurufocus.com/news/145705/the-singular-henry-singleton"
+   ]
+  },
+  {
+   "claim": "Shareholders who held from the first buyback in 1972 gained about 3,000%",
+   "sources": [
+    "https://fortune.com/2012/11/21/beating-the-market-by-buying-back-stock",
+    "https://novelinvestor.com/the-teledyne-buyback-effect/?nb=1",
+    "https://en.wikipedia.org/wiki/Henry_Earl_Singleton"
+   ]
+  }
+ ],
+ "caption": "1960s: Henry Singleton's Teledyne used its high-priced stock to buy over a hundred companies.\nWhen the price crashed in the seventies, he did the opposite: eight offers from 1972 to 1984 bought back more than 85% of its shares.\nHolders from the first offer gained about 3,000%.\n\n#stockmarkethistory #buybacks #valueinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1972-84: Teledyne Bought Back 85% of Its Own Shares. Holders Made 3,000%",
+ "sources": [
+  "https://fortune.com/2012/11/21/beating-the-market-by-buying-back-stock",
+  "https://novelinvestor.com/the-teledyne-buyback-effect/?nb=1",
+  "https://www.gurufocus.com/news/145705/the-singular-henry-singleton",
+  "https://en.wikipedia.org/wiki/Henry_Earl_Singleton",
+  "https://encyclopedia.com/books/politics-and-business-magazines/teledyne-inc",
+  "https://content.time.com/time/subscriber/article/0,33009,844041,00.html"
+ ]
+}

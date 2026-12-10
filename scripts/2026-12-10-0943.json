@@ -1,0 +1,48 @@
+{
+ "slug": "2026-12-10-0943",
+ "title": "Wall Street Built a Second Door",
+ "film": true,
+ "seed": 943,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~800 + 300 margin needed; resets 2026-12-17)",
+ "illustrative": "Sam the short seller, the concert-ticket analogy, the turnstile metaphor stage and the shapes of the scenes are invented illustrations. Clarence Saunders founding Piggly Wiggly in Memphis in 1916 as the first self-service grocery with a turnstile entrance, the late-1922 bear raid that took the stock to about $40, his roughly $10 million in bank loans, his control of almost all of the 200,000 floating shares, the March 20, 1923 call for delivery with the price hitting $124, the New York Stock Exchange suspending trading and giving the short sellers about five extra days, shares arriving from distant places, and Saunders losing Piggly Wiggly and going bankrupt are documented.",
+ "beats": [
+  {"text": "In nineteen twenty-three, a grocer cornered Wall Street, so Wall Street changed the rules."},
+  {"text": "Clarence Saunders invented the self-service grocery, Piggly Wiggly, with a turnstile at the door."},
+  {"text": "Imagine you sold his stock short, betting it falls."},
+  {"text": "Saunders borrows ten million dollars and buys almost every share."},
+  {"text": "So who sells you the shares you owe?"},
+  {"text": "You see, it's like selling concert tickets you don't own yet, then one guy buys every seat."},
+  {"text": "March twentieth, he demands his shares. The price hits a hundred twenty-four."},
+  {"text": "The only exit runs through his register."},
+  {"text": "Then the Exchange suspends trading and gives you five more days."},
+  {"text": "Shares trickle in from small towns. You deliver."},
+  {"text": "Saunders is stuck with the stock and the debt, and loses Piggly Wiggly."},
+  {"text": "He'd built a store with one way out.", "twist": true},
+  {"text": "Wall Street just built a second door.", "finale": true},
+  {"text": "Follow. Tomorrow's story is even stranger.", "cta": true}
+ ],
+ "facts": [
+  {"claim": "Clarence Saunders founded Piggly Wiggly in Memphis in September 1916, the first self-service grocery; customers entered through a turnstile and walked a maze of shelves to the cashier", "sources": ["https://en.wikipedia.org/wiki/Piggly_Wiggly", "https://au.news.yahoo.com/first-self-service-supermarket-1916-043716994.html", "https://www.upi.com/Archives/1980/12/08/Museum-depicts-founding-of-first-supermarket/9475345099600/", "https://en.wikipedia.org/wiki/Clarence_Saunders"]},
+  {"claim": "In late 1922 bears shorted Piggly Wiggly stock after franchised northern stores failed; it fell to about $40", "sources": ["https://en.wikipedia.org/wiki/Clarence_Saunders", "https://globalfinancialdata.com/the-piggly-crisis", "https://nebnewspapers.unl.edu/lccn/sn84024326/1923-03-21/ed-1/seq-12.pdf", "https://content.time.com/time/subscriber/article/0,33009,880518,00.html"]},
+  {"claim": "Saunders borrowed about $10 million from bankers and bought almost all of the 200,000 floating shares (196,000 / all but 1,128)", "sources": ["https://en.wikipedia.org/wiki/Clarence_Saunders", "https://globalfinancialdata.com/the-piggly-crisis", "https://ofdollarsanddata.com/when-they-start-to-lose-they-change-the-rules/"]},
+  {"claim": "On March 20, 1923 he called for delivery; the stock opened at 75 and hit 124 by noon", "sources": ["https://nebnewspapers.unl.edu/lccn/sn84024326/1923-03-21/ed-1/seq-12.pdf", "https://globalfinancialdata.com/the-piggly-crisis", "https://ofdollarsanddata.com/when-they-start-to-lose-they-change-the-rules/", "https://en.wikipedia.org/wiki/Clarence_Saunders"]},
+  {"claim": "The NYSE governors suspended trading and gave the short sellers about five days (to Monday, March 26) instead of 24 hours to deliver", "sources": ["https://nebnewspapers.unl.edu/lccn/sn84024326/1923-03-21/ed-1/seq-12.pdf", "https://en.wikipedia.org/wiki/Clarence_Saunders", "https://globalfinancialdata.com/the-piggly-crisis", "https://ofdollarsanddata.com/when-they-start-to-lose-they-change-the-rules/"]},
+  {"claim": "Shares flowed in from distant points (e.g. Iowa, New Mexico) and the shorts delivered", "sources": ["https://en.wikipedia.org/wiki/Clarence_Saunders", "https://globalfinancialdata.com/the-piggly-crisis", "https://ofdollarsanddata.com/when-they-start-to-lose-they-change-the-rules/"]},
+  {"claim": "Saunders was left with the stock and the bank debt, gave his assets to creditors, left Piggly Wiggly and went bankrupt", "sources": ["https://en.wikipedia.org/wiki/Clarence_Saunders", "https://tennesseeencyclopedia.net/entries/clarence-saunders/", "https://content.time.com/time/subscriber/article/0,33009,880518,00.html", "https://www.upi.com/Archives/1980/12/08/Museum-depicts-founding-of-first-supermarket/9475345099600/"]}
+ ],
+ "caption": "1923: Clarence Saunders, the grocer who invented self-service, borrowed $10 million and bought almost every share of his own Piggly Wiggly to trap the short sellers.\nThe price hit $124. Then the Stock Exchange suspended trading and gave the shorts five more days.\nHe lost the company.\n\n#stockmarkethistory #shortsqueeze #investinghistory #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1923: A Grocer Cornered His Own Stock. Then the Stock Exchange Changed the Rules",
+ "sources": [
+  "https://nebnewspapers.unl.edu/lccn/sn84024326/1923-03-21/ed-1/seq-12.pdf",
+  "https://content.time.com/time/subscriber/article/0,33009,880518,00.html",
+  "https://en.wikipedia.org/wiki/Clarence_Saunders",
+  "https://en.wikipedia.org/wiki/Piggly_Wiggly",
+  "https://globalfinancialdata.com/the-piggly-crisis",
+  "https://ofdollarsanddata.com/when-they-start-to-lose-they-change-the-rules/",
+  "https://tennesseeencyclopedia.net/entries/clarence-saunders/",
+  "https://www.upi.com/Archives/1980/12/08/Museum-depicts-founding-of-first-supermarket/9475345099600/",
+  "https://au.news.yahoo.com/first-self-service-supermarket-1916-043716994.html"
+ ]
+}

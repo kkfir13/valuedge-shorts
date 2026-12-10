@@ -4027,5 +4027,70 @@
   "shots": 26,
   "avg_shot_s": 2.07,
   "duration": 53.7
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "2026-12-10-0943",
+  "title": "Wall Street Built a Second Door",
+  "yt_title": "1923: A Grocer Cornered His Own Stock. Then the Stock Exchange Changed the Rules",
+  "story": "Clarence Saunders founded Piggly Wiggly in Memphis in 1916, the first self-service grocery with a turnstile entrance; after a late-1922 bear raid (~$40) he borrowed about $10 million and bought almost all of the 200,000 floating shares; March 20, 1923 he called for delivery and the price hit $124; the NYSE suspended trading and gave the shorts about five extra days; shares came in from distant places, the shorts delivered, Saunders was left with stock and debt and lost Piggly Wiggly. Sam the short seller, the concert-ticket theatre and the giant turnstile/register/door stage are illustrations. Punch: He'd built a store with one way out. Wall Street just built a second door. Payoff: the stage door bursts open on 'door.' (NEW DOOR!)",
+  "theme": "cornering a stock / short squeeze by the founder vs the exchange",
+  "sources": [
+   "https://nebnewspapers.unl.edu/lccn/sn84024326/1923-03-21/ed-1/seq-12.pdf",
+   "https://content.time.com/time/subscriber/article/0,33009,880518,00.html",
+   "https://en.wikipedia.org/wiki/Clarence_Saunders",
+   "https://en.wikipedia.org/wiki/Piggly_Wiggly",
+   "https://globalfinancialdata.com/the-piggly-crisis",
+   "https://ofdollarsanddata.com/when-they-start-to-lose-they-change-the-rules/",
+   "https://tennesseeencyclopedia.net/entries/clarence-saunders/",
+   "https://www.upi.com/Archives/1980/12/08/Museum-depicts-founding-of-first-supermarket/9475345099600/",
+   "https://au.news.yahoo.com/first-self-service-supermarket-1916-043716994.html"
+  ],
+  "buffer": {
+   "instagram": "6b1a611e9e60d6d5f68fa48b",
+   "tiktok": "6b1a6122ededef7c06eb5083",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-11T08:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs: only 782 characters left this month, resets 2026-12-17)",
+  "cta": "Follow. Tomorrow's story is even stranger.",
+  "sets": [
+   "bright 1916 Memphis self-service store: cream walls, red-and-cream checker floor, colourful product shelves, a brass turnstile at the front, PIGGLY WIGGLY + HELP YOURSELF signs, red cashier counter with a register; frame 0 the turnstile arm swings and the camera rushes down the aisle to the grocer; night and storm versions (STOCK + DEBT pile, the sign crashes, LOST)",
+   "marble 1923 STOCK EXCHANGE floor: black-and-white checker, columns, a wooden octagonal trading post with a PIGGLY WIGGLY price board ($40 -> $124 -> TRADING SUSPENDED); golden follow shot by the wall",
+   "blue BOARD OF GOVERNORS room: long table, red RULES book with a flipping page, gavel slam (SUSPENDED!), wall calendar March 21 -> 26 (+5 DAYS)",
+   "red-velvet theatre (analogy): gold-trimmed stage, TONIGHT! sign, rows of red seats getting SOLD tags, ticket booth where Sam hands out IOU tickets (NOT HIS YET)",
+   "small farm town: GENERAL STORE and POST OFFICE fronts, dirt road, U.S. MAIL car, farmer and widow handing over envelopes (SMALL TOWNS)",
+   "crimson metaphor stage: giant gold turnstile feeding a giant red cash register (share counter 0 -> 196,000 OF 200,000, KA-CHING), money bags, the shorts queued (ONLY EXIT), a dark EXIT door that bursts open on 'door.' (NEW DOOR!)"
+  ],
+  "shots": [
+   "store:cut",
+   "floor:whip",
+   "board:whip",
+   "store:dissolve",
+   "store:cut",
+   "store:cut",
+   "store:cut",
+   "floor:whip",
+   "stage:whip",
+   "stage:cut",
+   "floor:dissolve",
+   "theatre:whip",
+   "theatre:cut",
+   "floor:flash",
+   "floor:cut",
+   "stage:zoom",
+   "stage:cut",
+   "board:whip",
+   "board:cut",
+   "town:whip",
+   "floor:whip",
+   "store:dissolve",
+   "store:cut",
+   "stage:dissolve",
+   "stage:cut",
+   "floor:cut"
+  ],
+  "avg_shot_s": 2.04
  }
 ]

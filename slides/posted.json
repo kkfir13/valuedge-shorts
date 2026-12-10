@@ -16,7 +16,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 7.42,
-   "updated": "2026-12-09T13:34Z (Buffer metricsUpdatedAt, read 2026-12-09 18:25Z)"
+   "updated": "2026-12-10T12:35Z (Buffer metricsUpdatedAt, read 2026-12-10 18:26Z)"
   }
  },
  {
@@ -79,7 +79,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 4.88,
-   "updated": "2026-12-09T13:34Z (Buffer metricsUpdatedAt, read 2026-12-09 18:25Z)"
+   "updated": "2026-12-10T12:35Z (Buffer metricsUpdatedAt, read 2026-12-10 18:26Z)"
   }
  },
  {
@@ -143,7 +143,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 6.26,
-   "updated": "2026-12-09T13:34Z (Buffer metricsUpdatedAt, read 2026-12-09 18:25Z)"
+   "updated": "2026-12-10T12:35Z (Buffer metricsUpdatedAt, read 2026-12-10 18:26Z)"
   }
  },
  {
@@ -222,12 +222,12 @@
   "stats_note": "At publish: crashes (ranked list, $ and years) 141 views/7.4s avg; bestdays (myth vs data, $ amounts) 153/6.3s; dow12 (then vs now trivia) 120/4.9s, 1 like. Money-number posts hold attention longer; no comments on any yet.",
   "stats": {
    "views": 142,
-   "reach": 117,
+   "reach": 142,
    "reactions": 5,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 8.85,
-   "updated": "2026-12-09T13:34Z (Buffer metricsUpdatedAt, read 2026-12-09 18:25Z)"
+   "avg_watch_s": 8.8,
+   "updated": "2026-12-10T12:35Z (Buffer metricsUpdatedAt, read 2026-12-10 18:26Z)"
   }
  },
  {
@@ -290,12 +290,12 @@
   "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-06/2026-12-06-nyseseat/slide-01.jpg",
   "stats": {
    "views": 133,
-   "reach": 129,
+   "reach": 112,
    "reactions": 1,
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 3.6,
-   "updated": "2026-12-09T13:34Z (Buffer metricsUpdatedAt, read 2026-12-09 18:25Z)"
+   "updated": "2026-12-10T12:35Z (Buffer metricsUpdatedAt, read 2026-12-10 18:26Z)"
   }
  },
  {
@@ -356,12 +356,12 @@
   "stats_note": "top 3 by views (2-14 d): bestdays 156 (myth vs data), crashes 141 (ranked list), janitor 140 (step story, best watch 8.96 s, 4 likes); bottom: dow12 121 (then vs now, 4.88 s); nyseseat (then vs now, 1 d) 132 views, 3.62 s. Money-outcome formats beat trivia then-vs-now; 0 comments on all.",
   "stats": {
    "views": 157,
-   "reach": 103,
+   "reach": 138,
    "reactions": 0,
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 3.04,
-   "updated": "2026-12-09T13:34Z (Buffer metricsUpdatedAt, read 2026-12-09 18:25Z)"
+   "updated": "2026-12-10T12:35Z (Buffer metricsUpdatedAt, read 2026-12-10 18:26Z)"
   }
  },
  {
@@ -424,7 +424,16 @@
   ],
   "buffer_post_id": "6b184c128266066a956542c0",
   "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:28Z",
-  "set": "1939 study at night (library room, desk, globe, phone, coin stack); one young investor"
+  "set": "1939 study at night (library room, desk, globe, phone, coin stack); one young investor",
+  "stats": {
+   "views": 139,
+   "reach": 118,
+   "reactions": 3,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_s": 4.98,
+   "updated": "2026-12-10T12:35Z (Buffer metricsUpdatedAt, read 2026-12-10 18:26Z)"
+  }
  },
  {
   "date": "2026-12-09",
@@ -535,6 +544,86 @@
   ],
   "buffer_post_id": "6b199ff908e9220ac46bf651",
   "status": "published (shareNow); Buffer status 'sending', 7 images, no error at 18:38Z",
+  "stats": null
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "2026-12-10-groner",
+  "title": "1935: a secretary paid $180 for 3 shares and never sold (Grace Groner)",
+  "format": "step story",
+  "hook": "1935: she paid $180\nfor 3 shares.\nshe never sold",
+  "slides": [
+   "1935: she paid $180\nfor 3 shares.\nshe never sold",
+   "grace groner.\nabbott secretary\nfor 43 years",
+   "no car.\nclothes from\nrummage sales",
+   "1-bedroom house.\nthe 3 shares\nstayed untouched",
+   "died 2010, age 100.\n$180 had become\nabout $7 million",
+   "she left it to\nher old college,\nfor students",
+   "be honest: how long\nhave you held\nyour longest stock?"
+  ],
+  "caption": "How a secretary turned $180 into $7 million: in 1935 Grace Groner (1909-2010) bought three shares of her employer Abbott Laboratories at $60 each and never sold them. She worked there as a secretary for 43 years, lived in a one-bedroom house, bought clothes at rummage sales and didn't own a car. When she died in 2010 at 100, her estate of about $7 million went to Lake Forest College, her alma mater, to fund student internships and study abroad.\nEstate value as reported in 2010; how the stake grew year by year was never published. One investor's story, not a formula and not a view on any stock today.\nBe honest: how long have you held your longest stock?\n\n#gracegroner #buyandhold #longterminvesting\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "tiktok_title": "How a secretary turned $180 of stock into $7 million: Grace Groner",
+  "facts": [
+   {
+    "claim": "In 1935 Grace Groner bought three Abbott Laboratories shares at $60 each ($180)",
+    "sources": [
+     "https://m.csmonitor.com/Business/new-economy/2010/0305/Secret-millionaire-donates-her-fortune-to-Lake-Forest-College.-Here-s-how-she-did-it (CSM 2010: 'In 1935, she invested in three shares of the company's stock, each then worth $60')",
+     "https://www.cbsnews.com/news/frugal-centenarian-left-7m-to-alma-mater (AP via CBS, Mar 5 2010: 'The millions came from a $180 stock purchase Groner made in 1935')",
+     "https://www.aol.com/secretary-turned-180-7-2-113502357.html (Business Insider 2024: 'paid $180 in 1935 for three shares of her employer's stock')",
+     "https://www.lakeforest.edu/offices/groner (Lake Forest College: 'during her first year at Abbott ... purchased three shares of Abbott stock')"
+    ]
+   },
+   {
+    "claim": "She never sold the shares",
+    "sources": [
+     "https://abc7chicago.com/archive/7311646/ (ABC7 Chicago 2010: 'an $180 ... Abbott stock purchased in 1935 that she never sold')",
+     "https://www.aol.com/secretary-turned-180-7-2-113502357.html (BI: 'hung onto her Abbott shares for over 75 years without selling a single one')",
+     "CSM 2010 (above): 'let her investment - three shares of Abbott stock - grow untouched'"
+    ]
+   },
+   {
+    "claim": "Secretary at Abbott Laboratories for 43 years",
+    "sources": [
+     "CBS/AP 2010 (above): worked 43 years as a secretary at Abbott",
+     "CSM 2010 (above): 'where she would work for the next 43 years'",
+     "ABC7 2010 (above): 'worked for Abbot Laboratories for 43 years as a secretary'"
+    ]
+   },
+   {
+    "claim": "No car, clothes from rummage sales",
+    "sources": [
+     "CSM 2010 (above): 'didn't own a car and bought her clothes at rummage sales'",
+     "BI/AOL 2024 (above): 'bought her clothes at rummage sales, and didn't own a car' (citing Chicago Tribune 2010)"
+    ]
+   },
+   {
+    "claim": "Lived in a one-bedroom house",
+    "sources": [
+     "CBS/AP 2010 (above): one-bedroom home in a Chicago suburb",
+     "ABC7 2010 (above): 'a one-bedroom home in a Chicago suburb'",
+     "BI/AOL 2024 (above): 'lived in a one-bedroom house'"
+    ]
+   },
+   {
+    "claim": "Died in 2010 at age 100",
+    "sources": [
+     "CBS/AP 2010 (above): died in January at 100",
+     "https://en.wikipedia.org/wiki/Grace_Groner (born April 4, 1909; died January 2010, aged 100)",
+     "BI/AOL 2024 (above): 'passed away in 2010, at the age of 100'"
+    ]
+   },
+   {
+    "claim": "Estate of about $7 million left to Lake Forest College, her alma mater, funding student internships and study abroad",
+    "sources": [
+     "CBS/AP 2010 (above): left Lake Forest College about $7 million; funds internships and study-abroad programs",
+     "ABC7 2010 (above): '$7 million' gift; 'students to pursue internships and study abroad programs'",
+     "Lake Forest College (above): endowed the Foundation 'with over seven million dollars' for service-oriented students",
+     "CSM 2010 (above): 'giving her $7 million estate to her alma mater'"
+    ]
+   }
+  ],
+  "buffer_post_id": "6b1af092469d3ea2d4f2eeee",
+  "status": "published (shareNow); Buffer status 'sending', 7 images, no error at 18:34Z",
   "stats": null
  }
 ]

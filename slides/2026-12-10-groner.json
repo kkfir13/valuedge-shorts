@@ -1,0 +1,111 @@
+{
+ "slug": "2026-12-10-groner",
+ "title": "1935: a secretary paid $180 for 3 shares and never sold (Grace Groner)",
+ "film": "films/slides/2026-12-10-groner.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "format": "step story",
+ "slides": [
+  {
+   "text": "1935: she paid $180\nfor 3 shares.\nshe never sold",
+   "position": "top"
+  },
+  {
+   "text": "grace groner.\nabbott secretary\nfor 43 years",
+   "position": "top"
+  },
+  {
+   "text": "no car.\nclothes from\nrummage sales",
+   "position": "top"
+  },
+  {
+   "text": "1-bedroom house.\nthe 3 shares\nstayed untouched",
+   "position": "top"
+  },
+  {
+   "text": "died 2010, age 100.\n$180 had become\nabout $7 million",
+   "position": "top"
+  },
+  {
+   "text": "she left it to\nher old college,\nfor students",
+   "position": "top"
+  },
+  {
+   "text": "be honest: how long\nhave you held\nyour longest stock?",
+   "position": "top"
+  }
+ ],
+ "caption": "How a secretary turned $180 into $7 million: in 1935 Grace Groner (1909-2010) bought three shares of her employer Abbott Laboratories at $60 each and never sold them. She worked there as a secretary for 43 years, lived in a one-bedroom house, bought clothes at rummage sales and didn't own a car. When she died in 2010 at 100, her estate of about $7 million went to Lake Forest College, her alma mater, to fund student internships and study abroad.\nEstate value as reported in 2010; how the stake grew year by year was never published. One investor's story, not a formula and not a view on any stock today.\nBe honest: how long have you held your longest stock?\n\n#gracegroner #buyandhold #longterminvesting\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "How a secretary turned $180 of stock into $7 million: Grace Groner",
+ "hook_alternatives": [
+  "she bought 3 shares in 1935.\nshe died with $7 million",
+  "a secretary, $180,\nand 75 years of not selling",
+  "no car. rummage-sale clothes.\n$7 million in stock",
+  "$180 in 1935.\nhow much by 2010?",
+  "her coworkers had no idea\nshe was a millionaire",
+  "3 shares. 75 years.\nzero sales",
+  "the secretary who never\nsold a single share"
+ ],
+ "facts": [
+  {
+   "claim": "In 1935 Grace Groner bought three Abbott Laboratories shares at $60 each ($180)",
+   "sources": [
+    "https://m.csmonitor.com/Business/new-economy/2010/0305/Secret-millionaire-donates-her-fortune-to-Lake-Forest-College.-Here-s-how-she-did-it (CSM 2010: 'In 1935, she invested in three shares of the company's stock, each then worth $60')",
+    "https://www.cbsnews.com/news/frugal-centenarian-left-7m-to-alma-mater (AP via CBS, Mar 5 2010: 'The millions came from a $180 stock purchase Groner made in 1935')",
+    "https://www.aol.com/secretary-turned-180-7-2-113502357.html (Business Insider 2024: 'paid $180 in 1935 for three shares of her employer's stock')",
+    "https://www.lakeforest.edu/offices/groner (Lake Forest College: 'during her first year at Abbott ... purchased three shares of Abbott stock')"
+   ]
+  },
+  {
+   "claim": "She never sold the shares",
+   "sources": [
+    "https://abc7chicago.com/archive/7311646/ (ABC7 Chicago 2010: 'an $180 ... Abbott stock purchased in 1935 that she never sold')",
+    "https://www.aol.com/secretary-turned-180-7-2-113502357.html (BI: 'hung onto her Abbott shares for over 75 years without selling a single one')",
+    "CSM 2010 (above): 'let her investment - three shares of Abbott stock - grow untouched'"
+   ]
+  },
+  {
+   "claim": "Secretary at Abbott Laboratories for 43 years",
+   "sources": [
+    "CBS/AP 2010 (above): worked 43 years as a secretary at Abbott",
+    "CSM 2010 (above): 'where she would work for the next 43 years'",
+    "ABC7 2010 (above): 'worked for Abbot Laboratories for 43 years as a secretary'"
+   ]
+  },
+  {
+   "claim": "No car, clothes from rummage sales",
+   "sources": [
+    "CSM 2010 (above): 'didn't own a car and bought her clothes at rummage sales'",
+    "BI/AOL 2024 (above): 'bought her clothes at rummage sales, and didn't own a car' (citing Chicago Tribune 2010)"
+   ]
+  },
+  {
+   "claim": "Lived in a one-bedroom house",
+   "sources": [
+    "CBS/AP 2010 (above): one-bedroom home in a Chicago suburb",
+    "ABC7 2010 (above): 'a one-bedroom home in a Chicago suburb'",
+    "BI/AOL 2024 (above): 'lived in a one-bedroom house'"
+   ]
+  },
+  {
+   "claim": "Died in 2010 at age 100",
+   "sources": [
+    "CBS/AP 2010 (above): died in January at 100",
+    "https://en.wikipedia.org/wiki/Grace_Groner (born April 4, 1909; died January 2010, aged 100)",
+    "BI/AOL 2024 (above): 'passed away in 2010, at the age of 100'"
+   ]
+  },
+  {
+   "claim": "Estate of about $7 million left to Lake Forest College, her alma mater, funding student internships and study abroad",
+   "sources": [
+    "CBS/AP 2010 (above): left Lake Forest College about $7 million; funds internships and study-abroad programs",
+    "ABC7 2010 (above): '$7 million' gift; 'students to pursue internships and study abroad programs'",
+    "Lake Forest College (above): endowed the Foundation 'with over seven million dollars' for service-oriented students",
+    "CSM 2010 (above): 'giving her $7 million estate to her alma mater'"
+   ]
+  }
+ ],
+ "stats_note": "2026-12-10: top 3 by reactions/watch (janitor 5 likes 8.8 s, templeton 3 likes, crashes 7.4 s) are person/step stories or a clear ranked payoff; bottom 3 (lumpsum 3.0 s, nyseseat 3.6 s, dow12 121 views) are abstract comparisons without a person. Step story chosen."
+}

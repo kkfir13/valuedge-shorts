@@ -1,0 +1,61 @@
+On November thirtieth, Nvidia's MACD crossed above its signal line, the textbook bullish crossover.
+
+Six trading days later, the stock was down about fifteen percent. Here's how to read MACD.
+
+The short answer: MACD is the gap between a fast and a slow moving average of price, the twelve-day minus the twenty-six-day.
+
+Above zero, the short-term trend is stronger than the longer one. Below zero, it's weaker. Crossovers of the signal line mark shifts in momentum, and the histogram shows how big the shift is.
+
+So learn the three parts, read the zero line first, treat crossovers in context, watch the histogram, and count the false signals.
+
+Step one. Know the three parts.
+
+Gerald Appel developed MACD in the late nineteen seventies. The MACD line is the twelve-day exponential moving average minus the twenty-six-day.
+
+The signal line is a nine-day average of the MACD line itself.
+
+And the histogram is simply the MACD line minus the signal line.
+
+Ask for all three with a date attached. On December tenth, Nvidia's MACD line was minus fifteen point two, and its signal line minus fourteen point eight.
+
+That left a histogram of minus zero point four. We recomputed all three from the daily closes, and got the same numbers.
+
+Step two. Read the zero line before anything else.
+
+Here's Nvidia's MACD since September, in white, with the signal line in blue. On October sixteenth, the MACD line dropped below zero.
+
+That means the twelve-day average fell under the twenty-six-day. It has stayed below zero ever since.
+
+Below zero, the short-term trend is weaker than the longer one. Nvidia closed at about two hundred and fourteen dollars that day.
+
+By December tenth it was near one hundred and twenty-six, down forty-one percent, and its fifty-day average had crossed below the two-hundred-day.
+
+Step three. Treat crossovers in context.
+
+On November thirtieth, with the stock near one hundred and fifty-three dollars, the MACD line crossed above its signal line.
+
+But it happened far below zero, inside a downtrend. Six sessions later it crossed back down, near one hundred and thirty.
+
+From the bullish crossover to the bearish one, the price fell about fifteen percent.
+
+StockCharts' guide warns that crossovers at extremes should be viewed with caution. A crossover tells you momentum shifted, not that the trend changed.
+
+Step four. Watch the histogram, because it shrinks before a crossover.
+
+After the bullish crossover, Nvidia's histogram grew to plus one point seven on December third.
+
+Then it shrank, to zero point three on December seventh, and turned negative the next day.
+
+A shrinking histogram means the two lines are converging. It's an early warning, not a signal.
+
+Step five. Count the false signals before you trust one.
+
+Since April, Nvidia's MACD gave seven bullish crossovers. Here is the price change from each one to the next bearish crossover.
+
+Three gained, led by twelve percent in April. Four lost, and the latest lost about fifteen.
+
+Fourteen crossovers in eight months is a lot of noise. Use MACD to describe momentum, then check the trend, the business, and the price you're paying.
+
+ValuEdge's technical analysis connector returns dated moving averages and RSI and, where verified history allows, MACD and recent crossovers, inside ChatGPT or Claude. It uses your account's research allowance, and plans are linked in the description.
+
+ValuEdge made this video and the tool. It's research, not advice, and nothing here says to buy or sell anything.

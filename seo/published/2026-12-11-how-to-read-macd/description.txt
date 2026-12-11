@@ -1,0 +1,43 @@
+How to read MACD: it's the gap between a fast (12-day) and a slow (26-day) moving average. Read the zero line for trend, signal-line crossovers for shifts, the histogram for strength, with a real Nvidia example.
+
+Every number on screen comes from ValuEdge market and technical data (retrieved 11 Dec 2026), with dates.
+
+Chapters
+0:00 The short answer
+0:42 Step 1: Know the three parts
+1:21 Step 2: Read the zero line first
+1:57 Step 3: Treat crossovers in context
+2:29 Step 4: Watch the histogram
+2:52 Step 5: Count the false signals
+3:19 Try it yourself
+
+The five steps
+1. Know the three parts: MACD line = 12-day EMA − 26-day EMA; signal line = 9-day EMA of the MACD line; histogram = MACD line − signal line (Gerald Appel, late 1970s).
+2. Read the zero line first: positive MACD means the 12-day EMA is above the 26-day EMA; negative means it is below.
+3. Treat crossovers in context: a signal-line crossover far below (or above) zero is a momentum shift inside a trend, not a trend change. StockCharts: crossovers at extremes should be viewed with caution.
+4. Watch the histogram: when it shrinks toward zero, the two lines are converging. An early warning, not a signal.
+5. Count the false signals: MACD crossovers can whipsaw.
+
+Prompts used
+"What are Nvidia's MACD line, signal line and histogram, and what date is the data from?"
+"When did Nvidia's MACD turn negative, and what has the price done since?"
+"List Nvidia's MACD signal-line crossovers since November, with the closing prices."
+"Show Nvidia's MACD histogram from 30 November to 10 December 2026."
+
+Data shown (NVDA, split-adjusted daily closes, ValuEdge, retrieved 11 Dec 2026; MACD 12/26/9 computed from the closes and checked against ValuEdge's own values):
+10 Dec 2026: MACD line −15.18, signal line −14.77, histogram −0.41, close $125.57.
+16 Oct 2026: MACD crossed below zero (close $214.13); still below zero on 10 Dec (price −41.4%). 50-day average crossed below the 200-day on 27 Nov.
+30 Nov 2026: MACD crossed above its signal line at $152.55 (MACD −15.57); 8 Dec: crossed back below at $129.86 (−14.9% in 6 sessions).
+Histogram: +1.74 (3 Dec), +0.30 (7 Dec), −0.16 (8 Dec), −0.41 (10 Dec).
+Bullish crossover to next bearish crossover since 1 Apr 2026 (close to close, no costs): 2 Apr–1 May +11.9%, 8–21 May +2.0%, 8–27 Jul −3.7%, 4–21 Aug +1.2%, 3–10 Sep −4.3%, 22 Sep–12 Oct −1.1%, 30 Nov–8 Dec −14.9%. 14 crossovers in total.
+
+ValuEdge's Technical Analysis connector works in ChatGPT and Claude and uses your account's research allowance; MACD and crossovers are returned where verified daily history allows. Plans and limits:
+https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-11-how-to-read-macd
+
+Sources
+MACD: Gerald Appel (late 1970s); formula, zero line, crossovers, histogram and the caution on crossovers at extremes: https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/macd-moving-average-convergence-divergence-oscillator
+Market and technical data: ValuEdge connectors (get_stock_technicals, get_historical_stock_prices), retrieved 11 Dec 2026.
+
+Disclosure: ValuEdge makes this video and the tools shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Past results don't predict future results.
+
+#MACD #TechnicalAnalysis #StockMarket

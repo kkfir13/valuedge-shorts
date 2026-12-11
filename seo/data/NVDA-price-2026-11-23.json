@@ -1,0 +1,38 @@
+{
+"symbol": "NVDA",
+"source": "ValuEdge Stock_Market_News_Data get_historical_stock_prices NVDA 1Y (split_adjusted, NASDAQ, USD, ValuEdge FMP EOD history cache), retrieved 2026-12-11T02:58:50Z; MACD(12,26,9) computed from these closes with SMA-seeded EMAs (seo SEO run 2026-12-11). Check: computed 2026-12-10 MACD -15.1839 / signal -14.7715 / histogram -0.4123 = ValuEdge get_stock_technicals advanced.macd line -15.18385974 / signal -14.77152936 / histogram -0.4123303808 (technicalAsOf 2026-12-10, retrieved 2026-12-11T02:58:41Z); computed signal-line crossovers 2026-11-30 (above) and 2026-12-08 (below) = ValuEdge recentCrossovers.",
+"window": [
+"2026-11-23",
+"2026-12-10"
+],
+"dates": [
+"2026-11-23",
+"2026-11-24",
+"2026-11-25",
+"2026-11-27",
+"2026-11-30",
+"2026-12-01",
+"2026-12-02",
+"2026-12-03",
+"2026-12-04",
+"2026-12-07",
+"2026-12-08",
+"2026-12-09",
+"2026-12-10"
+],
+"closes": [
+165.05,
+155.38,
+149.3,
+150.49,
+152.55,
+156.67,
+151.72,
+150.57,
+138.81,
+130.87,
+129.86,
+132.82,
+125.57
+]
+}

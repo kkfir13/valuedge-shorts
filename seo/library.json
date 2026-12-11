@@ -663,6 +663,172 @@
    "buffer_post_id": "6b1a1dcee61d3cb91f2d45f7",
    "slot": "2026-12-10T08:30:00+02:00",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-10/2026-12-10-how-to-read-rsi.mp4",
+   "status": "published",
+   "youtube_url": "https://www.youtube.com/watch?v=LS_1ZMoeyzM",
+   "metrics": {
+    "d7": null,
+    "d30": null,
+    "d90": null
+   },
+   "run_notes": "Congress & Insider connector needed re-authentication again (2026-12-10) so 'how to track congress stock trades' stayed deferred. Performance checkpoints: none due this run (first d7 = 2026-12-14 for the 12-05 video).",
+   "published_note": "2026-12-11 run: Buffer get_post status sent, sentAt 2026-12-10T06:30:11Z, externalLink https://www.youtube.com/watch?v=LS_1ZMoeyzM (Buffer stored notifySubscribers false for this post)."
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "2026-12-11-how-to-read-macd",
+   "primary_keyword": "how to read macd",
+   "secondary_keywords": [
+    "macd indicator explained",
+    "macd signal line crossover",
+    "macd histogram",
+    "macd zero line",
+    "how to use macd"
+   ],
+   "intent": "informational / how-to (technical indicator), with tool sub-intent (technical analysis connector)",
+   "cluster": "Technical analysis",
+   "title": "How to Read the MACD Indicator (Real Nvidia Example)",
+   "example_ticker": "NVDA",
+   "destination": "https://valuedge.app/pricing",
+   "utm_link": "https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-11-how-to-read-macd",
+   "destination_verified": true,
+   "destination_note": "2026-12-11: no ValuEdge technical-analysis feature page found (site search returned /pricing, /features/portfolio-tracking, /features/whale-tracker, /valuation-lab, /help, /blog). Direct WebFetch of https://valuedge.app/pricing was withdrawn (permission prompt); after WebSearch (allowed_domains valuedge.app) returned it, WebFetch loaded 'Pricing | ValuEdge', H1 'Compare ValuEdge plans' (Free, Lite, Premium, Unlimited; MCP limits section) - served as a stored copy dated 2026-12-10 03:05 UTC.",
+   "research": {
+    "date": "2026-12-11",
+    "demand_signals": [
+     "WebSearch SERP for 'how to read MACD indicator' (2026-12-11) is filled with pages built for this exact query: Britannica Money, TradingView idea 'How to Read the MACD Indicator and Use It in Your Trading' (several locales), TradingView 'learnmacd', commodity.com 'When To Use And How To Read The MACD Indicator', Dummies 'How to interpret the MACD on a trading chart', TMGM 'How to use MACD for beginners', B2Broker 'MACD Indicator – How to Read the Chart?', Bullish Bears 'How to Read MACD Indicator', TD Ameritrade tickertape, OANDA.",
+     "Second SERP 'StockCharts ChartSchool MACD' shows dedicated reference pages (StockCharts, Wikipedia, Barchart, AAII x2, TradingView support, CFI x2, Kitco, Dummies).",
+     "Google/YouTube autocomplete (suggestqueries) not reachable: WebFetch permission request withdrawn unanswered (2026-12-11).",
+     "Alternative candidate 'how to calculate intrinsic value of a stock' also has a dedicated SERP (Motley Fool x3, CFI, Wall Street Prep, Investing.com Academy, CMC, IBKR Campus, Nasdaq) but needs company inputs the connectors don't expose for a full walk-through; kept for a later run.",
+     "'how to track congress stock trades' (strong SERP: Pineify guide, Finbold x2, Unusual Whales, Quiver, Benzinga) deferred a third time: Congress & Insider connector needs re-authentication (2026-12-11)."
+    ],
+    "volumes": "NOT AVAILABLE — Ahrefs keywords-explorer-overview returned 'Insufficient plan' (2026-12-11); vidIQ not loaded; Google Trends not attempted (no reachable endpoint).",
+    "serp_gap": "Top results explain the formula with generic or hand-drawn charts and present signal-line crossovers as buy/sell signals; none shows a dated, real recent case where a bullish crossover far below zero failed within days, nor counts how often crossovers whipsawed over a year on one stock with every value recomputed and checked against a data source.",
+    "competitor_urls": [
+     "https://www.britannica.com/money/macd-moving-average-convergence-divergence",
+     "https://commodity.com/technical-analysis/macd/",
+     "https://bullishbears.com/how-to-read-macd/",
+     "https://www.oanda.com/us-en/trading/learn/indicators-oscillators/determining-entry-and-exit-points-with-macd",
+     "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/macd-moving-average-convergence-divergence-oscillator"
+    ],
+    "cannibalization": "No library entry targets MACD. Closest is 2026-12-10 'how to read rsi' (different indicator and query; RSI not used here). Shorts last 15 are historical stories (Carret, Raskob, Texas Gulf Sulphur, Piggly Wiggly, Kreuger...), no overlap."
+   },
+   "facts": [
+    {
+     "claim": "MACD developed by Gerald Appel in the late seventies; MACD line = 12-day EMA − 26-day EMA; signal line = 9-day EMA of MACD line; histogram = MACD − signal; positive MACD = 12-day EMA above 26-day EMA; 'Signal line crossovers at positive or negative extremes should be viewed with caution'; crossovers can produce whipsaws; 'MACD is not particularly good for identifying overbought and oversold levels.'",
+     "sources": [
+      "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/macd-moving-average-convergence-divergence-oscillator (WebFetch 2026-12-11, URL from WebSearch)"
+     ],
+     "checked": "2026-12-11"
+    },
+    {
+     "claim": "NVDA advanced technicals as of 2026-12-10: macd line -15.18385974, signal -14.77152936, histogram -0.4123303808 (12/26/9); referenceClose 125.57; recentCrossovers: macd_signal below 2026-12-08, macd_signal above 2026-11-30, sma50_sma200 below 2026-11-27; source verified_daily_history.",
+     "sources": [
+      "ValuEdge get_stock_technicals NVDA, retrieved 2026-12-11T02:58:41Z (valuedge_canonical, calculatedAt 2026-12-11T01:25:18Z)"
+     ],
+     "checked": "2026-12-11"
+    },
+    {
+     "claim": "NVDA daily closes 2025-12-10 to 2026-12-10 (split-adjusted): 16 Oct $214.13, 30 Nov $152.55, 8 Dec $129.86, 10 Dec $125.57.",
+     "sources": [
+      "ValuEdge get_historical_stock_prices NVDA 1Y, retrieved 2026-12-11T02:58:50Z; saved in seo/data/NVDA-macd-1Y-2026-12-10.json (full_1y) and NVDA-price-2026-11-23.json"
+     ],
+     "checked": "2026-12-11"
+    },
+    {
+     "claim": "MACD(12,26,9) recomputed from those closes (SMA-seeded EMAs): 10 Dec -15.1839 / -14.7715 / -0.4123 (= ValuEdge); zero-line cross below on 16 Oct 2026, no cross back above through 10 Dec; signal crossovers 30 Nov above (MACD -15.57) and 8 Dec below (= ValuEdge); histogram 3 Dec +1.74 (max of 30 Nov-10 Dec), 7 Dec +0.30, 8 Dec -0.16, 10 Dec -0.41; 14 signal-line crossovers 1 Apr-10 Dec (7 bullish), unchanged when the EMA seed start is moved 5 or 15 bars (seed-insensitive).",
+     "sources": [
+      "Computation in this run from seo/data/NVDA-macd-1Y-2026-12-10.json"
+     ],
+     "checked": "2026-12-11",
+     "note": "Price changes: 125.57/214.13-1 = -41.36%; 129.86/152.55-1 = -14.87%. Bullish-to-bearish pairs: 177.18->198.22 +11.9%, 214.95->219.25 +2.0%, 204.12->196.51 -3.7%, 211.94->214.48 +1.2%, 228.19->218.36 -4.3%, 228.87->226.32 -1.1%, 152.55->129.86 -14.9%. 50/200-day SMA from closes: 27 Nov 202.28 < 202.57 (first day below)."
+    },
+    {
+     "claim": "Technical Analysis connector requires ValuEdge OAuth and uses one unit of the account research/valuation allowance; advanced indicators (EMA, MACD, crossovers) only where verified US daily history permits (MSFT returned advanced unavailable on 2026-12-11). ValuEdge connectors work in ChatGPT and Claude as custom MCP connectors.",
+     "sources": [
+      "ValuEdge Technical Analysis MCP tool description (get_stock_technicals) and MSFT/NVDA results 2026-12-11",
+      "seo/library.json 2026-12-05 facts (help.openai.com/en/articles/12584461; ChatGPT app directory listing)"
+     ],
+     "checked": "2026-12-11"
+    },
+    {
+     "claim": "ValuEdge pricing page is a human-readable plans page (title 'Pricing | ValuEdge', H1 'Compare ValuEdge plans': Free, Lite, Premium, Unlimited; MCP limits section).",
+     "sources": [
+      "https://valuedge.app/pricing (WebFetch 2026-12-11, URL from WebSearch allowed_domains valuedge.app; WebFetch served a stored copy dated 2026-12-10 03:05 UTC)"
+     ],
+     "checked": "2026-12-11"
+    }
+   ],
+   "transcript": "seo/published/2026-12-11-how-to-read-macd/transcript.txt",
+   "captions": "seo/published/2026-12-11-how-to-read-macd/captions.srt",
+   "thumbnail": "seo/published/2026-12-11-how-to-read-macd/thumbnail.jpg",
+   "thumbnail_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/main/seo/published/2026-12-11-how-to-read-macd/thumbnail.jpg",
+   "qa": {
+    "slug": "2026-12-11-how-to-read-macd",
+    "duration_s": 227.47,
+    "size_mb": 31.1,
+    "resolution": "1920x1080",
+    "fps": 30,
+    "lufs": -14.0,
+    "true_peak_dbfs": -1.2,
+    "black_segments": [],
+    "caption_words": 569,
+    "script_words": 569,
+    "chapters": [
+     [
+      "0:00",
+      "The short answer"
+     ],
+     [
+      "0:42",
+      "Step 1: Know the three parts"
+     ],
+     [
+      "1:21",
+      "Step 2: Read the zero line first"
+     ],
+     [
+      "1:57",
+      "Step 3: Treat crossovers in context"
+     ],
+     [
+      "2:29",
+      "Step 4: Watch the histogram"
+     ],
+     [
+      "2:52",
+      "Step 5: Count the false signals"
+     ],
+     [
+      "3:19",
+      "Try it yourself"
+     ]
+    ],
+    "chapters_ok": true,
+    "title_chars": 52,
+    "keyword_in_description_first_160": true,
+    "description_chars": 3382,
+    "longest_scene_s": 29.2,
+    "thumbnail_offset_ms": 800,
+    "voice": "kokoro af_heart",
+    "link": "https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-11-how-to-read-macd",
+    "mix": {
+     "premix_lufs": -18.24
+    },
+    "pass": true
+   },
+   "quality_gate": {
+    "qa_pass": true,
+    "numbers_traced": "every on-screen number traced to ValuEdge get_stock_technicals NVDA (advanced.macd -15.18385974/-14.77152936/-0.4123303808, recentCrossovers 30 Nov above, 8 Dec below, sma50_sma200 below 27 Nov; retrieved 2026-12-11T02:58:41Z) or to MACD(12,26,9) recomputed from ValuEdge get_historical_stock_prices NVDA 1Y closes (retrieved 2026-12-11T02:58:50Z; saved seo/data/NVDA-macd-1Y-2026-12-10.json), which reproduces ValuEdge's 10 Dec values exactly; percentages recomputed.",
+    "answer_in_first_15s": "short answer spoken from 13.7 s (hook shortened after first build put it at 15.4 s)",
+    "listen_check": "transcript read against slides; numbers spoken rounded (fifteen point two, fourteen point eight, zero point four, one point seven, zero point three) match on-screen -15.18/-14.77/-0.41/+1.74/+0.30. Human ear-check of Kokoro voice and music still recommended.",
+    "destination_verified_this_run": true,
+    "title_honest": true,
+    "duplicate_primary_keyword": false
+   },
+   "buffer_post_id": "6b1b6d3ea8083ebd216667df",
+   "slot": "2026-12-11T08:30:00+02:00",
+   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-11/2026-12-11-how-to-read-macd.mp4",
+   "media_check": "curl -sI 2026-12-11: HTTP/2 200, content-length 31079818 (= local file), content-type application/octet-stream (GitHub raw); Buffer asset durationMs 227467",
    "status": "scheduled",
    "youtube_url": null,
    "metrics": {
@@ -670,7 +836,18 @@
     "d30": null,
     "d90": null
    },
-   "run_notes": "Congress & Insider connector needed re-authentication again (2026-12-10) so 'how to track congress stock trades' stayed deferred. Performance checkpoints: none due this run (first d7 = 2026-12-14 for the 12-05 video)."
+   "engine_changes": "seo/film/engine.js + film.css: chart options unit (unitless axis with 1/2/5 tick steps), pad, pad_hi, fv_label_right, label_below; bars accept negative values (abs width, cls neg colour) and a compact layout; hook right card optional cls 'warn' (coral) for a negative outcome. All optional; earlier scripts render unchanged.",
+   "lessons": [
+    "Congress & Insider connector needed re-authentication for the third run in a row (2026-12-11); 'how to track congress stock trades' still deferred.",
+    "get_stock_technicals advanced (MACD/EMA/crossovers) is not available for every ticker: MSFT returned advanced unavailable (verified_history_not_available); NVDA had it. Check before choosing an example.",
+    "suggestqueries autocomplete and direct valuedge.app WebFetch still need a WebSearch-returned URL; each withdrawn permission prompt costs ~5 minutes."
+   ],
+   "run_log": [
+    {
+     "date": "2026-12-11",
+     "note": "Run 04:52-05:30 Asia/Jerusalem. yt_slot.py: 2026-12-11T08:30+02:00 free (1 YouTube post in the 24 h before, 1 after). Org scheduled posts 7/10 before create (8/10 after). Ahrefs: Insufficient plan. No performance checkpoint due (first d7 = 2026-12-14 for the 12-05 video)."
+    }
+   ]
   }
  ]
 }

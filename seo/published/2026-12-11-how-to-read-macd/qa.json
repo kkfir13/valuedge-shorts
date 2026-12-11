@@ -1,0 +1,54 @@
+{
+ "slug": "2026-12-11-how-to-read-macd",
+ "duration_s": 227.47,
+ "size_mb": 31.1,
+ "resolution": "1920x1080",
+ "fps": 30,
+ "lufs": -14.0,
+ "true_peak_dbfs": -1.2,
+ "black_segments": [],
+ "caption_words": 569,
+ "script_words": 569,
+ "chapters": [
+  [
+   "0:00",
+   "The short answer"
+  ],
+  [
+   "0:42",
+   "Step 1: Know the three parts"
+  ],
+  [
+   "1:21",
+   "Step 2: Read the zero line first"
+  ],
+  [
+   "1:57",
+   "Step 3: Treat crossovers in context"
+  ],
+  [
+   "2:29",
+   "Step 4: Watch the histogram"
+  ],
+  [
+   "2:52",
+   "Step 5: Count the false signals"
+  ],
+  [
+   "3:19",
+   "Try it yourself"
+  ]
+ ],
+ "chapters_ok": true,
+ "title_chars": 52,
+ "keyword_in_description_first_160": true,
+ "description_chars": 3382,
+ "longest_scene_s": 29.2,
+ "thumbnail_offset_ms": 800,
+ "voice": "kokoro af_heart",
+ "link": "https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-11-how-to-read-macd",
+ "mix": {
+  "premix_lufs": -18.24
+ },
+ "pass": true
+}

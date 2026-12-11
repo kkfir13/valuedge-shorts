@@ -1,0 +1,272 @@
+{
+ "slug": "2026-12-11-how-to-read-macd",
+ "title": "How to Read the MACD Indicator (Real Nvidia Example)",
+ "primary_keyword": "how to read macd",
+ "secondary_keywords": [
+  "macd indicator explained",
+  "macd signal line crossover",
+  "macd histogram",
+  "macd zero line",
+  "how to use macd"
+ ],
+ "intent": "informational / how-to (technical indicator), with tool sub-intent (technical analysis connector)",
+ "cluster": "Technical analysis",
+ "destination": "https://valuedge.app/pricing",
+ "destination_label": "ValuEdge pricing page (plans and research allowance; the Technical Analysis connector uses the account research allowance)",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "steps": 5,
+ "thumbnail_s": 0.8,
+ "lead_s": 0.9,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "title": "MACD turned bullish on Nvidia. Then it fell 15%.",
+   "left": {
+    "label": "Bullish crossover, 30 Nov 2026",
+    "value": "$152.55",
+    "lines": [
+     "MACD crossed above its signal line",
+     "MACD 12/26/9 · NVDA"
+    ]
+   },
+   "right": {
+    "label": "Price on 8 Dec",
+    "value": "−14.9%",
+    "cls": "warn",
+    "lines": [
+     "$152.55 → $129.86",
+     "MACD crossed back below"
+    ]
+   }
+  },
+  "answer": {
+   "type": "answer",
+   "kicker": "The short answer",
+   "text": "MACD is the gap between a fast and a slow moving average. Read it as momentum, inside the trend.",
+   "items": [
+    {"text": "Know the three parts", "at": [2, 1]},
+    {"text": "Read the zero line first", "at": [2, 5]},
+    {"text": "Treat crossovers in context", "at": [2, 10]},
+    {"text": "Watch the histogram", "at": [2, 14]},
+    {"text": "Count the false signals", "at": [2, 17]}
+   ]
+  },
+  "formula": {
+   "type": "list",
+   "kicker": "Step 1 · Know the three parts",
+   "title": "How MACD is built",
+   "items": [
+    {"text": "MACD line = 12-day EMA − 26-day EMA", "small": "Positive: the fast average is above the slow one", "at": [1, 10]},
+    {"text": "Signal line = 9-day EMA of the MACD line", "small": "A smoothed copy of MACD itself", "at": [2, 0]},
+    {"text": "Histogram = MACD line − signal line", "small": "The gap between the two lines", "at": [3, 0]}
+   ]
+  },
+  "now": {
+   "type": "prompt",
+   "kicker": "Step 1 · Know the three parts",
+   "title": "Ask for all three, with a date attached",
+   "prompt": "What are Nvidia's MACD line, signal line and histogram, and what date is the data from?",
+   "result_label": "Technical data returned · NVDA",
+   "rows": [
+    {"label": "MACD line (12, 26)", "value": "−15.18", "note": "Data as of 10 Dec 2026", "at": [0, 12]},
+    {"label": "Signal line (9)", "value": "−14.77", "note": "9-day EMA of MACD", "at": [0, 20]},
+    {"label": "Histogram", "value": "−0.41", "note": "MACD − signal", "cls": "neg", "at": [1, 0]},
+    {"label": "Recomputed from daily closes", "value": "Match", "note": "Same values, 12/26/9", "at": [1, 9]}
+   ],
+   "source": "ValuEdge get_stock_technicals NVDA (advanced.macd, technicalAsOf 10 Dec 2026), retrieved 11 Dec 2026. Recomputation: MACD(12,26,9) from ValuEdge split-adjusted daily closes, retrieved 11 Dec 2026; matches to 2 decimals."
+  },
+  "zero": {
+   "type": "chart",
+   "kicker": "Step 2 · Read the zero line first",
+   "title": "Nvidia's MACD went below zero on 16 Oct",
+   "closes_file": "seo/data/NVDA-macd-1Y-2026-12-10.json",
+   "closes2_key": "signal",
+   "legend": true,
+   "label2": "Signal line",
+   "unit": "",
+   "pad": 2,
+   "pad_hi": 9,
+   "fv": 0,
+   "fv_label": "Zero line",
+   "fv_label_right": true,
+   "price_label": "MACD line · −15.18 on 10 Dec",
+   "from_label": "1 Sep 2026",
+   "to_label": "10 Dec 2026",
+   "s2_at": [1, 7],
+   "fv_at": [1, 13],
+   "price_at": [0, 0],
+   "draw_s": 3.0,
+   "source": "MACD(12,26,9) computed from ValuEdge split-adjusted daily closes (NVDA, 1 Sep – 10 Dec 2026), retrieved 11 Dec 2026; the 10 Dec values match ValuEdge get_stock_technicals."
+  },
+  "zrows": {
+   "type": "prompt",
+   "kicker": "Step 2 · Read the zero line first",
+   "title": "What the zero line said",
+   "prompt": "When did Nvidia's MACD turn negative, and what has the price done since?",
+   "result_label": "ValuEdge closes + technicals · NVDA",
+   "rows": [
+    {"label": "MACD crossed below zero", "value": "16 Oct", "note": "Still below on 10 Dec", "at": [0, 0]},
+    {"label": "Close that day", "value": "$214.13", "note": "16 Oct 2026", "at": [0, 11]},
+    {"label": "Close on 10 Dec", "value": "$125.57", "note": "−41.4% since 16 Oct", "cls": "neg", "at": [1, 0]},
+    {"label": "50-day vs. 200-day average", "value": "Below", "note": "Crossed below 27 Nov", "at": [1, 14]}
+   ],
+   "source": "MACD computed from ValuEdge daily closes (split-adjusted), retrieved 11 Dec 2026. 50/200-day crossover: ValuEdge get_stock_technicals recentCrossovers (27 Nov 2026), confirmed from the same closes."
+  },
+  "cross": {
+   "type": "chart",
+   "kicker": "Step 3 · Treat crossovers in context",
+   "title": "Nvidia after the 30 Nov bullish crossover",
+   "closes_file": "seo/data/NVDA-price-2026-11-23.json",
+   "fv": 152.55,
+   "fv_label": "Bullish crossover · $152.55 (30 Nov)",
+   "fv_label_right": true,
+   "label_below": true,
+   "pad": 12,
+   "price_label": "$125.57 · 10 Dec",
+   "from_label": "23 Nov 2026",
+   "to_label": "10 Dec 2026",
+   "fv_at": [1, 0],
+   "price_at": [2, 0],
+   "draw_s": 3.0,
+   "source": "Daily closes, split-adjusted, 23 Nov – 10 Dec 2026 (ValuEdge market data, retrieved 11 Dec 2026). Crossover dates: ValuEdge get_stock_technicals recentCrossovers, confirmed by recomputation."
+  },
+  "crows": {
+   "type": "prompt",
+   "kicker": "Step 3 · Treat crossovers in context",
+   "title": "A bullish crossover, far below zero",
+   "prompt": "List Nvidia's MACD signal-line crossovers since November, with the closing prices.",
+   "result_label": "ValuEdge technicals + closes · NVDA",
+   "rows": [
+    {"label": "Crossed above signal line", "value": "30 Nov", "note": "$152.55 · MACD −15.57", "at": [0, 0]},
+    {"label": "Crossed back below", "value": "8 Dec", "note": "$129.86", "at": [0, 5]},
+    {"label": "Price change", "value": "−14.9%", "note": "6 trading sessions", "cls": "neg", "at": [0, 10]},
+    {"label": "Where it happened", "value": "Far below zero", "note": "Extremes: view with caution", "at": [1, 0]}
+   ],
+   "source": "ValuEdge get_stock_technicals NVDA recentCrossovers (macd_signal above 30 Nov, below 8 Dec 2026), retrieved 11 Dec 2026; prices: ValuEdge daily closes. Caution on crossovers at extremes: StockCharts ChartSchool."
+  },
+  "hist": {
+   "type": "prompt",
+   "kicker": "Step 4 · Watch the histogram",
+   "title": "The histogram shrank before the crossover",
+   "prompt": "Show Nvidia's MACD histogram from 30 November to 10 December 2026.",
+   "result_label": "Computed from ValuEdge daily closes · NVDA",
+   "rows": [
+    {"label": "Peak after the crossover", "value": "+1.74", "note": "3 Dec", "at": [1, 7]},
+    {"label": "Shrinking", "value": "+0.30", "note": "7 Dec", "at": [2, 0]},
+    {"label": "Turned negative", "value": "−0.16", "note": "8 Dec · bearish crossover", "cls": "neg", "at": [2, 10]},
+    {"label": "Latest", "value": "−0.41", "note": "10 Dec", "cls": "neg", "at": [3, 0]}
+   ],
+   "source": "MACD histogram (MACD line − signal line, 12/26/9) computed from ValuEdge split-adjusted daily closes, retrieved 11 Dec 2026; 10 Dec value matches ValuEdge get_stock_technicals (−0.4123)."
+  },
+  "whip": {
+   "type": "bars",
+   "kicker": "Step 5 · Count the false signals",
+   "title": "Each bullish crossover to the next bearish one",
+   "compact": true,
+   "bars": [
+    {"label": "2 Apr → 1 May", "value": 11.9, "display": "+11.9%", "at": [1, 8]},
+    {"label": "8 May → 21 May", "value": 2.0, "display": "+2.0%", "at": [1, 8], "delay": 0.35},
+    {"label": "8 Jul → 27 Jul", "value": -3.7, "display": "−3.7%", "cls": "neg", "at": [1, 8], "delay": 0.7},
+    {"label": "4 Aug → 21 Aug", "value": 1.2, "display": "+1.2%", "at": [1, 8], "delay": 1.05},
+    {"label": "3 Sep → 10 Sep", "value": -4.3, "display": "−4.3%", "cls": "neg", "at": [1, 8], "delay": 1.4},
+    {"label": "22 Sep → 12 Oct", "value": -1.1, "display": "−1.1%", "cls": "neg", "at": [1, 8], "delay": 1.75},
+    {"label": "30 Nov → 8 Dec", "value": -14.9, "display": "−14.9%", "cls": "neg", "at": [2, 12]}
+   ],
+   "source": "Close-to-close price change between MACD(12,26,9) signal-line crossovers, computed from ValuEdge split-adjusted daily closes (NVDA, 1 Apr – 10 Dec 2026), retrieved 11 Dec 2026. No costs; an illustration, not a strategy test."
+  },
+  "end": {
+   "type": "end",
+   "line": "Read the zero line. Then read the crossover.",
+   "url": "valuedge.app · Technical analysis",
+   "fine": "Research only. Not financial advice. Past results don't predict future ones."
+  }
+ },
+ "beats": [
+  {"text": "On November thirtieth, Nvidia's MACD crossed above its signal line, the textbook bullish crossover.", "scene": "hook", "chapter": "The short answer"},
+  {"text": "Six trading days later, the stock was down about fifteen percent. Here's how to read MACD.", "scene": "hook"},
+  {"text": "The short answer: MACD is the gap between a fast and a slow moving average of price, the twelve-day minus the twenty-six-day.", "scene": "answer"},
+  {"text": "Above zero, the short-term trend is stronger than the longer one. Below zero, it's weaker. Crossovers of the signal line mark shifts in momentum, and the histogram shows how big the shift is.", "scene": "answer"},
+  {"text": "So learn the three parts, read the zero line first, treat crossovers in context, watch the histogram, and count the false signals.", "scene": "answer"},
+  {"text": "Step one. Know the three parts.", "scene": "formula", "chapter": "Step 1: Know the three parts", "step": 1},
+  {"text": "Gerald Appel developed MACD in the late nineteen seventies. The MACD line is the twelve-day exponential moving average minus the twenty-six-day.", "scene": "formula"},
+  {"text": "The signal line is a nine-day average of the MACD line itself.", "scene": "formula"},
+  {"text": "And the histogram is simply the MACD line minus the signal line.", "scene": "formula"},
+  {"text": "Ask for all three with a date attached. On December tenth, Nvidia's MACD line was minus fifteen point two, and its signal line minus fourteen point eight.", "scene": "now"},
+  {"text": "That left a histogram of minus zero point four. We recomputed all three from the daily closes, and got the same numbers.", "scene": "now"},
+  {"text": "Step two. Read the zero line before anything else.", "scene": "zero", "chapter": "Step 2: Read the zero line first", "step": 2},
+  {"text": "Here's Nvidia's MACD since September, in white, with the signal line in blue. On October sixteenth, the MACD line dropped below zero.", "scene": "zero"},
+  {"text": "That means the twelve-day average fell under the twenty-six-day. It has stayed below zero ever since.", "scene": "zero"},
+  {"text": "Below zero, the short-term trend is weaker than the longer one. Nvidia closed at about two hundred and fourteen dollars that day.", "scene": "zrows"},
+  {"text": "By December tenth it was near one hundred and twenty-six, down forty-one percent, and its fifty-day average had crossed below the two-hundred-day.", "scene": "zrows"},
+  {"text": "Step three. Treat crossovers in context.", "scene": "cross", "chapter": "Step 3: Treat crossovers in context", "step": 3},
+  {"text": "On November thirtieth, with the stock near one hundred and fifty-three dollars, the MACD line crossed above its signal line.", "scene": "cross"},
+  {"text": "But it happened far below zero, inside a downtrend. Six sessions later it crossed back down, near one hundred and thirty.", "scene": "cross"},
+  {"text": "From the bullish crossover to the bearish one, the price fell about fifteen percent.", "scene": "crows"},
+  {"text": "StockCharts' guide warns that crossovers at extremes should be viewed with caution. A crossover tells you momentum shifted, not that the trend changed.", "scene": "crows"},
+  {"text": "Step four. Watch the histogram, because it shrinks before a crossover.", "scene": "hist", "chapter": "Step 4: Watch the histogram", "step": 4},
+  {"text": "After the bullish crossover, Nvidia's histogram grew to plus one point seven on December third.", "scene": "hist"},
+  {"text": "Then it shrank, to zero point three on December seventh, and turned negative the next day.", "scene": "hist"},
+  {"text": "A shrinking histogram means the two lines are converging. It's an early warning, not a signal.", "scene": "hist"},
+  {"text": "Step five. Count the false signals before you trust one.", "scene": "whip", "chapter": "Step 5: Count the false signals", "step": 5},
+  {"text": "Since April, Nvidia's MACD gave seven bullish crossovers. Here is the price change from each one to the next bearish crossover.", "scene": "whip"},
+  {"text": "Three gained, led by twelve percent in April. Four lost, and the latest lost about fifteen.", "scene": "whip"},
+  {"text": "Fourteen crossovers in eight months is a lot of noise. Use MACD to describe momentum, then check the trend, the business, and the price you're paying.", "scene": "whip"},
+  {"text": "ValuEdge's technical analysis connector returns dated moving averages and RSI and, where verified history allows, MACD and recent crossovers, inside ChatGPT or Claude. It uses your account's research allowance, and plans are linked in the description.", "scene": "end", "chapter": "Try it yourself"},
+  {"text": "ValuEdge made this video and the tool. It's research, not advice, and nothing here says to buy or sell anything.", "scene": "end"}
+ ],
+ "description": "How to read MACD: it's the gap between a fast (12-day) and a slow (26-day) moving average. Read the zero line for trend, signal-line crossovers for shifts, the histogram for strength, with a real Nvidia example.\n\nEvery number on screen comes from ValuEdge market and technical data (retrieved 11 Dec 2026), with dates.\n\nChapters\n{CHAPTERS}\n\nThe five steps\n1. Know the three parts: MACD line = 12-day EMA − 26-day EMA; signal line = 9-day EMA of the MACD line; histogram = MACD line − signal line (Gerald Appel, late 1970s).\n2. Read the zero line first: positive MACD means the 12-day EMA is above the 26-day EMA; negative means it is below.\n3. Treat crossovers in context: a signal-line crossover far below (or above) zero is a momentum shift inside a trend, not a trend change. StockCharts: crossovers at extremes should be viewed with caution.\n4. Watch the histogram: when it shrinks toward zero, the two lines are converging. An early warning, not a signal.\n5. Count the false signals: MACD crossovers can whipsaw.\n\nPrompts used\n\"What are Nvidia's MACD line, signal line and histogram, and what date is the data from?\"\n\"When did Nvidia's MACD turn negative, and what has the price done since?\"\n\"List Nvidia's MACD signal-line crossovers since November, with the closing prices.\"\n\"Show Nvidia's MACD histogram from 30 November to 10 December 2026.\"\n\nData shown (NVDA, split-adjusted daily closes, ValuEdge, retrieved 11 Dec 2026; MACD 12/26/9 computed from the closes and checked against ValuEdge's own values):\n10 Dec 2026: MACD line −15.18, signal line −14.77, histogram −0.41, close $125.57.\n16 Oct 2026: MACD crossed below zero (close $214.13); still below zero on 10 Dec (price −41.4%). 50-day average crossed below the 200-day on 27 Nov.\n30 Nov 2026: MACD crossed above its signal line at $152.55 (MACD −15.57); 8 Dec: crossed back below at $129.86 (−14.9% in 6 sessions).\nHistogram: +1.74 (3 Dec), +0.30 (7 Dec), −0.16 (8 Dec), −0.41 (10 Dec).\nBullish crossover to next bearish crossover since 1 Apr 2026 (close to close, no costs): 2 Apr–1 May +11.9%, 8–21 May +2.0%, 8–27 Jul −3.7%, 4–21 Aug +1.2%, 3–10 Sep −4.3%, 22 Sep–12 Oct −1.1%, 30 Nov–8 Dec −14.9%. 14 crossovers in total.\n\nValuEdge's Technical Analysis connector works in ChatGPT and Claude and uses your account's research allowance; MACD and crossovers are returned where verified daily history allows. Plans and limits:\n{LINK}\n\nSources\nMACD: Gerald Appel (late 1970s); formula, zero line, crossovers, histogram and the caution on crossovers at extremes: https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/macd-moving-average-convergence-divergence-oscillator\nMarket and technical data: ValuEdge connectors (get_stock_technicals, get_historical_stock_prices), retrieved 11 Dec 2026.\n\nDisclosure: ValuEdge makes this video and the tools shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Past results don't predict future results.\n\n#MACD #TechnicalAnalysis #StockMarket",
+ "facts": [
+  {
+   "claim": "MACD developed by Gerald Appel in the late seventies; MACD line = 12-day EMA − 26-day EMA; signal line = 9-day EMA of MACD line; histogram = MACD − signal; positive MACD = 12-day EMA above 26-day EMA; 'Signal line crossovers at positive or negative extremes should be viewed with caution'; crossovers can produce whipsaws; 'MACD is not particularly good for identifying overbought and oversold levels.'",
+   "sources": ["https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/macd-moving-average-convergence-divergence-oscillator (WebFetch 2026-12-11, URL from WebSearch)"],
+   "checked": "2026-12-11"
+  },
+  {
+   "claim": "NVDA advanced technicals as of 2026-12-10: macd line -15.18385974, signal -14.77152936, histogram -0.4123303808 (12/26/9); referenceClose 125.57; recentCrossovers: macd_signal below 2026-12-08, macd_signal above 2026-11-30, sma50_sma200 below 2026-11-27; source verified_daily_history.",
+   "sources": ["ValuEdge get_stock_technicals NVDA, retrieved 2026-12-11T02:58:41Z (valuedge_canonical, calculatedAt 2026-12-11T01:25:18Z)"],
+   "checked": "2026-12-11"
+  },
+  {
+   "claim": "NVDA daily closes 2025-12-10 to 2026-12-10 (split-adjusted): 16 Oct $214.13, 30 Nov $152.55, 8 Dec $129.86, 10 Dec $125.57.",
+   "sources": ["ValuEdge get_historical_stock_prices NVDA 1Y, retrieved 2026-12-11T02:58:50Z; saved in seo/data/NVDA-macd-1Y-2026-12-10.json (full_1y) and NVDA-price-2026-11-23.json"],
+   "checked": "2026-12-11"
+  },
+  {
+   "claim": "MACD(12,26,9) recomputed from those closes (SMA-seeded EMAs): 10 Dec -15.1839 / -14.7715 / -0.4123 (= ValuEdge); zero-line cross below on 16 Oct 2026, no cross back above through 10 Dec; signal crossovers 30 Nov above (MACD -15.57) and 8 Dec below (= ValuEdge); histogram 3 Dec +1.74 (max of 30 Nov-10 Dec), 7 Dec +0.30, 8 Dec -0.16, 10 Dec -0.41; 14 signal-line crossovers 1 Apr-10 Dec (7 bullish), unchanged when the EMA seed start is moved 5 or 15 bars (seed-insensitive).",
+   "sources": ["Computation in this run from seo/data/NVDA-macd-1Y-2026-12-10.json"],
+   "checked": "2026-12-11",
+   "note": "Price changes: 125.57/214.13-1 = -41.36%; 129.86/152.55-1 = -14.87%. Bullish-to-bearish pairs: 177.18->198.22 +11.9%, 214.95->219.25 +2.0%, 204.12->196.51 -3.7%, 211.94->214.48 +1.2%, 228.19->218.36 -4.3%, 228.87->226.32 -1.1%, 152.55->129.86 -14.9%. 50/200-day SMA from closes: 27 Nov 202.28 < 202.57 (first day below)."
+  },
+  {
+   "claim": "Technical Analysis connector requires ValuEdge OAuth and uses one unit of the account research/valuation allowance; advanced indicators (EMA, MACD, crossovers) only where verified US daily history permits (MSFT returned advanced unavailable on 2026-12-11). ValuEdge connectors work in ChatGPT and Claude as custom MCP connectors.",
+   "sources": ["ValuEdge Technical Analysis MCP tool description (get_stock_technicals) and MSFT/NVDA results 2026-12-11", "seo/library.json 2026-12-05 facts (help.openai.com/en/articles/12584461; ChatGPT app directory listing)"],
+   "checked": "2026-12-11"
+  },
+  {
+   "claim": "ValuEdge pricing page is a human-readable plans page (title 'Pricing | ValuEdge', H1 'Compare ValuEdge plans': Free, Lite, Premium, Unlimited; MCP limits section).",
+   "sources": ["https://valuedge.app/pricing (WebFetch 2026-12-11, URL from WebSearch allowed_domains valuedge.app; WebFetch served a stored copy dated 2026-12-10 03:05 UTC)"],
+   "checked": "2026-12-11"
+  }
+ ],
+ "research": {
+  "date": "2026-12-11",
+  "demand_signals": [
+   "WebSearch SERP for 'how to read MACD indicator' (2026-12-11) is filled with pages built for this exact query: Britannica Money, TradingView idea 'How to Read the MACD Indicator and Use It in Your Trading' (several locales), TradingView 'learnmacd', commodity.com 'When To Use And How To Read The MACD Indicator', Dummies 'How to interpret the MACD on a trading chart', TMGM 'How to use MACD for beginners', B2Broker 'MACD Indicator – How to Read the Chart?', Bullish Bears 'How to Read MACD Indicator', TD Ameritrade tickertape, OANDA.",
+   "Second SERP 'StockCharts ChartSchool MACD' shows dedicated reference pages (StockCharts, Wikipedia, Barchart, AAII x2, TradingView support, CFI x2, Kitco, Dummies).",
+   "Google/YouTube autocomplete (suggestqueries) not reachable: WebFetch permission request withdrawn unanswered (2026-12-11).",
+   "Alternative candidate 'how to calculate intrinsic value of a stock' also has a dedicated SERP (Motley Fool x3, CFI, Wall Street Prep, Investing.com Academy, CMC, IBKR Campus, Nasdaq) but needs company inputs the connectors don't expose for a full walk-through; kept for a later run.",
+   "'how to track congress stock trades' (strong SERP: Pineify guide, Finbold x2, Unusual Whales, Quiver, Benzinga) deferred a third time: Congress & Insider connector needs re-authentication (2026-12-11)."
+  ],
+  "volumes": "NOT AVAILABLE — Ahrefs keywords-explorer-overview returned 'Insufficient plan' (2026-12-11); vidIQ not loaded; Google Trends not attempted (no reachable endpoint).",
+  "serp_gap": "Top results explain the formula with generic or hand-drawn charts and present signal-line crossovers as buy/sell signals; none shows a dated, real recent case where a bullish crossover far below zero failed within days, nor counts how often crossovers whipsawed over a year on one stock with every value recomputed and checked against a data source.",
+  "competitor_urls": [
+   "https://www.britannica.com/money/macd-moving-average-convergence-divergence",
+   "https://commodity.com/technical-analysis/macd/",
+   "https://bullishbears.com/how-to-read-macd/",
+   "https://www.oanda.com/us-en/trading/learn/indicators-oscillators/determining-entry-and-exit-points-with-macd",
+   "https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/macd-moving-average-convergence-divergence-oscillator"
+  ],
+  "cannibalization": "No library entry targets MACD. Closest is 2026-12-10 'how to read rsi' (different indicator and query; RSI not used here). Shorts last 15 are historical stories (Carret, Raskob, Texas Gulf Sulphur, Piggly Wiggly, Kreuger...), no overlap."
+ }
+}

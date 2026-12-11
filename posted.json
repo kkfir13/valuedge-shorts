@@ -4293,5 +4293,69 @@
   "avg_shot_s": 2.11,
   "duration": 54.8,
   "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-11/2026-12-11-0944.mp4"
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "2026-12-11-1745",
+  "title": "It Halves It, Too",
+  "yt_title": "1494: A Friar Printed the Rule of 72. It Also Shows What a 2% Fee Costs You",
+  "story": "Luca Pacioli (Franciscan friar, friend of Leonardo da Vinci) printed the rule of 72 in his Summa de arithmetica (Venice, 1494, fol. 181 n. 44) without any explanation: divide 72 by the yearly interest rate to get the years for money to double; his example: 6 percent -> 12 years ('tieni per regola 72 a mente'). The same rule estimates a fee: 72 / 2% = 36 years, by which time a 2% yearly fee has taken about half of what you'd have had (0.98^36 = 0.48). Marco the Venetian merchant, the candle, the dough analogy, the FEE goblin and the violet stage are illustrations. Punch: Seventy-two doubles your money. It halves it, too. Payoff: the giant 72 coin cracks into '7' and '2' on 'too.' (HALF!)",
+  "theme": "compounding math / rule of 72 and the cost of fees",
+  "sources": [
+   "https://mathshistory.st-andrews.ac.uk/Extras/Pacioli_logarithm/",
+   "https://en.wikipedia.org/wiki/Rule_of_72",
+   "https://chance.amstat.org/?p=7792",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Pacioli/",
+   "https://en.wikipedia.org/wiki/Luca_Pacioli"
+  ],
+  "buffer": {
+   "instagram": "6b1c25122db604a5088dbc52",
+   "tiktok": "6b1c251bf0acc85badcfdd46",
+   "youtube": "6b1c251c8f298016c64eec7a"
+  },
+  "scheduled": "2026-12-12T16:30:00+02:00",
+  "voice": "kokoro:am_fenrir (ElevenLabs only 782 characters left this month; resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "cta": "Follow, and tomorrow I'll tell you another one.",
+  "sets": [
+   "1494 Venetian print shop (STAMPERIA · VENEZIA): wooden press, type shelves, sheets drying on a line (frame 0: the camera dives as the platen slams down; 1494)",
+   "merchant's red-damask counting house by candlelight: desk, ledger of 100 x 1.06 lines filling up, candle burning down and going out (12 LINES), coin stacks",
+   "Venice canal: facades rising out of the water, cobbled quay, striped mooring poles, black gondola, stone bridge; golden follow shot",
+   "Pacioli's book-lined study: desk with the SUMMA · 1494 page where '72' is written in ('tieni per regola 72 a mente'), Leonardo at an easel drawing a polyhedron (NO PROOF)",
+   "sunny kitchen windowsill (analogy): bowl of dough swelling x2, wall clock",
+   "violet '72' metaphor stage: chalk board 72 ÷ 6 = 12 YEARS / 72 ÷ 2 = 36 YEARS, NO FEE vs 2% FEE coin towers, a top-hatted FEE goblin eating one tower to half, a giant 72 coin that cracks into '7' and '2' on 'too.' (HALF!)"
+  ],
+  "shots": [
+   "press:cut",
+   "press:cut",
+   "canal:whip",
+   "counting:cut",
+   "counting:cut",
+   "counting:dissolve",
+   "counting:cut",
+   "study:whip",
+   "study:cut",
+   "study:cut",
+   "stage:zoom",
+   "study:whip",
+   "stage:dissolve",
+   "kitchen:whip",
+   "kitchen:cut",
+   "kitchen:cut",
+   "stage:dissolve",
+   "stage:smash",
+   "counting:whip",
+   "counting:cut",
+   "stage:whip",
+   "stage:cut",
+   "stage:dissolve",
+   "stage:cut",
+   "stage:whip",
+   "stage:smash",
+   "canal:cut"
+  ],
+  "avg_shot_s": 1.99,
+  "duration": 53.633333,
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-11/2026-12-11-1745.mp4"
  }
 ]

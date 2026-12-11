@@ -1,0 +1,125 @@
+{
+ "slug": "2026-12-11-1745",
+ "title": "It Halves It, Too",
+ "film": true,
+ "seed": 1745,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~800 + 300 margin needed; resets 2026-12-17)",
+ "illustrative": "The Venetian merchant, the candle, the bread-dough analogy, the fee creature, the metaphor stage and every face, sign and set design are invented illustrations; Pacioli's appearance is not documented. Pacioli's Summa de arithmetica (Venice, 1494) giving the rule of 72 without explanation, its example of 6 percent doubling in 12 years, his being a Franciscan friar and Leonardo da Vinci's friend are documented. The fee arithmetic (0.98^36 = 0.48) is a calculation.",
+ "beats": [
+  {
+   "text": "In fourteen ninety-four, a friar printed a money trick he never explained."
+  },
+  {
+   "text": "Imagine you're a Venice merchant earning six percent."
+  },
+  {
+   "text": "When does your gold double? You multiply by candlelight, again and again."
+  },
+  {
+   "text": "Twelve lines later, your candle's gone."
+  },
+  {
+   "text": "Then Friar Luca Pacioli, Leonardo da Vinci's friend, wrote: keep seventy-two in mind."
+  },
+  {
+   "text": "Divide it by the interest. Six percent? Twelve years."
+  },
+  {
+   "text": "No proof. So how does one number know your money's future?"
+  },
+  {
+   "text": "You see, it's like dough rising on a windowsill."
+  },
+  {
+   "text": "The new dough rises too, so it doubles on a clock."
+  },
+  {
+   "text": "Money earning on its earnings does the same."
+  },
+  {
+   "text": "But the trick has a dark twin."
+  },
+  {
+   "text": "It works on anything that compounds. Including fees."
+  },
+  {
+   "text": "A two percent yearly fee? Divide: thirty-six years."
+  },
+  {
+   "text": "By then, it's eaten about half of what you'd have had.",
+   "twist": true
+  },
+  {
+   "text": "Seventy-two doubles your money. It halves it, too.",
+   "finale": true
+  },
+  {
+   "text": "Follow, and tomorrow I'll tell you another one.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Luca Pacioli's Summa de arithmetica was published in Venice in 1494 and contains the rule of 72 (fol. 181, n. 44).",
+   "sources": [
+    "https://mathshistory.st-andrews.ac.uk/Extras/Pacioli_logarithm/",
+    "https://en.wikipedia.org/wiki/Rule_of_72",
+    "https://chance.amstat.org/?p=7792"
+   ]
+  },
+  {
+   "claim": "Pacioli gave the rule without any derivation or explanation.",
+   "sources": [
+    "https://mathshistory.st-andrews.ac.uk/Extras/Pacioli_logarithm/",
+    "https://en.wikipedia.org/wiki/Rule_of_72",
+    "https://chance.amstat.org/?p=7792"
+   ]
+  },
+  {
+   "claim": "His example: at 6 percent a year, divide 72 by 6 = 12; the capital doubles in 12 years.",
+   "sources": [
+    "https://mathshistory.st-andrews.ac.uk/Extras/Pacioli_logarithm/",
+    "https://en.wikipedia.org/wiki/Rule_of_72",
+    "https://chance.amstat.org/?p=7792"
+   ]
+  },
+  {
+   "claim": "Pacioli was a Franciscan friar (Fra Luca).",
+   "sources": [
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Pacioli/",
+    "https://en.wikipedia.org/wiki/Luca_Pacioli"
+   ]
+  },
+  {
+   "claim": "Pacioli and Leonardo da Vinci were close friends in Milan (Leonardo drew the figures for his Divina proportione).",
+   "sources": [
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Pacioli/",
+    "https://en.wikipedia.org/wiki/Luca_Pacioli"
+   ]
+  },
+  {
+   "claim": "The rule of 72 also estimates the effect of fees: divide 72 by the yearly fee to get the years until the account is cut to about half (vs. no fee). Check: 0.98^36 = 0.483.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rule_of_72"
+   ]
+  },
+  {
+   "claim": "Compounding: earnings themselves earn, so doubling time is roughly constant (72/rate approximates 100 ln 2 / rate).",
+   "sources": [
+    "https://mathshistory.st-andrews.ac.uk/Extras/Pacioli_logarithm/",
+    "https://en.wikipedia.org/wiki/Rule_of_72"
+   ]
+  }
+ ],
+ "caption": "1494: in a 600-page maths book printed in Venice, the friar Luca Pacioli wrote a one-line shortcut: divide 72 by the interest rate to see how many years money takes to double. Six percent? Twelve years. He never explained why.\nThe same rule runs backwards: a 2% yearly fee eats about half of what you'd have had in 36 years.\n\n#investing #compounding #ruleof72 #longterminvesting #stockmarkethistory\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1494: A Friar Printed the Rule of 72. It Also Shows What a 2% Fee Costs You",
+ "sources": [
+  "https://mathshistory.st-andrews.ac.uk/Extras/Pacioli_logarithm/",
+  "https://en.wikipedia.org/wiki/Rule_of_72",
+  "https://chance.amstat.org/?p=7792",
+  "https://mathshistory.st-andrews.ac.uk/Biographies/Pacioli/",
+  "https://en.wikipedia.org/wiki/Luca_Pacioli"
+ ]
+}

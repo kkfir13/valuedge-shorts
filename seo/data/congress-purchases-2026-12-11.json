@@ -1,0 +1,367 @@
+{
+ "tool": "get_latest_congress_trades transaction_type=purchase limit=20",
+ "retrieved_at": "2026-12-12T02:53:02.601Z",
+ "coverage": "partial; filing coverage 2026-11-29..2026-12-11 (house as_of 2026-12-11T07:00Z, senate as_of 2026-12-11T13:00Z)",
+ "fields": [
+  "chamber",
+  "filer",
+  "owner",
+  "symbol",
+  "assetType",
+  "transaction_date",
+  "filing_date",
+  "reported_amount"
+ ],
+ "rows": [
+  [
+   "house",
+   "John McGuire",
+   "spouse",
+   "AVGO",
+   "Stock",
+   "2026-11-12",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Maria Elvira Salazar",
+   null,
+   "MSFT",
+   "Stock",
+   "2026-11-05",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Maria Elvira Salazar",
+   null,
+   "AAPL",
+   "Stock",
+   "2026-11-05",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Maria Elvira Salazar",
+   null,
+   "NVDA",
+   "Stock",
+   "2026-11-30",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Steve Cohen",
+   null,
+   null,
+   "Government Securities",
+   "2026-11-25",
+   "2026-12-08",
+   "$250,001 - $500,000"
+  ],
+  [
+   "house",
+   "John McGuire",
+   "spouse",
+   "MU",
+   "Stock",
+   "2026-11-12",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Maria Elvira Salazar",
+   null,
+   "BEP",
+   "Stock",
+   "2026-11-30",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Maria Elvira Salazar",
+   null,
+   "META",
+   "Stock",
+   "2026-11-05",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Maria Elvira Salazar",
+   null,
+   "MMM",
+   "Stock",
+   "2026-11-05",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Maria Elvira Salazar",
+   null,
+   "AMZN",
+   "Stock",
+   "2026-11-05",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "John McGuire",
+   "spouse",
+   "AMZN",
+   "Stock",
+   "2026-11-20",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Maria Elvira Salazar",
+   null,
+   "MRVL",
+   "Stock",
+   "2026-11-11",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "John McGuire",
+   "spouse",
+   "MSFT",
+   "Stock",
+   "2026-11-20",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Maria Elvira Salazar",
+   null,
+   "GEHC",
+   "Stock",
+   "2026-11-05",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Maria Elvira Salazar",
+   null,
+   "META",
+   "Stock",
+   "2026-11-30",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Maria Elvira Salazar",
+   null,
+   "GWW",
+   "Stock",
+   "2026-11-05",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Maria Elvira Salazar",
+   null,
+   "PFE",
+   "Stock",
+   "2026-11-05",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Maria Elvira Salazar",
+   null,
+   "NVDA",
+   "Stock",
+   "2026-11-10",
+   "2026-12-08",
+   "$1,001 - $15,000"
+  ],
+  [
+   "house",
+   "Carol Devine Miller",
+   "spouse",
+   "SPGI",
+   "Stock",
+   "2026-11-02",
+   "2026-12-07",
+   "$15,001 - $50,000"
+  ],
+  [
+   "house",
+   "Harriet Hageman",
+   "spouse",
+   "PEP",
+   "Stock",
+   "2026-11-09",
+   "2026-12-03",
+   "$1,001 - $15,000"
+  ],
+  [
+   "senate",
+   "Rick Scott",
+   "self",
+   null,
+   "Municipal Security",
+   "2026-11-12",
+   "2026-12-09",
+   "$500,001 - $1,000,000"
+  ],
+  [
+   "senate",
+   "Rick Scott",
+   "self",
+   null,
+   "Municipal Security",
+   "2026-11-10",
+   "2026-12-09",
+   "$100,001 - $250,000"
+  ],
+  [
+   "senate",
+   "Rick Scott",
+   "spouse",
+   null,
+   "Municipal Security",
+   "2026-11-12",
+   "2026-12-09",
+   "$250,001 - $500,000"
+  ],
+  [
+   "senate",
+   "Rick Scott",
+   "spouse",
+   null,
+   "Municipal Security",
+   "2026-11-12",
+   "2026-12-09",
+   "$100,001 - $250,000"
+  ],
+  [
+   "senate",
+   "Rick Scott",
+   "self",
+   null,
+   "Municipal Security",
+   "2026-11-12",
+   "2026-12-09",
+   "$100,001 - $250,000"
+  ],
+  [
+   "senate",
+   "Timothy P Sheehy",
+   "self",
+   null,
+   "Non-Public Stock",
+   "2026-06-30",
+   "2026-12-04",
+   "$1,001 - $15,000"
+  ],
+  [
+   "senate",
+   "Dave McCormick",
+   "spouse",
+   null,
+   "Stock",
+   "2026-11-05",
+   "2026-12-02",
+   "$100,001 - $250,000"
+  ],
+  [
+   "senate",
+   "Dave McCormick",
+   "spouse",
+   null,
+   "Municipal Security",
+   "2026-11-16",
+   "2026-12-02",
+   "$100,001 - $250,000"
+  ],
+  [
+   "senate",
+   "Dave McCormick",
+   "spouse",
+   null,
+   "Stock",
+   "2026-11-04",
+   "2026-12-02",
+   "$250,001 - $500,000"
+  ],
+  [
+   "senate",
+   "Dave McCormick",
+   "spouse",
+   null,
+   "Stock",
+   "2026-11-10",
+   "2026-12-02",
+   "$250,001 - $500,000"
+  ],
+  [
+   "senate",
+   "Dave McCormick",
+   "spouse",
+   null,
+   "Stock",
+   "2026-11-09",
+   "2026-12-02",
+   "$100,001 - $250,000"
+  ]
+ ],
+ "nvda_ticker_query": {
+  "tool": "get_congress_trades NVDA from 2026-09-01",
+  "retrieved_at": "2026-12-12T02:53:40.147Z",
+  "results": [
+   [
+    "house",
+    "Maria Elvira Salazar",
+    null,
+    "purchase",
+    "2026-11-10",
+    "2026-12-08",
+    "$1,001 - $15,000",
+    "indistinguishable_house_lines x2",
+    "house:2026:20037940"
+   ],
+   [
+    "house",
+    "John McGuire",
+    "spouse",
+    "sale",
+    "2026-11-12",
+    "2026-12-08",
+    "$1,001 - $15,000",
+    "",
+    "house:2026:20037974"
+   ],
+   [
+    "house",
+    "Maria Elvira Salazar",
+    null,
+    "purchase",
+    "2026-11-30",
+    "2026-12-08",
+    "$1,001 - $15,000",
+    "",
+    "house:2026:20037940"
+   ]
+  ],
+  "senate": "coverage_limited, no results"
+ }
+}

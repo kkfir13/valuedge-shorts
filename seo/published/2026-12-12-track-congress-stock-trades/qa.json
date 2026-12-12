@@ -1,0 +1,55 @@
+{
+ "slug": "2026-12-12-track-congress-stock-trades",
+ "duration_s": 198.93,
+ "size_mb": 27.0,
+ "resolution": "1920x1080",
+ "fps": 30,
+ "lufs": -14.6,
+ "true_peak_dbfs": -1.6,
+ "black_segments": [],
+ "caption_words": 516,
+ "script_words": 516,
+ "chapters": [
+  [
+   "0:00",
+   "The short answer"
+  ],
+  [
+   "0:34",
+   "Step 1: Start with the official filings"
+  ],
+  [
+   "1:12",
+   "Step 2: Measure the delay"
+  ],
+  [
+   "1:53",
+   "Step 3: Read the amount as a range"
+  ],
+  [
+   "2:12",
+   "Step 4: Check the owner and the asset"
+  ],
+  [
+   "2:31",
+   "Step 5: Open the original filing"
+  ],
+  [
+   "2:53",
+   "Try it yourself"
+  ]
+ ],
+ "chapters_ok": true,
+ "title_chars": 54,
+ "keyword_in_description_first_160": true,
+ "description_chars": 4009,
+ "longest_scene_s": 23.3,
+ "thumbnail_offset_ms": 800,
+ "voice": "kokoro af_heart",
+ "link": "https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-12-track-congress-stock-trades",
+ "mix": {
+  "premix_lufs": -18.2
+ },
+ "pass": true,
+ "audio_fix": "First mix measured -14.0 LUFS / -0.8 dBTP (fails <= -0.9). Audio re-encoded with volume -0.6 dB (AAC 192k, video stream copied): -14.6 LUFS / -1.6 dBTP, re-measured with ffmpeg ebur128."
+}

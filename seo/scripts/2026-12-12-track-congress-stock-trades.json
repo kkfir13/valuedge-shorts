@@ -1,0 +1,622 @@
+{
+ "slug": "2026-12-12-track-congress-stock-trades",
+ "title": "How to Track Congress Stock Trades (Real 2026 Filings)",
+ "primary_keyword": "how to track congress stock trades",
+ "secondary_keywords": [
+  "congress stock trades tracker",
+  "congressional stock trading disclosures",
+  "stock act periodic transaction report",
+  "how to read a congress trade filing",
+  "congress trades reporting delay"
+ ],
+ "intent": "informational / how-to, with tool-evaluation sub-intent (Congress & Insider disclosure connector)",
+ "cluster": "Disclosures / AI integrations",
+ "destination": "https://valuedge.app/pricing",
+ "destination_label": "ValuEdge pricing page (lists 'Insider & Congress disclosure search (dedicated connector)' as included on every plan)",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "steps": 5,
+ "thumbnail_s": 0.8,
+ "lead_s": 0.9,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "title": "Congress trades go public weeks later.",
+   "left": {
+    "label": "Trade date · NVDA purchase",
+    "value": "10 Nov",
+    "lines": [
+     "Close $168.89",
+     "House filing 20037940, 2026"
+    ]
+   },
+   "right": {
+    "label": "Made public",
+    "value": "8 Dec",
+    "cls": "warn",
+    "lines": [
+     "Filed 28 days later",
+     "Close $129.86 (−23.1%)"
+    ]
+   }
+  },
+  "answer": {
+   "type": "answer",
+   "kicker": "The short answer",
+   "text": "Search the official filings, then check five things before you trust a headline.",
+   "items": [
+    {
+     "text": "Start with the official filings",
+     "at": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "Measure the delay",
+     "at": [
+      1,
+      17
+     ]
+    },
+    {
+     "text": "Read the amount as a range",
+     "at": [
+      1,
+      19
+     ]
+    },
+    {
+     "text": "Check the owner and the asset",
+     "at": [
+      1,
+      22
+     ]
+    },
+    {
+     "text": "Open the original filing",
+     "at": [
+      1,
+      27
+     ]
+    }
+   ]
+  },
+  "law": {
+   "type": "list",
+   "kicker": "Step 1 · Start with the official filings",
+   "title": "What the STOCK Act requires",
+   "items": [
+    {
+     "text": "Trades over $1,000 must be reported",
+     "small": "The member's, the spouse's and dependent children's",
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "text": "Due 30 days after notice, 45 days at most",
+     "small": "A periodic transaction report (PTR)",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "text": "House: disclosures-clerk.house.gov",
+     "small": "Senate: efdsearch.senate.gov",
+     "at": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  "latest": {
+   "type": "prompt",
+   "kicker": "Step 1 · Start with the official filings",
+   "title": "Ask for the latest disclosures, with dates",
+   "prompt": "Show the latest stock purchases disclosed by members of Congress, with trade and filing dates.",
+   "result_label": "Congress & Insider connector returned",
+   "rows": [
+    {
+     "label": "Purchases on the first page",
+     "value": "31",
+     "note": "House 20 · Senate 11",
+     "at": [
+      0,
+      12
+     ]
+    },
+    {
+     "label": "Filed between",
+     "value": "2–9 Dec",
+     "note": "2026",
+     "at": [
+      0,
+      14
+     ]
+    },
+    {
+     "label": "Original report link",
+     "value": "Every line",
+     "note": "House Clerk PDF · Senate eFD",
+     "at": [
+      0,
+      19
+     ]
+    },
+    {
+     "label": "Coverage",
+     "value": "Partial",
+     "note": "Filings 29 Nov – 11 Dec 2026",
+     "at": [
+      1,
+      0
+     ]
+    }
+   ],
+   "source": "ValuEdge Congress & Insider connector, get_latest_congress_trades (purchases, first page of 20 per chamber), retrieved 12 Dec 2026; House data as of 11 Dec 07:00 UTC, Senate as of 11 Dec 13:00 UTC."
+  },
+  "lag": {
+   "type": "bars",
+   "kicker": "Step 2 · Measure the delay",
+   "title": "Days from trade to filing · 31 purchases",
+   "compact": true,
+   "bars": [
+    {
+     "label": "8–14 days",
+     "value": 4,
+     "display": "4",
+     "at": [
+      1,
+      14
+     ]
+    },
+    {
+     "label": "15–21 days",
+     "value": 3,
+     "display": "3",
+     "at": [
+      1,
+      14
+     ],
+     "delay": 0.35
+    },
+    {
+     "label": "22–28 days",
+     "value": 13,
+     "display": "13",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "29–35 days",
+     "value": 10,
+     "display": "10",
+     "at": [
+      2,
+      0
+     ],
+     "delay": 0.35
+    },
+    {
+     "label": "Over 35 days",
+     "value": 1,
+     "display": "1",
+     "at": [
+      2,
+      0
+     ],
+     "delay": 0.7
+    }
+   ],
+   "source": "Transaction date to filing date, computed for the 31 purchase lines returned by ValuEdge get_latest_congress_trades (filed 2–9 Dec 2026), retrieved 12 Dec 2026. Median 27 days."
+  },
+  "nvda": {
+   "type": "prompt",
+   "kicker": "Step 2 · Measure the delay",
+   "title": "What the price did before anyone could see it",
+   "prompt": "When was the Nvidia purchase made, when was it filed, and how did the price move in between?",
+   "result_label": "Disclosure + daily closes · NVDA",
+   "rows": [
+    {
+     "label": "Trade date",
+     "value": "10 Nov",
+     "note": "Close $168.89",
+     "at": [
+      0,
+      5
+     ]
+    },
+    {
+     "label": "Filing date",
+     "value": "8 Dec",
+     "note": "Close $129.86",
+     "at": [
+      0,
+      17
+     ]
+    },
+    {
+     "label": "Price change in between",
+     "value": "−23.1%",
+     "note": "28 days",
+     "cls": "neg",
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Same day, another filing",
+     "value": "Spouse sold",
+     "note": "NVDA · trade 12 Nov",
+     "at": [
+      1,
+      20
+     ]
+    }
+   ],
+   "source": "Disclosures: ValuEdge get_congress_trades NVDA (House filings 20037940 and 20037974, filed 8 Dec 2026), retrieved 12 Dec 2026. Prices: ValuEdge daily closes, split-adjusted, retrieved 11–12 Dec 2026."
+  },
+  "amount": {
+   "type": "prompt",
+   "kicker": "Step 3 · Read the amount as a range",
+   "title": "Filings report bands, not exact amounts",
+   "prompt": "What amounts were reported for those 31 purchases?",
+   "result_label": "Reported value bands · 31 purchases",
+   "rows": [
+    {
+     "label": "$1,001 – $15,000",
+     "value": "19",
+     "note": "Lowest band",
+     "at": [
+      1,
+      4
+     ]
+    },
+    {
+     "label": "$15,001 – $50,000",
+     "value": "1",
+     "note": "",
+     "at": [
+      1,
+      10
+     ]
+    },
+    {
+     "label": "$100,001 – $250,000",
+     "value": "6",
+     "note": "",
+     "at": [
+      1,
+      10
+     ],
+     "delay": 0.3
+    },
+    {
+     "label": "$250,001 – $1,000,000",
+     "value": "5",
+     "note": "Two bands combined",
+     "at": [
+      1,
+      10
+     ],
+     "delay": 0.6
+    }
+   ],
+   "source": "Reported amount ranges as filed, from the 31 purchase lines returned by ValuEdge get_latest_congress_trades, retrieved 12 Dec 2026 ($250,001–$500,000: 4; $500,001–$1,000,000: 1)."
+  },
+  "owner": {
+   "type": "prompt",
+   "kicker": "Step 4 · Check the owner and the asset",
+   "title": "Whose trade was it, and was it a stock?",
+   "prompt": "Who owned each position, and what kind of asset was it?",
+   "result_label": "Owner and asset type · 31 purchases",
+   "rows": [
+    {
+     "label": "Owner: spouse",
+     "value": "13",
+     "note": "",
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Owner: the member",
+     "value": "4",
+     "note": "",
+     "at": [
+      1,
+      8
+     ]
+    },
+    {
+     "label": "Owner not stated",
+     "value": "14",
+     "note": "",
+     "at": [
+      1,
+      13
+     ]
+    },
+    {
+     "label": "No ticker at all",
+     "value": "12",
+     "note": "Bonds, T-bill, notes, private stake",
+     "cls": "neg",
+     "at": [
+      2,
+      0
+     ]
+    }
+   ],
+   "source": "Owner and asset fields as reported, 31 purchase lines from ValuEdge get_latest_congress_trades, retrieved 12 Dec 2026. No ticker: 6 municipal bonds, 1 Treasury bill, 4 structured notes, 1 non-public stock."
+  },
+  "orig": {
+   "type": "prompt",
+   "kicker": "Step 5 · Open the original filing",
+   "title": "Only the original report settles it",
+   "prompt": "Link the original filing for the Nvidia purchase, and flag anything unclear.",
+   "result_label": "Congress & Insider connector returned",
+   "rows": [
+    {
+     "label": "Original report",
+     "value": "PTR 20037940",
+     "note": "House Clerk PDF",
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Lines that appear twice",
+     "value": "6 of 31",
+     "note": "Number of trades unresolved",
+     "cls": "neg",
+     "at": [
+      1,
+      9
+     ]
+    },
+    {
+     "label": "Including",
+     "value": "NVDA, 10 Nov",
+     "note": "One trade or two?",
+     "at": [
+      1,
+      20
+     ]
+    },
+    {
+     "label": "Amendment status",
+     "value": "Unknown",
+     "note": "Check for amended filings",
+     "at": [
+      2,
+      0
+     ]
+    }
+   ],
+   "source": "ValuEdge get_latest_congress_trades / get_congress_trades, retrieved 12 Dec 2026: 6 House purchase lines flagged 'indistinguishable_house_lines' (2 provider observations each, no distinct line identifiers); amendmentStatus 'unknown'."
+  },
+  "end": {
+   "type": "end",
+   "line": "Read the dates. Then read the filing.",
+   "url": "valuedge.app · Congress & insider disclosures",
+   "fine": "Research only. Not financial advice. Disclosures don't show intent or wrongdoing."
+  }
+ },
+ "beats": [
+  {
+   "text": "A House filing reported an Nvidia purchase made on November tenth. The public saw it on December eighth.",
+   "scene": "hook",
+   "chapter": "The short answer"
+  },
+  {
+   "text": "By then, the price was down twenty-three percent. Here's how to track Congress stock trades.",
+   "scene": "hook"
+  },
+  {
+   "text": "The short answer: members of Congress must disclose their trades under the STOCK Act, in reports you can search for free on the House and Senate websites.",
+   "scene": "answer"
+  },
+  {
+   "text": "A tracker simply collects those filings. Either way, check five things before you trust a headline: the delay, the amount range, the owner, the asset, and the original filing.",
+   "scene": "answer"
+  },
+  {
+   "text": "Step one. Start with the official filings.",
+   "scene": "law",
+   "chapter": "Step 1: Start with the official filings",
+   "step": 1
+  },
+  {
+   "text": "Under the STOCK Act of twenty twelve, members report trades over one thousand dollars, including their spouse's and dependent children's.",
+   "scene": "law"
+  },
+  {
+   "text": "Each report is due within thirty days of learning about a trade, and no later than forty-five days after it.",
+   "scene": "law"
+  },
+  {
+   "text": "House reports are on the Clerk's disclosure site, and Senate reports on the Senate's search site.",
+   "scene": "law"
+  },
+  {
+   "text": "Or ask a tracker for the latest purchases. The first page returned thirty-one, filed between December second and ninth, each linked to the original report.",
+   "scene": "latest"
+  },
+  {
+   "text": "It also says its coverage is partial. A good tracker tells you what it doesn't cover.",
+   "scene": "latest"
+  },
+  {
+   "text": "Step two. Measure the delay.",
+   "scene": "lag",
+   "chapter": "Step 2: Measure the delay",
+   "step": 2
+  },
+  {
+   "text": "Every line has two dates: when the trade happened, and when it was filed. Here's the gap for those thirty-one purchases.",
+   "scene": "lag"
+  },
+  {
+   "text": "Twenty-three took between twenty-two and thirty-five days. The median was twenty-seven. So treat a disclosure as old news about a past trade, not a live signal.",
+   "scene": "lag"
+  },
+  {
+   "text": "Take the Nvidia purchase. Trade date, November tenth, with a close near one hundred and sixty-nine dollars. Filed December eighth, near one hundred and thirty.",
+   "scene": "nvda"
+  },
+  {
+   "text": "Anyone reading it on the filing date saw a very different price. And the same day, another member's filing showed a spouse selling Nvidia. One filing is not a signal.",
+   "scene": "nvda"
+  },
+  {
+   "text": "Step three. Read the amount as a range, not a number.",
+   "scene": "amount",
+   "chapter": "Step 3: Read the amount as a range",
+   "step": 3
+  },
+  {
+   "text": "Filings report value bands. Nineteen of the thirty-one purchases were in the lowest band, one thousand and one to fifteen thousand dollars.",
+   "scene": "amount"
+  },
+  {
+   "text": "One band can hide a fifteen-fold difference in size, so never add bands up as if they were exact.",
+   "scene": "amount"
+  },
+  {
+   "text": "Step four. Check who owned it, and what it was.",
+   "scene": "owner",
+   "chapter": "Step 4: Check the owner and the asset",
+   "step": 4
+  },
+  {
+   "text": "Thirteen of these purchases were by a spouse, four by the member, and fourteen didn't state an owner.",
+   "scene": "owner"
+  },
+  {
+   "text": "And twelve had no ticker at all: municipal bonds, a Treasury bill, structured notes and a private company stake. Not every Congress trade is a stock trade.",
+   "scene": "owner"
+  },
+  {
+   "text": "Step five. Open the original filing.",
+   "scene": "orig",
+   "chapter": "Step 5: Open the original filing",
+   "step": 5
+  },
+  {
+   "text": "Trackers rebuild filings line by line. In this sample, six purchase lines appeared twice with nothing to tell them apart, including the Nvidia one.",
+   "scene": "orig"
+  },
+  {
+   "text": "Only the original report settles whether that was one trade or two. And a disclosure is just a disclosure. It doesn't show intent or wrongdoing.",
+   "scene": "orig"
+  },
+  {
+   "text": "ValuEdge's Congress and insider connector searches House, Senate and SEC Form four filings inside ChatGPT or Claude, with dates, ranges, owners and the original links. It's included on every plan, linked in the description.",
+   "scene": "end",
+   "chapter": "Try it yourself"
+  },
+  {
+   "text": "ValuEdge made this video and the tool. It's research, not advice, and nothing here says to buy or sell anything.",
+   "scene": "end"
+  }
+ ],
+ "description": "How to track Congress stock trades: search the STOCK Act filings (House Clerk and Senate eFD) or a tracker, then check five things: the delay, the amount range, the owner, the asset and the original filing. Real filings from December 2026.\n\nEvery number on screen comes from ValuEdge's Congress & Insider disclosure data (retrieved 12 Dec 2026), with dates.\n\nChapters\n{CHAPTERS}\n\nThe five steps\n1. Start with the official filings: under the STOCK Act (2012), members report trades over $1,000, including their spouse's and dependent children's, in a periodic transaction report due within 30 days of notice and no later than 45 days after the trade. House: disclosures-clerk.house.gov. Senate: efdsearch.senate.gov.\n2. Measure the delay: compare the transaction date with the filing date.\n3. Read the amount as a range: filings report value bands, not exact amounts.\n4. Check the owner (member, spouse, not stated) and the asset (not every line is a stock).\n5. Open the original filing: trackers can show a line twice; only the original report settles it.\n\nPrompts used\n\"Show the latest stock purchases disclosed by members of Congress, with trade and filing dates.\"\n\"When was the Nvidia purchase made, when was it filed, and how did the price move in between?\"\n\"What amounts were reported for those 31 purchases?\"\n\"Who owned each position, and what kind of asset was it?\"\n\"Link the original filing for the Nvidia purchase, and flag anything unclear.\"\n\nData shown (ValuEdge Congress & Insider connector, retrieved 12 Dec 2026; first page of the latest purchase disclosures, 20 House + 11 Senate lines filed 2–9 Dec 2026; coverage partial, filings 29 Nov – 11 Dec 2026):\nDays from trade to filing: 8–14 days: 4; 15–21: 3; 22–28: 13; 29–35: 10; over 35: 1. Median 27 days.\nNVDA: House filing 20037940 (Rep. Maria Elvira Salazar) reports a purchase on 10 Nov 2026, filed 8 Dec 2026, $1,001–$15,000; NVDA close $168.89 on 10 Nov and $129.86 on 8 Dec (−23.1%, split-adjusted). House filing 20037974 (Rep. John McGuire), filed the same day, reports a spouse sale of NVDA on 12 Nov 2026, $1,001–$15,000.\nAmount bands: $1,001–$15,000: 19; $15,001–$50,000: 1; $100,001–$250,000: 6; $250,001–$500,000: 4; $500,001–$1,000,000: 1.\nOwner: spouse 13, member 4, not stated 14. No ticker: 12 (6 municipal bonds, 1 Treasury bill, 4 structured notes, 1 non-public stock).\n6 House purchase lines appear twice with no distinct line identifiers (including the 10 Nov NVDA line); amendment status unknown.\nDisclosures don't show intent, wrongdoing or future returns.\n\nValuEdge's Congress & Insider connector searches House, Senate and SEC Form 4 filings inside ChatGPT and Claude; Insider & Congress disclosure search is listed on every plan. Plans and limits:\n{LINK}\n\nSources\nSTOCK Act (Stop Trading on Congressional Knowledge Act of 2012), Pub. L. 112-105: https://www.oge.gov/Web/OGE.nsf/Resources/Stop+Trading+on+Congressional+Knowledge+Act+of+2012+(STOCK+Act)\nPTR due dates, $1,000 threshold, spouse and dependent children (House Committee on Ethics, 30 Jan 2023): https://ethics.house.gov/wp-content/uploads/2023/01/FINAL-PTR-Due-Date-Pink-Sheet.pdf\nOriginal filings: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf and https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf\nDisclosure and price data: ValuEdge connectors (get_latest_congress_trades, get_congress_trades, get_historical_stock_prices), retrieved 11–12 Dec 2026.\n\nDisclosure: ValuEdge makes this video and the tools shown. Not financial advice. Nothing here is a recommendation to buy or sell any security.\n\n#CongressTrades #StockAct #StockMarket",
+ "facts": [
+  {
+   "claim": "STOCK Act = Stop Trading on Congressional Knowledge Act of 2012, Pub. L. 112-105.",
+   "sources": [
+    "https://www.oge.gov/Web/OGE.nsf/Resources/Stop+Trading+on+Congressional+Knowledge+Act+of+2012+(STOCK+Act) (WebSearch result title, 2026-12-12)",
+    "https://www.govinfo.gov/content/pkg/PLAW-112publ105/html/PLAW-112publ105.htm"
+   ],
+   "checked": "2026-12-12"
+  },
+  {
+   "claim": "A PTR must be filed by the earlier of 30 days from being made aware of the transaction or 45 days from the transaction; filers must disclose transactions over $1,000; covers purchases, sales or exchanges by the filer, the filer's spouse and dependent children; statute: STOCK Act, Pub. L. 112-105.",
+   "sources": [
+    "https://ethics.house.gov/wp-content/uploads/2023/01/FINAL-PTR-Due-Date-Pink-Sheet.pdf (House Committee on Ethics memo, 30 Jan 2023; WebFetch 2026-12-12, URL from WebSearch)"
+   ],
+   "checked": "2026-12-12"
+  },
+  {
+   "claim": "First page of latest Congress purchase disclosures: 20 House + 11 Senate lines, filing dates 2026-12-02..2026-12-09, each with originalFilingUrl (House Clerk PDF or Senate efdsearch); coverage partial, filing_coverage 2026-11-29..2026-12-11; House as_of 2026-12-11T07:00Z (next_cursor present), Senate as_of 2026-12-11T13:00Z.",
+   "sources": [
+    "ValuEdge Congress & Insider get_latest_congress_trades transaction_type=purchase limit=20, retrieved 2026-12-12T02:53:02.601Z; rows saved in seo/data/congress-purchases-2026-12-11.json"
+   ],
+   "checked": "2026-12-12"
+  },
+  {
+   "claim": "Trade-to-filing lag for the 31 lines: 8-14 d: 4; 15-21: 3; 22-28: 13; 29-35: 10; >35: 1 (157 d, non-public stock); median 27; 23 lines 22-35 days.",
+   "sources": [
+    "Computation in this run from seo/data/congress-purchases-2026-12-11.json"
+   ],
+   "checked": "2026-12-12"
+  },
+  {
+   "claim": "Amount bands: $1,001-15,000: 19; $15,001-50,000: 1; $100,001-250,000: 6; $250,001-500,000: 4; $500,001-1,000,000: 1. Owner: spouse 13, self 4, null 14. No ticker 12 (Municipal Security 6, Government Securities 1, Non-Public Stock 1, structured notes listed as Stock without symbol 4). 6 House lines flagged indistinguishable_house_lines (AAPL, MMM, AMZN, GEHC, PFE, NVDA 10 Nov); amendmentStatus unknown on all.",
+   "sources": [
+    "ValuEdge get_latest_congress_trades, retrieved 2026-12-12T02:53:02Z; computed from seo/data/congress-purchases-2026-12-11.json"
+   ],
+   "checked": "2026-12-12",
+   "note": "15000/1001 = 14.99 ('fifteen-fold')."
+  },
+  {
+   "claim": "NVDA congress disclosures (from 2026-09-01, coverage partial): House 20037940 Maria Elvira Salazar purchase tx 2026-11-10 filed 2026-12-08 $1,001-$15,000 (indistinguishable x2); same filing purchase tx 2026-11-30; House 20037974 John McGuire spouse sale tx 2026-11-12 filed 2026-12-08 $1,001-$15,000. Senate: coverage_limited, no results.",
+   "sources": [
+    "ValuEdge get_congress_trades NVDA, retrieved 2026-12-12T02:53:40.147Z"
+   ],
+   "checked": "2026-12-12"
+  },
+  {
+   "claim": "NVDA split-adjusted closes: 2026-11-10 $168.89; 2026-12-08 $129.86; change -23.11%; 28 calendar days.",
+   "sources": [
+    "ValuEdge get_historical_stock_prices NVDA 1Y retrieved 2026-12-11T02:58:50Z (seo/data/NVDA-macd-1Y-2026-12-10.json)",
+    "ValuEdge get_historical_stock_prices NVDA 1M retrieved 2026-12-12T02:54:21Z (12-08 close 129.86 confirmed)"
+   ],
+   "checked": "2026-12-12",
+   "note": "129.86/168.89-1 = -23.11%."
+  },
+  {
+   "claim": "ValuEdge pricing page lists 'Insider & Congress disclosure search (dedicated connector)' as Included on Free, Lite, Premium and Unlimited; Congress & Insider connector covers House, Senate and SEC Form 4.",
+   "sources": [
+    "https://valuedge.app/pricing (WebFetch 2026-12-12, URL from WebSearch; stored copy dated 2026-12-10 03:05 UTC)",
+    "ValuEdge Congress & Insider MCP server instructions and tool descriptions"
+   ],
+   "checked": "2026-12-12"
+  }
+ ],
+ "research": {
+  "date": "2026-12-12",
+  "demand_signals": [
+   "WebSearch SERP for 'how to track congress stock trades' (2026-12-12) is filled with pages built for this query: Yahoo 'Tracking Congressional Stock Trades', Pineify 'How to Track Congress Trades: STOCK Act Filings, Databases, and Real Examples', Finbold 'How to monitor Congress stock trades' and 'how to spot emerging sector trends by tracking congress stock trades', Unusual Whales 'Best Congressional Trading Trackers in 2026', Benzinga government trades, Quiver Quant, Peerlist 'how to track congressional stock trades by member or ticker', Arincen help, AltIndex, Apify tracker, chartinglens.",
+   "Earlier runs (2026-12-09, 12-10, 12-11) found the same strong SERP but deferred the topic because the Congress & Insider connector needed re-authentication; it works this run.",
+   "Google/YouTube autocomplete not attempted (suggestqueries needs an unanswerable permission prompt in these runs)."
+  ],
+  "volumes": "NOT AVAILABLE — Ahrefs keywords-explorer-overview returned 'Insufficient plan' (2026-12-12); vidIQ not loaded. No volume or difficulty figures are claimed.",
+  "serp_gap": "Pineify and Finbold (read 2026-12-12) explain where filings live and the 45-day rule but show no real dated filings and measure no transaction-to-filing delay with data; neither covers spouse/unstated owners, non-stock lines (municipal bonds, T-bills, structured notes) or duplicate lines with a real example.",
+  "competitor_urls": [
+   "https://pineify.app/congress-trades/guides/how-to-track-congress-trades",
+   "https://finbold.com/guide/how-to-monitor-congress-stock-trades/",
+   "https://unusualwhales.com/guides/best-congressional-trading-trackers",
+   "https://news.yahoo.com/tracking-congressional-stock-trades-congress-163058492.html",
+   "https://benzinga.com/gov-trades"
+  ],
+  "candidates_scored": [
+   "how to track congress stock trades — strong dedicated SERP, connector data available today, clear gap (no dated filings or measured delay in top guides), no library overlap (chosen)",
+   "how to find support and resistance levels — dedicated SERP; TA cluster already had two videos this week (RSI, MACD); later",
+   "how to calculate intrinsic value — strong SERP but close to the 12-08 valuation video; later with a DCF walk-through",
+   "ai stock screener — fits product; no autocomplete evidence this run; later"
+  ],
+  "cannibalization": "No library entry covers Congress or insider disclosures. Shorts last 15: Texas Gulf Sulphur (1960s insider trading court case) is a historical story, different intent and no overlap with STOCK Act filings."
+ },
+ "destination_check": "https://valuedge.app/features/whale-tracker ('Congress Stock Tracker' page, from WebSearch) returned only head metadata via WebFetch (client-rendered, no body), so per SEO.md it is not used; https://valuedge.app/pricing verified human-readable (H1 'Compare ValuEdge plans', row 'Insider & Congress disclosure search (dedicated connector)' Included on all plans)."
+}

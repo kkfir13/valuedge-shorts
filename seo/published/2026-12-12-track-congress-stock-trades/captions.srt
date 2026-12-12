@@ -1,0 +1,376 @@
+1
+00:00:01,150 --> 00:00:03,449
+A House filing reported an Nvidia
+
+2
+00:00:03,309 --> 00:00:05,545
+purchase made on November tenth.
+
+3
+00:00:05,405 --> 00:00:06,879
+The public saw it on
+
+4
+00:00:06,739 --> 00:00:09,081
+December eighth. By then,
+
+5
+00:00:08,941 --> 00:00:11,370
+the price was down twenty-three percent.
+
+6
+00:00:11,230 --> 00:00:13,812
+Here's how to track Congress stock trades.
+
+7
+00:00:14,052 --> 00:00:15,202
+The short answer:
+
+8
+00:00:15,062 --> 00:00:17,449
+members of Congress must disclose their
+
+9
+00:00:17,309 --> 00:00:19,021
+trades under the STOCK Act,
+
+10
+00:00:18,881 --> 00:00:20,986
+in reports you can search for free
+
+11
+00:00:20,846 --> 00:00:22,936
+on the House and Senate websites.
+
+12
+00:00:23,176 --> 00:00:26,494
+A tracker simply collects those filings. Either way,
+
+13
+00:00:26,354 --> 00:00:29,313
+check five things before you trust a headline:
+
+14
+00:00:29,173 --> 00:00:31,052
+the delay, the amount range,
+
+15
+00:00:30,912 --> 00:00:32,372
+the owner, the asset,
+
+16
+00:00:32,232 --> 00:00:34,833
+and the original filing. Step one.
+
+17
+00:00:34,693 --> 00:00:36,663
+Start with the official filings.
+
+18
+00:00:36,903 --> 00:00:39,228
+Under the STOCK Act of twenty twelve,
+
+19
+00:00:39,088 --> 00:00:42,045
+members report trades over one thousand dollars,
+
+20
+00:00:41,905 --> 00:00:45,018
+including their spouse's and dependent children's.
+
+21
+00:00:45,258 --> 00:00:47,286
+Each report is due within thirty
+
+22
+00:00:47,146 --> 00:00:49,117
+days of learning about a trade,
+
+23
+00:00:48,977 --> 00:00:51,675
+and no later than forty-five days after it.
+
+24
+00:00:51,915 --> 00:00:54,667
+House reports are on the Clerk's disclosure site,
+
+25
+00:00:54,527 --> 00:00:57,215
+and Senate reports on the Senate's search site.
+
+26
+00:00:57,455 --> 00:01:00,305
+Or ask a tracker for the latest purchases.
+
+27
+00:01:00,165 --> 00:01:02,574
+The first page returned thirty-one,
+
+28
+00:01:02,434 --> 00:01:05,158
+filed between December second and ninth,
+
+29
+00:01:05,018 --> 00:01:07,466
+each linked to the original report.
+
+30
+00:01:07,706 --> 00:01:09,913
+It also says its coverage is partial.
+
+31
+00:01:09,773 --> 00:01:11,272
+A good tracker tells you
+
+32
+00:01:11,132 --> 00:01:12,563
+what it doesn't cover.
+
+33
+00:01:12,803 --> 00:01:14,684
+Step two. Measure the delay.
+
+34
+00:01:14,924 --> 00:01:16,520
+Every line has two dates:
+
+35
+00:01:16,380 --> 00:01:17,921
+when the trade happened,
+
+36
+00:01:17,781 --> 00:01:19,209
+and when it was filed.
+
+37
+00:01:19,069 --> 00:01:21,882
+Here's the gap for those thirty-one purchases.
+
+38
+00:01:22,122 --> 00:01:26,021
+Twenty-three took between twenty-two and thirty-five days.
+
+39
+00:01:25,881 --> 00:01:27,869
+The median was twenty-seven.
+
+40
+00:01:27,729 --> 00:01:29,716
+So treat a disclosure as old
+
+41
+00:01:29,576 --> 00:01:31,309
+news about a past trade,
+
+42
+00:01:31,169 --> 00:01:32,560
+not a live signal.
+
+43
+00:01:32,800 --> 00:01:36,292
+Take the Nvidia purchase. Trade date, November tenth,
+
+44
+00:01:36,152 --> 00:01:37,658
+with a close near one
+
+45
+00:01:37,518 --> 00:01:39,644
+hundred and sixty-nine dollars.
+
+46
+00:01:39,504 --> 00:01:41,072
+Filed December eighth,
+
+47
+00:01:40,932 --> 00:01:42,912
+near one hundred and thirty.
+
+48
+00:01:43,152 --> 00:01:45,283
+Anyone reading it on the filing
+
+49
+00:01:45,143 --> 00:01:47,335
+date saw a very different price.
+
+50
+00:01:47,195 --> 00:01:48,455
+And the same day,
+
+51
+00:01:48,315 --> 00:01:51,939
+another member's filing showed a spouse selling Nvidia.
+
+52
+00:01:51,799 --> 00:01:54,766
+One filing is not a signal. Step three.
+
+53
+00:01:54,626 --> 00:01:56,320
+Read the amount as a range,
+
+54
+00:01:56,180 --> 00:01:57,137
+not a number.
+
+55
+00:01:57,377 --> 00:01:59,298
+Filings report value bands.
+
+56
+00:01:59,158 --> 00:02:01,651
+Nineteen of the thirty-one purchases
+
+57
+00:02:01,511 --> 00:02:03,241
+were in the lowest band,
+
+58
+00:02:03,101 --> 00:02:06,460
+one thousand and one to fifteen thousand dollars.
+
+59
+00:02:06,700 --> 00:02:08,025
+One band can hide a
+
+60
+00:02:07,885 --> 00:02:09,980
+fifteen-fold difference in size,
+
+61
+00:02:09,840 --> 00:02:11,283
+so never add bands up
+
+62
+00:02:11,143 --> 00:02:12,686
+as if they were exact.
+
+63
+00:02:12,926 --> 00:02:14,591
+Step four. Check who owned it,
+
+64
+00:02:14,451 --> 00:02:15,467
+and what it was.
+
+65
+00:02:15,707 --> 00:02:18,354
+Thirteen of these purchases were by a spouse,
+
+66
+00:02:18,214 --> 00:02:19,444
+four by the member,
+
+67
+00:02:19,304 --> 00:02:21,446
+and fourteen didn't state an owner.
+
+68
+00:02:21,686 --> 00:02:23,343
+And twelve had no ticker
+
+69
+00:02:23,203 --> 00:02:24,860
+at all: municipal bonds,
+
+70
+00:02:24,720 --> 00:02:25,891
+a Treasury bill,
+
+71
+00:02:25,751 --> 00:02:28,682
+structured notes and a private company stake.
+
+72
+00:02:28,542 --> 00:02:31,332
+Not every Congress trade is a stock trade.
+
+73
+00:02:31,572 --> 00:02:34,075
+Step five. Open the original filing.
+
+74
+00:02:34,315 --> 00:02:36,916
+Trackers rebuild filings line by line.
+
+75
+00:02:36,776 --> 00:02:37,925
+In this sample,
+
+76
+00:02:37,785 --> 00:02:40,386
+six purchase lines appeared twice with
+
+77
+00:02:40,246 --> 00:02:42,153
+nothing to tell them apart,
+
+78
+00:02:42,013 --> 00:02:43,833
+including the Nvidia one.
+
+79
+00:02:44,073 --> 00:02:46,709
+Only the original report settles whether
+
+80
+00:02:46,569 --> 00:02:48,353
+that was one trade or two.
+
+81
+00:02:48,213 --> 00:02:50,727
+And a disclosure is just a disclosure.
+
+82
+00:02:50,587 --> 00:02:53,080
+It doesn't show intent or wrongdoing.
+
+83
+00:02:53,320 --> 00:02:57,510
+ValuEdge's Congress and insider connector searches House,
+
+84
+00:02:57,370 --> 00:02:59,256
+Senate and SEC Form four
+
+85
+00:02:59,116 --> 00:03:01,630
+filings inside ChatGPT or Claude,
+
+86
+00:03:01,490 --> 00:03:03,027
+with dates, ranges,
+
+87
+00:03:02,887 --> 00:03:05,191
+owners and the original links.
+
+88
+00:03:05,051 --> 00:03:07,216
+It's included on every plan,
+
+89
+00:03:07,076 --> 00:03:09,142
+linked in the description.
+
+90
+00:03:09,382 --> 00:03:11,322
+ValuEdge made this video and
+
+91
+00:03:11,182 --> 00:03:12,873
+the tool. It's research,
+
+92
+00:03:12,733 --> 00:03:13,618
+not advice,
+
+93
+00:03:13,478 --> 00:03:15,169
+and nothing here says to
+
+94
+00:03:15,029 --> 00:03:16,575
+buy or sell anything.
+

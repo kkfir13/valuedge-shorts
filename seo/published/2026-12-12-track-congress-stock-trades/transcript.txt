@@ -1,0 +1,51 @@
+A House filing reported an Nvidia purchase made on November tenth. The public saw it on December eighth.
+
+By then, the price was down twenty-three percent. Here's how to track Congress stock trades.
+
+The short answer: members of Congress must disclose their trades under the STOCK Act, in reports you can search for free on the House and Senate websites.
+
+A tracker simply collects those filings. Either way, check five things before you trust a headline: the delay, the amount range, the owner, the asset, and the original filing.
+
+Step one. Start with the official filings.
+
+Under the STOCK Act of twenty twelve, members report trades over one thousand dollars, including their spouse's and dependent children's.
+
+Each report is due within thirty days of learning about a trade, and no later than forty-five days after it.
+
+House reports are on the Clerk's disclosure site, and Senate reports on the Senate's search site.
+
+Or ask a tracker for the latest purchases. The first page returned thirty-one, filed between December second and ninth, each linked to the original report.
+
+It also says its coverage is partial. A good tracker tells you what it doesn't cover.
+
+Step two. Measure the delay.
+
+Every line has two dates: when the trade happened, and when it was filed. Here's the gap for those thirty-one purchases.
+
+Twenty-three took between twenty-two and thirty-five days. The median was twenty-seven. So treat a disclosure as old news about a past trade, not a live signal.
+
+Take the Nvidia purchase. Trade date, November tenth, with a close near one hundred and sixty-nine dollars. Filed December eighth, near one hundred and thirty.
+
+Anyone reading it on the filing date saw a very different price. And the same day, another member's filing showed a spouse selling Nvidia. One filing is not a signal.
+
+Step three. Read the amount as a range, not a number.
+
+Filings report value bands. Nineteen of the thirty-one purchases were in the lowest band, one thousand and one to fifteen thousand dollars.
+
+One band can hide a fifteen-fold difference in size, so never add bands up as if they were exact.
+
+Step four. Check who owned it, and what it was.
+
+Thirteen of these purchases were by a spouse, four by the member, and fourteen didn't state an owner.
+
+And twelve had no ticker at all: municipal bonds, a Treasury bill, structured notes and a private company stake. Not every Congress trade is a stock trade.
+
+Step five. Open the original filing.
+
+Trackers rebuild filings line by line. In this sample, six purchase lines appeared twice with nothing to tell them apart, including the Nvidia one.
+
+Only the original report settles whether that was one trade or two. And a disclosure is just a disclosure. It doesn't show intent or wrongdoing.
+
+ValuEdge's Congress and insider connector searches House, Senate and SEC Form four filings inside ChatGPT or Claude, with dates, ranges, owners and the original links. It's included on every plan, linked in the description.
+
+ValuEdge made this video and the tool. It's research, not advice, and nothing here says to buy or sell anything.

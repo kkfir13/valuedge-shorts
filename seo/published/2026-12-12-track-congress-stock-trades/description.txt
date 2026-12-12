@@ -1,0 +1,47 @@
+How to track Congress stock trades: search the STOCK Act filings (House Clerk and Senate eFD) or a tracker, then check five things: the delay, the amount range, the owner, the asset and the original filing. Real filings from December 2026.
+
+Every number on screen comes from ValuEdge's Congress & Insider disclosure data (retrieved 12 Dec 2026), with dates.
+
+Chapters
+0:00 The short answer
+0:34 Step 1: Start with the official filings
+1:12 Step 2: Measure the delay
+1:53 Step 3: Read the amount as a range
+2:12 Step 4: Check the owner and the asset
+2:31 Step 5: Open the original filing
+2:53 Try it yourself
+
+The five steps
+1. Start with the official filings: under the STOCK Act (2012), members report trades over $1,000, including their spouse's and dependent children's, in a periodic transaction report due within 30 days of notice and no later than 45 days after the trade. House: disclosures-clerk.house.gov. Senate: efdsearch.senate.gov.
+2. Measure the delay: compare the transaction date with the filing date.
+3. Read the amount as a range: filings report value bands, not exact amounts.
+4. Check the owner (member, spouse, not stated) and the asset (not every line is a stock).
+5. Open the original filing: trackers can show a line twice; only the original report settles it.
+
+Prompts used
+"Show the latest stock purchases disclosed by members of Congress, with trade and filing dates."
+"When was the Nvidia purchase made, when was it filed, and how did the price move in between?"
+"What amounts were reported for those 31 purchases?"
+"Who owned each position, and what kind of asset was it?"
+"Link the original filing for the Nvidia purchase, and flag anything unclear."
+
+Data shown (ValuEdge Congress & Insider connector, retrieved 12 Dec 2026; first page of the latest purchase disclosures, 20 House + 11 Senate lines filed 2–9 Dec 2026; coverage partial, filings 29 Nov – 11 Dec 2026):
+Days from trade to filing: 8–14 days: 4; 15–21: 3; 22–28: 13; 29–35: 10; over 35: 1. Median 27 days.
+NVDA: House filing 20037940 (Rep. Maria Elvira Salazar) reports a purchase on 10 Nov 2026, filed 8 Dec 2026, $1,001–$15,000; NVDA close $168.89 on 10 Nov and $129.86 on 8 Dec (−23.1%, split-adjusted). House filing 20037974 (Rep. John McGuire), filed the same day, reports a spouse sale of NVDA on 12 Nov 2026, $1,001–$15,000.
+Amount bands: $1,001–$15,000: 19; $15,001–$50,000: 1; $100,001–$250,000: 6; $250,001–$500,000: 4; $500,001–$1,000,000: 1.
+Owner: spouse 13, member 4, not stated 14. No ticker: 12 (6 municipal bonds, 1 Treasury bill, 4 structured notes, 1 non-public stock).
+6 House purchase lines appear twice with no distinct line identifiers (including the 10 Nov NVDA line); amendment status unknown.
+Disclosures don't show intent, wrongdoing or future returns.
+
+ValuEdge's Congress & Insider connector searches House, Senate and SEC Form 4 filings inside ChatGPT and Claude; Insider & Congress disclosure search is listed on every plan. Plans and limits:
+https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-12-track-congress-stock-trades
+
+Sources
+STOCK Act (Stop Trading on Congressional Knowledge Act of 2012), Pub. L. 112-105: https://www.oge.gov/Web/OGE.nsf/Resources/Stop+Trading+on+Congressional+Knowledge+Act+of+2012+(STOCK+Act)
+PTR due dates, $1,000 threshold, spouse and dependent children (House Committee on Ethics, 30 Jan 2023): https://ethics.house.gov/wp-content/uploads/2023/01/FINAL-PTR-Due-Date-Pink-Sheet.pdf
+Original filings: https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf and https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf
+Disclosure and price data: ValuEdge connectors (get_latest_congress_trades, get_congress_trades, get_historical_stock_prices), retrieved 11–12 Dec 2026.
+
+Disclosure: ValuEdge makes this video and the tools shown. Not financial advice. Nothing here is a recommendation to buy or sell any security.
+
+#CongressTrades #StockAct #StockMarket

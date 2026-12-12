@@ -15,8 +15,8 @@
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 7.42,
-   "updated": "2026-12-11T11:36Z (Buffer metricsUpdatedAt, read 2026-12-11 18:25Z)"
+   "avg_watch_s": 6.96,
+   "updated": "2026-12-12T10:37Z (Buffer metricsUpdatedAt, read 2026-12-12 18:27Z)"
   }
  },
  {
@@ -79,7 +79,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 4.88,
-   "updated": "2026-12-11T11:36Z (Buffer metricsUpdatedAt, read 2026-12-11 18:25Z)"
+   "updated": "2026-12-12T10:37Z (Buffer metricsUpdatedAt, read 2026-12-12 18:27Z)"
   }
  },
  {
@@ -143,7 +143,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 6.26,
-   "updated": "2026-12-11T11:36Z (Buffer metricsUpdatedAt, read 2026-12-11 18:25Z)"
+   "updated": "2026-12-12T10:37Z (Buffer metricsUpdatedAt, read 2026-12-12 18:27Z)"
   }
  },
  {
@@ -227,7 +227,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 8.8,
-   "updated": "2026-12-11T11:36Z (Buffer metricsUpdatedAt, read 2026-12-11 18:25Z)"
+   "updated": "2026-12-12T10:37Z (Buffer metricsUpdatedAt, read 2026-12-12 18:27Z)"
   }
  },
  {
@@ -289,13 +289,13 @@
   "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:34Z",
   "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-06/2026-12-06-nyseseat/slide-01.jpg",
   "stats": {
-   "views": 133,
+   "views": 134,
    "reach": 112,
    "reactions": 1,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 3.6,
-   "updated": "2026-12-11T11:36Z (Buffer metricsUpdatedAt, read 2026-12-11 18:25Z)"
+   "avg_watch_s": 3.58,
+   "updated": "2026-12-12T10:37Z (Buffer metricsUpdatedAt, read 2026-12-12 18:27Z)"
   }
  },
  {
@@ -361,7 +361,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 3.04,
-   "updated": "2026-12-11T11:36Z (Buffer metricsUpdatedAt, read 2026-12-11 18:25Z)"
+   "updated": "2026-12-12T10:37Z (Buffer metricsUpdatedAt, read 2026-12-12 18:27Z)"
   }
  },
  {
@@ -427,12 +427,12 @@
   "set": "1939 study at night (library room, desk, globe, phone, coin stack); one young investor",
   "stats": {
    "views": 143,
-   "reach": 129,
+   "reach": 131,
    "reactions": 3,
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 4.85,
-   "updated": "2026-12-11T11:36Z (Buffer metricsUpdatedAt, read 2026-12-11 18:25Z)"
+   "updated": "2026-12-12T10:37Z (Buffer metricsUpdatedAt, read 2026-12-12 18:27Z)"
   }
  },
  {
@@ -546,12 +546,12 @@
   "status": "published (shareNow); Buffer status 'sending', 7 images, no error at 18:38Z",
   "stats": {
    "views": 114,
-   "reach": 79,
+   "reach": 114,
    "reactions": 0,
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 38.22,
-   "updated": "2026-12-11T11:36Z (Buffer metricsUpdatedAt, read 2026-12-11 18:25Z)"
+   "updated": "2026-12-12T10:37Z (Buffer metricsUpdatedAt, read 2026-12-12 18:27Z)"
   }
  },
  {
@@ -632,7 +632,15 @@
   ],
   "buffer_post_id": "6b1af092469d3ea2d4f2eeee",
   "status": "published (shareNow); Buffer status 'sending', 7 images, no error at 18:34Z",
-  "stats": null
+  "stats": {
+   "views": 113,
+   "reach": 110,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_s": 12.53,
+   "updated": "2026-12-12T10:37Z (Buffer metricsUpdatedAt, read 2026-12-12 18:27Z)"
+  }
  },
  {
   "date": "2026-12-11",
@@ -710,5 +718,80 @@
   "status": "published (shareNow); Buffer status 'sent' at 2026-12-11T18:36:10Z, 7 images, TikTok link https://tiktok.com/@valuedge.app/video/7718116602994035974",
   "set": "snowy victorian street at night, quote board on a stand, decorated pine; character ivy (red coat, green beanie)",
   "stats_read_today": "2-14 day slideshows: top 3 by views lumpsum 157 (myth vs data), bestdays 156 (myth vs data), templeton 143 (step story); bottom 3 zerostocks 114 (ranked list, but 38.2s avg watch), dow12 121 (then vs now), nyseseat 133 (then vs now). Likes cluster on step stories (janitor 5, templeton 3). Read 2026-12-11 18:25Z, Buffer metricsUpdatedAt 2026-12-11T11:36Z."
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "2026-12-12-brkdips",
+  "title": "Berkshire Hathaway's 4 big crashes (-59%, -37%, -49%, -51%) and what $1,000 became anyway",
+  "format": "be honest",
+  "hook": "be honest: could\nyou hold through\n4 crashes\nup to -59%?",
+  "slides": [
+   "be honest: could\nyou hold through\n4 crashes\nup to -59%?",
+   "1973-75: -59%.\n$93 a share\nfell to $38",
+   "october 1987:\n-37% in 25 days",
+   "1998-2000: -49%.\nit hit bottom\nthe day the\nnasdaq peaked",
+   "2008-09: -51%.\n$147,000 a share\nfell to $72,400",
+   "the stock:\nberkshire hathaway.\n$1,000 in 1964:\n$61 million by 2025",
+   "be honest:\nwhich drop would\nhave made you sell?"
+  ],
+  "caption": "Berkshire Hathaway's 4 major stock drops, as listed in its own 2017 letter: -59% (1973-75), -37% (October 1987), -49% (1998-2000) and -51% (2008-09). The 1998-2000 drop hit bottom on March 10, 2000, the day the Nasdaq peaked. Over the whole stretch, Berkshire's market value per share still rose 6,099,294% from 1964 to 2025, about 19.7% a year (1965-2025): $1,000 would have become about $61 million.\nDrops and prices per Class A share from Berkshire's 2017 shareholder letter; long-term gain from the table in its 2025 letter (market value per share, year-end 1964 to year-end 2025, before taxes). History, not a forecast or a recommendation.\nBe honest: which drop would have made you sell?\n\n#berkshirehathaway #longterminvesting #stockmarkethistory\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "tiktok_title": "Berkshire Hathaway's 4 major crashes: -59%, -37%, -49%, -51%",
+  "facts": [
+   {
+    "claim": "Berkshire's four major price dips: March 1973-January 1975 high 93, low 38 (-59.1%); 10/2/87-10/27/87 4,250 to 2,675 (-37.1%); 6/1998-3/10/2000 80,900 to 41,300 (-48.9%); 9/19/08-3/5/09 147,000 to 72,400 (-50.7%)",
+    "sources": [
+     "https://www.midgardfinance.com/buffett/letters/2017/ (full text of Berkshire's 2017 shareholder letter: 'Here are the gory details:' Period High Low Percentage Decrease: March 1973-January 1975 93 38 (59.1%); 10/2/87-10/27/87 4,250 2,675 (37.1%); 6/19/98-3/10/2000 80,900 41,300 (48.9%); 9/19/08-3/5/09 147,000 72,400 (50.7%))",
+     "https://www.gurufocus.com/news/647008/the-berkshire-hathaway-2017-shareholder-letter-a-quadruple-aaaa-equity-bond-rating (same table: 93/38 59.1%; 4,250/2,675 37.1%; 80,900/41,300 to Mar 10, 2000, 48.9%; 147,000/72,400 to Mar 5, 2009, 50.7%)",
+     "https://www.fool.com/retirement/2018/03/18/buffett-to-berkshire-shareholders-be-prepared-to-l.aspx (Motley Fool, citing the 2017 letter: 59.1%, Oct. 2-27 1987 37.1%, June 1998-March 2000 48.9%, Sept. 2008-March 2009 50.7%)",
+     "https://uk.finance.yahoo.com/news/buffett-berkshire-shareholders-prepared-lose-133100821.html (same four periods and percentages)",
+     "https://businessinsider.in/warren-buffett-lays-out-the-gory-details-of-the-4-times-berkshires-stock-suffered-huge-drops-and-his-advice-for-surviving-a-market-downturn/amp_articleshow/63058891.cms (Business Insider: the four drops and percentages)"
+    ]
+   },
+   {
+    "claim": "October 1987 drop took 25 days (Oct 2 to Oct 27, 1987)",
+    "sources": [
+     "midgardfinance 2017 letter text: '10/2/87-10/27/87'",
+     "Motley Fool 2018: 'Oct. 2-27, 1987'",
+     "arithmetic: 27 - 2 = 25 calendar days"
+    ]
+   },
+   {
+    "claim": "The 1998-2000 low (March 10, 2000) was the day of the Nasdaq Composite's record close (5,048.62, March 10, 2000)",
+    "sources": [
+     "Berkshire 2017 letter (midgardfinance) and gurufocus: low dated 3/10/2000",
+     "https://fortune.com/2015/04/23/nasdaq-supasses-internet-bubble-peak-to-set-new-record/ (Fortune: 'The index's last record close of 5,048.62 was hit on March 10, 2000')",
+     "https://moneyweek.com/430172/10-march-2000-the-dotcom-bubble-peaks (MoneyWeek: on 10 March 2000 the Nasdaq Composite reached 5,132.52 intraday, ending the day at 5,048.62)"
+    ]
+   },
+   {
+    "claim": "Berkshire market value per share: overall gain 6,099,294% 1964-2025, compounded 19.7% a year 1965-2025 (S&P 500 with dividends: 46,061%, 10.5%)",
+    "sources": [
+     "https://pdf.dfcfw.com/pdf/H2_AN202602281820143568_1.pdf (Berkshire Hathaway 2025 Annual Report, letter dated Feb 28 2026, performance table: Compounded Annual Gain 1965-2025 19.7% vs 10.5%; Overall Gain 1964-2025 6,099,294% vs 46,061%)",
+     "https://www.mitrade.com/insights/news/live-news/article-8-2293512-20261203 (Motley Fool via Mitrade, Dec 2026: market value per share compounded at 19.7% a year 1965-2025; overall gain 1964-2025 6,099,294% vs 46,061%)",
+     "https://fourweekmba.com/ai-1000-in-buffetts-berkshire-in-1964-is-now-worth-69-5m/ (overall gain of 6,099,294% and 19.7% a year 1965-2025, from the 2025 letter's table)"
+    ]
+   },
+   {
+    "claim": "$1,000 at year-end 1964 = about $61 million at year-end 2025",
+    "sources": [
+     "arithmetic from the confirmed 6,099,294% gain: 1,000 x (1 + 60,992.94) = $60,993,940, i.e. about $61 million (market value per share, before taxes)"
+    ]
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-12/2026-12-12-brkdips/slide-01.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-12/2026-12-12-brkdips/slide-02.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-12/2026-12-12-brkdips/slide-03.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-12/2026-12-12-brkdips/slide-04.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-12/2026-12-12-brkdips/slide-05.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-12/2026-12-12-brkdips/slide-06.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-12/2026-12-12-brkdips/slide-07.jpg"
+  ],
+  "set": "open meadow on a hill: big old oak, wooden bench, quote board on a stand; one investor (green jacket) ageing 1973-2025; weather per crash (storm, danger red, cold, storm, golden)",
+  "status": "published (shareNow); Buffer status 'sending', 7 images, no error at 18:30Z",
+  "buffer_post_id": "6b1d928cbc9ba00e327fca62",
+  "published_at": "2026-12-12T18:29:32Z",
+  "stats": null,
+  "stats_read_note": "2026-12-12 run: slideshows 2-14 days old all 113-157 views, 0 comments; top 3 by views lumpsum 157 & bestdays 156 (both myth vs. data, hook about the viewer's own behaviour) and templeton 143 (step story); bottom 3 groner 113, zerostocks 114 (ranked list), dow12 121 (then vs. now). Step stories get the most likes (janitor 5, templeton 3)."
  }
 ]

@@ -1,0 +1,135 @@
+{
+ "slug": "2026-12-12-0144",
+ "title": "Fifty Cartons, One Truck",
+ "film": true,
+ "seed": 1244,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~800 + 300 margin needed; resets 2026-12-17)",
+ "illustrative": "The investor, the commissioners' faces, Abraham van Ketwich's appearance, the egg truck analogy, the ships, the metaphor stage and every sign and set design are invented illustrations. The fund's 1774 founding in Amsterdam by the broker Abraham van Ketwich, its name, 2,000 shares of 500 guilders, the 4 percent target dividend, about fifty bonds per class from foreign governments and banks (Austria, Denmark, Russia) and plantation loans in the West Indies, the damage from the Fourth Anglo-Dutch War of 1780 to colonial loan payments and shipping, the dividend cut, the 1811 low at 25 percent of the 500-guilder value and the 1824 liquidation at 561 guilders a share are documented.",
+ "beats": [
+  {
+   "text": "The first mutual fund ever was built so one bad loan couldn't sink you."
+  },
+  {
+   "text": "Amsterdam, seventeen seventy-four. Broker Abraham van Ketwich calls it Unity Makes Strength."
+  },
+  {
+   "text": "Your money's spread over fifty bonds, from Russia to the West Indies."
+  },
+  {
+   "text": "It's so spread out, even the risk needs a map."
+  },
+  {
+   "text": "Then, in seventeen eighty, war breaks out with England."
+  },
+  {
+   "text": "And your fifty bonds fall together, like they'd rehearsed."
+  },
+  {
+   "text": "The dividend's cut. The price sinks."
+  },
+  {
+   "text": "So how do fifty bonds go down at once?"
+  },
+  {
+   "text": "You see, it's like fifty eggs in fifty cartons, all loaded on one truck."
+  },
+  {
+   "text": "Most were plantation loans, paid by ship across the sea the war just blocked."
+  },
+  {
+   "text": "Fifty cartons. One truck."
+  },
+  {
+   "text": "By eighteen eleven, your five hundred guilder share trades at a quarter.",
+   "twist": true
+  },
+  {
+   "text": "In eighteen twenty-four, it closes and pays five hundred sixty-one. The truck was late. It still arrived.",
+   "finale": true
+  },
+  {
+   "text": "Follow for tomorrow's true market story.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The first mutual fund, Eendragt Maakt Magt ('unity makes/creates strength'), was founded in Amsterdam in 1774 by the broker and merchant Abraham van Ketwich.",
+   "sources": [
+    "https://cdn.ymaws.com/iifa.ca/resource/collection/27E06D84-DD7C-4532-955A-721C3533146F/The_Origins_of_Mutual_Funds.pdf",
+    "https://beursgeschiedenis.nl/en/all-moments/the-first-mutual-fund/",
+    "https://www.dufas.nl/nieuws/250-jaar-beleggingsfondsen/",
+    "https://fhmagazine.org/financial-history-141-spring-2022/0057643001652783691?page=32",
+    "https://www.robeco.com/files/docm/docu-summer-read-a-concise-financial-history-of-europe.pdf",
+    "https://rankiapro.com/en/insights/first-investment-fund-history/"
+   ]
+  },
+  {
+   "claim": "It issued 2,000 shares (20 classes of 100 certificates) with a nominal value of 500 guilders each.",
+   "sources": [
+    "https://cdn.ymaws.com/iifa.ca/resource/collection/27E06D84-DD7C-4532-955A-721C3533146F/The_Origins_of_Mutual_Funds.pdf",
+    "https://fhmagazine.org/financial-history-141-spring-2022/0057643001652783691?page=32",
+    "https://beursgeschiedenis.nl/en/all-moments/the-first-mutual-fund/",
+    "https://rankiapro.com/en/insights/first-investment-fund-history/",
+    "https://www.robeco.com/files/docm/docu-summer-read-a-concise-financial-history-of-europe.pdf"
+   ]
+  },
+  {
+   "claim": "Each class held about fifty bonds; the portfolio held foreign government and bank bonds (Austria, Denmark, Russia, among others) and plantation loans in the West Indies; mostly plantation loans.",
+   "sources": [
+    "https://cdn.ymaws.com/iifa.ca/resource/collection/27E06D84-DD7C-4532-955A-721C3533146F/The_Origins_of_Mutual_Funds.pdf",
+    "https://rankiapro.com/en/insights/first-investment-fund-history/",
+    "https://www.dufas.nl/nieuws/250-jaar-beleggingsfondsen/",
+    "https://www.robeco.com/files/docm/docu-summer-read-a-concise-financial-history-of-europe.pdf",
+    "https://www.nber.org/chapters/c12795.pdf"
+   ]
+  },
+  {
+   "claim": "It promised a 4 percent dividend.",
+   "sources": [
+    "https://cdn.ymaws.com/iifa.ca/resource/collection/27E06D84-DD7C-4532-955A-721C3533146F/The_Origins_of_Mutual_Funds.pdf",
+    "https://fhmagazine.org/financial-history-141-spring-2022/0057643001652783691?page=32",
+    "https://rankiapro.com/en/insights/first-investment-fund-history/"
+   ]
+  },
+  {
+   "claim": "The Fourth Anglo-Dutch War (1780) disrupted shipping and led to non-payment of colonial loans, reducing income; the dividend was cut.",
+   "sources": [
+    "https://cdn.ymaws.com/iifa.ca/resource/collection/27E06D84-DD7C-4532-955A-721C3533146F/The_Origins_of_Mutual_Funds.pdf",
+    "https://rankiapro.com/en/insights/first-investment-fund-history/",
+    "https://www.robeco.com/files/docm/docu-summer-read-a-concise-financial-history-of-europe.pdf",
+    "https://beursgeschiedenis.nl/en/all-moments/the-first-mutual-fund/",
+    "https://www.dufas.nl/nieuws/250-jaar-beleggingsfondsen/"
+   ]
+  },
+  {
+   "claim": "In 1811 the share price hit a low of 25 percent of the 500-guilder nominal value.",
+   "sources": [
+    "https://cdn.ymaws.com/iifa.ca/resource/collection/27E06D84-DD7C-4532-955A-721C3533146F/The_Origins_of_Mutual_Funds.pdf",
+    "https://www.robeco.com/files/docm/docu-summer-read-a-concise-financial-history-of-europe.pdf"
+   ]
+  },
+  {
+   "claim": "The fund was liquidated in 1824 with a liquidating payment of 561 guilders per share to the remaining participants.",
+   "sources": [
+    "https://cdn.ymaws.com/iifa.ca/resource/collection/27E06D84-DD7C-4532-955A-721C3533146F/The_Origins_of_Mutual_Funds.pdf",
+    "https://www.robeco.com/files/docm/docu-summer-read-a-concise-financial-history-of-europe.pdf",
+    "https://beursgeschiedenis.nl/en/all-moments/the-first-mutual-fund/",
+    "https://www.dufas.nl/nieuws/250-jaar-beleggingsfondsen/"
+   ]
+  }
+ ],
+ "caption": "1774, Amsterdam: the world's first mutual fund spread your money over fifty bonds so no single loan could sink you.\nThen one war with England hit most of them at once. By 1811 a 500-guilder share was worth a quarter of that. In 1824 it paid 561.\n\n#mutualfunds #diversification #stockmarkethistory #investing #longterminvesting #valueinvesting\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1774: The First Mutual Fund Held 50 Bonds. One War Hit Them All. 1824 Paid 561",
+ "sources": [
+  "https://cdn.ymaws.com/iifa.ca/resource/collection/27E06D84-DD7C-4532-955A-721C3533146F/The_Origins_of_Mutual_Funds.pdf",
+  "https://www.robeco.com/files/docm/docu-summer-read-a-concise-financial-history-of-europe.pdf",
+  "https://beursgeschiedenis.nl/en/all-moments/the-first-mutual-fund/",
+  "https://www.dufas.nl/nieuws/250-jaar-beleggingsfondsen/",
+  "https://fhmagazine.org/financial-history-141-spring-2022/0057643001652783691?page=32",
+  "https://rankiapro.com/en/insights/first-investment-fund-history/",
+  "https://www.nber.org/chapters/c12795.pdf"
+ ]
+}

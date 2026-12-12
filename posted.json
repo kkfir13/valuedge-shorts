@@ -4357,5 +4357,73 @@
   "avg_shot_s": 1.99,
   "duration": 53.633333,
   "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-11/2026-12-11-1745.mp4"
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "2026-12-12-0144",
+  "title": "Fifty Cartons, One Truck",
+  "yt_title": "1774: The First Mutual Fund Held 50 Bonds. One War Hit Them All. 1824 Paid 561",
+  "story": "Eendragt Maakt Magt ('unity makes strength'), the first mutual fund: founded in Amsterdam in 1774 by the broker Abraham van Ketwich; 2,000 shares of 500 guilders; about fifty bonds per class (foreign government/bank bonds from Austria, Denmark, Russia and mostly plantation loans in the West Indies); 4% target dividend; the Fourth Anglo-Dutch War (1780) disrupted shipping and colonial loan payments, the dividend was cut; 1811 low at 25% of the 500-guilder value; liquidated in 1824 at 561 guilders a share. Joost, Dirk's egg truck, the RISK imp, the bond choir and the stage are illustrations. Punch: The truck was late. It still arrived. Payoff: the egg truck screeches up to the farm market on 'arrived.' (ARRIVED!)",
+  "theme": "diversification with correlated risk (one war, one sea) / birth of the mutual fund",
+  "sources": [
+   "https://cdn.ymaws.com/iifa.ca/resource/collection/27E06D84-DD7C-4532-955A-721C3533146F/The_Origins_of_Mutual_Funds.pdf",
+   "https://www.robeco.com/files/docm/docu-summer-read-a-concise-financial-history-of-europe.pdf",
+   "https://beursgeschiedenis.nl/en/all-moments/the-first-mutual-fund/",
+   "https://www.dufas.nl/nieuws/250-jaar-beleggingsfondsen/",
+   "https://fhmagazine.org/financial-history-141-spring-2022/0057643001652783691?page=32",
+   "https://rankiapro.com/en/insights/first-investment-fund-history/",
+   "https://www.nber.org/chapters/c12795.pdf"
+  ],
+  "buffer": {
+   "instagram": "6b1c94e8eb81417f37df1783",
+   "tiktok": "6b1c94edbc9ba00e323a0982",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-13T00:30:00+02:00",
+  "video": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-12/2026-12-12-0144.mp4",
+  "voice": "kokoro:am_fenrir (ElevenLabs only 782 characters left this month; resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "cta": "Follow for tomorrow's true market story.",
+  "sets": [
+   "1774 Amsterdam harbour: wooden dock with SUGAR/COFFEE/TEA/BONDS crates, a moored merchant ship, a row of tall coloured gabled houses on the far quay, AMSTERDAM sign; frame 0 the camera swoops down the mast to Joost; a BAD LOAN paper boat sinks; night and golden (follow shot) versions",
+   "Van Ketwich's Delft-blue tiled broker office: checker floor, desk, wall map with pins (RUSSIA, DENMARK, AUSTRIA, WEST INDIES), ONE SHARE price board (500 -> 125 -> 561 guilders), UNITY MAKES STRENGTH banner; the grey RISK imp lost with a map; DIVIDEND CUT stamp; 1811 and 1824 labels",
+   "stormy North Sea: a pitching Dutch merchant ship, three dark warships rising out of the fog (1780, WAR!), the ship stopped (BLOCKED)",
+   "West Indies plantation shore: palms, white planter house, SUGAR/COFFEE/COTTON crates, ship anchored offshore (no people)",
+   "sunny country road (analogy): Dirk's red egg truck loaded with fifty cartons, ROAD CLOSED barrier, farm market; sunset LATE drive; the truck screeches up on 'arrived.' (ARRIVED!)",
+   "teal metaphor stage: fifty BOND certificates on choir risers that pop up and fall in perfect sync ('All at once?!'); a giant 500-guilder certificate shrinking to a quarter (25%)"
+  ],
+  "shots": [
+   "harbor:cut",
+   "harbor:cut",
+   "office:whip",
+   "office:cut",
+   "office:cut",
+   "office:cut",
+   "stage:zoom",
+   "office:whip",
+   "office:cut",
+   "sea:smash",
+   "sea:cut",
+   "stage:whip",
+   "office:whip",
+   "office:cut",
+   "harbor:dissolve",
+   "road:whip",
+   "road:cut",
+   "road:cut",
+   "plantation:whip",
+   "plantation:cut",
+   "sea:whip",
+   "road:dissolve",
+   "road:smash",
+   "office:flash",
+   "stage:whip",
+   "office:dissolve",
+   "office:cut",
+   "road:whip",
+   "road:smash",
+   "harbor:cut"
+  ],
+  "avg_shot_s": 1.85
  }
 ]

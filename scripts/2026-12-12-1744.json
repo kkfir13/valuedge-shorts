@@ -1,0 +1,108 @@
+{
+ "slug": "2026-12-12-1744",
+ "title": "He Paid to Be Right",
+ "film": true,
+ "seed": 1744,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~800 + 300 margin needed; credits reset 2026-12-17)",
+ "illustrative": "Hot-Tip Harry, the desk, the apple tree analogy, the publisher, the press clerk, every face, set, sign and prop are invented illustrations. Documented: John Burr Williams worked as a security analyst in the 1920s; he went back to Harvard for a PhD in economics hoping to learn what caused the 1929 crash and the Depression; his thesis on the intrinsic value of common stock became The Theory of Investment Value (Harvard University Press, 1938); it values a stock as the present worth of its future dividends; some publishers refused it because of its mathematics/algebraic symbols, and Harvard University Press published it only after he agreed to pay part of the printing cost.",
+ "beats": [
+  {
+   "text": "One of investing's biggest ideas came from a book publishers turned down for its algebra."
+  },
+  {
+   "text": "Imagine you're John Burr Williams, a young stock analyst in the twenties."
+  },
+  {
+   "text": "Your desk mate, Hot-Tip Harry, prices stocks by what the next guy pays."
+  },
+  {
+   "text": "Then nineteen twenty-nine hits, and the next guy vanishes."
+  },
+  {
+   "text": "So you go back to Harvard to learn why."
+  },
+  {
+   "text": "What is a share worth if nobody wants it?"
+  },
+  {
+   "text": "You see, a tree is worth the apples it'll drop."
+  },
+  {
+   "text": "And an apple ten years away is worth less than one today."
+  },
+  {
+   "text": "So you add up every future dividend, each shrunk for the wait."
+  },
+  {
+   "text": "That's the real value, whatever Harry shouts."
+  },
+  {
+   "text": "Publishers see the algebra and say no."
+  },
+  {
+   "text": "Harvard's press says yes, if you pay part of the printing bill.",
+   "twist": true
+  },
+  {
+   "text": "So you pay to publish the idea that a thing's worth what it pays you.",
+   "finale": true
+  },
+  {
+   "text": "Follow. There's another true story tomorrow.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "John Burr Williams worked as a security (stock) analyst in the 1920s, before the 1929 crash.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Burr_Williams",
+    "https://blogs.cfainstitute.org/?p=2412",
+    "https://seekingalpha.com/article/167134-john-burr-williamss-lament"
+   ]
+  },
+  {
+   "claim": "He went back to Harvard for a PhD in economics hoping to learn what caused the 1929 crash and the Depression.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Burr_Williams",
+    "https://blogs.cfainstitute.org/?p=2412",
+    "https://seekingalpha.com/article/167134-john-burr-williamss-lament"
+   ]
+  },
+  {
+   "claim": "His thesis on the intrinsic value of common stock was published as The Theory of Investment Value by Harvard University Press in 1938.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Burr_Williams",
+    "https://www.uv.mx/personal/clelanda/files/2013/02/Rubinstein-2006-A-history-of-the-theory-of-investments.pdf",
+    "https://rpc.cfainstitute.org/sites/default/files/-/media/documents/book/rf-publication/2018/future-of-investment-management-kahn.pdf"
+   ]
+  },
+  {
+   "claim": "The book values a stock as the present worth (discounted value) of all its future dividends; it contains the growing-perpetuity formula P = D1/(r-g) and is the forerunner of the dividend discount model.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Burr_Williams",
+    "https://seekingalpha.com/article/167134-john-burr-williamss-lament",
+    "https://blogs.cfainstitute.org/?p=2412",
+    "https://www.uv.mx/personal/clelanda/files/2013/02/Rubinstein-2006-A-history-of-the-theory-of-investments.pdf"
+   ]
+  },
+  {
+   "claim": "Publishers refused the book because of its mathematics (algebraic symbols); Harvard University Press published it only after Williams agreed to pay part of the printing cost.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Burr_Williams",
+    "https://rpc.cfainstitute.org/sites/default/files/-/media/documents/book/rf-publication/2018/future-of-investment-management-kahn.pdf"
+   ]
+  }
+ ],
+ "caption": "1938: a Harvard thesis argued a stock is worth all the dividends it will ever pay you, each one discounted for the wait.\nPublishers balked at the algebra. Harvard University Press printed The Theory of Investment Value only after John Burr Williams paid part of the cost.\n\n#valueinvesting #dividends #intrinsicvalue #stockmarkethistory #investing #longterminvesting\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1938: The Book That Valued Stocks by Their Dividends Was Rejected for Its Algebra",
+ "sources": [
+  "https://en.wikipedia.org/wiki/John_Burr_Williams",
+  "https://rpc.cfainstitute.org/sites/default/files/-/media/documents/book/rf-publication/2018/future-of-investment-management-kahn.pdf",
+  "https://blogs.cfainstitute.org/?p=2412",
+  "https://seekingalpha.com/article/167134-john-burr-williamss-lament",
+  "https://www.uv.mx/personal/clelanda/files/2013/02/Rubinstein-2006-A-history-of-the-theory-of-investments.pdf"
+ ]
+}

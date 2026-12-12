@@ -4484,5 +4484,67 @@
    "yard:cut"
   ],
   "avg_shot_s": 2.14
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "2026-12-12-1744",
+  "title": "He Paid to Be Right",
+  "yt_title": "1938: The Book That Valued Stocks by Their Dividends Was Rejected for Its Algebra",
+  "story": "John Burr Williams, 1920s security analyst, went back to Harvard after 1929; his thesis The Theory of Investment Value (1938) values a stock as the present worth of its future dividends; publishers refused the algebra and Harvard University Press printed it only after he paid part of the printing cost",
+  "theme": "how a valuation method was born / intrinsic value as discounted dividends vs. pricing by the next buyer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_Burr_Williams",
+   "https://rpc.cfainstitute.org/sites/default/files/-/media/documents/book/rf-publication/2018/future-of-investment-management-kahn.pdf",
+   "https://blogs.cfainstitute.org/?p=2412",
+   "https://seekingalpha.com/article/167134-john-burr-williamss-lament",
+   "https://www.uv.mx/personal/clelanda/files/2013/02/Rubinstein-2006-A-history-of-the-theory-of-investments.pdf"
+  ],
+  "buffer": {
+   "instagram": "6b1d7446eb81417f371c2ca7",
+   "tiktok": "6b1d744f669944ad5fe3bcee",
+   "youtube": "6b1d744feb81417f371c3714"
+  },
+  "scheduled": "2026-12-13T16:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs had 782 characters left; resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "cta": "Follow. There's another true story tomorrow.",
+  "sets": [
+   "1930s publisher's office: red striped wallpaper, EDITOR sign, SUBMISSIONS manuscript stacks, desk with lamp, red-knob rubber stamp, wastebasket (frame 0: the camera chases a flying manuscript across the room onto the desk; ALGEBRA?! and the NO! stamp)",
+   "1920s statistical department: teal panelled walls, STATISTICAL DEPT. sign, wall clock, two desks (your REPORTS stack, Harry's HOT TIPS sign and phone), hanging green lamps",
+   "violet 'next buyer' staircase stage: bowler-hatted buyers on rising purple steps passing a SHARE certificate up to NEXT GUY?; 1929 — the top buyer vanishes in a puff and the share falls",
+   "Harvard library: book-lined walls, crimson HARVARD sign, chalkboard SHARE = ?, desk with lamp and books; lamp and night versions",
+   "apple orchard (analogy + finale): apple tree, basket, a balance scale on a stump weighing an apple TODAY vs a small one 10 YEARS/LATER; day and golden; an apple bonks you on 'you.' (PAID!); golden follow shot",
+   "bronze dividend stage: a row of YEAR 1..7 gold coins receding and shrinking (SHRUNK FOR THE WAIT), flying into a gold VALUE column on a pedestal; Harry's 'It's worth way more!' bubble pops",
+   "Harvard University Press counter: crimson walls, gold HARVARD UNIVERSITY PRESS sign, clerk ('Yes!'), a long PRINTING BILL unrolling, cash slid across (PAID), the crimson book THE THEORY OF INVESTMENT VALUE · 1938"
+  ],
+  "shots": [
+   "pub:cut",
+   "pub:cut",
+   "office:whip",
+   "office:cut",
+   "office:cut",
+   "office:cut",
+   "stair:smash",
+   "stair:cut",
+   "lib:whip",
+   "lib:cut",
+   "orchard:whip",
+   "orchard:cut",
+   "orchard:dissolve",
+   "orchard:cut",
+   "div:zoom",
+   "div:cut",
+   "div:cut",
+   "div:cut",
+   "pub:whip",
+   "pub:smash",
+   "press:whip",
+   "press:cut",
+   "press:cut",
+   "press:cut",
+   "orchard:smash",
+   "orchard:cut"
+  ],
+  "avg_shot_s": 1.9
  }
 ]

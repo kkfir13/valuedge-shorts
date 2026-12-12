@@ -4425,5 +4425,64 @@
    "harbor:cut"
   ],
   "avg_shot_s": 1.85
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "2026-12-12-0944",
+  "title": "He Never Opened the Mail",
+  "yt_title": "1929: The Chart Says 25 Years to Recover. With Dividends It Was About Seven",
+  "story": "The 1929 '25 years to recover' myth: the Dow closed at 381.17 on 3 Sep 1929 and 41.22 on 8 Jul 1932 (-89%) and first closed above the peak on 23 Nov 1954 (382.74); but at the 1932 low stocks yielded close to 14% in dividends and the CPI fell (late 1936 >18% below fall 1929), so an investor in the average stock at the top, reinvesting dividends and counting deflation, was back to even by late 1936 (Hulbert NYT 2009; Shiller data: Nov 1936). You, Gloomy Gus, the rental house, the bakery and the mailbox are illustrations. Punch: Gus kept watching the chart. He never opened the mail. Payoff: the stuffed mailbox bursts open on 'mail.' (OPEN IT!)",
+  "theme": "market myth vs data: price-only charts ignore dividends and deflation (total real return)",
+  "sources": [
+   "https://www.historynewsnetwork.org/article/mark-hulbert-25-years-to-bounce-back-try-4-12",
+   "https://www.mymoneyblog.com/25-years-1929-stock-market-crash-myth.html",
+   "https://www.benzinga.com/general/education/21/11/24250394/this-day-in-market-history-dow-completes-25-year-great-depression-recovery",
+   "https://moneyweek.com/328900/8-july-1932-the-dow-jones-industrial-average-hits-rock-bottom",
+   "https://www.fool.ca/2020/03/16/dispelling-the-biggest-myth-about-the-1929-stock-market-crash/",
+   "https://github.com/datasets/s-and-p-500 (Robert Shiller's monthly S&P composite, dividend and CPI data)"
+  ],
+  "buffer": {
+   "instagram": "6b1d0549e4127730e14d2d6e",
+   "tiktok": "6b1d054e669944ad5fc11e2a",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-13T08:30:00+02:00",
+  "voice": "kokoro:am_fenrir (ElevenLabs only 782 characters left this month; resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "cta": "Follow. Tomorrow's story is even stranger.",
+  "sets": [
+   "midnight-blue stage holding a giant 3D Dow chart: red cliff from the 1929 peak, long valley to 1954, dashed gold 381 line, year tags; frame 0 the camera rides a gold coin down the cliff; coin fountain in the 1932 trough; a gold 'with dividends' line climbing back to 381 by late 1936",
+   "1929 brokerage customers' room: dark wood panels, green chalk quote board (DOW 381.17 / SEPT 3, 1929 -> 41.22 / JULY 8, 1932), ticker on the counter, clerk, coin stack",
+   "1932 cobbled shopping street: BAKERY / HATS / SHOES brick fronts with striped awnings, lamp post, bench, a BREAD sign flipping to CHEAPER; you with arms full of loaves",
+   "suburban yard (analogy + finale): Gloomy Gus's blue porch house with his easel chart (THE DOW, 25 YEARS), the rental house next door with a PRICE tag and a RENT basket, your blue YOU mailbox filling with dividend envelopes; night and golden versions; the mailbox bursts on 'mail.' (OPEN IT!); golden follow shot"
+  ],
+  "shots": [
+   "chart:cut",
+   "chart:cut",
+   "broker:whip",
+   "broker:cut",
+   "broker:cut",
+   "chart:smash",
+   "street:whip",
+   "yard:whip",
+   "yard:cut",
+   "chart:whip",
+   "chart:cut",
+   "yard:dissolve",
+   "yard:whip",
+   "yard:cut",
+   "chart:zoom",
+   "yard:cut",
+   "street:whip",
+   "street:cut",
+   "broker:whip",
+   "broker:cut",
+   "chart:flash",
+   "chart:cut",
+   "yard:whip",
+   "yard:smash",
+   "yard:cut"
+  ],
+  "avg_shot_s": 2.14
  }
 ]

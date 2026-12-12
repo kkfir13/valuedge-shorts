@@ -1,0 +1,120 @@
+{
+ "slug": "2026-12-12-0944",
+ "title": "He Never Opened the Mail",
+ "film": true,
+ "seed": 944,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~800 + 300 margin needed; resets 2026-12-17)",
+ "illustrative": "You, Gloomy Gus, the rental-house and bread analogies, the mailbox, the faces and every set, sign and prop design are invented illustrations. The Dow's 381.17 close on 3 Sep 1929, its 41.22 close on 8 Jul 1932 (about 89% lower), its first close above the 1929 peak on 23 Nov 1954 (382.74), the near-14% market dividend yield at the 1932 low, the fall in consumer prices (CPI more than 18% lower in late 1936 than in fall 1929), and that an investor in the average stock at the 1929 top, counting reinvested dividends and deflation, was back to even by late 1936 are documented.",
+ "beats": [
+  {
+   "text": "The most famous chart in market history leaves out the money."
+  },
+  {
+   "text": "Imagine it's nineteen twenty-nine, and you buy stocks at the top."
+  },
+  {
+   "text": "The Dow closes at three eighty-one."
+  },
+  {
+   "text": "By July nineteen thirty-two, it's at forty-one."
+  },
+  {
+   "text": "Nearly ninety cents of every dollar, gone."
+  },
+  {
+   "text": "Your neighbor, Gloomy Gus, taps the chart: you're stuck for twenty-five years."
+  },
+  {
+   "text": "The Dow doesn't see three eighty-one again until nineteen fifty-four."
+  },
+  {
+   "text": "So were you really stuck that long?"
+  },
+  {
+   "text": "You see, that's like judging a rental house by its price and forgetting the rent."
+  },
+  {
+   "text": "At the bottom, stocks were paying nearly fourteen percent a year in dividends."
+  },
+  {
+   "text": "And shop prices fell too, so each dollar bought more bread."
+  },
+  {
+   "text": "Reinvest those dividends, count what your money buys, and by late nineteen thirty-six the average stock had you back to even.",
+   "twist": true
+  },
+  {
+   "text": "Gus kept watching the chart. He never opened the mail.",
+   "finale": true
+  },
+  {
+   "text": "Follow. Tomorrow's story is even stranger.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Dow Jones Industrial Average closed at a record 381.17 on 3 September 1929.",
+   "sources": [
+    "https://www.historynewsnetwork.org/article/mark-hulbert-25-years-to-bounce-back-try-4-12",
+    "https://www.benzinga.com/general/education/21/11/24250394/this-day-in-market-history-dow-completes-25-year-great-depression-recovery",
+    "https://moneyweek.com/328900/8-july-1932-the-dow-jones-industrial-average-hits-rock-bottom",
+    "https://www.mymoneyblog.com/25-years-1929-stock-market-crash-myth.html"
+   ]
+  },
+  {
+   "claim": "The Dow closed at 41.22 on 8 July 1932, about 89% (nearly 90%) below the 1929 peak.",
+   "sources": [
+    "https://www.historynewsnetwork.org/article/mark-hulbert-25-years-to-bounce-back-try-4-12",
+    "https://www.benzinga.com/general/education/21/11/24250394/this-day-in-market-history-dow-completes-25-year-great-depression-recovery",
+    "https://moneyweek.com/328900/8-july-1932-the-dow-jones-industrial-average-hits-rock-bottom",
+    "https://www.mymoneyblog.com/25-years-1929-stock-market-crash-myth.html"
+   ]
+  },
+  {
+   "claim": "The Dow did not close above 381.17 again until 23 November 1954 (382.74), over 25 years later.",
+   "sources": [
+    "https://www.historynewsnetwork.org/article/mark-hulbert-25-years-to-bounce-back-try-4-12",
+    "https://www.benzinga.com/general/education/21/11/24250394/this-day-in-market-history-dow-completes-25-year-great-depression-recovery",
+    "https://www.mymoneyblog.com/25-years-1929-stock-market-crash-myth.html"
+   ]
+  },
+  {
+   "claim": "At the July 1932 low the stock market's dividend yield was close to 14% (Shiller data; June 1932: 0.66/4.77 = 13.8%).",
+   "sources": [
+    "https://www.historynewsnetwork.org/article/mark-hulbert-25-years-to-bounce-back-try-4-12",
+    "https://www.fool.ca/2020/03/16/dispelling-the-biggest-myth-about-the-1929-stock-market-crash/",
+    "https://www.mymoneyblog.com/25-years-1929-stock-market-crash-myth.html",
+    "https://github.com/datasets/s-and-p-500 (Robert Shiller's monthly S&P composite, dividend and CPI data)"
+   ]
+  },
+  {
+   "claim": "Consumer prices fell: the CPI in late 1936 was more than 18% lower than in fall 1929 (Shiller CPI 17.3 -> 14.0, -19%).",
+   "sources": [
+    "https://www.historynewsnetwork.org/article/mark-hulbert-25-years-to-bounce-back-try-4-12",
+    "https://www.mymoneyblog.com/25-years-1929-stock-market-crash-myth.html",
+    "https://github.com/datasets/s-and-p-500 (Robert Shiller's monthly S&P composite, dividend and CPI data)"
+   ]
+  },
+  {
+   "claim": "Counting reinvested dividends and deflation, an investor who put money into the average stock at the 1929 high was back to even by late 1936 (Shiller S&P composite real total return from Sep 1929 first >= 1 in Nov 1936).",
+   "sources": [
+    "https://www.historynewsnetwork.org/article/mark-hulbert-25-years-to-bounce-back-try-4-12",
+    "https://www.mymoneyblog.com/25-years-1929-stock-market-crash-myth.html",
+    "https://github.com/datasets/s-and-p-500 (Robert Shiller's monthly S&P composite, dividend and CPI data)"
+   ]
+  }
+ ],
+ "caption": "Sept 3, 1929: the Dow closes at 381. By July 1932 it's at 41, and it doesn't see 381 again until November 1954. Twenty-five years, says the chart.\nBut the chart counts only the price. Add the dividends (nearly 14% a year at the 1932 bottom) and the falling cost of living, and an investor in the average stock at the top was back to even by late 1936.\n\n#stockmarkethistory #dividends #1929crash #investing #longterminvesting #valueinvesting\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1929: The Chart Says 25 Years to Recover. With Dividends It Was About Seven",
+ "sources": [
+  "https://www.historynewsnetwork.org/article/mark-hulbert-25-years-to-bounce-back-try-4-12",
+  "https://www.mymoneyblog.com/25-years-1929-stock-market-crash-myth.html",
+  "https://www.benzinga.com/general/education/21/11/24250394/this-day-in-market-history-dow-completes-25-year-great-depression-recovery",
+  "https://moneyweek.com/328900/8-july-1932-the-dow-jones-industrial-average-hits-rock-bottom",
+  "https://www.fool.ca/2020/03/16/dispelling-the-biggest-myth-about-the-1929-stock-market-crash/",
+  "https://github.com/datasets/s-and-p-500 (Robert Shiller's monthly S&P composite, dividend and CPI data)"
+ ]
+}

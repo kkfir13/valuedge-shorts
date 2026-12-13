@@ -4651,5 +4651,43 @@
   "shots": 29,
   "avg_shot_s": 1.98,
   "duration": 57.3
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "2026-12-13-1744",
+  "title": "The Anomaly That Never Ended",
+  "yt_title": "In 1958 Stocks Started Paying Less Than Bonds. Wall Street Called It an Anomaly.",
+  "story": "1958 yield crossover: for almost ninety years of records (from 1871) stocks' dividend yield sat above the bond yield (risk = danger money); in 1929 they touched, then the crash; in the 1958 rally stocks began to yield less than bonds; Peter Bernstein's older partners called it an anomaly that couldn't last; it held until late 2008; Bernstein (late-2008 letter): 'I am still waiting for the anomaly to be corrected.' Mechanism: a bond's coupon is fixed and inflation erodes it, a dividend can grow.",
+  "theme": "stocks vs bonds income rule / dividends grow, coupons don't (inflation) - an 'anomaly' that became the rule",
+  "sources": [
+   "https://ritholtz.com/2008/11/two-little-noted-features-of-the-markets-and-the-economy",
+   "https://jasonzweig.com/a-long-chat-with-peter-l-bernstein/",
+   "https://www.fa-mag.com/news/article-927.html?page=2",
+   "https://www.cnbc.com/2016/07/15/1959-all-over-again-why-this-could-be-another-historic-moment-for-the-market.html",
+   "https://www.nyif.com/articles/1929-or-1959-how-much-value-left-in-equities",
+   "https://aswathdamodaran.blogspot.com/2008/11/dividend-yield-and-tbond-rate.html",
+   "https://financeprofessorblog.blogspot.com/2008/12/for-first-time-in-50-years-stocks.html",
+   "https://archive.spectator.co.uk/article/11th-november-1966/30/closing-the-gap"
+  ],
+  "buffer": {
+   "instagram": "6b1ec6274e5641fbccd219e9",
+   "tiktok": "6b1ec63074fb13340961af77",
+   "youtube": "6b1ec63174fb13340961af78"
+  },
+  "scheduled": "2026-12-14T16:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs had 782 characters left; resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "cta": "Follow. Tomorrow's story is even stranger.",
+  "sets": [
+   "violet yield-fountain stage: frame 0 coins gush from a STOCKS faucet into a glass jar beside a BONDS jar (THE RULE); 1929 golden-sepia levels meet (EQUAL), danger smash: STOCKS jar topples, coins scatter (CRASH!); storm version with crossed levels; padlock snaps on the BONDS faucet (FIXED), STOCKS faucet gushes bigger coins (RAISE!)",
+   "big-top circus ring: red/cream striped tent, sand ring, a roaring primitive lion leaping onto a pedestal, red-coated tamer labelled STOCKS, ringmaster hands a DANGER PAY envelope",
+   "Bernstein's 1958 New York investment-counsel office: teal striped wallpaper, INVESTMENT COUNSEL sign, wall chart WHAT YOU GET PAID (gold stocks vs blue bonds lines crossing in 1958, circled), SEPTEMBER 1958 wall calendar, two grey partners in red armchairs ('An anomaly.' / 'Can't last!'); push-through into the chart; calendar flips 1968/1978/1988 as Peter greys",
+   "same office at night, 2008: old Peter at a typewriter, paper types I AM STILL WAITING., a tower of calendars crashes onto the desk (THUD!); calm 1958 follow shot",
+   "1950s factory payroll window: brick walls, PAYROLL sign, $100 envelopes all the same size (FOREVER) vs $90 envelopes growing each year (+ RAISE)",
+   "1950s corner grocery: tiled walls, red-checker floor, shelves of colourful boxes, price tags ticking 10c-30c, Peter's $100 basket losing items"
+  ],
+  "shots": 27,
+  "avg_shot_s": 2.04,
+  "duration": 55.166667
  }
 ]

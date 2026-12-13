@@ -1,0 +1,129 @@
+{
+ "slug": "2026-12-13-1744",
+ "title": "The Anomaly That Never Ended",
+ "film": true,
+ "seed": 1744,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~780 + 300 margin needed; credits reset 2026-12-17)",
+ "illustrative": "The lion tamer, the paycheck choice, the partners' faces, every set, sign and prop are invented illustrations; the yield lines are schematic. Documented: from the start of the data (1871) until the late 1950s the U.S. stock dividend yield was almost always above the government bond yield; at the start of 1929 the two came together (dividend yield briefly ~14 bp below) before the crash; in the powerful 1958 rally (Bernstein: September 1958) stocks began to yield less than bonds and stayed there until late 2008; Peter L. Bernstein (1919-2009), then at his family's money-management firm, says his two older partners assured him it was an anomaly that could not last; in his late-2008 letter he wrote 'I am still waiting for the anomaly to be corrected' and that the partners 'may have been mistaken for half a century'. The usual explanation: inflation erodes fixed bond coupons while dividends can grow with profits.",
+ "beats": [
+  {
+   "text": "For almost ninety years, Wall Street had one rule: stocks pay you more than bonds."
+  },
+  {
+   "text": "Stocks are risky, so they paid extra, like danger money for a lion tamer."
+  },
+  {
+   "text": "In 1929, the two yields touched. Then came the crash."
+  },
+  {
+   "text": "Now imagine you're Peter Bernstein, a young money manager, New York, 1958."
+  },
+  {
+   "text": "Stocks rally so hard, they suddenly pay less than bonds."
+  },
+  {
+   "text": "Your older partners shrug. \"An anomaly. It can't last.\""
+  },
+  {
+   "text": "So why take less from the riskier thing?"
+  },
+  {
+   "text": "You see, pick a paycheck: a hundred a week forever, or ninety with a raise every year."
+  },
+  {
+   "text": "A bond is the fixed paycheck. A dividend can get raises."
+  },
+  {
+   "text": "And with prices climbing, the fixed one buys less every year."
+  },
+  {
+   "text": "So the lines stay crossed."
+  },
+  {
+   "text": "You wait for the snap back. Ten years. Twenty. Thirty.",
+   "twist": true
+  },
+  {
+   "text": "Fifty years later, Bernstein wrote: I am still waiting.",
+   "finale": true
+  },
+  {
+   "text": "Follow. Tomorrow's story is even stranger.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "From the start of the data (1871) until the late 1950s, the stock dividend yield was almost always above the bond yield (the old rule: stocks must pay more because they are riskier).",
+   "sources": [
+    "https://www.nyif.com/articles/1929-or-1959-how-much-value-left-in-equities",
+    "https://www.cnbc.com/2016/07/15/1959-all-over-again-why-this-could-be-another-historic-moment-for-the-market.html",
+    "https://www.fa-mag.com/news/article-927.html?page=2",
+    "https://ritholtz.com/2008/11/two-little-noted-features-of-the-markets-and-the-economy"
+   ]
+  },
+  {
+   "claim": "In 1929 the dividend yield came very close to / briefly touched the bond yield (1 Jan 1929: 14 bp below), then the market crashed.",
+   "sources": [
+    "https://www.nyif.com/articles/1929-or-1959-how-much-value-left-in-equities",
+    "https://www.cnbc.com/2016/07/15/1959-all-over-again-why-this-could-be-another-historic-moment-for-the-market.html",
+    "https://www.fa-mag.com/news/article-927.html?page=2"
+   ]
+  },
+  {
+   "claim": "In 1958 (Bernstein: September 1958, the 'powerful 1958 rally') stocks began to yield less than bonds for the first time in modern U.S. market history.",
+   "sources": [
+    "https://ritholtz.com/2008/11/two-little-noted-features-of-the-markets-and-the-economy",
+    "https://jasonzweig.com/a-long-chat-with-peter-l-bernstein/",
+    "https://www.fa-mag.com/news/article-927.html?page=2",
+    "https://aswathdamodaran.blogspot.com/2008/11/dividend-yield-and-tbond-rate.html"
+   ]
+  },
+  {
+   "claim": "Peter Bernstein, then a young money manager in New York (on Wall Street since 1951), was told by his older partners it was an anomaly that could not last.",
+   "sources": [
+    "https://ritholtz.com/2008/11/two-little-noted-features-of-the-markets-and-the-economy",
+    "https://jasonzweig.com/a-long-chat-with-peter-l-bernstein/",
+    "https://www.cnbc.com/2016/07/15/1959-all-over-again-why-this-could-be-another-historic-moment-for-the-market.html",
+    "https://www.fa-mag.com/news/article-927.html?page=2"
+   ]
+  },
+  {
+   "claim": "Explanation: inflation erodes the fixed coupon of a bond, while company profits and dividends can grow.",
+   "sources": [
+    "https://archive.spectator.co.uk/article/11th-november-1966/30/closing-the-gap",
+    "https://www.cnbc.com/2016/07/15/1959-all-over-again-why-this-could-be-another-historic-moment-for-the-market.html",
+    "https://www.fa-mag.com/news/article-927.html?page=2"
+   ]
+  },
+  {
+   "claim": "The reversal held for about fifty years; stocks again yielded more than 10-year Treasuries only in Nov-Dec 2008.",
+   "sources": [
+    "https://aswathdamodaran.blogspot.com/2008/11/dividend-yield-and-tbond-rate.html",
+    "https://financeprofessorblog.blogspot.com/2008/12/for-first-time-in-50-years-stocks.html",
+    "https://www.nyif.com/articles/1929-or-1959-how-much-value-left-in-equities"
+   ]
+  },
+  {
+   "claim": "In his late-2008 letter Bernstein wrote: 'I am still waiting for the anomaly to be corrected' ('my older partners may have been mistaken for half a century').",
+   "sources": [
+    "https://ritholtz.com/2008/11/two-little-noted-features-of-the-markets-and-the-economy",
+    "https://www.cnbc.com/2016/07/15/1959-all-over-again-why-this-could-be-another-historic-moment-for-the-market.html"
+   ]
+  }
+ ],
+ "caption": "For almost ninety years, stocks had to pay you more than bonds. They were riskier, so they paid danger money.\nIn 1958 the lines crossed. Older partners told a young Peter Bernstein it was an anomaly that couldn't last. Fifty years later he wrote: I am still waiting.\n\n#investing #dividends #stockmarkethistory #bonds #longterminvesting #valueinvesting\n\nFollow for a new true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "In 1958 Stocks Started Paying Less Than Bonds. Wall Street Called It an Anomaly.",
+ "sources": [
+  "https://ritholtz.com/2008/11/two-little-noted-features-of-the-markets-and-the-economy",
+  "https://jasonzweig.com/a-long-chat-with-peter-l-bernstein/",
+  "https://www.fa-mag.com/news/article-927.html?page=2",
+  "https://www.cnbc.com/2016/07/15/1959-all-over-again-why-this-could-be-another-historic-moment-for-the-market.html",
+  "https://www.nyif.com/articles/1929-or-1959-how-much-value-left-in-equities",
+  "https://aswathdamodaran.blogspot.com/2008/11/dividend-yield-and-tbond-rate.html",
+  "https://financeprofessorblog.blogspot.com/2008/12/for-first-time-in-50-years-stocks.html",
+  "https://archive.spectator.co.uk/article/11th-november-1966/30/closing-the-gap"
+ ]
+}

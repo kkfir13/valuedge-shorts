@@ -1,0 +1,92 @@
+{
+ "slug": "2026-12-13-spiva",
+ "title": "\"Pay a pro, they'll beat the market.\" SPIVA 2025: 79% of large-cap funds lagged the S&P 500, 93% over 20 years",
+ "film": "films/slides/2026-12-13-spiva.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "format": "myth vs. data",
+ "slides": [
+  {
+   "text": "\"pay a pro, they'll\nbeat the market.\"\n25 years of data:",
+   "position": "top"
+  },
+  {
+   "text": "2025: 79% of\nlarge-cap fund pros\nlost to the s&p 500",
+   "position": "top"
+  },
+  {
+   "text": "over 20 years:\n93% lost",
+   "position": "top"
+  },
+  {
+   "text": "and only 35%\nof those funds even\nlasted the 20 years",
+   "position": "top"
+  },
+  {
+   "text": "most pros won\nin just 3 of 25 years.\nthe last one: 2009",
+   "position": "top"
+  },
+  {
+   "text": "be honest:\nindex fund or\nstock picker?",
+   "position": "top"
+  }
+ ],
+ "caption": "Do fund managers beat the S&P 500? SPIVA's 2025 scorecard: 79% of active large-cap U.S. funds lagged the index in 2025 and 93% over 20 years, and only 35% of those funds even survived the 20 years. In 25 years of the scorecard, most of them beat it in just 3 (2005, 2007, 2009).\nS&P Dow Jones Indices, SPIVA U.S. Year-End 2025: active large-cap equity funds vs. the S&P 500, returns net of fees, periods ending Dec 31, 2025; funds that merged or closed count as lagging. Past data, not a recommendation.\nBe honest: index fund or stock picker?\n\n#indexfunds #sp500 #activeinvesting\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "Do fund managers beat the S&P 500? 93% lagged over 20 years",
+ "hook_alternatives": [
+  "\"pay a pro, they'll beat the market.\"\n25 years of data:",
+  "93% of fund pros\nlost to one boring index",
+  "you pay them to beat the market.\nhow many did?",
+  "the last year most fund managers\nbeat the s&p 500: 2009",
+  "760 large-cap funds in 2005.\nhow many beat the index?",
+  "79% of fund pros lost\nto the s&p 500 in 2025",
+  "most pros won 3 years out of 25.\nwhich ones?",
+  "the scoreboard nobody shows you:\npros vs. the index"
+ ],
+ "hook_pick": "quoted belief + '25 years of data' (myth vs. data): all three most-viewed slideshows so far were myth vs. data (santa 312 views, lumpsum 157, bestdays 156) and bestdays also opened on a quoted belief",
+ "facts": [
+  {
+   "claim": "In 2025, 79% (78.78%) of all active large-cap U.S. equity funds underperformed the S&P 500",
+   "sources": [
+    "https://spglobal.com/spdji/en/documents/spiva/spiva-us-year-end-2025.pdf (S&P Dow Jones Indices, SPIVA U.S. Year-End 2025, Report 1a: All Large-Cap Funds vs S&P 500, 1-year 78.78%)",
+    "https://www.spglobal.com/spdji/en/spiva/article/spiva-us-year-end-2025/ ('79% of all active large-cap U.S. equity funds underperformed the S&P 500')",
+    "https://investmentnews.com/equities/active-managers-stumble-again-in-2025-as-large-caps-dominate/265541 (InvestmentNews: 79%, up from 65% in 2024)",
+    "https://gethossa.com/blog/spiva-active-funds-vs-sp-500-statistics (1 year: 78.8%)"
+   ]
+  },
+  {
+   "claim": "Over 20 years to Dec 31 2025, 93% (92.89%) of all large-cap funds underperformed the S&P 500",
+   "sources": [
+    "SPIVA U.S. Year-End 2025 PDF, Report 1a: 20-year 92.89%",
+    "https://gethossa.com/blog/spiva-active-funds-vs-sp-500-statistics ('Over 20 years, the figure was 92.9%')",
+    "https://walnutinvest.com/stats/active-fund-underperformance-spiva ('20yr: 92.89%', source SPIVA U.S. Year-End 2025 Report 1a)",
+    "https://www.tradingview.com/chart/VOO/NJxXm6FK-VOO-vs-Active-Management-What-25-Years-of-Data-Actually-Shows/ ('Over 20 years, the figure is approximately 92%' - rounded down, consistent)"
+   ]
+  },
+  {
+   "claim": "Only 34.6% of the 760 large-cap funds at the start of the 20-year period survived to the end",
+   "sources": [
+    "SPIVA U.S. Year-End 2025 PDF, Report 2: All Large-Cap Funds, 760 funds at start, 20-year survivorship 34.61%",
+    "https://gethossa.com/blog/spiva-active-funds-vs-sp-500-statistics ('Over 20 years only 34.6% of large-cap funds survived')",
+    "https://walnutinvest.com/stats/active-fund-underperformance-spiva ('Only about 35% of large-cap funds ... survived the full 20 years to 2025')"
+   ]
+  },
+  {
+   "claim": "In the 25 years of SPIVA (2001-2025), a majority of large-cap funds beat the S&P 500 in only 3 years: 2005 (49% lagged), 2007 (45%), 2009 (48%); every year 2010-2025 a majority lagged",
+   "sources": [
+    "SPIVA U.S. Year-End 2025 PDF, Exhibit 10 (All Large-Cap Funds yearly % underperforming 2001-2025: only 2005 49, 2007 45, 2009 48 below 50; 2010-2025 all 51-87)",
+    "https://indexologyblog.com/2026/05/25/measuring-the-managers/ (S&P DJI Indexology blog: majority outperformance occurred in only three years over the 25-year history)",
+    "https://walnutinvest.com/stats/active-fund-underperformance-spiva (chart: 2005 49%, 2007 45%, 2009 48%)"
+   ]
+  },
+  {
+   "claim": "SPIVA fund returns are net of fees (excluding loads); merged or liquidated funds count as underperformers",
+   "sources": [
+    "SPIVA U.S. Year-End 2025 PDF, Appendix B: 'The fund returns used are net of fees, excluding loads.'",
+    "https://indexologyblog.com/2026/05/25/measuring-the-managers/ (merged or liquidated funds are counted as underperformers)"
+   ]
+  }
+ ]
+}

@@ -4614,5 +4614,42 @@
   ],
   "avg_shot_s": 1.98,
   "duration": 57.3
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "2026-12-13-0944",
+  "title": "Right About the Price",
+  "yt_title": "Same Oil Company, Two Stock Prices: The Gap a $2.3 Billion Hedge Fund Bet Couldn't Close",
+  "story": "Royal Dutch / Shell twin shares: combined in 1907 but kept two listed companies, profits split 60/40 so Royal Dutch should be worth 1.5x Shell; Royal Dutch traded in Amsterdam, Shell in London; ~30% below parity in 1981, >15% above in 1996 (Lamont & Thaler 2003; de Jong et al. 2009; RBA 2003); Long-Term Capital Management's $2.3B pairs bet lost when the gap widened in 1998 and the fund failed. Punch: right about the price, wrong about the time.",
+  "theme": "twin shares / same profits, different prices (price vs value, limits of arbitrage)",
+  "sources": [
+   "https://public.websites.umich.edu/~kathrynd/JEP.Anomalies_LOP.pdf",
+   "https://rba.gov.au/publications/rdp/2003/pdf/rdp2003-06.pdf",
+   "https://static1.squarespace.com/static/531afe04e4b0b17f973f5962/t/531c9a1ae4b02c4ce2608a11/1394383386027/de+Jong%2C+van+Dijk+%26+Rosenthal+-+The+risk+and+return+of+arbitrage+in+dual-listed+companies+RoF.pdf",
+   "https://ideas.repec.org/a/eee/jfinec/v53y1999i2p189-216.html",
+   "https://en.wikipedia.org/wiki/Shell_plc",
+   "https://gracesguide.co.uk/Shell"
+  ],
+  "buffer": {
+   "instagram": "6b1e568957640054286575af",
+   "tiktok": "6b1e56892efac0defc057a2e",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-14T08:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs had 782 characters left; resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "cta": "Follow for tomorrow's true market story.",
+  "sets": [
+   "teal oil-field stage: frame 0 a black gusher from one of two identical derricks, PRICE 1 / PRICE 2 tags, orange ROYAL DUTCH 1.5 vs yellow SHELL 1 towers, Amsterdam vs London crowds shouting f150 / £100, 1998 danger light: towers drift apart, a crack opens and the chip plank falls in",
+   "1907 London seashell shop: green wallpaper, shelves of pastel shells, M. SAMUEL & CO · SHELLS sign, counter where a gold PROFITS bar splits 60% / 40% between a top-hatted Dutchman and a bowler-hatted Londoner ('Seashells, sir?')",
+   "Cal the clerk's 1980s office: striped green wallpaper, desk with a beige CRT plotting ROYAL DUTCH ÷ SHELL against a gold 1.5 = FAIR line (1981 -30%, 1996 above), shrinking pencil + PENSION jar; calm follow shot",
+   "brick Amsterdam exchange hall (AMSTERDAM BEURS, orange ROYAL DUTCH board f 150, orange-coated traders)",
+   "grey stone London exchange (columns, marble floor, yellow SHELL board £ 100, bowler-hatted traders)",
+   "airport concourse analogy: glass wall, DEPARTURES board, DOWNTOWN $60 vs AIRPORT $120 pedestals with the same red sneaker, travellers with suitcases (DIFFERENT CROWD)",
+   "night hedge-fund office: LONG-TERM CAPITAL sign, chip pile shoved onto GAP WILL CLOSE ($2.3 BILLION), 'It has to close!', red danger smash (sign drops, trader falls), PRICE ✓ / TIME ✗, giant wall clock crashes onto the table (BONG!)"
+  ],
+  "shots": 29,
+  "avg_shot_s": 1.98,
+  "duration": 57.3
  }
 ]

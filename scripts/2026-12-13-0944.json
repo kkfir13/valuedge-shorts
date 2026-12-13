@@ -1,0 +1,127 @@
+{
+ "slug": "2026-12-13-0944",
+ "title": "Right About the Price",
+ "film": true,
+ "seed": 944,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~800 + 300 margin needed; credits reset 2026-12-17)",
+ "illustrative": "Cal the clerk, the sneaker shops, the price boards, every face, set, sign and prop are invented illustrations; the hedge fund is shown only as a building/sign, no real people. Documented: Royal Dutch Petroleum and Shell Transport and Trading combined in 1907, keeping two separate listed companies with profits split 60% Royal Dutch / 40% Shell, so Royal Dutch's market value should be 1.5 times Shell's; Royal Dutch traded mainly in Amsterdam, Shell in London; the ratio was about 30% too low in 1981 and more than 15% too high in 1996 (Lamont & Thaler 2003; de Jong, Rosenthal & van Dijk 2009 measure -36% to +20% log deviations 1980-2002); each twin's price tracked the market where it traded most (Froot & Dabora 1999); Long-Term Capital Management held a $2.3 billion Royal Dutch/Shell pairs position that lost money when the gap widened in 1998, the year the fund failed; the two were unified into one company on 20 July 2005. Shell's founder family business in London had imported and sold seashells.",
+ "beats": [
+  {
+   "text": "Imagine buying the same oil wells at two prices."
+  },
+  {
+   "text": "In 1907, a Dutch oil company joins a London firm that began by selling seashells."
+  },
+  {
+   "text": "Royal Dutch gets sixty percent of the profits. Shell gets forty."
+  },
+  {
+   "text": "So Royal Dutch should always cost one and a half Shells."
+  },
+  {
+   "text": "Cal the clerk checks it so often, his pencil needs a pension."
+  },
+  {
+   "text": "Royal Dutch trades in Amsterdam. Shell, in London."
+  },
+  {
+   "text": "In 1981, Royal Dutch sells thirty percent below the math."
+  },
+  {
+   "text": "Fifteen years later, it's above it."
+  },
+  {
+   "text": "Same profits. Two price tags. How?"
+  },
+  {
+   "text": "You see, sneakers cost more at the airport. Same shoes, different crowd."
+  },
+  {
+   "text": "Each share is priced by its own crowd."
+  },
+  {
+   "text": "Then the hedge fund Long-Term Capital bets two point three billion dollars the gap will close."
+  },
+  {
+   "text": "In 1998, the gap widens instead. The fund goes under.",
+   "twist": true
+  },
+  {
+   "text": "It was right about the price. Just wrong about the time.",
+   "finale": true
+  },
+  {
+   "text": "Follow for tomorrow's true market story.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Royal Dutch Petroleum and The 'Shell' Transport and Trading Company combined in 1907.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shell_plc",
+    "https://gracesguide.co.uk/Shell",
+    "https://rba.gov.au/publications/rdp/2003/pdf/rdp2003-06.pdf",
+    "https://public.websites.umich.edu/~kathrynd/JEP.Anomalies_LOP.pdf"
+   ]
+  },
+  {
+   "claim": "Shell's origin: Marcus Samuel's London business imported and sold seashells (the name Shell comes from it).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shell_plc",
+    "https://gracesguide.co.uk/Shell"
+   ]
+  },
+  {
+   "claim": "Profits/cash flows split 60% to Royal Dutch and 40% to Shell, so Royal Dutch should be worth 1.5 times Shell.",
+   "sources": [
+    "https://public.websites.umich.edu/~kathrynd/JEP.Anomalies_LOP.pdf",
+    "https://gracesguide.co.uk/Shell",
+    "https://rba.gov.au/publications/rdp/2003/pdf/rdp2003-06.pdf",
+    "https://en.wikipedia.org/wiki/Shell_plc"
+   ]
+  },
+  {
+   "claim": "Royal Dutch traded mainly in Amsterdam, Shell mainly in London; each price tracked the market where it traded most.",
+   "sources": [
+    "https://public.websites.umich.edu/~kathrynd/JEP.Anomalies_LOP.pdf",
+    "https://ideas.repec.org/a/eee/jfinec/v53y1999i2p189-216.html",
+    "https://rba.gov.au/publications/rdp/2003/pdf/rdp2003-06.pdf"
+   ]
+  },
+  {
+   "claim": "About 30% below parity in 1981 (early-1980s extremes), and above parity (more than 15%) in 1996.",
+   "sources": [
+    "https://public.websites.umich.edu/~kathrynd/JEP.Anomalies_LOP.pdf",
+    "https://static1.squarespace.com/static/531afe04e4b0b17f973f5962/t/531c9a1ae4b02c4ce2608a11/1394383386027/de+Jong%2C+van+Dijk+%26+Rosenthal+-+The+risk+and+return+of+arbitrage+in+dual-listed+companies+RoF.pdf",
+    "https://rba.gov.au/publications/rdp/2003/pdf/rdp2003-06.pdf"
+   ]
+  },
+  {
+   "claim": "Long-Term Capital Management had a $2.3 billion position in Royal Dutch/Shell that lost money when the spread widened in 1998; the fund failed in 1998.",
+   "sources": [
+    "https://public.websites.umich.edu/~kathrynd/JEP.Anomalies_LOP.pdf",
+    "https://rba.gov.au/publications/rdp/2003/pdf/rdp2003-06.pdf"
+   ]
+  },
+  {
+   "claim": "The twin structure ended with unification into Royal Dutch Shell plc on 20 July 2005.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shell_plc",
+    "https://static1.squarespace.com/static/531afe04e4b0b17f973f5962/t/531c9a1ae4b02c4ce2608a11/1394383386027/de+Jong%2C+van+Dijk+%26+Rosenthal+-+The+risk+and+return+of+arbitrage+in+dual-listed+companies+RoF.pdf"
+   ]
+  }
+ ],
+ "caption": "In 1907 two oil companies agreed to split every profit 60/40. So one share should always cost exactly 1.5 times the other.\nFor decades it didn't: in 1981 Royal Dutch traded about 30% below that line, in the 1990s above it. A famous hedge fund bet $2.3 billion the gap would close.\n\n#investing #stockmarket #valueinvesting #marketefficiency #longterminvesting #stockmarkethistory\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Same Oil Company, Two Stock Prices: The Gap a $2.3 Billion Hedge Fund Bet Couldn't Close",
+ "sources": [
+  "https://public.websites.umich.edu/~kathrynd/JEP.Anomalies_LOP.pdf",
+  "https://rba.gov.au/publications/rdp/2003/pdf/rdp2003-06.pdf",
+  "https://static1.squarespace.com/static/531afe04e4b0b17f973f5962/t/531c9a1ae4b02c4ce2608a11/1394383386027/de+Jong%2C+van+Dijk+%26+Rosenthal+-+The+risk+and+return+of+arbitrage+in+dual-listed+companies+RoF.pdf",
+  "https://ideas.repec.org/a/eee/jfinec/v53y1999i2p189-216.html",
+  "https://en.wikipedia.org/wiki/Shell_plc",
+  "https://gracesguide.co.uk/Shell"
+ ]
+}

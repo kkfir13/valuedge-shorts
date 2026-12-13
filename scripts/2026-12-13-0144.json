@@ -1,0 +1,121 @@
+{
+ "slug": "2026-12-13-0144",
+ "title": "One Flip or a Hundred",
+ "film": true,
+ "seed": 144,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~800 + 300 margin needed; credits reset 2026-12-17)",
+ "illustrative": "Nervous Ned, the bathroom scale, the cafeteria look, the coin, every face, set, sign and prop are invented illustrations. The lunch colleague is unnamed in the sources; the viewer plays him. Documented: Paul Samuelson (MIT) offered lunch colleagues a coin-flip bet, win $200 / lose $100; one refused because he would feel the $100 loss more than the $200 gain, but said he would take 100 such bets; Samuelson's 1963 Scientia paper 'Risk and Uncertainty: A Fallacy of Large Numbers' called that a fallacy. Benartzi and Thaler (Management Science, 1999) showed workers saving for retirement the same stock and bond funds: with one-year returns they put about 40% (41-42%) in stocks, with simulated thirty-year returns about 80% (82%).",
+ "beats": [
+  {
+   "text": "Offer a man one good bet, he refuses. Offer a hundred, he grabs them."
+  },
+  {
+   "text": "Imagine you're at lunch at M.I.T. with economist Paul Samuelson."
+  },
+  {
+   "text": "He flips a coin. Heads, you win two hundred. Tails, you pay one hundred."
+  },
+  {
+   "text": "You say no. Losing a hundred would sting more than winning two."
+  },
+  {
+   "text": "Then you add: let me make a hundred of them, and I'm in."
+  },
+  {
+   "text": "Samuelson calls that a fallacy and writes a paper on it."
+  },
+  {
+   "text": "So why take a hundred bets you won't take once?"
+  },
+  {
+   "text": "You see, Nervous Ned weighs himself every morning. Every bump ruins his breakfast."
+  },
+  {
+   "text": "Weigh in once a year, and you only see the trend."
+  },
+  {
+   "text": "One flip stings. A hundred flips lose money less than once in two thousand tries."
+  },
+  {
+   "text": "Decades later, researchers showed workers the same two retirement funds."
+  },
+  {
+   "text": "Shown one-year returns, they put about forty percent in stocks."
+  },
+  {
+   "text": "Shown thirty-year returns, about eighty.",
+   "twist": true
+  },
+  {
+   "text": "Same stocks. They just stopped counting every flip.",
+   "finale": true
+  },
+  {
+   "text": "Follow, and tomorrow I'll tell you another.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Paul Samuelson, an economist at MIT, offered lunch colleagues a coin-flip bet: win $200, lose $100.",
+   "sources": [
+    "https://www.casact.org/pubs/forum/94sforum/94sf049.pdf",
+    "https://inexactscience.substack.com/p/does-a-hundred-wrongs-make-one-right",
+    "https://www.nber.org/system/files/working_papers/w4369/w4369.pdf"
+   ]
+  },
+  {
+   "claim": "A colleague refused because he would feel the $100 loss more than the $200 gain, but said he would accept if allowed to make 100 such bets.",
+   "sources": [
+    "https://www.casact.org/pubs/forum/94sforum/94sf049.pdf",
+    "https://inexactscience.substack.com/p/does-a-hundred-wrongs-make-one-right",
+    "https://www.nber.org/system/files/working_papers/w4369/w4369.pdf"
+   ]
+  },
+  {
+   "claim": "Samuelson called this a fallacy in his paper 'Risk and Uncertainty: A Fallacy of Large Numbers' (Scientia, 1963).",
+   "sources": [
+    "https://www.casact.org/pubs/forum/94sforum/94sf049.pdf",
+    "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/article/adding-risks-samuelsons-fallacy-of-large-numbers-revisited/221583C25657073671779F42B27CE740",
+    "https://inexactscience.substack.com/p/does-a-hundred-wrongs-make-one-right"
+   ]
+  },
+  {
+   "claim": "Over 100 such bets the chance of ending with a loss is about 0.044% (33 or fewer wins out of 100), i.e. less than once in 2,000 (binomial calculation; the cited post gives under 0.04%-level odds and an expected gain of $5,000).",
+   "sources": [
+    "https://inexactscience.substack.com/p/does-a-hundred-wrongs-make-one-right",
+    "computed: P(Binomial(100,0.5) <= 33) = 0.000437"
+   ]
+  },
+  {
+   "claim": "Benartzi and Thaler (1999) showed workers saving for retirement the same two funds (a stock fund and a bond fund) as either one-year returns or simulated thirty-year returns.",
+   "sources": [
+    "https://ideas.repec.org/a/inm/ormnsc/v45y1999i3p364-381.html",
+    "https://dlab.sauder.ubc.ca/sjdm/journal/12/121229/jdm121229.html",
+    "https://masonlec.org/site/rte_uploads/files/Zeiler_Sunstein%20&%20Thaler.Libertarian%20Paternalism.U.%20Chi.pdf"
+   ]
+  },
+  {
+   "claim": "With one-year returns they put about 40% in stocks (41-42% on average); with thirty-year returns about 80% (82% on average).",
+   "sources": [
+    "https://www.anderson.ucla.edu/documents/areas/fac/accounting/heuristics.pdf",
+    "https://dlab.sauder.ubc.ca/sjdm/journal/12/121229/jdm121229.html",
+    "https://masonlec.org/site/rte_uploads/files/Zeiler_Sunstein%20&%20Thaler.Libertarian%20Paternalism.U.%20Chi.pdf"
+   ]
+  }
+ ],
+ "caption": "At an MIT lunch, Paul Samuelson offered a coin flip: win $200, lose $100. His colleague said no, but offered to take a hundred of them.\nDecades later, workers shown one-year returns put about 40% of their retirement money in stocks. Shown 30-year returns of the same funds: about 80%.\n\n#investing #behavioralfinance #longterminvesting #lossaversion #stockmarket #valueinvesting\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "He Refused One Coin Flip but Wanted 100: The Lunch Bet That Explains Stock Investors",
+ "sources": [
+  "https://www.casact.org/pubs/forum/94sforum/94sf049.pdf",
+  "https://www.nber.org/system/files/working_papers/w4369/w4369.pdf",
+  "https://inexactscience.substack.com/p/does-a-hundred-wrongs-make-one-right",
+  "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/article/adding-risks-samuelsons-fallacy-of-large-numbers-revisited/221583C25657073671779F42B27CE740",
+  "https://ideas.repec.org/a/inm/ormnsc/v45y1999i3p364-381.html",
+  "https://dlab.sauder.ubc.ca/sjdm/journal/12/121229/jdm121229.html",
+  "https://www.anderson.ucla.edu/documents/areas/fac/accounting/heuristics.pdf",
+  "https://masonlec.org/site/rte_uploads/files/Zeiler_Sunstein%20&%20Thaler.Libertarian%20Paternalism.U.%20Chi.pdf"
+ ]
+}

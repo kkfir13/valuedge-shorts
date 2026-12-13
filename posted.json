@@ -4546,5 +4546,73 @@
    "orchard:cut"
   ],
   "avg_shot_s": 1.9
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "2026-12-13-0144",
+  "title": "One Flip or a Hundred",
+  "yt_title": "He Refused One Coin Flip but Wanted 100: The Lunch Bet That Explains Stock Investors",
+  "story": "Paul Samuelson's MIT lunch bet: a coin flip, win $200 / lose $100; a colleague refused one ('I would feel the $100 loss more than the $200 gain') but asked for 100 such bets; Samuelson called it a fallacy (Scientia, 1963). Over 100 bets the chance of ending behind is under 1 in 2,000. Benartzi & Thaler (1999): workers shown one-year returns of the same two funds put ~40% in stocks, shown simulated 30-year returns ~80%.",
+  "theme": "myopic loss aversion / how often you look at your returns (evaluation horizon)",
+  "sources": [
+   "https://www.casact.org/pubs/forum/94sforum/94sf049.pdf",
+   "https://www.nber.org/system/files/working_papers/w4369/w4369.pdf",
+   "https://inexactscience.substack.com/p/does-a-hundred-wrongs-make-one-right",
+   "https://www.cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/article/adding-risks-samuelsons-fallacy-of-large-numbers-revisited/221583C25657073671779F42B27CE740",
+   "https://ideas.repec.org/a/inm/ormnsc/v45y1999i3p364-381.html",
+   "https://dlab.sauder.ubc.ca/sjdm/journal/12/121229/jdm121229.html",
+   "https://www.anderson.ucla.edu/documents/areas/fac/accounting/heuristics.pdf",
+   "https://masonlec.org/site/rte_uploads/files/Zeiler_Sunstein%20&%20Thaler.Libertarian%20Paternalism.U.%20Chi.pdf"
+  ],
+  "buffer": {
+   "instagram": "6b1de5715764005428488f19",
+   "tiktok": "6b1de5762efac0defce81410",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-14T00:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs had 782 characters left; resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "cta": "Follow, and tomorrow I'll tell you another.",
+  "sets": [
+   "burnt-orange coin stage: frame 0 a giant gold $ coin spins in from the top left to land beside you ('No thanks.'); a rain of coins (x100); a brass balance with a heavy red −$100 block sinking under a small green +$200 (FEELS BIGGER); two pedestals, 1 BET coin vs 100 BETS stack under storm light",
+   "1960s M.I.T. faculty cafeteria: cream/olive tiled walls, blue-checker floor, FACULTY LUNCH and M.I.T. signs, wall clock, long table with trays, you and Samuelson seated; HEADS +$200 / TAILS −$100; 'Make it a hundred!'; calm follow shot",
+   "Samuelson's lamp-lit wood-panelled study: desk, typewriter, bookshelf, the title page RISK AND UNCERTAINTY: A FALLACY OF LARGE NUMBERS, SCIENTIA · 1963 ('A fallacy!')",
+   "Nervous Ned's kitchen (analogy): red-checker floor, bathroom scale (+1 LB! / −2 LB), breakfast table with sliding toast, wall chart EVERY MORNING jagged red -> ONCE A YEAR smooth green dots, flip calendar JAN->DEC 31, golden version",
+   "green-felt hundred-flip stage (mechanism): a single coin flip −$100 with a zap; 10x10 grid of gold coins flipping in a wave, tally board FLIPS / +$ total / UNDER 1 IN 2,000; a FLIP COUNTER smashed flat by a giant coin on 'flip.' (CLANG!)",
+   "1999 retirement-plan enrollment office: concrete walls, two grey desks, monitors with 1-YEAR RETURNS jagged vs 30-YEAR RETURNS smooth line, green/blue stock-bond bars growing to 40% and 80% STOCKS, SAME 2 FUNDS / SAME STOCKS"
+  ],
+  "shots": [
+   "coin:cut",
+   "coin:cut",
+   "caf:whip",
+   "caf:cut",
+   "caf:cut",
+   "caf:cut",
+   "caf:cut",
+   "caf:cut",
+   "coin:dissolve",
+   "caf:whip",
+   "study:whip",
+   "study:cut",
+   "coin:dissolve",
+   "home:whip",
+   "home:cut",
+   "home:cut",
+   "home:dissolve",
+   "felt:zoom",
+   "felt:cut",
+   "felt:cut",
+   "ben:flash",
+   "ben:cut",
+   "ben:whip",
+   "ben:cut",
+   "ben:whip",
+   "ben:cut",
+   "ben:cut",
+   "felt:smash",
+   "caf:cut"
+  ],
+  "avg_shot_s": 1.98,
+  "duration": 57.3
  }
 ]

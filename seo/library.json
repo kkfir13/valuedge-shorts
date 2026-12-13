@@ -163,7 +163,22 @@
    "status": "published",
    "youtube_url": "https://www.youtube.com/watch?v=Sa-4pi3E-pA",
    "metrics": {
-    "d7": null,
+    "d7": {
+     "recorded_on": "2026-12-13",
+     "note": "checkpoint window (slot+7d ±2); metrics as of Buffer metricsUpdatedAt 2026-12-12T09:46:10Z, about 6 days after the slot",
+     "buffer_youtube": {
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate_pct": 0
+     },
+     "impressions": "DATA_UNAVAILABLE — not returned by Buffer for YouTube",
+     "ga4_gsc": "DATA_UNAVAILABLE — analytics feed doc 1aCUcVc4bsaB_ewI5tq6MZn_F4q9hJTYHQBXaR4E9Dr8 read 2026-12-13: latest refresh attempt 2026-12-12T05:48Z GSC FAILED (HTTP 429), GA4 FAILED (HTTP 404); last-good GSC/GA4 datasets fetched 2026-10-31, STALE (>72 h); no utm_campaign=seo_aeo rows",
+     "ahrefs_gsc": "DATA_UNAVAILABLE — Ahrefs subscription 'Free, billed monthly' (checked 2026-12-13); gsc-* not on plan",
+     "ai_citations": "DATA_UNAVAILABLE — not observed (no Brand Radar access)",
+     "youtube_url": "https://www.youtube.com/watch?v=Sa-4pi3E-pA",
+     "lesson": "1 view each after ~5-6 days: no search pickup yet. Buffer metadata shows notifySubscribers false on the early posts; reach is near zero, so judge topics on d30/d90 search data, not d7."
+    },
     "d30": null,
     "d90": null
    },
@@ -355,7 +370,22 @@
    "status": "published",
    "youtube_url": "https://www.youtube.com/watch?v=CDoYWCWxkFM",
    "metrics": {
-    "d7": null,
+    "d7": {
+     "recorded_on": "2026-12-13",
+     "note": "checkpoint window (slot+7d ±2); metrics as of Buffer metricsUpdatedAt 2026-12-12T09:46:10Z, about 5 days after the slot",
+     "buffer_youtube": {
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate_pct": 0
+     },
+     "impressions": "DATA_UNAVAILABLE — not returned by Buffer for YouTube",
+     "ga4_gsc": "DATA_UNAVAILABLE — analytics feed doc 1aCUcVc4bsaB_ewI5tq6MZn_F4q9hJTYHQBXaR4E9Dr8 read 2026-12-13: latest refresh attempt 2026-12-12T05:48Z GSC FAILED (HTTP 429), GA4 FAILED (HTTP 404); last-good GSC/GA4 datasets fetched 2026-10-31, STALE (>72 h); no utm_campaign=seo_aeo rows",
+     "ahrefs_gsc": "DATA_UNAVAILABLE — Ahrefs subscription 'Free, billed monthly' (checked 2026-12-13); gsc-* not on plan",
+     "ai_citations": "DATA_UNAVAILABLE — not observed (no Brand Radar access)",
+     "youtube_url": "https://www.youtube.com/watch?v=CDoYWCWxkFM",
+     "lesson": "1 view each after ~5-6 days: no search pickup yet. Buffer metadata shows notifySubscribers false on the early posts; reach is near zero, so judge topics on d30/d90 search data, not d7."
+    },
     "d30": null,
     "d90": null
    },
@@ -1026,7 +1056,7 @@
     "neutrality": "Members named only in the description's data lines with filing numbers; on screen 'a House filing'. Video states disclosures don't show intent or wrongdoing; no party labels."
    },
    "buffer_post_id": "6b1cbbbc6424bceeb2f49c13",
-   "slot": "2026-12-12T08:30:00+02:00",
+   "slot": "2026-12-13T08:30:00+02:00",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-12/2026-12-12-track-congress-stock-trades.mp4",
    "media_check": "curl -sI 2026-12-12: HTTP/2 200, content-length 27042587 (= local file), content-type application/octet-stream (GitHub raw); Buffer asset durationMs 198933",
    "status": "scheduled",
@@ -1039,13 +1069,19 @@
    "lessons": [
     "Congress & Insider connector worked this run (needed re-auth 12-09..12-11), so the long-deferred congress topic was produced.",
     "valuedge.app/features/whale-tracker is client-rendered (WebFetch sees no body), so it cannot be verified as a destination; /pricing names the Insider & Congress connector on every plan.",
-    "audio.py true peak landed at -0.8 dBTP again (2nd time); fixed by re-encoding audio -0.6 dB. audio.py likely needs a lower true-peak target."
+    "audio.py true peak landed at -0.8 dBTP again (2nd time); fixed by re-encoding audio -0.6 dB. audio.py likely needs a lower true-peak target.",
+    "12 Dec 08:30 slot failed with Buffer's 'daily posting limit' although yt_slot.py found it free: the 11 Dec SEO video went out at 06:30:18Z, i.e. 23 h 59 m 42 s before, plus the 11 Dec Short at 14:31Z. The same pattern (previous SEO sent a few seconds after 06:30, < 24 h) did NOT fail on 9 and 10 Dec, so the limit is not a strict 2-per-rolling-24h on sentAt; cause unknown. Check every scheduled SEO post's status at the start of each run (error posts are excluded by yt_slot.py and would otherwise be missed)."
    ],
    "run_log": [
     {
      "date": "2026-12-12",
      "note": "Run 04:52-05:20 Asia/Jerusalem. 12-11 MACD post confirmed sent (published). yt_slot.py: 2026-12-12T08:30+02:00 free (1 YouTube post in 24 h before, 1 after: Shorts 12-12 16:30). Org scheduled posts 7/10 before create (8/10 after). Ahrefs: Insufficient plan. No performance checkpoint due (first d7 = 2026-12-14 for the 12-05 video)."
     }
+   ],
+   "slot_original": "2026-12-12T08:30:00+02:00",
+   "publish_history": [
+    "2026-12-12T06:30Z Buffer status error: 'The daily posting limit for this channel has been reached!' — the video was never published on 12 Dec (library still said scheduled).",
+    "2026-12-13 run: raw URL re-checked (HTTP 200, 27,042,587 bytes, matches QA 27.0 MB); destination https://valuedge.app/pricing re-verified by WebFetch (WebSearch-returned URL; tool served a stored copy dated 2026-12-12T04:29Z: Free/Lite/Premium/Unlimited, 'Insider & Congress disclosure search (dedicated connector)' Included on all plans); yt_slot.py gave 2026-12-13T08:30+02:00 (1 sent post in the 24 h before, 1 scheduled after). Buffer edit_post 6b1cbbbc6424bceeb2f49c13 -> customScheduled 2026-12-13T06:30Z; get_post read-back: status scheduled, same asset and YouTube metadata."
    ]
   }
  ]

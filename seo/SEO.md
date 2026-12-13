@@ -25,7 +25,9 @@ activation, paid plans), not views. Accuracy is the gate: a video that fails QA 
 3. Buffer: get_account (org "My Organization" 6a5caa4334586bfb2bb9043b) for currentTime; list_posts on the YouTube
    channel (6afae6ebece6dfde5fe2e0fd; confirm with list_channels) with status scheduled, sending, sent and error,
    createdAt from 3 days ago, plus every scheduled post. Save the JSON and run
-   `python3 seo/yt_slot.py <file> <currentTime>`. If the slot it returns is more than 48 h away, or a library entry is
+   `python3 seo/yt_slot.py <file> <currentTime>`. Any SEO post of ours in status `error` (e.g. "daily posting limit",
+   seen 2026-12-12) has not been published: re-check its raw URL and destination, then edit_post it to the slot
+   yt_slot.py returns (it counts as the waiting video) and fix its library entry. If the slot it returns is more than 48 h away, or a library entry is
    already `ready`/`scheduled` for a future slot, do not produce a new video (no backlog): publish a `ready` one if its
    slot is free, run step 9, report and stop.
 

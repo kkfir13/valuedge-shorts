@@ -4,5 +4,11 @@
   "slug": "2026-11-19-0943",
   "story": "Panic of 1792: William Duer's borrowed-money collapse and the Buttonwood Agreement two months later",
   "theme": "leverage / birth of the NYSE"
+ },
+ {
+  "started": "2026-12-14T09:44:00+02:00",
+  "slug": "2026-12-14-0944",
+  "story": "Louis Bachelier's 1900 thesis on Paris Bourse rente prices (random walk, 'expectation of the speculator is zero'), graded honorable by Poincaré, same math as Einstein 1905, rediscovered ~1955 via Savage's postcards to Samuelson",
+  "theme": "random walk / why short-term prices can't be predicted (only surprises move prices)"
  }
 ]

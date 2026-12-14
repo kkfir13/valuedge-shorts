@@ -169,7 +169,7 @@ body.ledger{font-family:'Plex Sans',sans-serif;color:#F3F6F9}
   column-gap:80px;align-content:center;align-items:start}
 .ledger .kicker{grid-column:1;grid-row:1;font-size:28px;font-weight:500;letter-spacing:0;text-transform:none;color:#8FA6BC;margin:0 0 18px}
 .ledger h2,.ledger .withres h2,.ledger .solo h2{grid-column:1;grid-row:2;font-family:'Plex Cond';font-weight:600;font-size:76px;line-height:1.02;
-  letter-spacing:-.005em;color:#fff;margin:0;max-width:500px}
+  letter-spacing:-.005em;color:#fff;margin:0;max-width:500px;text-wrap:balance}
 .ledger .aside{grid-column:1;grid-row:3;align-self:end;margin-top:40px;border-top:2px solid #2C4560;padding-top:22px}
 .ledger .aside b{display:block;font-family:'Plex Cond';font-weight:700;font-size:132px;line-height:.95;color:#fff;font-variant-numeric:tabular-nums}
 .ledger .aside span{display:block;font-size:28px;line-height:1.3;color:#8FA6BC;margin-top:10px;max-width:460px}
@@ -178,7 +178,7 @@ body.ledger{font-family:'Plex Sans',sans-serif;color:#F3F6F9}
 /* the highlighter */
 .ledger .hlt{background-image:linear-gradient(#FFD84D,#FFD84D);background-repeat:no-repeat;background-position:0 70%;
   background-size:calc(var(--m,0) * 100%) 72%;box-decoration-break:clone}
-.ledger td.v.hlt,.ledger .bar .val.hlt{padding-left:10px;padding-right:10px}
+.ledger .hlt{padding:0 10px;margin:0 -10px}
 /* top bar */
 .ledger .top{left:120px;right:120px;top:44px;color:#8FA6BC;font-size:24px}
 .ledger .top .brand{color:#fff;font-weight:600}
@@ -471,7 +471,7 @@ body.ledger{font-family:'Plex Sans',sans-serif;color:#F3F6F9}
     const marks = [];
     if (d.rows) { const vs = b.el.querySelectorAll("tr td.v, .hrow .v"); d.rows.forEach((r, i) => { if (r.mark_at && vs[i]) marks.push({ el: vs[i], t: r.mark_at.t }); }); }
     if (d.bars) { const vs = b.el.querySelectorAll(".bar .val"); d.bars.forEach((r, i) => { if (r.mark_at && vs[i]) marks.push({ el: vs[i], t: r.mark_at.t }); }); }
-    marks.forEach((m) => m.el.classList.add("hlt"));
+    marks.forEach((m) => { const sp = document.createElement("span"); sp.className = "hlt"; while (m.el.firstChild) sp.appendChild(m.el.firstChild); m.el.appendChild(sp); m.el = sp; });
     const cam = b.el.querySelector(".cam");
     if (["hook", "end", "cta"].indexOf(d.type) < 0) {
       const sheet = $(`<div class="sheet"></div>`);

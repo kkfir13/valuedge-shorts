@@ -1,0 +1,132 @@
+{
+ "slug": "2026-12-14-0944",
+ "title": "Not Very Honorable",
+ "film": true,
+ "seed": 944,
+ "narrator": "am_fenrir",
+ "speed": 1.02,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~790 + 300 margin needed; credits reset 2026-12-17)",
+ "illustrative": "Top hats, the checkout lines, the trader characters, every set, sign and prop are invented illustrations. Documented: Louis Bachelier worked at the Paris Bourse while studying at the Sorbonne; his thesis Theorie de la speculation (defended 29 March 1900, examiner Henri Poincare) studied the French 3% rente and set the speculator's mathematical expectation to zero; it was graded honorable, not tres honorable; Einstein's 1905 Brownian-motion equations were identical; around 1955 Jimmie Savage mailed postcards to colleagues about it and Paul Samuelson read it.",
+ "beats": [
+  {
+   "text": "In nineteen hundred, a Frenchman proved the market can't be predicted."
+  },
+  {
+   "text": "Imagine you're Louis Bachelier, at the Paris stock exchange."
+  },
+  {
+   "text": "Men in top hats shout bond prices, up, down, up. You turn the wiggles into math."
+  },
+  {
+   "text": "Your examiner, Henri Poincaré, grades it honorable. Not very honorable."
+  },
+  {
+   "text": "Five years later, Einstein writes the same math for specks jiggling in water."
+  },
+  {
+   "text": "Why can't anyone predict tomorrow's price?"
+  },
+  {
+   "text": "You see, think of supermarket checkout lines."
+  },
+  {
+   "text": "One looks faster, everybody jumps in, and it's not faster anymore."
+  },
+  {
+   "text": "Prices work the same way: what everyone knows is already priced in."
+  },
+  {
+   "text": "Only surprises move it, and they jiggle like those specks."
+  },
+  {
+   "text": "Bachelier's rule: the speculator's expected gain is zero."
+  },
+  {
+   "text": "In the fifties, a statistician finds the thesis and mails postcards about it."
+  },
+  {
+   "text": "Half a century late, the market got the news.",
+   "twist": true
+  },
+  {
+   "text": "Nobody could have predicted that.",
+   "finale": true
+  },
+  {
+   "text": "Follow. Another true market story tomorrow.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Bachelier worked at the Paris stock exchange (Bourse) while a student in Paris in the 1890s",
+   "sources": [
+    "https://www.ma.imperial.ac.uk/~ajacquie/IC_AMDP/IC_AMDP_Docs/Literature/Taqqu_Bachelier.pdf",
+    "https://www.nybooks.com/online/2010/01/11/paul-samuelson-and-the-obscure-origins-of-the-fina/"
+   ]
+  },
+  {
+   "claim": "Thesis 'Theorie de la speculation' defended 29 March 1900; Henri Poincare examiner/advisor",
+   "sources": [
+    "https://www.ma.imperial.ac.uk/~ajacquie/IC_AMDP/IC_AMDP_Docs/Literature/Taqqu_Bachelier.pdf",
+    "https://en.wikipedia.org/wiki/Louis_Bachelier",
+    "https://www.nybooks.com/online/2010/01/11/paul-samuelson-and-the-obscure-origins-of-the-fina/"
+   ]
+  },
+  {
+   "claim": "Subject: prices of French government bonds (rente 3%) traded on the Paris Bourse",
+   "sources": [
+    "https://controverses.minesparis.psl.eu/public/promo14/promo14_G14/archive.numdam.org/ARCHIVE/ASENS/ASENS_1900_3_17_/ASENS_1900_3_17__21_0/ASENS_1900_3_17__21_0.pdf",
+    "https://www.ma.imperial.ac.uk/~ajacquie/IC_AMDP/IC_AMDP_Docs/Literature/Taqqu_Bachelier.pdf"
+   ]
+  },
+  {
+   "claim": "Grade 'honorable', not 'tres honorable'",
+   "sources": [
+    "https://www.ma.imperial.ac.uk/~ajacquie/IC_AMDP/IC_AMDP_Docs/Literature/Taqqu_Bachelier.pdf",
+    "https://www.nybooks.com/online/2010/01/11/paul-samuelson-and-the-obscure-origins-of-the-fina/",
+    "https://en.wikipedia.org/wiki/Louis_Bachelier",
+    "https://www2.math.uconn.edu/~gordina/Bachelier100years.pdf"
+   ]
+  },
+  {
+   "claim": "Einstein's 1905 Brownian-motion work (particles jiggling in liquid) used the same equations, five years later",
+   "sources": [
+    "https://www.nybooks.com/online/2010/01/11/paul-samuelson-and-the-obscure-origins-of-the-fina/",
+    "https://en.wikipedia.org/wiki/Louis_Bachelier",
+    "https://www.ma.imperial.ac.uk/~ajacquie/IC_AMDP/IC_AMDP_Docs/Literature/Taqqu_Bachelier.pdf"
+   ]
+  },
+  {
+   "claim": "Thesis states the speculator's mathematical expectation is zero",
+   "sources": [
+    "https://controverses.minesparis.psl.eu/public/promo14/promo14_G14/archive.numdam.org/ARCHIVE/ASENS/ASENS_1900_3_17_/ASENS_1900_3_17__21_0/ASENS_1900_3_17__21_0.pdf",
+    "https://www2.math.uconn.edu/~gordina/Bachelier100years.pdf"
+   ]
+  },
+  {
+   "claim": "Thesis says mathematical prediction of market moves is impossible",
+   "sources": [
+    "https://controverses.minesparis.psl.eu/public/promo14/promo14_G14/archive.numdam.org/ARCHIVE/ASENS/ASENS_1900_3_17_/ASENS_1900_3_17__21_0/ASENS_1900_3_17__21_0.pdf",
+    "https://www2.math.uconn.edu/~gordina/Bachelier100years.pdf"
+   ]
+  },
+  {
+   "claim": "In the 1950s (c. 1955) statistician Leonard Jimmie Savage mailed postcards to colleagues about the thesis; Paul Samuelson read it",
+   "sources": [
+    "https://www.ma.imperial.ac.uk/~ajacquie/IC_AMDP/IC_AMDP_Docs/Literature/Taqqu_Bachelier.pdf",
+    "https://www.nybooks.com/online/2010/01/11/paul-samuelson-and-the-obscure-origins-of-the-fina/",
+    "https://en.wikipedia.org/wiki/Louis_Bachelier"
+   ]
+  }
+ ],
+ "caption": "Paris, 1900: Louis Bachelier works at the stock exchange and writes a thesis arguing that bond prices can't be predicted.\nHis examiner, Henri Poincaré, grades it honorable. Not very honorable.\nFive years later Einstein used the same math for jiggling specks in water. American economists only took notice in the 1950s.\n\n#randomwalk #stockmarkethistory #investing #longterminvesting #valueinvesting #stockmarket\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "In 1900 He Proved the Stock Market Can't Be Predicted. His Grade: Not Very Honorable.",
+ "sources": [
+  "https://www.ma.imperial.ac.uk/~ajacquie/IC_AMDP/IC_AMDP_Docs/Literature/Taqqu_Bachelier.pdf",
+  "https://www.nybooks.com/online/2010/01/11/paul-samuelson-and-the-obscure-origins-of-the-fina/",
+  "https://en.wikipedia.org/wiki/Louis_Bachelier",
+  "https://www2.math.uconn.edu/~gordina/Bachelier100years.pdf",
+  "https://controverses.minesparis.psl.eu/public/promo14/promo14_G14/archive.numdam.org/ARCHIVE/ASENS/ASENS_1900_3_17_/ASENS_1900_3_17__21_0/ASENS_1900_3_17__21_0.pdf"
+ ]
+}

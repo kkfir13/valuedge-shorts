@@ -176,9 +176,9 @@ body.ledger{font-family:'Plex Sans',sans-serif;color:#F3F6F9}
 .ledger .sheet{grid-column:2;grid-row:1/span 3;align-self:center;background:#F6F8FA;color:#12263A;border-radius:3px;padding:44px 52px 34px}
 .ledger .src{position:static;margin-top:26px;padding-top:14px;border-top:1px solid #D5DEE7;font-size:20px;line-height:1.35;color:#5B7083}
 /* the highlighter */
-.ledger .mk{background-image:linear-gradient(#FFD84D,#FFD84D);background-repeat:no-repeat;background-position:0 70%;
+.ledger .hlt{background-image:linear-gradient(#FFD84D,#FFD84D);background-repeat:no-repeat;background-position:0 70%;
   background-size:calc(var(--m,0) * 100%) 72%;box-decoration-break:clone}
-.ledger td.v.mk,.ledger .bar .val.mk{padding-left:10px;padding-right:10px}
+.ledger td.v.hlt,.ledger .bar .val.hlt{padding-left:10px;padding-right:10px}
 /* top bar */
 .ledger .top{left:120px;right:120px;top:44px;color:#8FA6BC;font-size:24px}
 .ledger .top .brand{color:#fff;font-weight:600}
@@ -471,7 +471,7 @@ body.ledger{font-family:'Plex Sans',sans-serif;color:#F3F6F9}
     const marks = [];
     if (d.rows) { const vs = b.el.querySelectorAll("tr td.v, .hrow .v"); d.rows.forEach((r, i) => { if (r.mark_at && vs[i]) marks.push({ el: vs[i], t: r.mark_at.t }); }); }
     if (d.bars) { const vs = b.el.querySelectorAll(".bar .val"); d.bars.forEach((r, i) => { if (r.mark_at && vs[i]) marks.push({ el: vs[i], t: r.mark_at.t }); }); }
-    marks.forEach((m) => m.el.classList.add("mk"));
+    marks.forEach((m) => m.el.classList.add("hlt"));
     const cam = b.el.querySelector(".cam");
     if (["hook", "end", "cta"].indexOf(d.type) < 0) {
       const sheet = $(`<div class="sheet"></div>`);
@@ -536,4 +536,4 @@ body.ledger{font-family:'Plex Sans',sans-serif;color:#F3F6F9}
   };
   window.ready = true;
 })();
-</script><script>(function(){{var m=location.hash.match(/t=([0-9.]+)/);if(m)renderAt(parseFloat(m[1]));var z=location.hash.match(/z=([0-9.]+)/);if(z)document.body.style.zoom=z[1];}})();</script></body></html>
+</script><script>(function(){{var m=location.hash.match(/t=([0-9.]+)/);if(m)renderAt(parseFloat(m[1]));var z=location.hash.match(/z=([0-9.]+)/);if(z)document.documentElement.style.zoom=z[1];}})();</script></body></html>

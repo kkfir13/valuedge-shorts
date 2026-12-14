@@ -1,0 +1,131 @@
+{
+ "slug": "2026-12-14-1744",
+ "title": "Every Press in Town",
+ "film": true,
+ "seed": 1744,
+ "narrator": "am_fenrir",
+ "speed": 1.02,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs Starter plan has 782 characters left this month (narration ~730 + 300 margin needed); credits reset 2026-12-17",
+ "illustrative": "Framed as a story ('So the story goes'): Aristotle (Politics I.11) reports it as a tale told about Thales. Costumes, the neighbours, the wedding-hall analogy, every set, sign and prop are invented illustrations. Documented in the sources: Thales of Miletus was reproached for his poverty as if philosophy were useless; from his knowledge of the stars he foresaw a large olive crop while it was still winter; he paid deposits (earnest money) on all the olive presses in Miletus and Chios, hired at a low price because nobody bid against him; at harvest many wanted them at once and he let them out on his own terms and made a large sum; Aristotle says it shows philosophers can easily be rich if they choose, and that the scheme is really a monopoly, a universal principle of business. It is commonly cited as the earliest recorded option.",
+ "beats": [
+  {
+   "text": "The oldest option trade on record was made by a man mocked as poor."
+  },
+  {
+   "text": "So the story goes: you're Thales, in ancient Miletus."
+  },
+  {
+   "text": "Your neighbours laugh: if philosophy is so clever, why are you broke?"
+  },
+  {
+   "text": "One winter, you read the stars and predict a monster harvest."
+  },
+  {
+   "text": "You put small deposits on every olive press in Miletus and Chios."
+  },
+  {
+   "text": "Who rents a press in winter? Nobody bids against you."
+  },
+  {
+   "text": "You see, it's like booking the only wedding hall before engagement season."
+  },
+  {
+   "text": "No weddings? You lose a deposit. A boom? You hold every key."
+  },
+  {
+   "text": "That's an option: the right, not the duty."
+  },
+  {
+   "text": "At harvest, every farmer needs a press at once."
+  },
+  {
+   "text": "You charge whatever you like. The coins pour in."
+  },
+  {
+   "text": "Aristotle says it proves philosophers can get rich whenever they choose."
+  },
+  {
+   "text": "But he says the stars weren't the secret.",
+   "twist": true
+  },
+  {
+   "text": "You owned every press in town.",
+   "finale": true
+  },
+  {
+   "text": "Follow for the next true story.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Thales was reproached/taunted for his poverty as if philosophy were useless",
+   "sources": [
+    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/aristotle/politics.asp?pg=16",
+    "https://www.sfu.ca/~poitras/Aristotle_monopoly.pdf",
+    "https://www.iep.utm.edu/t/thales.htm"
+   ]
+  },
+  {
+   "claim": "From his skill in the stars he foresaw a large olive crop while it was still winter",
+   "sources": [
+    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/aristotle/politics.asp?pg=16",
+    "https://www.sfu.ca/~poitras/Aristotle_monopoly.pdf",
+    "https://www.iep.utm.edu/t/thales.htm"
+   ]
+  },
+  {
+   "claim": "He paid small deposits (earnest) on all the olive presses in Miletus and Chios, at a low price because nobody bid against him",
+   "sources": [
+    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/aristotle/politics.asp?pg=16",
+    "https://www.sfu.ca/~poitras/Aristotle_monopoly.pdf",
+    "https://www.iep.utm.edu/t/thales.htm"
+   ]
+  },
+  {
+   "claim": "At harvest many wanted the presses at once; he let them out at whatever rate he chose and made a large sum",
+   "sources": [
+    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/aristotle/politics.asp?pg=16",
+    "https://www.sfu.ca/~poitras/Aristotle_monopoly.pdf"
+   ]
+  },
+  {
+   "claim": "Aristotle: it shows philosophers can easily be rich if they choose, but that is not what they care about",
+   "sources": [
+    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/aristotle/politics.asp?pg=16",
+    "https://www.sfu.ca/~poitras/Aristotle_monopoly.pdf"
+   ]
+  },
+  {
+   "claim": "Aristotle: the scheme is a universal principle of business - securing a monopoly",
+   "sources": [
+    "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/aristotle/politics.asp?pg=16",
+    "https://www.sfu.ca/~poitras/Aristotle_monopoly.pdf",
+    "https://www.iep.utm.edu/t/thales.htm"
+   ]
+  },
+  {
+   "claim": "Story told by Aristotle about two centuries after Thales; Thales c. 620-546 BC, Miletus",
+   "sources": [
+    "https://lindahall.org/about/news/scientist-of-the-day/thales-of-miletus",
+    "https://www.iep.utm.edu/t/thales.htm"
+   ]
+  },
+  {
+   "claim": "The first options were apparently used in ancient Greece to speculate on the olive harvest / Thales commonly cited as earliest option",
+   "sources": [
+    "https://live.euronext.com/el/node/11991653",
+    "https://www.davemanuel.com/2024/04/13/thales-miletus-options-olives/"
+   ]
+  }
+ ],
+ "caption": "Ancient Miletus: people mock the philosopher Thales for being poor.\nOne winter, so the story goes, he reads the stars, expects a huge olive harvest and puts small deposits on every olive press in Miletus and Chios.\nAt harvest he rents them out on his own terms. Aristotle's verdict: the real secret was owning every press.\n\n#options #stockmarkethistory #investing #longterminvesting #valueinvesting #financehistory\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "The Oldest Option Trade on Record: Thales Booked Every Olive Press in Winter",
+ "sources": [
+  "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/aristotle/politics.asp?pg=16",
+  "https://www.sfu.ca/~poitras/Aristotle_monopoly.pdf",
+  "https://www.iep.utm.edu/t/thales.htm",
+  "https://lindahall.org/about/news/scientist-of-the-day/thales-of-miletus",
+  "https://live.euronext.com/el/node/11991653"
+ ]
+}

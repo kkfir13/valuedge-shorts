@@ -4786,5 +4786,41 @@
   ],
   "shots": 29,
   "avg_shot_s": 1.97
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "2026-12-14-1744",
+  "title": "Every Press in Town",
+  "yt_title": "The Oldest Option Trade on Record: Thales Booked Every Olive Press in Winter",
+  "story": "Thales of Miletus (Aristotle, Politics I.11, told as a story): mocked for his poverty as if philosophy were useless; one winter he read the stars, foresaw a big olive harvest and put small deposits on every olive press in Miletus and Chios, cheap because nobody bid; at harvest everyone needed presses at once and he let them out on his own terms; Aristotle: philosophers can be rich if they choose - and the real principle was a monopoly. Commonly cited as the oldest recorded option. Mechanism: a small deposit buys the right, not the duty (wedding-hall booking analogy).",
+  "theme": "options / a small deposit buys the right, not the obligation; Aristotle: it was really a monopoly",
+  "sources": [
+   "https://www.ellopos.net/Elpenor/greek-texts/ancient-greece/aristotle/politics.asp?pg=16",
+   "https://www.sfu.ca/~poitras/Aristotle_monopoly.pdf",
+   "https://www.iep.utm.edu/t/thales.htm",
+   "https://lindahall.org/about/news/scientist-of-the-day/thales-of-miletus",
+   "https://live.euronext.com/el/node/11991653",
+   "https://www.davemanuel.com/2024/04/13/thales-miletus-options-olives/"
+  ],
+  "buffer": {
+   "instagram": "6b20199c3cf0e43677304b80",
+   "tiktok": "6b2019aacc1963c6cca03b29",
+   "youtube": "6b2019b49a0d4f4cee2b4896"
+  },
+  "scheduled": "2026-12-15T16:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs had 782 characters left; resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "cta": "Follow for the next true story.",
+  "sets": [
+   "white-columned Miletus agora by the sea (golden, later sunset): AGORA · MILETUS stoa, adobe houses, amphorae, olive trees; frame 0 a coin arcs across the square and clinks into Thales' empty bowl; Nikos laughs 'So clever, so broke!'; Aristotle with a POLITICS scroll; payoff: Thales slams a giant key ring on the table (MONOPOLY!)",
+   "hillside olive grove: winter night with a starfield (Thales on a low stone wall reading the stars), dream-light grove where the olives balloon (HUGE HARVEST), golden harvest with loaded trees and farmers hurrying with baskets; NOT THE STARS night shot; calm follow shot",
+   "stone olive-press house: millstone press, amphorae, OLIVE PRESS sign, PRESS RENT board climbing 1-20 coins, key ring filling up (EVERY PRESS), cold empty winter version with a dozing keeper (NO OTHER BIDS), farmers crowding the door ('Rent us one!'), coins raining into a jar",
+   "Miletus harbour dock with a ship flying CHIOS and green island hills",
+   "pink wedding hall (analogy): WEDDING HALL garlands, round tables, booking desk with Nikos ('Booking? Now?'), ENGAGEMENT SEASON calendar, empty cold version with the deposit coin flying away, packed version with couples and confetti",
+   "teal metaphor stage: giant golden key on a pedestal (OPTION / THE RIGHT), a ball-and-chain labelled DUTY that drops off (CLUNK!)"
+  ],
+  "shots": 27,
+  "avg_shot_s": 1.89,
+  "duration": 50.966667
  }
 ]

@@ -4689,5 +4689,69 @@
   "shots": 27,
   "avg_shot_s": 2.04,
   "duration": 55.166667
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "2026-12-14-0144",
+  "title": "Somebody Had to Sell",
+  "yt_title": "1939: He Bought Every Stock Under $1, Even 34 Bankrupt Ones. Only Four Went to Zero.",
+  "story": "John Templeton, September 1939: as war broke out in Europe, the 26-year-old borrowed $10,000 and bought 100 shares of every stock at $1 or less: 104 companies, 34 in bankruptcy; only four turned out worthless. Mechanism: fear marks everything down at once (yard sale in the rain); somebody had to sell to him (Nervous Norman).",
+  "theme": "buying at maximum pessimism / fear marks everything down (contrarian basket of cheap stocks)",
+  "sources": [
+   "https://www.startribune.com/legendary-investor-templeton-dead-at-95/24090479/",
+   "https://money.cnn.com/2008/11/27/news/newsmakers/john_templeton.fortune/index.htm",
+   "https://www.fool.com/investing/how-to-invest/famous-investors/john-templeton",
+   "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "https://www.lgt.com/de-en/market-assessments/insights/financial-knowledge/how-john-templeton-reconciled-god-and-mammon-301902",
+   "https://www.americanrhodes.org/news-123.html",
+   "https://www.philanthropyroundtable.org/magazine/sir-john-m-templeton-rip/",
+   "https://247wallst.com/investing/2026/10/03/in-1939-as-war-broke-out-in-europe-he-told-his-broker-buy-me-100-of-everything-below-1-a-share-over-the-next-7-decades-john-templetons-philosophy-that-the-time-of-maximum-pessimism-is-t/",
+   "https://en.wikipedia.org/wiki/John_Templeton"
+  ],
+  "buffer": {
+   "instagram": "6b1f3c0e4e5641fbccf4f382",
+   "tiktok": "6b1f3c13cc218f1d97d9af6a",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-15T00:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs had 782 characters left; resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "cta": "Follow for one more true story tomorrow.",
+  "sets": [
+   "dusty-orange junk-heap stage: pyramid of wooden crates with $1/75c/50c price tags; frame 0 a $1 crate drops onto the heap (BEST BUY?); a 'BUY 100 OF EACH' shopping list unrolls (JUNK); 104 counter; red BANKRUPT stamps under danger light; golden time-jump where the crates rise and one crumbles (ONLY 4)",
+   "1939 brick shopping street at dusk: newsboy with a WAR IN EUROPE! paper ('War in Europe!'), bowler-hatted men marching away under a SELL! arrow",
+   "Nervous Norman's night bedroom: olive wallpaper, striped mattress bulging with cash, Norman in pyjamas and nightcap; he hands John the SHARE certificates (SOLD) and flops onto the mattress, which bursts into flying bills (POOF!)",
+   "green 1939 brokerage booth: BROKERS · 1939 sign, chalk board '$1 OR LESS' filling with stocks, candlestick phone, $10,000 money bag slid by a bowler-hatted lender ('A dollar or less!'); calm follow shot by the window",
+   "back-yard sale in the pouring rain (analogy): village house, fence, tables, a seller in a bonnet, tags flipping to 25c, the good floor lamp (WORKS FINE), camera tilts up into the rain",
+   "teal FEAR-stamp conveyor (metaphor): green price tags $5/$8/$12 ride a roller belt under a giant FEAR rubber stamp and come out red $1/50c (MARKED DOWN)"
+  ],
+  "shots": [
+   "junk:cut",
+   "junk:cut",
+   "street:whip",
+   "street:cut",
+   "bed:whip",
+   "bed:cut",
+   "broker:whip",
+   "broker:cut",
+   "broker:cut",
+   "broker:cut",
+   "junk:dissolve",
+   "junk:smash",
+   "junk:whip",
+   "yard:whip",
+   "yard:cut",
+   "yard:cut",
+   "yard:dissolve",
+   "yard:cut",
+   "junk:whip",
+   "stamp:zoom",
+   "junk:flash",
+   "bed:whip",
+   "bed:cut",
+   "broker:cut"
+  ],
+  "avg_shot_s": 2.18,
+  "duration": 52.433333
  }
 ]

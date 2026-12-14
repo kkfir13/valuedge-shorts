@@ -1,0 +1,152 @@
+{
+ "slug": "2026-12-14-0144",
+ "title": "Somebody Had to Sell",
+ "film": true,
+ "seed": 144,
+ "narrator": "am_fenrir",
+ "speed": 1.0,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs has only 782 characters left this month (narration ~730 + 300 margin needed; credits reset 2026-12-17)",
+ "illustrative": "Nervous Norman, his mattress, the yard sale, the lamp, the broker's office, every set, sign and prop are invented illustrations. Documented: in 1939, as war broke out in Europe, John Templeton (26) borrowed $10,000 and bought 100 shares in each of 104 companies selling at $1 a share or less, 34 of them in bankruptcy; only four turned out worthless and he profited on the rest.",
+ "beats": [
+  {
+   "text": "The best buy of nineteen thirty-nine was a list of junk."
+  },
+  {
+   "text": "September. War breaks out in Europe, and Wall Street wants out."
+  },
+  {
+   "text": "Your neighbour, Nervous Norman, sells everything and stuffs his mattress with cash."
+  },
+  {
+   "text": "Then John Templeton, twenty-six, borrows ten thousand dollars."
+  },
+  {
+   "text": "He tells his broker: a hundred shares of every stock at a dollar or less."
+  },
+  {
+   "text": "A hundred and four companies. Thirty-four are bankrupt."
+  },
+  {
+   "text": "Why buy wrecks with borrowed money?"
+  },
+  {
+   "text": "You see, picture a yard sale in pouring rain."
+  },
+  {
+   "text": "Nobody comes, so everything goes for a quarter, even the good lamp."
+  },
+  {
+   "text": "That price isn't about the lamp. It's about the rain."
+  },
+  {
+   "text": "Templeton wasn't betting on one company. He was betting fear had marked them all down."
+  },
+  {
+   "text": "In the end, only four turned out worthless.",
+   "twist": true
+  },
+  {
+   "text": "Somebody had to sell him all those cheap shares. Norman was happy to.",
+   "finale": true
+  },
+  {
+   "text": "Follow for one more true story tomorrow.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The purchase was made in 1939 as war broke out in Europe (Morningstar: September 1939, news of the invasion of Poland)",
+   "sources": [
+    "https://www.fool.com/investing/how-to-invest/famous-investors/john-templeton",
+    "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+    "https://www.americanrhodes.org/news-123.html",
+    "https://www.philanthropyroundtable.org/magazine/sir-john-m-templeton-rip/"
+   ]
+  },
+  {
+   "claim": "Templeton was 26 years old",
+   "sources": [
+    "https://www.startribune.com/legendary-investor-templeton-dead-at-95/24090479/",
+    "https://247wallst.com/investing/2026/10/03/in-1939-as-war-broke-out-in-europe-he-told-his-broker-buy-me-100-of-everything-below-1-a-share-over-the-next-7-decades-john-templetons-philosophy-that-the-time-of-maximum-pessimism-is-t/"
+   ]
+  },
+  {
+   "claim": "He borrowed $10,000",
+   "sources": [
+    "https://www.startribune.com/legendary-investor-templeton-dead-at-95/24090479/",
+    "https://money.cnn.com/2008/11/27/news/newsmakers/john_templeton.fortune/index.htm",
+    "https://247wallst.com/investing/2026/10/03/in-1939-as-war-broke-out-in-europe-he-told-his-broker-buy-me-100-of-everything-below-1-a-share-over-the-next-7-decades-john-templetons-philosophy-that-the-time-of-maximum-pessimism-is-t/"
+   ]
+  },
+  {
+   "claim": "He bought 100 shares in each company selling at $1 a share or less",
+   "sources": [
+    "https://www.startribune.com/legendary-investor-templeton-dead-at-95/24090479/",
+    "https://www.fool.com/investing/how-to-invest/famous-investors/john-templeton",
+    "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+    "https://www.lgt.com/de-en/market-assessments/insights/financial-knowledge/how-john-templeton-reconciled-god-and-mammon-301902"
+   ]
+  },
+  {
+   "claim": "104 companies",
+   "sources": [
+    "https://www.startribune.com/legendary-investor-templeton-dead-at-95/24090479/",
+    "https://www.fool.com/investing/how-to-invest/famous-investors/john-templeton",
+    "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+    "https://www.lgt.com/de-en/market-assessments/insights/financial-knowledge/how-john-templeton-reconciled-god-and-mammon-301902",
+    "https://www.americanrhodes.org/news-123.html",
+    "https://www.philanthropyroundtable.org/magazine/sir-john-m-templeton-rip/"
+   ]
+  },
+  {
+   "claim": "34 of them were in bankruptcy",
+   "sources": [
+    "https://www.fool.com/investing/how-to-invest/famous-investors/john-templeton",
+    "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+    "https://www.lgt.com/de-en/market-assessments/insights/financial-knowledge/how-john-templeton-reconciled-god-and-mammon-301902",
+    "https://www.americanrhodes.org/news-123.html"
+   ]
+  },
+  {
+   "claim": "Only four turned out to be worthless; the rest made profits",
+   "sources": [
+    "https://www.startribune.com/legendary-investor-templeton-dead-at-95/24090479/",
+    "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+    "https://www.lgt.com/de-en/market-assessments/insights/financial-knowledge/how-john-templeton-reconciled-god-and-mammon-301902",
+    "https://www.americanrhodes.org/news-123.html",
+    "https://www.philanthropyroundtable.org/magazine/sir-john-m-templeton-rip/",
+    "https://www.fool.com/investing/how-to-invest/famous-investors/john-templeton"
+   ]
+  },
+  {
+   "claim": "He called such moments 'points of maximum pessimism' (caption context, not narrated as a quote)",
+   "sources": [
+    "https://www.americanrhodes.org/news-123.html",
+    "https://money.cnn.com/2008/11/27/news/newsmakers/john_templeton.fortune/index.htm",
+    "https://247wallst.com/investing/2026/10/03/in-1939-as-war-broke-out-in-europe-he-told-his-broker-buy-me-100-of-everything-below-1-a-share-over-the-next-7-decades-john-templetons-philosophy-that-the-time-of-maximum-pessimism-is-t/"
+   ]
+  },
+  {
+   "claim": "Templeton born 1912 in Winchester, Tennessee; died 2008 aged 95 (deceased historical figure)",
+   "sources": [
+    "https://www.philanthropyroundtable.org/magazine/sir-john-m-templeton-rip/",
+    "https://www.lgt.com/de-en/market-assessments/insights/financial-knowledge/how-john-templeton-reconciled-god-and-mammon-301902",
+    "https://www.startribune.com/legendary-investor-templeton-dead-at-95/24090479/"
+   ]
+  }
+ ],
+ "caption": "September 1939: war breaks out in Europe, and Wall Street wants out.\nA 26-year-old John Templeton borrows $10,000 and buys 100 shares of every stock at $1 or less. 104 companies, 34 of them bankrupt.\nOnly four turned out worthless. He later called it the point of maximum pessimism.\n\n#johntempleton #valueinvesting #stockmarkethistory #contrarianinvesting #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1939: He Bought Every Stock Under $1, Even 34 Bankrupt Ones. Only Four Went to Zero.",
+ "sources": [
+  "https://www.startribune.com/legendary-investor-templeton-dead-at-95/24090479/",
+  "https://money.cnn.com/2008/11/27/news/newsmakers/john_templeton.fortune/index.htm",
+  "https://www.fool.com/investing/how-to-invest/famous-investors/john-templeton",
+  "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+  "https://www.lgt.com/de-en/market-assessments/insights/financial-knowledge/how-john-templeton-reconciled-god-and-mammon-301902",
+  "https://www.americanrhodes.org/news-123.html",
+  "https://www.philanthropyroundtable.org/magazine/sir-john-m-templeton-rip/",
+  "https://247wallst.com/investing/2026/10/03/in-1939-as-war-broke-out-in-europe-he-told-his-broker-buy-me-100-of-everything-below-1-a-share-over-the-next-7-decades-john-templetons-philosophy-that-the-time-of-maximum-pessimism-is-t/",
+  "https://en.wikipedia.org/wiki/John_Templeton"
+ ]
+}

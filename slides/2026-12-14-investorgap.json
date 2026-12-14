@@ -1,0 +1,101 @@
+{
+ "slug": "2026-12-14-investorgap",
+ "title": "Fund returns vs. investor returns: funds made 9.9% a year over 10 years, the average invested dollar 8.7% (Morningstar Mind the Gap 2026)",
+ "film": "films/slides/2026-12-14-investorgap.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "format": "be honest",
+ "slides": [
+  {
+   "text": "be honest:\nthe funds made\n9.9% a year.\ndid you?",
+   "position": "top"
+  },
+  {
+   "text": "the average dollar\ninvested in them:\n8.7% a year",
+   "position": "top"
+  },
+  {
+   "text": "a 1.2-point gap\nevery year. about 12%\nof the return, gone",
+   "position": "top"
+  },
+  {
+   "text": "same funds.\nthe difference: when\nmoney went in and out",
+   "position": "top"
+  },
+  {
+   "text": "calmest funds: gap 0.4.\nwildest funds: over\n2 points a year",
+   "position": "top"
+  },
+  {
+   "text": "all that timing, added up:\nabout $3.8 trillion\nin 10 years",
+   "position": "top"
+  },
+  {
+   "text": "be honest: do you\ntrade more when\nmarkets get wild?",
+   "position": "top"
+  }
+ ],
+ "caption": "Fund returns vs. investor returns: Morningstar's Mind the Gap 2026 found US mutual funds and ETFs returned 9.9% a year over the 10 years to 2025, but the average dollar invested in them earned 8.7%. That 1.2-point yearly gap is about 12% of the return, roughly $3.8 trillion in estimated timing effects. It was 0.4 points in the calmest funds and over 2 points in the most volatile.\nMorningstar, Mind the Gap 2026: US open-end funds and ETFs, 10 years to Dec 31, 2025; investor return = dollar-weighted return of the average dollar, total return = buy-and-hold from the start. The gap comes from the timing of purchases and sales, not fund performance. Past data, not a recommendation.\nBe honest: do you trade more when markets get wild?\n\n#investing #etf #behavioralfinance\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "Fund returns vs. investor returns: 9.9% a year vs. 8.7%",
+ "hook_alternatives": [
+  "be honest: did you earn\nwhat your funds earned?",
+  "10 years, $29.7 trillion in funds.\ninvestors still missed $3.8 trillion",
+  "the funds made 9.9% a year.\nthe people in them didn't",
+  "same funds, same 10 years.\ninvestors got less. why?",
+  "$3.8 trillion missed.\nnot by bad funds",
+  "be honest: do you buy\nafter the rally?",
+  "your fund's return\nisn't your return.\n10 years of data:"
+ ],
+ "hook_pick": "be honest + the viewer's own return + one number (9.9%): the top posts (santa, brkdips, lumpsum) all asked about the viewer's own decision",
+ "facts": [
+  {
+   "claim": "Over the 10 years ended Dec 31, 2025, US open-end funds and ETFs had an aggregate total return of 9.9% per year (buy-and-hold, time-weighted)",
+   "sources": [
+    "https://www.morningstar.com/en-us/business/insights/research/mind-the-gap (Morningstar, Mind the Gap 2026, Jeffrey Ptak, Aug 6 2026)",
+    "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf (Morningstar US Mind the Gap 2026 report PDF)",
+    "https://www.advisorperspectives.com/commentaries/2026/08/07/mind-the-gap-etf-investors-missed-3-8-trillion (Advisor Perspectives / VettaFi, DJ Shaw, Aug 7 2026)"
+   ]
+  },
+  {
+   "claim": "The average dollar invested in those funds earned 8.7% per year over the same period (dollar-weighted investor return)",
+   "sources": [
+    "https://www.morningstar.com/en-us/business/insights/research/mind-the-gap (Morningstar, Mind the Gap 2026, Jeffrey Ptak, Aug 6 2026): 'the average dollar invested in US mutual funds and exchange-traded funds earned 8.7% per year'",
+    "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf (Morningstar US Mind the Gap 2026 report PDF)",
+    "https://www.advisorperspectives.com/commentaries/2026/08/07/mind-the-gap-etf-investors-missed-3-8-trillion (Advisor Perspectives / VettaFi, DJ Shaw, Aug 7 2026)"
+   ]
+  },
+  {
+   "claim": "The gap is 1.2 percentage points per year, about 12% of the funds' aggregate total return",
+   "sources": [
+    "https://www.morningstar.com/en-us/business/insights/research/mind-the-gap (Morningstar, Mind the Gap 2026, Jeffrey Ptak, Aug 6 2026): 'equivalent to around 12% of the funds' aggregate total return'",
+    "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf (Morningstar US Mind the Gap 2026 report PDF)",
+    "https://www.advisorperspectives.com/commentaries/2026/08/07/mind-the-gap-etf-investors-missed-3-8-trillion (Advisor Perspectives / VettaFi, DJ Shaw, Aug 7 2026) ('roughly 12% of total return')"
+   ]
+  },
+  {
+   "claim": "The gap is explained by the timing and size of investors' purchases and sales (cash flows); both returns come from the same funds' monthly net returns",
+   "sources": [
+    "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf (Morningstar US Mind the Gap 2026 report PDF) (methodology: investor return is an IRR on pooled net assets and monthly flows; total return compounds the same monthly net returns; fees 'at best an indirect role')",
+    "https://www.advisorperspectives.com/commentaries/2026/08/07/mind-the-gap-etf-investors-missed-3-8-trillion (Advisor Perspectives / VettaFi, DJ Shaw, Aug 7 2026) ('poorly timed trades, not weak performance')"
+   ]
+  },
+  {
+   "claim": "Least-volatile quintile of funds: gap 0.4 points per year; most-volatile quintile: more than 2.0 points (Exhibit 10: -0.4% and -2.1%)",
+   "sources": [
+    "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf (Morningstar US Mind the Gap 2026 report PDF)",
+    "https://www.morningstar.com/en-us/business/insights/research/mind-the-gap (Morningstar, Mind the Gap 2026, Jeffrey Ptak, Aug 6 2026)",
+    "https://www.advisorperspectives.com/commentaries/2026/08/07/mind-the-gap-etf-investors-missed-3-8-trillion (Advisor Perspectives / VettaFi, DJ Shaw, Aug 7 2026)"
+   ]
+  },
+  {
+   "claim": "About $3.8 trillion in estimated timing-related effects over the decade (assets $29.7 trillion at end-2025)",
+   "sources": [
+    "https://www.morningstar.com/en-us/business/insights/research/mind-the-gap (Morningstar, Mind the Gap 2026, Jeffrey Ptak, Aug 6 2026)",
+    "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf (Morningstar US Mind the Gap 2026 report PDF)",
+    "https://www.advisorperspectives.com/commentaries/2026/08/07/mind-the-gap-etf-investors-missed-3-8-trillion (Advisor Perspectives / VettaFi, DJ Shaw, Aug 7 2026) (headline: investors missed $3.8 trillion)"
+   ]
+  }
+ ]
+}

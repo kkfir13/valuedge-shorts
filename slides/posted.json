@@ -16,7 +16,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 6.96,
-   "updated": "2026-12-13T09:38Z (Buffer metricsUpdatedAt, read 2026-12-13 18:25Z)"
+   "updated": "2026-12-14T08:39Z (Buffer metricsUpdatedAt, read 2026-12-14 18:25Z)"
   }
  },
  {
@@ -79,7 +79,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 3.97,
-   "updated": "2026-12-13T09:38Z (Buffer metricsUpdatedAt, read 2026-12-13 18:25Z)"
+   "updated": "2026-12-14T08:39Z (Buffer metricsUpdatedAt, read 2026-12-14 18:25Z)"
   }
  },
  {
@@ -142,8 +142,8 @@
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 6.26,
-   "updated": "2026-12-13T09:38Z (Buffer metricsUpdatedAt, read 2026-12-13 18:25Z)"
+   "avg_watch_s": 5.74,
+   "updated": "2026-12-14T08:39Z (Buffer metricsUpdatedAt, read 2026-12-14 18:25Z)"
   }
  },
  {
@@ -221,13 +221,13 @@
   "published_at": "2026-12-05T18:28Z",
   "stats_note": "At publish: crashes (ranked list, $ and years) 141 views/7.4s avg; bestdays (myth vs data, $ amounts) 153/6.3s; dow12 (then vs now trivia) 120/4.9s, 1 like. Money-number posts hold attention longer; no comments on any yet.",
   "stats": {
-   "views": 143,
+   "views": 144,
    "reach": 142,
    "reactions": 5,
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 8.8,
-   "updated": "2026-12-13T09:38Z (Buffer metricsUpdatedAt, read 2026-12-13 18:25Z)"
+   "updated": "2026-12-14T08:39Z (Buffer metricsUpdatedAt, read 2026-12-14 18:25Z)"
   }
  },
  {
@@ -295,7 +295,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 3.58,
-   "updated": "2026-12-13T09:38Z (Buffer metricsUpdatedAt, read 2026-12-13 18:25Z)"
+   "updated": "2026-12-14T08:39Z (Buffer metricsUpdatedAt, read 2026-12-14 18:25Z)"
   }
  },
  {
@@ -361,7 +361,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 3.04,
-   "updated": "2026-12-13T09:38Z (Buffer metricsUpdatedAt, read 2026-12-13 18:25Z)"
+   "updated": "2026-12-14T08:39Z (Buffer metricsUpdatedAt, read 2026-12-14 18:25Z)"
   }
  },
  {
@@ -432,7 +432,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 4.85,
-   "updated": "2026-12-13T09:38Z (Buffer metricsUpdatedAt, read 2026-12-13 18:25Z)"
+   "updated": "2026-12-14T08:39Z (Buffer metricsUpdatedAt, read 2026-12-14 18:25Z)"
   }
  },
  {
@@ -551,7 +551,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 38.22,
-   "updated": "2026-12-13T09:38Z (Buffer metricsUpdatedAt, read 2026-12-13 18:25Z)"
+   "updated": "2026-12-14T08:39Z (Buffer metricsUpdatedAt, read 2026-12-14 18:25Z)"
   }
  },
  {
@@ -639,7 +639,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 12.53,
-   "updated": "2026-12-13T09:38Z (Buffer metricsUpdatedAt, read 2026-12-13 18:25Z)"
+   "updated": "2026-12-14T08:39Z (Buffer metricsUpdatedAt, read 2026-12-14 18:25Z)"
   }
  },
  {
@@ -720,12 +720,12 @@
   "stats_read_today": "2-14 day slideshows: top 3 by views lumpsum 157 (myth vs data), bestdays 156 (myth vs data), templeton 143 (step story); bottom 3 zerostocks 114 (ranked list, but 38.2s avg watch), dow12 121 (then vs now), nyseseat 133 (then vs now). Likes cluster on step stories (janitor 5, templeton 3). Read 2026-12-11 18:25Z, Buffer metricsUpdatedAt 2026-12-11T11:36Z.",
   "stats": {
    "views": 312,
-   "reach": 107,
+   "reach": 305,
    "reactions": 2,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 8.7,
-   "updated": "2026-12-13T09:38Z (Buffer metricsUpdatedAt, read 2026-12-13 18:25Z)"
+   "avg_watch_s": 8.67,
+   "updated": "2026-12-14T08:39Z (Buffer metricsUpdatedAt, read 2026-12-14 18:25Z)"
   }
  },
  {
@@ -800,7 +800,15 @@
   "status": "published (shareNow); Buffer status 'sending', 7 images, no error at 18:30Z",
   "buffer_post_id": "6b1d928cbc9ba00e327fca62",
   "published_at": "2026-12-12T18:29:32Z",
-  "stats": null,
+  "stats": {
+   "views": 312,
+   "reach": 127,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_s": 4.37,
+   "updated": "2026-12-14T08:39Z (Buffer metricsUpdatedAt, read 2026-12-14 18:25Z)"
+  },
   "stats_read_note": "2026-12-12 run: slideshows 2-14 days old all 113-157 views, 0 comments; top 3 by views lumpsum 157 & bestdays 156 (both myth vs. data, hook about the viewer's own behaviour) and templeton 143 (step story); bottom 3 groner 113, zerostocks 114 (ranked list), dow12 121 (then vs. now). Step stories get the most likes (janitor 5, templeton 3)."
  },
  {
@@ -866,5 +874,76 @@
   "buffer_post_id": "6b1ee3b1cc218f1d97c02ca6",
   "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:28Z",
   "stats_note": "Top 3 by views (2-14 days old, as of 2026-12-13 09:38Z): santa 312, lumpsum 157, bestdays 156 - all myth vs. data, all about the viewer's own decision. Bottom 3: groner 113, zerostocks 114, dow12 121 (step story, ranked list, then vs. now) - though groner and zerostocks have the longest average watch (12.5 s, 38.2 s). 0 comments and 0 shares on every post; reactions led by person stories (janitor 5, templeton 3)."
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "2026-12-14-investorgap",
+  "title": "Fund returns vs. investor returns: funds made 9.9% a year over 10 years, the average invested dollar 8.7% (Morningstar Mind the Gap 2026)",
+  "format": "be honest",
+  "hook": "be honest:\nthe funds made\n9.9% a year.\ndid you?",
+  "slides": [
+   "be honest:\nthe funds made\n9.9% a year.\ndid you?",
+   "the average dollar\ninvested in them:\n8.7% a year",
+   "a 1.2-point gap\nevery year. about 12%\nof the return, gone",
+   "same funds.\nthe difference: when\nmoney went in and out",
+   "calmest funds: gap 0.4.\nwildest funds: over\n2 points a year",
+   "all that timing, added up:\nabout $3.8 trillion\nin 10 years",
+   "be honest: do you\ntrade more when\nmarkets get wild?"
+  ],
+  "caption": "Fund returns vs. investor returns: Morningstar's Mind the Gap 2026 found US mutual funds and ETFs returned 9.9% a year over the 10 years to 2025, but the average dollar invested in them earned 8.7%. That 1.2-point yearly gap is about 12% of the return, roughly $3.8 trillion in estimated timing effects. It was 0.4 points in the calmest funds and over 2 points in the most volatile.\nMorningstar, Mind the Gap 2026: US open-end funds and ETFs, 10 years to Dec 31, 2025; investor return = dollar-weighted return of the average dollar, total return = buy-and-hold from the start. The gap comes from the timing of purchases and sales, not fund performance. Past data, not a recommendation.\nBe honest: do you trade more when markets get wild?\n\n#investing #etf #behavioralfinance\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "tiktok_title": "Fund returns vs. investor returns: 9.9% a year vs. 8.7%",
+  "set": "country railway platform at golden hour: green train car (the fund) with a 9.9% sign, departures board (calm green / wild red line), bench, lamp post, money bag; one commuter in an orange coat and teal beanie who hops on and off",
+  "facts": [
+   {
+    "claim": "Over the 10 years ended Dec 31, 2025, US open-end funds and ETFs had an aggregate total return of 9.9% per year (buy-and-hold, time-weighted)",
+    "sources": [
+     "https://www.morningstar.com/en-us/business/insights/research/mind-the-gap (Morningstar, Mind the Gap 2026, Jeffrey Ptak, Aug 6 2026)",
+     "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf (Morningstar US Mind the Gap 2026 report PDF)",
+     "https://www.advisorperspectives.com/commentaries/2026/08/07/mind-the-gap-etf-investors-missed-3-8-trillion (Advisor Perspectives / VettaFi, DJ Shaw, Aug 7 2026)"
+    ]
+   },
+   {
+    "claim": "The average dollar invested in those funds earned 8.7% per year over the same period (dollar-weighted investor return)",
+    "sources": [
+     "https://www.morningstar.com/en-us/business/insights/research/mind-the-gap (Morningstar, Mind the Gap 2026, Jeffrey Ptak, Aug 6 2026): 'the average dollar invested in US mutual funds and exchange-traded funds earned 8.7% per year'",
+     "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf (Morningstar US Mind the Gap 2026 report PDF)",
+     "https://www.advisorperspectives.com/commentaries/2026/08/07/mind-the-gap-etf-investors-missed-3-8-trillion (Advisor Perspectives / VettaFi, DJ Shaw, Aug 7 2026)"
+    ]
+   },
+   {
+    "claim": "The gap is 1.2 percentage points per year, about 12% of the funds' aggregate total return",
+    "sources": [
+     "https://www.morningstar.com/en-us/business/insights/research/mind-the-gap (Morningstar, Mind the Gap 2026, Jeffrey Ptak, Aug 6 2026): 'equivalent to around 12% of the funds' aggregate total return'",
+     "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf (Morningstar US Mind the Gap 2026 report PDF)",
+     "https://www.advisorperspectives.com/commentaries/2026/08/07/mind-the-gap-etf-investors-missed-3-8-trillion (Advisor Perspectives / VettaFi, DJ Shaw, Aug 7 2026) ('roughly 12% of total return')"
+    ]
+   },
+   {
+    "claim": "The gap is explained by the timing and size of investors' purchases and sales (cash flows); both returns come from the same funds' monthly net returns",
+    "sources": [
+     "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf (Morningstar US Mind the Gap 2026 report PDF) (methodology: investor return is an IRR on pooled net assets and monthly flows; total return compounds the same monthly net returns; fees 'at best an indirect role')",
+     "https://www.advisorperspectives.com/commentaries/2026/08/07/mind-the-gap-etf-investors-missed-3-8-trillion (Advisor Perspectives / VettaFi, DJ Shaw, Aug 7 2026) ('poorly timed trades, not weak performance')"
+    ]
+   },
+   {
+    "claim": "Least-volatile quintile of funds: gap 0.4 points per year; most-volatile quintile: more than 2.0 points (Exhibit 10: -0.4% and -2.1%)",
+    "sources": [
+     "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf (Morningstar US Mind the Gap 2026 report PDF)",
+     "https://www.morningstar.com/en-us/business/insights/research/mind-the-gap (Morningstar, Mind the Gap 2026, Jeffrey Ptak, Aug 6 2026)",
+     "https://www.advisorperspectives.com/commentaries/2026/08/07/mind-the-gap-etf-investors-missed-3-8-trillion (Advisor Perspectives / VettaFi, DJ Shaw, Aug 7 2026)"
+    ]
+   },
+   {
+    "claim": "About $3.8 trillion in estimated timing-related effects over the decade (assets $29.7 trillion at end-2025)",
+    "sources": [
+     "https://www.morningstar.com/en-us/business/insights/research/mind-the-gap (Morningstar, Mind the Gap 2026, Jeffrey Ptak, Aug 6 2026)",
+     "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf (Morningstar US Mind the Gap 2026 report PDF)",
+     "https://www.advisorperspectives.com/commentaries/2026/08/07/mind-the-gap-etf-investors-missed-3-8-trillion (Advisor Perspectives / VettaFi, DJ Shaw, Aug 7 2026) (headline: investors missed $3.8 trillion)"
+    ]
+   }
+  ],
+  "buffer_post_id": "6b2035f9877a81e6f1193a4a",
+  "status": "published (shareNow); Buffer status 'sending', 7 images, no error at 18:31Z",
+  "stats_note": "As of Buffer metrics 2026-12-14 08:39Z (posts 2-14 days old): top 3 by views santa 312, brkdips 312 (reach 127), lumpsum 157 - all end on a question about the viewer's own decision (myth vs. data / be honest). Bottom 3: groner 113, zerostocks 114, dow12 121 - stories about other people or lists (step story, ranked list, then vs. now), though zerostocks (38.2 s) and groner (12.5 s) hold the longest average watch. Still 0 comments and 0 shares on every post; reactions led by person stories (janitor 5, templeton 3)."
  }
 ]

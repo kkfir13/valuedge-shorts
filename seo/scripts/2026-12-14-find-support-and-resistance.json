@@ -1,0 +1,546 @@
+{
+ "slug": "2026-12-14-find-support-and-resistance",
+ "title": "How to Find Support and Resistance Levels: Amazon Example",
+ "primary_keyword": "how to find support and resistance levels",
+ "secondary_keywords": [
+  "support and resistance explained",
+  "support and resistance zones",
+  "how to draw support and resistance",
+  "false breakout",
+  "swing highs and lows"
+ ],
+ "intent": "informational / how-to (chart analysis), with tool sub-intent (technical analysis connector)",
+ "cluster": "Technical analysis",
+ "destination": "https://valuedge.app/pricing",
+ "destination_label": "ValuEdge pricing page (plans and shared research allowance; the Technical Analysis connector uses the account research allowance)",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "steps": 5,
+ "thumbnail_s": 0.8,
+ "lead_s": 0.9,
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "title": "Amazon: four months in a $30 range",
+   "left": {
+    "label": "Highest close since 12 Aug",
+    "value": "$270.87",
+    "lines": [
+     "10 Nov 2026",
+     "7 swing highs, $258–$271"
+    ]
+   },
+   "right": {
+    "label": "Lowest close since 12 Aug",
+    "value": "$240.35",
+    "cls": "warn",
+    "lines": [
+     "30 Oct 2026",
+     "4 swing lows, $240–$246"
+    ]
+   }
+  },
+  "answer": {
+   "type": "answer",
+   "kicker": "The short answer",
+   "text": "Support: where falling prices keep stopping. Resistance: where rising prices keep stalling. Find them as zones.",
+   "items": [
+    {
+     "text": "Mark the turning points",
+     "at": [
+      2,
+      1
+     ]
+    },
+    {
+     "text": "Group them into zones",
+     "at": [
+      2,
+      5
+     ]
+    },
+    {
+     "text": "Count the touches",
+     "at": [
+      2,
+      9
+     ]
+    },
+    {
+     "text": "Measure the distance",
+     "at": [
+      2,
+      12
+     ]
+    },
+    {
+     "text": "Watch the break",
+     "at": [
+      2,
+      16
+     ]
+    }
+   ]
+  },
+  "turns": {
+   "type": "chart",
+   "kicker": "Step 1 · Mark the turning points",
+   "title": "Amazon's daily closes, 12 Aug – 11 Dec 2026",
+   "closes_file": "seo/data/AMZN-swing-2026-08-12.json",
+   "fv": null,
+   "pad": 6,
+   "price_label": "$252.39 · 11 Dec",
+   "label_below": true,
+   "from_label": "12 Aug 2026",
+   "to_label": "11 Dec 2026",
+   "price_at": [
+    1,
+    10
+   ],
+   "draw_s": 3.2,
+   "source": "ValuEdge get_historical_stock_prices AMZN, split-adjusted daily closes, retrieved 14 Dec 2026."
+  },
+  "pivots": {
+   "type": "prompt",
+   "kicker": "Step 1 · Mark the turning points",
+   "title": "The turning points cluster",
+   "prompt": "List Amazon's swing highs and lows since 12 August 2026, using daily closes.",
+   "result_label": "Computed from ValuEdge daily closes · AMZN",
+   "rows": [
+    {
+     "label": "Swing highs",
+     "value": "7",
+     "note": "$258.45 – $270.87",
+     "at": [
+      0,
+      2
+     ]
+    },
+    {
+     "label": "Highest close",
+     "value": "$270.87",
+     "note": "10 Nov 2026",
+     "at": [
+      0,
+      17
+     ]
+    },
+    {
+     "label": "Swing lows",
+     "value": "4",
+     "note": "$240.35 – $246.15",
+     "at": [
+      1,
+      1
+     ]
+    },
+    {
+     "label": "Latest close",
+     "value": "$252.39",
+     "note": "11 Dec 2026",
+     "at": [
+      1,
+      14
+     ]
+    }
+   ],
+   "source": "Swing high/low = close above/below the 5 sessions on each side. ValuEdge get_historical_stock_prices AMZN, split-adjusted daily closes, retrieved 14 Dec 2026."
+  },
+  "zones": {
+   "type": "chart",
+   "kicker": "Step 2 · Group them into zones",
+   "title": "Zones, not lines",
+   "closes_file": "seo/data/AMZN-swing-2026-08-12.json",
+   "fv": null,
+   "pad": 4,
+   "zones": [
+    {
+     "lo": 256.96,
+     "hi": 273.41,
+     "label": "Resistance zone · $256.96–$273.41",
+     "cls": "res",
+     "right": true,
+     "at": [
+      1,
+      18
+     ]
+    },
+    {
+     "lo": 223.12,
+     "hi": 239.57,
+     "label": "Support zone · $223.12–$239.57",
+     "right": true,
+     "inside": true,
+     "at": [
+      2,
+      2
+     ]
+    }
+   ],
+   "price_label": "",
+   "label_below": true,
+   "from_label": "12 Aug 2026",
+   "to_label": "11 Dec 2026",
+   "price_at": [
+    0,
+    0
+   ],
+   "draw_s": 2.4,
+   "source": "ValuEdge get_stock_technicals AMZN (intelligence.levels, technicalAsOf 11 Dec 2026), retrieved 14 Dec 2026. Closes: ValuEdge get_historical_stock_prices AMZN, split-adjusted daily closes, retrieved 14 Dec 2026."
+  },
+  "zrows": {
+   "type": "prompt",
+   "kicker": "Step 2 · Group them into zones",
+   "title": "Ask for the zones, with a date",
+   "prompt": "Where are Amazon's support and resistance zones, and what date is the data from?",
+   "result_label": "Technical data returned · AMZN",
+   "rows": [
+    {
+     "label": "Resistance",
+     "value": "$265.19",
+     "note": "Zone $256.96 – $273.41",
+     "at": [
+      0,
+      3
+     ]
+    },
+    {
+     "label": "Support",
+     "value": "$231.34",
+     "note": "Zone $223.12 – $239.57",
+     "at": [
+      0,
+      15
+     ]
+    },
+    {
+     "label": "Data as of",
+     "value": "11 Dec 2026",
+     "note": "Daily, split-adjusted",
+     "at": [
+      0,
+      22
+     ]
+    },
+    {
+     "label": "Deeper support",
+     "value": "$202.23",
+     "note": "Zone $194.00 – $210.45",
+     "at": [
+      1,
+      0
+     ]
+    }
+   ],
+   "source": "ValuEdge get_stock_technicals AMZN (intelligence.levels, technicalAsOf 11 Dec 2026), retrieved 14 Dec 2026."
+  },
+  "touch": {
+   "type": "prompt",
+   "kicker": "Step 3 · Count the touches",
+   "title": "Touches, and how recent",
+   "prompt": "How many times has each zone been touched, and when was the last touch?",
+   "result_label": "Technical data returned · AMZN",
+   "rows": [
+    {
+     "label": "Resistance ($265.19)",
+     "value": "10 touches",
+     "note": "Last 8 Dec 2026",
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "label": "Support ($231.34)",
+     "value": "10 touches",
+     "note": "Last 25 Nov 2026",
+     "at": [
+      1,
+      9
+     ]
+    },
+    {
+     "label": "Deeper support ($202.23)",
+     "value": "7 touches",
+     "note": "Last 27 Mar 2026",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Second method: resistance",
+     "value": "$268.37",
+     "note": "19 touches · zone $260.15 – $276.60",
+     "cls": "",
+     "at": [
+      3,
+      4
+     ]
+    }
+   ],
+   "source": "ValuEdge get_stock_technicals AMZN (intelligence.levels, technicalAsOf 11 Dec 2026), retrieved 14 Dec 2026. Second method: advanced.supportResistance (same call)."
+  },
+  "dist": {
+   "type": "bars",
+   "kicker": "Step 4 · Measure the distance",
+   "title": "From the 11 Dec close of $252.39",
+   "bars": [
+    {
+     "label": "Up to resistance center ($265.19)",
+     "value": 5.1,
+     "display": "+5.1%",
+     "at": [
+      1,
+      15
+     ]
+    },
+    {
+     "label": "Down to support center ($231.34)",
+     "value": -8.3,
+     "display": "−8.3%",
+     "cls": "neg",
+     "at": [
+      1,
+      25
+     ]
+    },
+    {
+     "label": "Average true range, 14 days",
+     "value": 3.4,
+     "display": "3.4%",
+     "at": [
+      2,
+      12
+     ]
+    }
+   ],
+   "source": "ValuEdge get_stock_technicals AMZN (intelligence.levels, technicalAsOf 11 Dec 2026), retrieved 14 Dec 2026. Distances from the 11 Dec close (connector distancePercent 5.07 and 8.34); ATR14 = 3.44% of price."
+  },
+  "brk": {
+   "type": "chart",
+   "kicker": "Step 5 · Watch the break",
+   "title": "The November breakout stayed inside the zone",
+   "closes_file": "seo/data/AMZN-break-2026-10-23.json",
+   "fv": 265.34,
+   "fv_label": "Prior 20-session high · $265.34",
+   "fv_label_right": true,
+   "fv_at": [
+    1,
+    11
+   ],
+   "pad": 3,
+   "zones": [
+    {
+     "lo": 256.96,
+     "hi": 273.41,
+     "label": "Resistance zone · top $273.41",
+     "cls": "res",
+     "right": false,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ],
+   "price_label": "$252.39 · 11 Dec",
+   "from_label": "23 Oct 2026",
+   "to_label": "11 Dec 2026",
+   "label_below": true,
+   "price_at": [
+    2,
+    0
+   ],
+   "draw_s": 3.0,
+   "source": "Prior 20-session high and breakout date: ValuEdge get_stock_technicals AMZN (signals prior20_high, 4 Nov 2026). ValuEdge get_historical_stock_prices AMZN, split-adjusted daily closes, retrieved 14 Dec 2026."
+  },
+  "brows": {
+   "type": "prompt",
+   "kicker": "Step 5 · Watch the break",
+   "title": "A close inside the zone isn't a break",
+   "prompt": "Did Amazon's November breakout hold? Show the closes and the resistance zone.",
+   "result_label": "ValuEdge technicals + closes · AMZN",
+   "rows": [
+    {
+     "label": "4 Nov close",
+     "value": "$266.03",
+     "note": "Above prior 20-session high ($265.34)",
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "label": "10 Nov close",
+     "value": "$270.87",
+     "note": "Highest close since 11 Aug",
+     "at": [
+      0,
+      4
+     ]
+    },
+    {
+     "label": "20 Nov close",
+     "value": "$246.82",
+     "note": "−8.9% from 10 Nov",
+     "cls": "neg",
+     "at": [
+      0,
+      11
+     ]
+    },
+    {
+     "label": "Closes above zone top ($273.41)",
+     "value": "None",
+     "note": "12 Aug – 11 Dec 2026",
+     "at": [
+      1,
+      26
+     ]
+    }
+   ],
+   "source": "ValuEdge get_historical_stock_prices AMZN, split-adjusted daily closes, retrieved 14 Dec 2026. Resistance zone: ValuEdge get_stock_technicals AMZN (intelligence.levels, technicalAsOf 11 Dec 2026), retrieved 14 Dec 2026."
+  },
+  "end": {
+   "type": "end",
+   "line": "Find the zone. Then wait for the break.",
+   "url": "valuedge.app · Technical analysis",
+   "fine": "Research only. Not financial advice. Past price behavior doesn't predict future prices."
+  }
+ },
+ "beats": [
+  {
+   "text": "Since mid-August, Amazon has closed between two hundred and forty and two hundred and seventy-one dollars, and every rally stalled in the same area.",
+   "scene": "hook",
+   "chapter": "The short answer"
+  },
+  {
+   "text": "Here's how to find support and resistance on a real chart.",
+   "scene": "hook"
+  },
+  {
+   "text": "The short answer: support is a price zone where falling prices have repeatedly stopped, and resistance is a zone where rising prices have repeatedly stalled.",
+   "scene": "answer"
+  },
+  {
+   "text": "You find them from the chart's own turning points, not from one line drawn by eye.",
+   "scene": "answer"
+  },
+  {
+   "text": "So mark the turning points, group them into zones, count the touches, measure the distance, and watch what happens at a break.",
+   "scene": "answer"
+  },
+  {
+   "text": "Step one. Mark the turning points.",
+   "scene": "turns",
+   "chapter": "Step 1: Mark the turning points",
+   "step": 1
+  },
+  {
+   "text": "Here are Amazon's daily closes from August twelfth to December eleventh. A swing high is a close higher than the five sessions on either side. A swing low is the opposite.",
+   "scene": "turns"
+  },
+  {
+   "text": "StockCharts' guide builds support from previous reaction lows, and resistance from previous reaction highs.",
+   "scene": "turns"
+  },
+  {
+   "text": "There were seven swing highs, every one between about two hundred and fifty-eight and two hundred and seventy-one dollars.",
+   "scene": "pivots"
+  },
+  {
+   "text": "And four swing lows, all between two hundred and forty and two hundred and forty-six. The turning points cluster.",
+   "scene": "pivots"
+  },
+  {
+   "text": "Step two. Group them into zones, not lines.",
+   "scene": "zones",
+   "chapter": "Step 2: Group them into zones",
+   "step": 2
+  },
+  {
+   "text": "Ask the data for the zones instead of drawing them by eye. ValuEdge's technical analysis connector returned a resistance zone from about two hundred and fifty-seven to two hundred and seventy-three dollars.",
+   "scene": "zones"
+  },
+  {
+   "text": "And a support zone from about two hundred and twenty-three to two hundred and forty. They're wide on purpose. StockCharts notes that zones suit ranges lasting many months.",
+   "scene": "zones"
+  },
+  {
+   "text": "The center of resistance is about two hundred and sixty-five dollars, and the center of support about two hundred and thirty-one, with data as of December eleventh.",
+   "scene": "zrows"
+  },
+  {
+   "text": "There's also a deeper support zone near two hundred and two, last touched in March.",
+   "scene": "zrows"
+  },
+  {
+   "text": "Step three. Count the touches, and check how recent they are.",
+   "scene": "touch",
+   "chapter": "Step 3: Count the touches",
+   "step": 3
+  },
+  {
+   "text": "Resistance has ten touches, the last on December eighth. Support also has ten, the last on November twenty-fifth.",
+   "scene": "touch"
+  },
+  {
+   "text": "The deeper zone has seven, but none since March. StockCharts treats repeated tests as confirmation, and a zone nobody has tested in months tells you less.",
+   "scene": "touch"
+  },
+  {
+   "text": "One more check. A second method in the same connector puts resistance at about two hundred and sixty-eight, with nineteen touches. Two methods, two lines, overlapping zones.",
+   "scene": "touch"
+  },
+  {
+   "text": "Step four. Measure the distance from the latest price.",
+   "scene": "dist",
+   "chapter": "Step 4: Measure the distance",
+   "step": 4
+  },
+  {
+   "text": "Amazon closed at two hundred and fifty-two dollars and thirty-nine cents on December eleventh. That's five point one percent below the center of resistance, and eight point three percent above the center of support.",
+   "scene": "dist"
+  },
+  {
+   "text": "Its average true range, a measure of the typical daily move, is three point four percent. So resistance is about one and a half typical days away.",
+   "scene": "dist"
+  },
+  {
+   "text": "Distance doesn't tell you direction. It tells you how much room there is before the next zone.",
+   "scene": "dist"
+  },
+  {
+   "text": "Step five. Watch what happens at a break.",
+   "scene": "brk",
+   "chapter": "Step 5: Watch the break",
+   "step": 5
+  },
+  {
+   "text": "On November fourth, Amazon closed at two hundred and sixty-six dollars, above its high of the previous twenty sessions. It looked like a breakout.",
+   "scene": "brk"
+  },
+  {
+   "text": "Four sessions later it closed at two hundred and seventy-one, its highest close since August. But it never closed above the top of the resistance zone.",
+   "scene": "brk"
+  },
+  {
+   "text": "By November twentieth, it had fallen to about two hundred and forty-seven, nearly nine percent lower.",
+   "scene": "brows"
+  },
+  {
+   "text": "StockCharts' guide says broken resistance can turn into support. That needs a real break, and a close inside the zone isn't one. So wait for a close beyond the whole zone, and treat every zone as an area to watch, not a promise.",
+   "scene": "brows"
+  },
+  {
+   "text": "ValuEdge's technical analysis connector returns dated support and resistance zones, touches and moving averages inside ChatGPT or Claude, where verified daily history allows. It uses your account's research allowance, and the plans are linked in the description.",
+   "scene": "end",
+   "chapter": "Try it yourself"
+  },
+  {
+   "text": "ValuEdge made this video and the tool. It's research, not advice, and nothing here says to buy or sell anything.",
+   "scene": "end"
+  }
+ ],
+ "description": "How to find support and resistance levels: mark swing highs and lows, group them into zones, count the touches, measure the distance and watch the break, on a real Amazon chart.\n\nEvery number on screen comes from ValuEdge market and technical data (Amazon daily closes and support/resistance zones as of 11 Dec 2026, retrieved 14 Dec 2026), with dates.\n\nChapters\n{CHAPTERS}\n\nThe five steps\n1. Mark the turning points: a swing high is a close above the five sessions on either side; a swing low is a close below them. Support comes from previous reaction lows, resistance from previous reaction highs (StockCharts ChartSchool).\n2. Group them into zones, not lines: zones suit ranges that last many months with a wide price span.\n3. Count the touches and check how recent they are: repeated tests confirm a level; a zone untested for months tells you less.\n4. Measure the distance from the latest price, and compare it with the stock's typical daily move (average true range).\n5. Watch the break: broken resistance can turn into support, but a close inside the zone isn't a break. Wait for a close beyond the whole zone.\n\nPrompts used\n\"List Amazon's swing highs and lows since 12 August 2026, using daily closes.\"\n\"Where are Amazon's support and resistance zones, and what date is the data from?\"\n\"How many times has each zone been touched, and when was the last touch?\"\n\"Did Amazon's November breakout hold? Show the closes and the resistance zone.\"\n\nData shown (AMZN, split-adjusted daily closes and technical data from ValuEdge, as of 11 Dec 2026, retrieved 14 Dec 2026):\n12 Aug – 11 Dec 2026 (86 sessions): highest close $270.87 (10 Nov), lowest close $240.35 (30 Oct). 7 swing highs, $258.45–$270.87; 4 swing lows, $240.35–$246.15 (computed from the closes, 5 sessions each side).\nZones returned: resistance $265.19 (zone $256.96–$273.41), 10 touches, last 8 Dec 2026; support $231.34 (zone $223.12–$239.57), 10 touches, last 25 Nov 2026; deeper support $202.23 (zone $194.00–$210.45), 7 touches, last 27 Mar 2026. A second method in the same data puts resistance at $268.37 (zone $260.15–$276.60, 19 touches).\n11 Dec close $252.39: 5.1% below the resistance center, 8.3% above the support center; 14-day average true range 3.4% of price.\n4 Nov close $266.03, above the prior 20-session high ($265.34); 10 Nov close $270.87 (highest since 11 Aug); 20 Nov close $246.82 (−8.9% from 10 Nov). No close above the zone top ($273.41) from 12 Aug to 11 Dec.\nZones are observed historical swing clusters, not guaranteed levels.\n\nValuEdge's Technical Analysis connector works in ChatGPT and Claude and uses your account's research allowance; support/resistance zones are returned where verified daily history allows. Plans and limits:\n{LINK}\n\nSources\nSupport and resistance definitions, zones vs. exact levels, role reversal: https://chartschool.stockcharts.com/table-of-contents/chart-analysis/support-and-resistance\nMarket and technical data: ValuEdge connectors (get_stock_technicals, get_historical_stock_prices), retrieved 14 Dec 2026.\n\nDisclosure: ValuEdge makes this video and the tools shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Past price behavior doesn't predict future prices.\n\n#SupportAndResistance #TechnicalAnalysis #StockMarket"
+}

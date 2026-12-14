@@ -1,0 +1,59 @@
+Since mid-August, Amazon has closed between two hundred and forty and two hundred and seventy-one dollars, and every rally stalled in the same area.
+
+Here's how to find support and resistance on a real chart.
+
+The short answer: support is a price zone where falling prices have repeatedly stopped, and resistance is a zone where rising prices have repeatedly stalled.
+
+You find them from the chart's own turning points, not from one line drawn by eye.
+
+So mark the turning points, group them into zones, count the touches, measure the distance, and watch what happens at a break.
+
+Step one. Mark the turning points.
+
+Here are Amazon's daily closes from August twelfth to December eleventh. A swing high is a close higher than the five sessions on either side. A swing low is the opposite.
+
+StockCharts' guide builds support from previous reaction lows, and resistance from previous reaction highs.
+
+There were seven swing highs, every one between about two hundred and fifty-eight and two hundred and seventy-one dollars.
+
+And four swing lows, all between two hundred and forty and two hundred and forty-six. The turning points cluster.
+
+Step two. Group them into zones, not lines.
+
+Ask the data for the zones instead of drawing them by eye. ValuEdge's technical analysis connector returned a resistance zone from about two hundred and fifty-seven to two hundred and seventy-three dollars.
+
+And a support zone from about two hundred and twenty-three to two hundred and forty. They're wide on purpose. StockCharts notes that zones suit ranges lasting many months.
+
+The center of resistance is about two hundred and sixty-five dollars, and the center of support about two hundred and thirty-one, with data as of December eleventh.
+
+There's also a deeper support zone near two hundred and two, last touched in March.
+
+Step three. Count the touches, and check how recent they are.
+
+Resistance has ten touches, the last on December eighth. Support also has ten, the last on November twenty-fifth.
+
+The deeper zone has seven, but none since March. StockCharts treats repeated tests as confirmation, and a zone nobody has tested in months tells you less.
+
+One more check. A second method in the same connector puts resistance at about two hundred and sixty-eight, with nineteen touches. Two methods, two lines, overlapping zones.
+
+Step four. Measure the distance from the latest price.
+
+Amazon closed at two hundred and fifty-two dollars and thirty-nine cents on December eleventh. That's five point one percent below the center of resistance, and eight point three percent above the center of support.
+
+Its average true range, a measure of the typical daily move, is three point four percent. So resistance is about one and a half typical days away.
+
+Distance doesn't tell you direction. It tells you how much room there is before the next zone.
+
+Step five. Watch what happens at a break.
+
+On November fourth, Amazon closed at two hundred and sixty-six dollars, above its high of the previous twenty sessions. It looked like a breakout.
+
+Four sessions later it closed at two hundred and seventy-one, its highest close since August. But it never closed above the top of the resistance zone.
+
+By November twentieth, it had fallen to about two hundred and forty-seven, nearly nine percent lower.
+
+StockCharts' guide says broken resistance can turn into support. That needs a real break, and a close inside the zone isn't one. So wait for a close beyond the whole zone, and treat every zone as an area to watch, not a promise.
+
+ValuEdge's technical analysis connector returns dated support and resistance zones, touches and moving averages inside ChatGPT or Claude, where verified daily history allows. It uses your account's research allowance, and the plans are linked in the description.
+
+ValuEdge made this video and the tool. It's research, not advice, and nothing here says to buy or sell anything.

@@ -124,3 +124,6 @@ table.facts td{font-size:36px;padding:12px 20px}table.facts td.nt{font-size:27px
 .lg1{stroke:#e8f3f0;stroke-width:5}.lg2{stroke:#7fb0e0;stroke-width:4}
 
 .card.good.warn{border-color:#8d4a3b;box-shadow:0 0 0 6px rgba(240,144,127,.06)}.card.good.warn .bigv{color:#f0907f}
+
+.zone{opacity:0}.zone .zrect{fill:rgba(95,211,165,.16);stroke:rgba(95,211,165,.55);stroke-width:2;stroke-dasharray:10 8}.zone .ztxt{fill:#7fd6b0;font-size:30px;font-weight:700;font-family:Inter}
+.zone.res .zrect{fill:rgba(240,144,127,.15);stroke:rgba(240,144,127,.6)}.zone.res .ztxt{fill:#f0a493}

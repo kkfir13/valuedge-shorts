@@ -1,0 +1,54 @@
+{
+ "slug": "2026-12-14-find-support-and-resistance",
+ "duration_s": 248.7,
+ "size_mb": 34.0,
+ "resolution": "1920x1080",
+ "fps": 30,
+ "lufs": -14.0,
+ "true_peak_dbfs": -1.4,
+ "black_segments": [],
+ "caption_words": 640,
+ "script_words": 640,
+ "chapters": [
+  [
+   "0:00",
+   "The short answer"
+  ],
+  [
+   "0:37",
+   "Step 1: Mark the turning points"
+  ],
+  [
+   "1:11",
+   "Step 2: Group them into zones"
+  ],
+  [
+   "1:54",
+   "Step 3: Count the touches"
+  ],
+  [
+   "2:27",
+   "Step 4: Measure the distance"
+  ],
+  [
+   "2:58",
+   "Step 5: Watch the break"
+  ],
+  [
+   "3:41",
+   "Try it yourself"
+  ]
+ ],
+ "chapters_ok": true,
+ "title_chars": 57,
+ "keyword_in_description_first_160": true,
+ "description_chars": 3620,
+ "longest_scene_s": 33.2,
+ "thumbnail_offset_ms": 800,
+ "voice": "kokoro af_heart",
+ "link": "https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-14-find-support-and-resistance",
+ "mix": {
+  "premix_lufs": -18.25
+ },
+ "pass": true
+}

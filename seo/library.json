@@ -556,7 +556,22 @@
    "status": "published",
    "youtube_url": "https://www.youtube.com/watch?v=yK1iQgNDdlA",
    "metrics": {
-    "d7": null,
+    "d7": {
+     "recorded_on": "2026-12-14",
+     "note": "checkpoint window (slot 2026-12-09 + 7d = 12-16, ±2 days); metrics as of Buffer metricsUpdatedAt 2026-12-13T12:03:08Z, about 4.2 days after the slot",
+     "buffer_youtube": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate_pct": 0
+     },
+     "impressions": "DATA_UNAVAILABLE — not returned by Buffer for YouTube",
+     "ga4_gsc": "DATA_UNAVAILABLE — analytics feed doc 1aCUcVc4bsaB_ewI5tq6MZn_F4q9hJTYHQBXaR4E9Dr8 read 2026-12-14 (modified 2026-12-13T05:27Z): latest refresh attempt 2026-12-13T05:26:59Z GSC FAILED (HTTP 429), GA4 FAILED (HTTP 404); last-good GSC/GA4 datasets end Oct 2026, STALE (>72 h); no utm_campaign=seo_aeo rows",
+     "ahrefs_gsc": "DATA_UNAVAILABLE — Ahrefs plan insufficient (keywords-explorer 'Insufficient plan' 2026-12-14; gsc-* not on plan per 2026-12-13 check)",
+     "ai_citations": "DATA_UNAVAILABLE — not observed (no Brand Radar access)",
+     "youtube_url": "https://www.youtube.com/watch?v=yK1iQgNDdlA",
+     "lesson": "0 Buffer-reported views after ~4 days, like the earlier SEO videos (1 view each): no search pickup yet. notifySubscribers was false on this post. Judge topics on d30/d90 search data; GA4/GSC feed has been failing since early December."
+    },
     "d30": null,
     "d90": null
    },
@@ -1059,8 +1074,8 @@
    "slot": "2026-12-13T08:30:00+02:00",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-12/2026-12-12-track-congress-stock-trades.mp4",
    "media_check": "curl -sI 2026-12-12: HTTP/2 200, content-length 27042587 (= local file), content-type application/octet-stream (GitHub raw); Buffer asset durationMs 198933",
-   "status": "scheduled",
-   "youtube_url": null,
+   "status": "published",
+   "youtube_url": "https://www.youtube.com/watch?v=gfRHZT9V8sI",
    "metrics": {
     "d7": null,
     "d30": null,
@@ -1082,7 +1097,118 @@
    "publish_history": [
     "2026-12-12T06:30Z Buffer status error: 'The daily posting limit for this channel has been reached!' — the video was never published on 12 Dec (library still said scheduled).",
     "2026-12-13 run: raw URL re-checked (HTTP 200, 27,042,587 bytes, matches QA 27.0 MB); destination https://valuedge.app/pricing re-verified by WebFetch (WebSearch-returned URL; tool served a stored copy dated 2026-12-12T04:29Z: Free/Lite/Premium/Unlimited, 'Insider & Congress disclosure search (dedicated connector)' Included on all plans); yt_slot.py gave 2026-12-13T08:30+02:00 (1 sent post in the 24 h before, 1 scheduled after). Buffer edit_post 6b1cbbbc6424bceeb2f49c13 -> customScheduled 2026-12-13T06:30Z; get_post read-back: status scheduled, same asset and YouTube metadata."
-   ]
+   ],
+   "published_note": "2026-12-14: Buffer get_post status sent, sentAt 2026-12-13T06:30:27Z, externalLink https://www.youtube.com/watch?v=gfRHZT9V8sI (notifySubscribers false in stored metadata)."
+  },
+  {
+   "date": "2026-12-14",
+   "slug": "2026-12-14-find-support-and-resistance",
+   "primary_keyword": "how to find support and resistance levels",
+   "secondary_keywords": [
+    "support and resistance explained",
+    "support and resistance zones",
+    "how to draw support and resistance",
+    "false breakout",
+    "swing highs and lows"
+   ],
+   "intent": "informational / how-to (chart analysis), with tool sub-intent (technical analysis connector)",
+   "cluster": "Technical analysis",
+   "title": "How to Find Support and Resistance Levels: Amazon Example",
+   "example_ticker": "AMZN",
+   "destination": "https://valuedge.app/pricing",
+   "utm_link": "https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-14-find-support-and-resistance",
+   "destination_verified": true,
+   "destination_note": "2026-12-14: WebFetch https://valuedge.app/pricing (URL from WebSearch allowed_domains valuedge.app) loaded 'Pricing | ValuEdge', H1 'Compare ValuEdge plans' (Free/Lite/Premium/Unlimited), row 'Shared stock research' (Free 3 uses per 7 days; Lite/Premium 100 different stocks per rolling 30 days; Unlimited no stock-count cap); stored copy 2026-12-14 00:43 UTC. No dedicated technical-analysis feature page was found by WebSearch site:valuedge.app.",
+   "research": {
+    "date": "2026-12-14",
+    "demand_signals": [
+     "WebSearch SERP for 'how to find support and resistance levels' (2026-12-14) is filled with pages built for this exact query: TradingView 'How to Find Support and Resistance Levels That Actually Work', CoinGecko 'find-support-resistance-levels', IG 'support and resistance levels explained' (many locales), IQ Option blog 'how-to-find-support-and-resistance-levels' (several languages), Benzinga 'How to Analyze Support and Resistance Levels', TD Ameritrade tickertape, Dhan 'how to identify support and resistance'.",
+     "Same candidate listed as 'later' in the 2026-12-10 and 2026-12-12 research blocks (dedicated SERP); AMZN advanced zones available in the connector today.",
+     "Google/YouTube autocomplete (suggestqueries) not attempted: earlier runs found it needs a permission prompt nobody can answer in scheduled runs."
+    ],
+    "volumes": "NOT AVAILABLE — Ahrefs keywords-explorer-overview returned 'Insufficient plan' (2026-12-14); vidIQ not loaded; Google Trends not attempted. No volume or difficulty figures are claimed.",
+    "serp_gap": "IG and Benzinga (read 2026-12-14) explain peaks/troughs, trendlines and moving averages with unlabeled or hypothetical charts ($75/$80); neither uses a real dated stock, counts touches with dates, compares two zone methods, measures the distance against ATR, or shows a dated failed breakout that never closed above the zone (IG: no false breakouts or role reversal; Benzinga: no zones).",
+    "competitor_urls": [
+     "https://www.ig.com/en/trading-strategies/support-and-resistance-levels-explained-181219",
+     "https://www.benzinga.com/money/support-and-resistance",
+     "https://www.tradingview.com/chart/BTCUSDT/1c7UUdZT-How-to-Find-Support-and-Resistance-Levels-That-Actually-Work",
+     "https://www.coingecko.com/learn/find-support-resistance-levels",
+     "https://chartschool.stockcharts.com/table-of-contents/chart-analysis/support-and-resistance"
+    ],
+    "candidates_scored": [
+     "how to find support and resistance levels — dedicated SERP, connector returns dated zones with touches for AMZN, clear gap, no library overlap (chosen)",
+     "margin of safety (what is / how to calculate) — dedicated SERP (Fool, Wall Street Prep, CFI, Wikipedia, SoFi, Kotak) but already a secondary keyword and Step 1 of the 2026-12-08 video: cannibalization risk; skip",
+     "how to compare two stocks — SERP dominated by tool pages (Fidelity, TipRanks, Finviz, TIKR, Benzinga lists); tool-intent; later with compare_stocks",
+     "how to calculate intrinsic value — strong SERP; still close to the 12-08 valuation video; later with a DCF walk-through"
+    ],
+    "cannibalization": "No library entry targets support/resistance. TA cluster: 12-10 RSI and 12-11 MACD are different indicators and queries; this video uses neither. Shorts last 15 (Templeton 1939, Bernstein yield crossover, Royal Dutch/Shell, Rule of 72 ...) are historical stories with no overlap."
+   },
+   "facts": [
+    {
+     "claim": "Support = price level where demand is thought strong enough to prevent further decline; resistance = where selling is thought strong enough to prevent further rise; support from previous reaction lows, resistance from previous reaction highs; repeated tests confirm a level; zones more useful than exact levels for ranges lasting many months with a wide price span; broken resistance can become support (role reversal).",
+     "sources": [
+      "https://chartschool.stockcharts.com/table-of-contents/chart-analysis/support-and-resistance (WebFetch 2026-12-14, URL from WebSearch; stored copy 2026-12-13 10:41 UTC)"
+     ],
+     "checked": "2026-12-14"
+    },
+    {
+     "claim": "AMZN technicals as of 2026-12-11 (referenceClose 252.39, split-adjusted, USD): intelligence.levels resistance 265.185 (band 256.96–273.41, 10 touches, lastTouch 2026-12-08, distance 5.07%); support 231.341 (223.116–239.566, 10 touches, lastTouch 2026-11-25, 8.34%); support 202.226 (194.001–210.451, 7 touches, lastTouch 2026-03-27, 19.88%); advanced.supportResistance resistance 268.37 (260.15–276.60, 19 touches), support 235.39 (227.17–243.62, 10 touches); atr14Percent 3.4399; signals prior20_high latestAbove 2026-11-04 eventClose 266.03 referenceLevel 265.34. Zones are 'observed historical swing clusters, not guaranteed levels'.",
+     "sources": [
+      "ValuEdge get_stock_technicals AMZN, retrieved 2026-12-14T02:53:25Z (valuedge_canonical, calculatedAt 2026-12-12T01:25:45Z); saved in seo/data/AMZN-1Y-2026-12-11.json (technicals)"
+     ],
+     "checked": "2026-12-14"
+    },
+    {
+     "claim": "AMZN daily closes 2025-12-11..2026-12-11 (252 sessions, split-adjusted): 30 Oct 240.35, 4 Nov 266.03, 10 Nov 270.87, 20 Nov 246.82, 11 Dec 252.39.",
+     "sources": [
+      "ValuEdge get_historical_stock_prices AMZN 1Y, retrieved 2026-12-14T02:53:33Z; saved in seo/data/AMZN-1Y-2026-12-11.json, AMZN-swing-2026-08-12.json, AMZN-break-2026-10-23.json"
+     ],
+     "checked": "2026-12-14"
+    },
+    {
+     "claim": "Computed from those closes: 12 Aug–11 Dec 2026 = 86 sessions, max close 270.87 (10 Nov), min 240.35 (30 Oct); swing highs (close = max of ±5 sessions) 28 Aug 266.43, 21 Sep 258.45, 9 Oct 262.43, 20 Oct 262.63, 10 Nov 270.87, 18 Nov 267.74, 1 Dec 262.48 (all inside 256.96–273.41); swing lows 16 Sep 245.96, 28 Sep 246.15, 30 Oct 240.35, 25 Nov 244.43; no close above 273.41 since 12 Aug; 10 Nov 270.87 is the highest close since 11 Aug (272.27); 246.82/270.87−1 = −8.88%; 5.07/3.44 = 1.47 ATRs.",
+     "sources": [
+      "Computation in this run from seo/data/AMZN-1Y-2026-12-11.json"
+     ],
+     "checked": "2026-12-14"
+    },
+    {
+     "claim": "Technical Analysis connector requires ValuEdge OAuth and uses one unit of the account research/valuation allowance; support/resistance zones only where verified US daily history permits. ValuEdge connectors work in ChatGPT and Claude.",
+     "sources": [
+      "ValuEdge Technical Analysis MCP tool description (get_stock_technicals), 2026-12-14",
+      "seo/library.json 2026-12-05 facts"
+     ],
+     "checked": "2026-12-14"
+    }
+   ],
+   "transcript": "seo/published/2026-12-14-find-support-and-resistance/transcript.txt",
+   "thumbnail_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/main/seo/published/2026-12-14-find-support-and-resistance/thumbnail.jpg",
+   "qa": {
+    "pass": true,
+    "duration_s": 248.7,
+    "lufs": -14.0,
+    "true_peak_dbfs": -1.4,
+    "caption_words": 640,
+    "script_words": 640,
+    "size_mb": 34.0,
+    "title_chars": 57,
+    "description_chars": 3620,
+    "chapters_ok": true,
+    "manual": "Every on-screen number traced to the connector results or the computation above; transcript re-read against slides (no misread numbers); 'The short answer' starts at 14.5 s (hook shortened and rebuilt once to get it under 15 s); stills and two frames of the final MP4 checked; voice/music ear-check by a human still recommended.",
+    "engine_change": "seo/film/engine.js chart scene: optional shaded `zones` [{lo,hi,label,cls:'res',right,inside,at}] and optional fv (null hides the reference line); backward compatible; CSS in seo/film/film.css."
+   },
+   "buffer_post_id": "6b1f5fbdcc218f1d97e38f60",
+   "slot": "2026-12-14T08:30:00+02:00",
+   "slot_check": "yt_slot.py 2026-12-14T05:17+02:00: 08:30 free (1 YouTube post in the 24 h before, 1 after). Buffer scheduled posts in org: 8 of 10 after creation.",
+   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-14/2026-12-14-find-support-and-resistance.mp4",
+   "media_check": "curl -sI 2026-12-14: HTTP 200, content-length 33976650 (= local file)",
+   "status": "scheduled",
+   "youtube_url": null,
+   "metrics": {
+    "d7": null,
+    "d30": null,
+    "d90": null
+   }
   }
  ]
 }

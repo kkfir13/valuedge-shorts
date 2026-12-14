@@ -96,7 +96,7 @@
   };
 
   B.chart = (d) => {
-    const xs = d.closes, n = xs.length, x2 = d.closes2 || [], pad = d.pad ?? 4, lo = Math.min(...xs, ...x2, d.fv) - pad, hi = Math.max(...xs, ...x2, d.fv) + (d.pad_hi ?? pad);
+    const xs = d.closes, n = xs.length, x2 = d.closes2 || [], pad = d.pad ?? 4, zs = d.zones || [], zv = zs.flatMap((z) => [z.lo, z.hi]), fvv = d.fv == null ? [] : [d.fv], lo = Math.min(...xs, ...x2, ...fvv, ...zv) - pad, hi = Math.max(...xs, ...x2, ...fvv, ...zv) + (d.pad_hi ?? pad);
     const cw = 1500, ch = 430, X = (i) => (i / (n - 1)) * cw, Y = (v) => ch - ((v - lo) / (hi - lo)) * ch;
     let path = ""; xs.forEach((v, i) => path += (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1));
     let path2 = ""; const X2 = (i) => (i / Math.max(1, x2.length - 1)) * cw; x2.forEach((v, i) => path2 += (i ? "L" : "M") + X2(i).toFixed(1) + " " + Y(v).toFixed(1));
@@ -107,16 +107,18 @@
       ${ticks.map((v) => `<line x1="0" x2="${cw}" y1="${Y(v)}" y2="${Y(v)}" class="grid"/><text x="-16" y="${Y(v) + 8}" class="tick" text-anchor="end">${v < 0 ? "−" : ""}${d.unit ?? "$"}${Math.abs(v).toLocaleString("en-US")}</text>`).join("")}
       <text x="0" y="${ch + 40}" class="tick">${esc(d.from_label)}</text><text x="${cw}" y="${ch + 40}" class="tick" text-anchor="end">${esc(d.to_label)}</text>
       ${x2.length ? `<path d="${path2}" class="price2" pathLength="1000"/><g class="pt2"><circle cx="${X2(x2.length - 1)}" cy="${Y(x2[x2.length - 1])}" r="10" class="dot2"/><text x="${X2(x2.length - 1) - 22}" y="${Y(x2[x2.length - 1]) + (below ? -24 : 50)}" class="ptxt2" text-anchor="end">${x2.length && d.legend ? "" : esc(d.label2 || "")}</text>${d.legend ? `<line x1="30" x2="80" y1="64" y2="64" class="lg2"/><text x="96" y="75" class="ptxt2">${esc(d.label2 || "")}</text>` : ""}</g>` : ""}
+      ${zs.map((z) => `<g class="zone ${z.cls || ""}"><rect x="0" width="${cw}" y="${Y(z.hi)}" height="${Y(z.lo) - Y(z.hi)}" class="zrect"/><text x="${z.right ? cw - 14 : 14}" y="${z.inside ? Y(z.hi) + 40 : z.below ? Y(z.lo) + 38 : Y(z.hi) - 14}" class="ztxt"${z.right ? ' text-anchor="end"' : ""}>${esc(z.label)}</text></g>`).join("")}
       <path d="${path}" class="price" pathLength="1000"/>
-      <g class="fv"><line x1="0" x2="${cw}" y1="${Y(d.fv)}" y2="${Y(d.fv)}" class="fvline"/><text x="${d.fv_label_right ? cw - 14 : 14}" y="${Y(d.fv) - 18}" class="fvtxt"${d.fv_label_right ? ' text-anchor="end"' : ""}>${esc(d.fv_label)}</text></g>
+      <g class="fv">${d.fv == null ? "" : `<line x1="0" x2="${cw}" y1="${Y(d.fv)}" y2="${Y(d.fv)}" class="fvline"/><text x="${d.fv_label_right ? cw - 14 : 14}" y="${Y(d.fv) - 18}" class="fvtxt"${d.fv_label_right ? ' text-anchor="end"' : ""}>${esc(d.fv_label)}</text>`}</g>
       <g class="pt"><circle cx="${X(n - 1)}" cy="${Y(xs[n - 1])}" r="11" class="dot"/><text x="${X(n - 1) - 22}" y="${Y(xs[n - 1]) + (below ? 50 : -24)}" class="ptxt" text-anchor="end">${x2.length && d.legend ? "" : esc(d.price_label)}</text>${x2.length && d.legend ? `<line x1="30" x2="80" y1="16" y2="16" class="lg1"/><text x="96" y="27" class="ptxt" style="fill:#e8f3f0">${esc(d.price_label)}</text>` : ""}</g>
     </svg></div></div>${d.source ? `<div class="src">${esc(d.source)}</div>` : ""}</div>`);
     const p = el.querySelector(".price"), fv = el.querySelector(".fv"), pt = el.querySelector(".pt"), box = el.querySelector(".chartbox");
-    const p2 = el.querySelector(".price2"), pt2 = el.querySelector(".pt2");
+    const p2 = el.querySelector(".price2"), pt2 = el.querySelector(".pt2"), zg = [...el.querySelectorAll(".zone")];
     return { el, update(t, ev) {
       reveal(box, t, ev[0] - 0.2, 12);
       const k = easeInOut((t - ev[0]) / (d.draw_s || 2.6)); p.style.strokeDashoffset = 1000 * (1 - k);
-      fv.style.opacity = easeOut((t - at(ev, d.fv_at)) / 0.5); pt.style.opacity = easeOut((t - at(ev, d.price_at)) / 0.5);
+      zg.forEach((g, i) => g.style.opacity = easeOut((t - at(ev, zs[i].at)) / 0.6));
+      fv.style.opacity = d.fv === undefined || d.fv === null ? 0 : easeOut((t - at(ev, d.fv_at)) / 0.5); pt.style.opacity = easeOut((t - at(ev, d.price_at)) / 0.5);
       if (p2) { const t2 = d.s2_at ? at(ev, d.s2_at) : ev[0]; const k2 = easeInOut((t - t2) / (d.draw_s || 2.6)); p2.style.strokeDashoffset = 1000 * (1 - k2); pt2.style.opacity = easeOut((t - (d.label2_at ? at(ev, d.label2_at) : t2 + (d.draw_s || 2.6))) / 0.5); }
     } };
   };

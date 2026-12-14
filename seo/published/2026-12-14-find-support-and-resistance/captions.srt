@@ -1,0 +1,480 @@
+1
+00:00:01,150 --> 00:00:02,365
+Since mid-August,
+
+2
+00:00:02,225 --> 00:00:04,872
+Amazon has closed between two hundred and
+
+3
+00:00:04,732 --> 00:00:07,678
+forty and two hundred and seventy-one dollars,
+
+4
+00:00:07,538 --> 00:00:10,226
+and every rally stalled in the same area.
+
+5
+00:00:10,666 --> 00:00:12,591
+Here's how to find support and
+
+6
+00:00:12,451 --> 00:00:14,244
+resistance on a real chart.
+
+7
+00:00:14,484 --> 00:00:15,775
+The short answer:
+
+8
+00:00:15,635 --> 00:00:17,694
+support is a price zone where
+
+9
+00:00:17,554 --> 00:00:20,253
+falling prices have repeatedly stopped,
+
+10
+00:00:20,113 --> 00:00:22,237
+and resistance is a zone where
+
+11
+00:00:22,097 --> 00:00:24,772
+rising prices have repeatedly stalled.
+
+12
+00:00:25,012 --> 00:00:26,386
+You find them from the
+
+13
+00:00:26,246 --> 00:00:27,888
+chart's own turning points,
+
+14
+00:00:27,748 --> 00:00:29,645
+not from one line drawn by eye.
+
+15
+00:00:29,885 --> 00:00:31,602
+So mark the turning points,
+
+16
+00:00:31,462 --> 00:00:32,898
+group them into zones,
+
+17
+00:00:32,758 --> 00:00:33,969
+count the touches,
+
+18
+00:00:33,829 --> 00:00:35,209
+measure the distance,
+
+19
+00:00:35,069 --> 00:00:36,674
+and watch what happens at
+
+20
+00:00:36,534 --> 00:00:38,165
+a break. Step one.
+
+21
+00:00:38,025 --> 00:00:39,615
+Mark the turning points.
+
+22
+00:00:39,855 --> 00:00:42,219
+Here are Amazon's daily closes from
+
+23
+00:00:42,079 --> 00:00:44,505
+August twelfth to December eleventh.
+
+24
+00:00:44,365 --> 00:00:46,420
+A swing high is a close higher
+
+25
+00:00:46,280 --> 00:00:48,830
+than the five sessions on either side.
+
+26
+00:00:48,690 --> 00:00:50,661
+A swing low is the opposite.
+
+27
+00:00:50,901 --> 00:00:54,762
+StockCharts' guide builds support from previous reaction lows,
+
+28
+00:00:54,622 --> 00:00:57,460
+and resistance from previous reaction highs.
+
+29
+00:00:57,700 --> 00:00:59,451
+There were seven swing highs,
+
+30
+00:00:59,311 --> 00:01:01,600
+every one between about two hundred and
+
+31
+00:01:01,460 --> 00:01:04,488
+fifty-eight and two hundred and seventy-one dollars.
+
+32
+00:01:04,728 --> 00:01:06,064
+And four swing lows,
+
+33
+00:01:05,924 --> 00:01:08,001
+all between two hundred and forty
+
+34
+00:01:07,861 --> 00:01:09,767
+and two hundred and forty-six.
+
+35
+00:01:09,627 --> 00:01:12,399
+The turning points cluster. Step two.
+
+36
+00:01:12,259 --> 00:01:14,536
+Group them into zones, not lines.
+
+37
+00:01:14,776 --> 00:01:16,625
+Ask the data for the zones
+
+38
+00:01:16,485 --> 00:01:18,652
+instead of drawing them by eye.
+
+39
+00:01:18,512 --> 00:01:22,578
+ValuEdge's technical analysis connector returned a resistance
+
+40
+00:01:22,438 --> 00:01:25,364
+zone from about two hundred and fifty-seven
+
+41
+00:01:25,224 --> 00:01:28,064
+to two hundred and seventy-three dollars.
+
+42
+00:01:28,304 --> 00:01:30,942
+And a support zone from about two hundred
+
+43
+00:01:30,802 --> 00:01:33,501
+and twenty-three to two hundred and forty.
+
+44
+00:01:33,361 --> 00:01:34,988
+They're wide on purpose.
+
+45
+00:01:34,848 --> 00:01:37,011
+StockCharts notes that zones suit
+
+46
+00:01:36,871 --> 00:01:38,717
+ranges lasting many months.
+
+47
+00:01:38,957 --> 00:01:41,091
+The center of resistance is about
+
+48
+00:01:40,951 --> 00:01:43,202
+two hundred and sixty-five dollars,
+
+49
+00:01:43,062 --> 00:01:44,726
+and the center of support
+
+50
+00:01:44,586 --> 00:01:46,720
+about two hundred and thirty-one,
+
+51
+00:01:46,580 --> 00:01:48,812
+with data as of December eleventh.
+
+52
+00:01:49,052 --> 00:01:51,103
+There's also a deeper support zone
+
+53
+00:01:50,963 --> 00:01:52,522
+near two hundred and two,
+
+54
+00:01:52,382 --> 00:01:54,835
+last touched in March. Step three.
+
+55
+00:01:54,695 --> 00:01:55,844
+Count the touches,
+
+56
+00:01:55,704 --> 00:01:57,530
+and check how recent they are.
+
+57
+00:01:57,770 --> 00:01:59,720
+Resistance has ten touches,
+
+58
+00:01:59,580 --> 00:02:01,594
+the last on December eighth.
+
+59
+00:02:01,454 --> 00:02:03,016
+Support also has ten,
+
+60
+00:02:02,876 --> 00:02:05,318
+the last on November twenty-fifth.
+
+61
+00:02:05,558 --> 00:02:07,416
+The deeper zone has seven,
+
+62
+00:02:07,276 --> 00:02:08,816
+but none since March.
+
+63
+00:02:08,676 --> 00:02:12,062
+StockCharts treats repeated tests as confirmation,
+
+64
+00:02:11,922 --> 00:02:13,907
+and a zone nobody has tested
+
+65
+00:02:13,767 --> 00:02:15,601
+in months tells you less.
+
+66
+00:02:15,841 --> 00:02:16,992
+One more check.
+
+67
+00:02:16,852 --> 00:02:19,709
+A second method in the same connector puts
+
+68
+00:02:19,569 --> 00:02:22,805
+resistance at about two hundred and sixty-eight,
+
+69
+00:02:22,665 --> 00:02:25,079
+with nineteen touches. Two methods,
+
+70
+00:02:24,939 --> 00:02:27,015
+two lines, overlapping zones.
+
+71
+00:02:27,255 --> 00:02:29,072
+Step four. Measure the distance
+
+72
+00:02:28,932 --> 00:02:30,318
+from the latest price.
+
+73
+00:02:30,558 --> 00:02:33,265
+Amazon closed at two hundred and fifty-two
+
+74
+00:02:33,125 --> 00:02:36,370
+dollars and thirty-nine cents on December eleventh.
+
+75
+00:02:36,230 --> 00:02:38,161
+That's five point one percent
+
+76
+00:02:38,021 --> 00:02:40,071
+below the center of resistance,
+
+77
+00:02:39,931 --> 00:02:41,862
+and eight point three percent
+
+78
+00:02:41,722 --> 00:02:43,634
+above the center of support.
+
+79
+00:02:43,874 --> 00:02:45,510
+Its average true range,
+
+80
+00:02:45,370 --> 00:02:47,818
+a measure of the typical daily move,
+
+81
+00:02:47,678 --> 00:02:49,626
+is three point four percent.
+
+82
+00:02:49,486 --> 00:02:51,559
+So resistance is about one and
+
+83
+00:02:51,419 --> 00:02:53,221
+a half typical days away.
+
+84
+00:02:53,461 --> 00:02:55,548
+Distance doesn't tell you direction.
+
+85
+00:02:55,408 --> 00:02:56,970
+It tells you how much room
+
+86
+00:02:56,830 --> 00:02:58,642
+there is before the next zone.
+
+87
+00:02:58,882 --> 00:03:01,424
+Step five. Watch what happens at a break.
+
+88
+00:03:01,664 --> 00:03:03,011
+On November fourth,
+
+89
+00:03:02,871 --> 00:03:06,150
+Amazon closed at two hundred and sixty-six dollars,
+
+90
+00:03:06,010 --> 00:03:09,047
+above its high of the previous twenty sessions.
+
+91
+00:03:08,907 --> 00:03:10,717
+It looked like a breakout.
+
+92
+00:03:10,957 --> 00:03:12,838
+Four sessions later it closed
+
+93
+00:03:12,698 --> 00:03:14,695
+at two hundred and seventy-one,
+
+94
+00:03:14,555 --> 00:03:16,553
+its highest close since August.
+
+95
+00:03:16,413 --> 00:03:18,294
+But it never closed above the
+
+96
+00:03:18,154 --> 00:03:19,959
+top of the resistance zone.
+
+97
+00:03:20,199 --> 00:03:21,659
+By November twentieth,
+
+98
+00:03:21,519 --> 00:03:22,979
+it had fallen to about
+
+99
+00:03:22,839 --> 00:03:24,643
+two hundred and forty-seven,
+
+100
+00:03:24,503 --> 00:03:26,232
+nearly nine percent lower.
+
+101
+00:03:26,472 --> 00:03:29,275
+StockCharts' guide says broken resistance
+
+102
+00:03:29,135 --> 00:03:30,734
+can turn into support.
+
+103
+00:03:30,594 --> 00:03:32,319
+That needs a real break,
+
+104
+00:03:32,179 --> 00:03:34,791
+and a close inside the zone isn't one.
+
+105
+00:03:34,651 --> 00:03:36,059
+So wait for a close
+
+106
+00:03:35,919 --> 00:03:37,518
+beyond the whole zone,
+
+107
+00:03:37,378 --> 00:03:39,039
+and treat every zone as
+
+108
+00:03:38,899 --> 00:03:40,180
+an area to watch,
+
+109
+00:03:40,040 --> 00:03:41,171
+not a promise.
+
+110
+00:03:41,412 --> 00:03:44,711
+ValuEdge's technical analysis connector returns
+
+111
+00:03:44,571 --> 00:03:47,081
+dated support and resistance zones,
+
+112
+00:03:46,941 --> 00:03:50,635
+touches and moving averages inside ChatGPT or Claude,
+
+113
+00:03:50,495 --> 00:03:53,071
+where verified daily history allows.
+
+114
+00:03:52,931 --> 00:03:55,901
+It uses your account's research allowance,
+
+115
+00:03:55,761 --> 00:03:58,904
+and the plans are linked in the description.
+
+116
+00:03:59,144 --> 00:04:01,083
+ValuEdge made this video and
+
+117
+00:04:00,943 --> 00:04:02,635
+the tool. It's research,
+
+118
+00:04:02,495 --> 00:04:03,380
+not advice,
+
+119
+00:04:03,240 --> 00:04:04,931
+and nothing here says to
+
+120
+00:04:04,791 --> 00:04:06,336
+buy or sell anything.
+

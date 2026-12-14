@@ -1,0 +1,43 @@
+How to find support and resistance levels: mark swing highs and lows, group them into zones, count the touches, measure the distance and watch the break, on a real Amazon chart.
+
+Every number on screen comes from ValuEdge market and technical data (Amazon daily closes and support/resistance zones as of 11 Dec 2026, retrieved 14 Dec 2026), with dates.
+
+Chapters
+0:00 The short answer
+0:37 Step 1: Mark the turning points
+1:11 Step 2: Group them into zones
+1:54 Step 3: Count the touches
+2:27 Step 4: Measure the distance
+2:58 Step 5: Watch the break
+3:41 Try it yourself
+
+The five steps
+1. Mark the turning points: a swing high is a close above the five sessions on either side; a swing low is a close below them. Support comes from previous reaction lows, resistance from previous reaction highs (StockCharts ChartSchool).
+2. Group them into zones, not lines: zones suit ranges that last many months with a wide price span.
+3. Count the touches and check how recent they are: repeated tests confirm a level; a zone untested for months tells you less.
+4. Measure the distance from the latest price, and compare it with the stock's typical daily move (average true range).
+5. Watch the break: broken resistance can turn into support, but a close inside the zone isn't a break. Wait for a close beyond the whole zone.
+
+Prompts used
+"List Amazon's swing highs and lows since 12 August 2026, using daily closes."
+"Where are Amazon's support and resistance zones, and what date is the data from?"
+"How many times has each zone been touched, and when was the last touch?"
+"Did Amazon's November breakout hold? Show the closes and the resistance zone."
+
+Data shown (AMZN, split-adjusted daily closes and technical data from ValuEdge, as of 11 Dec 2026, retrieved 14 Dec 2026):
+12 Aug – 11 Dec 2026 (86 sessions): highest close $270.87 (10 Nov), lowest close $240.35 (30 Oct). 7 swing highs, $258.45–$270.87; 4 swing lows, $240.35–$246.15 (computed from the closes, 5 sessions each side).
+Zones returned: resistance $265.19 (zone $256.96–$273.41), 10 touches, last 8 Dec 2026; support $231.34 (zone $223.12–$239.57), 10 touches, last 25 Nov 2026; deeper support $202.23 (zone $194.00–$210.45), 7 touches, last 27 Mar 2026. A second method in the same data puts resistance at $268.37 (zone $260.15–$276.60, 19 touches).
+11 Dec close $252.39: 5.1% below the resistance center, 8.3% above the support center; 14-day average true range 3.4% of price.
+4 Nov close $266.03, above the prior 20-session high ($265.34); 10 Nov close $270.87 (highest since 11 Aug); 20 Nov close $246.82 (−8.9% from 10 Nov). No close above the zone top ($273.41) from 12 Aug to 11 Dec.
+Zones are observed historical swing clusters, not guaranteed levels.
+
+ValuEdge's Technical Analysis connector works in ChatGPT and Claude and uses your account's research allowance; support/resistance zones are returned where verified daily history allows. Plans and limits:
+https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-14-find-support-and-resistance
+
+Sources
+Support and resistance definitions, zones vs. exact levels, role reversal: https://chartschool.stockcharts.com/table-of-contents/chart-analysis/support-and-resistance
+Market and technical data: ValuEdge connectors (get_stock_technicals, get_historical_stock_prices), retrieved 14 Dec 2026.
+
+Disclosure: ValuEdge makes this video and the tools shown. Not financial advice. Nothing here is a recommendation to buy or sell any security. Past price behavior doesn't predict future prices.
+
+#SupportAndResistance #TechnicalAnalysis #StockMarket

@@ -412,7 +412,7 @@ body.ledger{font-family:'Plex Sans',sans-serif;color:#F3F6F9}
       let act = -1;
       d.bars.forEach((b, i) => { const t0 = at(ev, b.at) + (b.delay || 0); const p = easeOut((t - t0) / 0.9);
         bs[i].style.opacity = 0.15 + 0.85 * easeOut((t - t0) / 0.3); bs[i].querySelector(".f").style.width = `${(100 * Math.abs(b.value) / mx) * p}%`;
-        bs[i].querySelector(".val").textContent = t >= t0 ? fmt(b.value * p, b.display, p) : ""; if (t >= t0) act = i; });
+        (bs[i].querySelector(".val .hlt") || bs[i].querySelector(".val")).textContent = t >= t0 ? fmt(b.value * p, b.display, p) : ""; if (t >= t0) act = i; });
       bs.forEach((b, i) => b.classList.toggle("act", i === act));
       if (fm) reveal(fm, t, at(ev, d.formula_at), 10);
     } };

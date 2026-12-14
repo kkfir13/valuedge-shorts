@@ -100,6 +100,16 @@ YouTube-SEO skills he supplied (coreyhaines31/marketingskills video, kostja94 yo
   re-compute any statement made about them (returns, crossings, highs). Product UI cannot be captured from this cloud
   environment, so never draw an imitation of ValuEdge, ChatGPT or Claude UI; show data, prompts and diagrams instead.
 - Every data scene has a `source` line with the tool and retrieval date. Body text ≥ 26 px; nothing under the caption band.
+- **Look: always `"look": "ledger"`** (`seo/film/film-ledger.css`, IBM Plex fonts in `seo/film/fonts/`, OFL). The owner
+  called the old dark slides "AI slop" (2026-12-14). Ledger = an analyst's working sheet: navy stage, heading in a left
+  rail, the data on a white sheet, one yellow highlighter sweep per scene on the value the narration is about, red only
+  for a warning. Per scene: `kicker` = "Step N of 6" (sentence case, never ALL CAPS, never " · " joins anywhere in
+  on-screen text); `mark_at` on the ONE row or bar the voice is talking about (same cue format as `at`); optional
+  `aside` `{value, label, at}` = one big real number in the rail with a plain label (e.g. "60" / "passed all four rules,
+  inside a capped window"); `rail_title` gives the answer scene a heading. Hook scene: `title` (≤ 45 characters, one
+  claim) + `rows` [{label, value, head?, cls?, mark_at?}] + `note` (source and date). No gradients, glows, emoji or
+  camera moves; motion only reveals on the spoken word. Review the stills at full size: nothing touches the top bar,
+  no orphan word in a heading, highlighter text stays readable.
 
 **Metadata (YouTube SEO)**
 - Title ≤ 60 characters, primary query in natural words near the start, honest, no ALL CAPS.

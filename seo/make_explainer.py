@@ -124,10 +124,19 @@ def main():
         print(json.dumps({"gate": "FAIL", "failed": [k for k, v in gate.items() if isinstance(v, dict) and not v["ok"]], "report": f"{out}/gate.json"}, indent=1)); sys.exit(2)
     film = {"w": 1920, "h": 1080, "fps": FPS, "dur": end, "scenes": scenes, "chapters": chapters, "steps": S.get("steps", 5),
             "words": [{"w": w["w"], "s": w["s"], "e": w["e"]} for w in words], "phrases": ph, "logo": logo, "end_card_at": end_at,
-            "thumb": S.get("thumb"), "thumb_until": lead}
+            "thumb": S.get("thumb"), "thumb_until": lead, "look": S.get("look")}
     fdir = os.path.join(ROOT, "seo", "film")
-    html = (f"<!doctype html><html><head><meta charset='utf-8'><style>{open(fdir + '/film.css').read()}</style></head>"
-            f"<body><div id='stage'></div><script>window.FILM={json.dumps(film)};</script><script>{open(fdir + '/engine.js').read()}</script></body></html>")
+    css = open(fdir + '/film.css').read()
+    if S.get("look"):  # a look = its own stylesheet + embedded fonts (OFL, seo/film/fonts), so frames never depend on system fonts
+        fonts = {"Plex Cond": [("ibm-plex-sans-condensed-latin-600-normal", 600), ("ibm-plex-sans-condensed-latin-700-normal", 700)],
+                 "Plex Sans": [("ibm-plex-sans-latin-400-normal", 400), ("ibm-plex-sans-latin-500-normal", 500), ("ibm-plex-sans-latin-600-normal", 600)],
+                 "Plex Mono": [("ibm-plex-mono-latin-400-normal", 400)]}
+        css += "".join(f"@font-face{{font-family:'{fam}';font-weight:{w};src:url(data:font/woff2;base64,"
+                       + base64.b64encode(open(f"{fdir}/fonts/{fn}.woff2", "rb").read()).decode() + ")}" for fam, fl in fonts.items() for fn, w in fl)
+        css += open(f"{fdir}/film-{S['look']}.css").read()
+    html = (f"<!doctype html><html><head><meta charset='utf-8'><style>{css}</style></head>"
+            f"<body><div id='stage'></div><script>window.FILM={json.dumps(film)};</script><script>{open(fdir + '/engine.js').read()}</script>"
+            "<script>(function(){{function go(){{var m=location.hash.match(/t=([0-9.]+)/);if(m)renderAt(parseFloat(m[1]));var z=location.hash.match(/z=([0-9.]+)/);if(z)document.documentElement.style.zoom=z[1];}}go();window.addEventListener('hashchange',go);}})();</script></body></html>")
     hp = f"{work}/film.html"; open(hp, "w").write(html)
 
     # 3. captions, transcript, description

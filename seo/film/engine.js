@@ -2,18 +2,20 @@
 // Input: window.FILM (written by seo/make_explainer.py). No Date.now(), no randomness, no state between frames.
 (function () {
   const F = window.FILM, W = F.w, H = F.h;
+  const LEDGER = F.look === "ledger";  // "ledger" look: navy stage, white data sheet, one highlighter mark per scene
   const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
   const easeOut = (x) => 1 - Math.pow(1 - clamp(x), 3);
   const easeInOut = (x) => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const $ = (h) => { const d = document.createElement("div"); d.innerHTML = h.trim(); return d.firstChild; };
   const stage = document.getElementById("stage");
+  if (F.look) { document.documentElement.classList.add(F.look); document.body.classList.add(F.look); }
   const fmt = (v, d, p) => p >= 0.999 ? d : (d.startsWith("$") ? "$" : "") + v.toFixed((d.split(".")[1] || "").replace(/[^0-9]/g, "").length) + (d.endsWith("%") ? "%" : d.endsWith("×") ? "×" : "");
 
   // ---------- scene builders: return {el, update(t, local, ev)} ; ev[i] = absolute time of the scene's i-th beat ----------
   const B = {};
   const at = (ev, i) => (i && typeof i === "object") ? i.t : ev[Math.min(i || 0, ev.length - 1)];
-  const reveal = (el, t, t0, dy = 26) => { const p = easeOut((t - t0) / 0.5); el.style.opacity = p; el.style.transform = `translateY(${(1 - p) * dy}px)`; };
+  const reveal = (el, t, t0, dy = 26) => { const p = easeOut((t - t0) / (LEDGER ? 0.3 : 0.5)); el.style.opacity = p; el.style.transform = `translateY(${(1 - p) * (LEDGER ? Math.min(dy, 6) : dy)}px)`; };
   const head = (d) => `<div class="kicker">${esc(d.kicker || "")}</div>` + (d.title ? `<h2>${esc(d.title)}</h2>` : "");
 
   B.hook = (d) => {
@@ -133,7 +135,7 @@
       let act = -1;
       d.bars.forEach((b, i) => { const t0 = at(ev, b.at) + (b.delay || 0); const p = easeOut((t - t0) / 0.9);
         bs[i].style.opacity = 0.15 + 0.85 * easeOut((t - t0) / 0.3); bs[i].querySelector(".f").style.width = `${(100 * Math.abs(b.value) / mx) * p}%`;
-        bs[i].querySelector(".val").textContent = t >= t0 ? fmt(b.value * p, b.display, p) : ""; if (t >= t0) act = i; });
+        (bs[i].querySelector(".val .hlt") || bs[i].querySelector(".val")).textContent = t >= t0 ? fmt(b.value * p, b.display, p) : ""; if (t >= t0) act = i; });
       bs.forEach((b, i) => b.classList.toggle("act", i === act));
       if (fm) reveal(fm, t, at(ev, d.formula_at), 10);
     } };
@@ -179,8 +181,33 @@
     } };
   };
 
+  if (LEDGER) B.hook = (d) => {
+    const rows = d.rows.map((r) => `<div class="hrow ${r.head ? "head" : ""}"><span>${esc(r.label)}</span><span class="v ${r.cls || ""}">${esc(r.value)}</span></div>`).join("");
+    const el = $(`<div class="scene hook"><div class="cam"><div class="hookline">${esc(d.title)}</div>
+      <div class="hooksheet">${rows}${d.note ? `<div class="hnote">${esc(d.note)}</div>` : ""}</div></div></div>`);
+    const line = el.querySelector(".hookline"), sh = el.querySelector(".hooksheet"), rs = [...el.querySelectorAll(".hrow")];
+    return { el, update(t, ev) { reveal(line, t, ev[0] - 0.25); reveal(sh, t, ev[0] - 0.1); rs.forEach((r, i) => reveal(r, t, ev[0] + i * 0.12)); } };
+  };
+
+  // ledger layout: heading in a left rail, everything else on a white data sheet; marks = highlighter sweeps on cue
+  const sheetify = (b, d) => {
+    const marks = [];
+    if (d.rows) { const vs = b.el.querySelectorAll("tr td.v, .hrow .v"); d.rows.forEach((r, i) => { if (r.mark_at && vs[i]) marks.push({ el: vs[i], t: r.mark_at.t }); }); }
+    if (d.bars) { const vs = b.el.querySelectorAll(".bar .val"); d.bars.forEach((r, i) => { if (r.mark_at && vs[i]) marks.push({ el: vs[i], t: r.mark_at.t }); }); }
+    marks.forEach((m) => { const sp = document.createElement("span"); sp.className = "hlt"; while (m.el.firstChild) sp.appendChild(m.el.firstChild); m.el.appendChild(sp); m.el = sp; });
+    const cam = b.el.querySelector(".cam");
+    if (["hook", "end", "cta"].indexOf(d.type) < 0) {
+      const sheet = $(`<div class="sheet"></div>`);
+      [...cam.children].filter((c) => !c.matches(".kicker,h2")).forEach((c) => sheet.appendChild(c));
+      cam.appendChild(sheet);
+      if (d.rail_title && !cam.querySelector("h2")) { const h = $(`<h2>${esc(d.rail_title)}</h2>`); const k = cam.querySelector(".kicker"); k ? k.after(h) : cam.prepend(h); }
+      if (d.aside) { const a = $(`<div class="aside"><b>${esc(d.aside.value)}</b><span>${esc(d.aside.label)}</span></div>`); cam.appendChild(a); b.aside = { el: a, t: d.aside.at ? d.aside.at.t : null }; }
+      const src = b.el.querySelector(":scope > .src"); if (src) sheet.appendChild(src);
+    }
+    b.marks = marks;
+  };
   // ---------- build ----------
-  const scenes = F.scenes.map((s) => { const b = B[s.type](s.data); b.el.style.zIndex = 10; stage.appendChild(b.el); return Object.assign(b, s); });
+  const scenes = F.scenes.map((s) => { const b = B[s.type](s.data); if (LEDGER) sheetify(b, Object.assign({ type: s.type }, s.data)); b.el.style.zIndex = 10; stage.appendChild(b.el); return Object.assign(b, s); });
   const top = $(`<div class="top"><span class="brand"><img src="${F.logo}"/>ValuEdge</span><span class="chap"></span><span class="pills">${
     Array.from({ length: F.steps }, (_, i) => `<i>${i + 1}</i>`).join("")}</span></div>`);
   stage.appendChild(top);
@@ -205,13 +232,17 @@
     scenes.forEach((s, i) => {
       const vis = t >= s.start && t < s.end;
       s.el.style.display = vis ? "block" : "none"; if (!vis) return;
-      const pin = clamp((t - s.start) / TR), first = i === 0;
+      const pin = clamp((t - s.start) / (LEDGER ? 0.18 : TR)), first = i === 0;
       s.el.style.opacity = first ? 1 : easeOut(pin);
-      s.el.style.filter = first || pin >= 1 ? "none" : `blur(${(1 - easeOut(pin)) * 10}px)`;
       s.el.style.zIndex = 10 + i;
-      const prog = clamp((t - s.start) / Math.max(1, s.end - s.start));
-      s.el.querySelector(".cam").style.transform = `scale(${1 + 0.035 * prog + (first ? 0 : (1 - easeOut(pin)) * 0.02)})`;
+      if (!LEDGER) {  // dark look: blur-through + slow push-in. Ledger look: plain cut with a short dissolve, no camera move
+        s.el.style.filter = first || pin >= 1 ? "none" : `blur(${(1 - easeOut(pin)) * 10}px)`;
+        const prog = clamp((t - s.start) / Math.max(1, s.end - s.start));
+        s.el.querySelector(".cam").style.transform = `scale(${1 + 0.035 * prog + (first ? 0 : (1 - easeOut(pin)) * 0.02)})`;
+      }
       s.update(t, s.ev);
+      (s.marks || []).forEach((m) => m.el.style.setProperty("--m", easeInOut((t - m.t) / 0.45).toFixed(3)));
+      if (s.aside) reveal(s.aside.el, t, s.aside.t == null ? s.start + 0.4 : s.aside.t, 0);
     });
     // previous scene stays under the incoming one during its blur-through
     scenes.forEach((s, i) => { if (i + 1 < scenes.length && t >= s.end && t < s.end + TR) { s.el.style.display = "block"; s.el.style.zIndex = 9; s.update(t, s.ev); } });

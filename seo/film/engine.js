@@ -97,7 +97,7 @@
 
   B.chart = (d) => {
     const xs = d.closes, n = xs.length, x2 = d.closes2 || [], pad = d.pad ?? 4, zs = d.zones || [], zv = zs.flatMap((z) => [z.lo, z.hi]), fvv = d.fv == null ? [] : [d.fv], lo = Math.min(...xs, ...x2, ...fvv, ...zv) - pad, hi = Math.max(...xs, ...x2, ...fvv, ...zv) + (d.pad_hi ?? pad);
-    const cw = 1500, ch = 430, X = (i) => (i / (n - 1)) * cw, Y = (v) => ch - ((v - lo) / (hi - lo)) * ch;
+    const cw = 1500, ch = d.ch || 430, X = (i) => (i / (n - 1)) * cw, Y = (v) => ch - ((v - lo) / (hi - lo)) * ch;
     let path = ""; xs.forEach((v, i) => path += (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1));
     let path2 = ""; const X2 = (i) => (i / Math.max(1, x2.length - 1)) * cw; x2.forEach((v, i) => path2 += (i ? "L" : "M") + X2(i).toFixed(1) + " " + Y(v).toFixed(1));
     const below = d.label_below ? !x2.length || x2[x2.length - 1] <= xs[n - 1] : x2.length && x2[x2.length - 1] > xs[n - 1];
@@ -165,6 +165,20 @@
     return { el, update(t, ev) { parts.forEach((p, i) => reveal(p, t, ev[0] + i * 0.3, 14)); } };
   };
 
+  B.cta = (d) => {
+    const el = $(`<div class="scene cta"><div class="cam">
+      <div class="kicker">${esc(d.kicker || "Try it on your own list")}</div><h2>${esc(d.title)}</h2>
+      <div class="ctagrid"><ol class="ctasteps">${d.steps.map((x, i) => `<li><span class="n">${i + 1}</span><div>${esc(x.text)}${x.small ? `<small>${esc(x.small)}</small>` : ""}</div></li>`).join("")}</ol>
+      <div class="ctabox"><div class="ctalab">${esc(d.url_label || "Start free")}</div><div class="ctaurl">${esc(d.url)}</div><div class="ctanote">${esc(d.note || "")}</div></div></div></div></div>`);
+    const h = el.querySelector("h2"), lis = [...el.querySelectorAll(".ctasteps li")], box = el.querySelector(".ctabox");
+    return { el, update(t, ev) {
+      reveal(h, t, ev[0] - 0.1, 14);
+      d.steps.forEach((x, i) => reveal(lis[i], t, at(ev, x.at) + (x.delay || 0), 16));
+      const b0 = at(ev, d.box_at || 0); reveal(box, t, b0, 0); box.style.transform = `scale(${0.94 + 0.06 * easeOut((t - b0) / 0.5)})`;
+      box.classList.toggle("pulse", t > b0 + 0.6);
+    } };
+  };
+
   // ---------- build ----------
   const scenes = F.scenes.map((s) => { const b = B[s.type](s.data); b.el.style.zIndex = 10; stage.appendChild(b.el); return Object.assign(b, s); });
   const top = $(`<div class="top"><span class="brand"><img src="${F.logo}"/>ValuEdge</span><span class="chap"></span><span class="pills">${
@@ -173,9 +187,21 @@
   const chap = top.querySelector(".chap"), pills = [...top.querySelectorAll(".pills i")];
   const cap = $(`<div class="cap"><div class="capbox"></div></div>`); stage.appendChild(cap);
   const capbox = cap.querySelector(".capbox");
+  let thumb = null;
+  if (F.thumb) {
+    const T = F.thumb, spark = T.spark || [];
+    let sp = ""; if (spark.length > 1) { const lo = Math.min(...spark), hi = Math.max(...spark), X = (i) => (i / (spark.length - 1)) * 760, Y = (v) => 300 - ((v - lo) / ((hi - lo) || 1)) * 300;
+      sp = `<svg class="tspark" width="760" height="300" viewBox="0 0 760 300"><path d="${spark.map((v, i) => (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1)).join("")}"/></svg>`; }
+    thumb = $(`<div class="thumbcard ${T.tone || ""}"><div class="tleft"><div class="twords">${T.words.split(" ").map((w) => `<span>${esc(w)}</span>`).join("")}</div>
+      ${T.tag ? `<div class="ttag">${esc(T.tag)}</div>` : ""}</div>
+      <div class="tright"><div class="tfig">${esc(T.figure)}</div><div class="tfignote">${esc(T.figure_note || "")}</div>${sp}</div>
+      <div class="tbrand"><img src="${F.logo}"/>ValuEdge</div></div>`);
+    stage.appendChild(thumb);
+  }
   const TR = 0.32;
 
   window.renderAt = function (t) {
+    if (thumb) { const k = clamp((t - (F.thumb_until - 0.3)) / 0.4); thumb.style.display = k >= 1 ? "none" : "flex"; thumb.style.opacity = 1 - easeOut(k); thumb.style.transform = `scale(${1 + 0.04 * easeOut(k)})`; }
     scenes.forEach((s, i) => {
       const vis = t >= s.start && t < s.end;
       s.el.style.display = vis ? "block" : "none"; if (!vis) return;

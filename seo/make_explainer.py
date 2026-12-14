@@ -53,7 +53,7 @@ await pg.screenshot({{path:'{outdir}/{prefix}'+String(f).padStart(5,'0')+'.jpg',
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("script"); ap.add_argument("--stills-only", action="store_true")
+    ap = argparse.ArgumentParser(); ap.add_argument("script"); ap.add_argument("--stills-only", action="store_true"); ap.add_argument("--ignore-gate", action="store_true")
     ap.add_argument("--workers", type=int, default=max(1, os.cpu_count() or 2))
     a = ap.parse_args()
     S = json.load(open(a.script)); slug = S["slug"]
@@ -114,8 +114,17 @@ def main():
         if s["type"] == "end": s["data"] = dict(s["data"], logo=logo)
     end_at = next((s["start"] for s in scenes if s["type"] == "end"), end + 10)
     ph = phrases(words)
+    # quality gate (seo/quality_gate.py, built on the vendored skills in seo/skills): hook, packaging, query test,
+    # answer block, sources, mid-roll CTA, humanizer, claims. Runs before any rendering so a weak script never costs a render.
+    sys.path.insert(0, os.path.join(ROOT, "seo")); import quality_gate
+    timing = {"beat_starts": [round(float(x), 3) for x in starts], "duration": round(float(end), 3)}
+    json.dump(timing, open(f"{out}/timing.json", "w"))
+    gate = quality_gate.gate(S, timing); json.dump(gate, open(f"{out}/gate.json", "w"), indent=1)
+    if not gate["pass"] and not a.ignore_gate:
+        print(json.dumps({"gate": "FAIL", "failed": [k for k, v in gate.items() if isinstance(v, dict) and not v["ok"]], "report": f"{out}/gate.json"}, indent=1)); sys.exit(2)
     film = {"w": 1920, "h": 1080, "fps": FPS, "dur": end, "scenes": scenes, "chapters": chapters, "steps": S.get("steps", 5),
-            "words": [{"w": w["w"], "s": w["s"], "e": w["e"]} for w in words], "phrases": ph, "logo": logo, "end_card_at": end_at}
+            "words": [{"w": w["w"], "s": w["s"], "e": w["e"]} for w in words], "phrases": ph, "logo": logo, "end_card_at": end_at,
+            "thumb": S.get("thumb"), "thumb_until": lead}
     fdir = os.path.join(ROOT, "seo", "film")
     html = (f"<!doctype html><html><head><meta charset='utf-8'><style>{open(fdir + '/film.css').read()}</style></head>"
             f"<body><div id='stage'></div><script>window.FILM={json.dumps(film)};</script><script>{open(fdir + '/engine.js').read()}</script></body></html>")
@@ -127,7 +136,7 @@ def main():
     link = S["destination"] + ("&" if "?" in S["destination"] else "?") + "utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=" + slug
     desc = S["description"].replace("{LINK}", link).replace("{CHAPTERS}", "\n".join(f"{ts(c['t'])} {c['title']}" for c in chapters))
     open(f"{out}/description.txt", "w").write(desc)
-    nf = int(math.ceil(end * FPS)); thumb_f = int(S.get("thumbnail_s", 0.8) * FPS)
+    nf = int(math.ceil(end * FPS)); thumb_f = int(S.get("thumbnail_s", 0.4 if S.get("thumb") else 0.8) * FPS)
 
     # 4. stills: two frames per scene + the thumbnail frame -> contact sheet (look at it before the full render)
     sd = f"{work}/stills"; os.makedirs(sd, exist_ok=True)
@@ -142,7 +151,7 @@ def main():
           "-map", "[o]", f"{out}/sheet.jpg"])
     if a.stills_only:
         print(json.dumps({"duration": round(end, 1), "frames": nf, "stills": len(imgs), "sheet": f"{out}/sheet.jpg", "stills_dir": sd,
-                          "thumbnail": f"{out}/thumbnail_frame.jpg", "chapters": [[ts(c["t"]), c["title"]] for c in chapters],
+                          "thumbnail": f"{out}/thumbnail_frame.jpg", "gate": {k: v["ok"] for k, v in gate.items() if isinstance(v, dict)}, "chapters": [[ts(c["t"]), c["title"]] for c in chapters],
                           "scenes": [[s["id"], round(s["start"], 1), round(s["end"] - s["start"], 1)] for s in scenes], "words": len(words)}, indent=1)); return
 
     # 5. frames in parallel workers, then encode
@@ -176,10 +185,11 @@ def main():
           "caption_words": cap_words, "script_words": len(words), "chapters": [[ts(c["t"]), c["title"]] for c in chapters], "chapters_ok": chap_ok,
           "title_chars": len(S["title"]), "keyword_in_description_first_160": all(w in first160 for w in pk.split()),
           "description_chars": len(desc), "longest_scene_s": round(longest, 1), "thumbnail_offset_ms": int(thumb_f * 1000 / FPS),
-          "voice": f"kokoro {S.get('voice', VOICE)}", "link": link, "mix": amix}
+          "voice": f"kokoro {S.get('voice', VOICE)}", "link": link, "mix": amix, "gate": {k: v["ok"] for k, v in gate.items() if isinstance(v, dict)},
+          "hook_score": gate["hook"]["score"]}
     qa["pass"] = bool(v["width"] == 1920 and v["height"] == 1080 and not black and qa["lufs"] is not None and -15 <= qa["lufs"] <= -13
                       and (qa["true_peak_dbfs"] is None or qa["true_peak_dbfs"] <= -0.9) and cap_words == len(words) and chap_ok
-                      and len(S["title"]) <= 60 and qa["keyword_in_description_first_160"] and len(desc) <= 4900 and size < 95e6 and 60 <= dur <= 900)
+                      and len(S["title"]) <= 60 and qa["keyword_in_description_first_160"] and len(desc) <= 4900 and size < 95e6 and 60 <= dur <= 900 and gate["pass"])
     json.dump(qa, open(f"{out}/qa.json", "w"), indent=1); print(json.dumps(qa, indent=1))
 
 

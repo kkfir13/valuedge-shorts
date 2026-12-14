@@ -31,6 +31,25 @@ activation, paid plans), not views. Accuracy is the gate: a video that fails QA 
    already `ready`/`scheduled` for a future slot, do not produce a new video (no backlog): publish a `ready` one if its
    slot is free, run step 9, report and stop.
 
+## 1b. Skills (vendored in `seo/skills/`, read them, do not just cite them)
+Added 2026-12-14 on the owner's request ("not AI slop", SEO + AEO for AI engines, goal = paid ValuEdge signups).
+Sources, commits and licenses: `seo/skills/SOURCES.md`. Read these files at the start of every run:
+- `seo/skills/youtube-agent-skill/yt-viral/SKILL.md`: topic selection by outliers, not by guessing. A topic must have
+  real demand (step 2) and ValuEdge must be the natural answer to it, so the video can end in a signup.
+- `seo/skills/youtube-agent-skill/yt-script/SKILL.md` + `hookscore.py`: write 4–6 candidate hooks, score them
+  (`python3 seo/skills/youtube-agent-skill/yt-script/hookscore.py --hook "..."`), keep one ≥ 72 (STRONG). The hook is
+  beat 0, 9–24 words, says "you", names a real number from this run's data, and leaves a question open.
+- `seo/skills/youtube-agent-skill/yt-package/SKILL.md` + `title.py`: title and thumbnail are written together. The
+  thumbnail (`thumb` in the script) says what the title does not: ≤ 3 huge words + one figure, no shared words.
+- `seo/skills/youtube-agent-skill/yt-seo/SKILL.md`: the query test. Put 3 real autocomplete queries in `queries`; every
+  content word of each must appear in the title or the first 2 description lines.
+- `seo/skills/ai-seo/SKILL.md`: AEO. The answer block (chapter "The short answer") is 40–75 words, self-contained,
+  names the subject, starts ≤ 15 s; every data claim is dated and sourced so AI engines can cite it.
+- `seo/skills/humanizer/SKILL.md`: run its pattern list over every spoken line, title, description and on-screen text
+  before the build. No AI vocabulary, no "here's the thing", no hype, no em dashes.
+`seo/quality_gate.py` enforces the measurable part of all six (hook, package, queries, answer, sources, cta, humanizer,
+claims). `make_explainer.py` runs it right after the voice and stops before rendering if it fails.
+
 ## 2. Keyword and opportunity research (real demand only — never invent volumes, difficulty or rankings)
 - Demand signals: Google and YouTube autocomplete through WebFetch
   (`https://suggestqueries.google.com/complete/search?client=firefox&q=<seed>` and the same with `&ds=yt`), WebSearch
@@ -64,13 +83,17 @@ YouTube-SEO skills he supplied (coreyhaines31/marketingskills video, kostja94 yo
   a self-contained, quotable answer in the first 40–60 spoken words). Chapter 1 is "The short answer".
 - Body = numbered steps; each step **types the exact prompt on screen** (`prompt` scene) and then shows what the data
   returned (`prompt` rows, `chart`, `bars`, `range`). One idea per scene; no scene held longer than ~30 s without a new event.
+- **Mid-roll CTA**: one `cta` scene (`steps` + `url` box) that starts before 60% of the runtime, right after the viewer
+  has seen why ValuEdge is needed. Say what is free (checked on the pricing page this run) and where the link is.
+  Most viewers leave before the end card, so the end card is not the CTA.
 - **No recap** at the end. End card = logo lockup, one line, quiet URL (`end` scene), plus a one-sentence disclaimer.
 - Disclosure line that ValuEdge makes the video and the tool; "not financial advice"; no buy/sell language, price
   targets or return promises; no hype or clickbait. 500–900 spoken words, as long as the question needs.
 
 **Visual grammar** (engine `seo/film/engine.js`, every frame a pure function of t)
 - Scene types: hook, answer, compare, list, mcp (flow diagram), prompt (typed prompt + optional result rows), chart (line
-  series + reference line + end tag), bars (animated, values count up), range (band + pins + fact rows), end.
+  series + reference line + end tag; `ch` sets the height, 520 reads better than the 430 default), bars (animated, values
+  count up), range (band + pins + fact rows), cta (numbered steps + URL box), end.
 - Reveal every row/bar/pin **on the spoken word** it belongs to: `"at": [beat_in_scene, word_in_beat]` (word index
   counts whitespace-separated words of that beat, from 0). Integers mean "start of that beat".
 - Real data only: charts and numbers come from the ValuEdge connectors this run; save series under `seo/data/` and
@@ -84,10 +107,11 @@ YouTube-SEO skills he supplied (coreyhaines31/marketingskills video, kostja94 yo
   (`{CHAPTERS}`), the copyable prompts/steps, data shown with dates, `{LINK}` (UTM added automatically), sources,
   disclosure, ≤ 3 hashtags. Same core message in title, description and thumbnail frame.
 - Thumbnail: Buffer cannot set a YouTube thumbnail (its thumbnailOffset works only for Instagram/TikTok/Pinterest), so the
-  hook card is designed as one: `lead_s` (0.9 s silent lead-in) keeps captions off it and `thumbnail_s` (0.8) picks the
-  frame. Save it as `seo/published/<slug>/thumbnail.jpg` (1280x720) and put its raw GitHub URL in the report so the
+  script's `thumb` block (`words` ≤ 3, `figure`, `figure_note`, optional `tag`, `tone: "warn"`) is drawn full-frame
+  during the silent lead-in (`lead_s` 0.9 s) and fades into the hook; `thumbnail_s` (0.4 when `thumb` is set) picks that
+  frame. It must not repeat a title word and must read at 168 px wide. Save it as `seo/published/<slug>/thumbnail.jpg` (1280x720) and put its raw GitHub URL in the report so the
   owner can upload it in YouTube Studio.
-- Write for the ear: numbers as words in `text`, short sentences, every beat ends with . ! or ?
+- Write for the ear: numbers as words in `text` (the hook may keep one digit, hookscore counts digits), short sentences, every beat ends with . ! or ?
 
 `destination`: the most relevant ValuEdge page for the topic. Verify it with WebFetch before publishing (it must load a
 human-readable page about that feature). Known: `https://valuedge.app/mcp` (connector setup for ChatGPT/Claude).
@@ -105,6 +129,8 @@ changes, two-pass loudnorm to −14 LUFS / −1.2 dBTP (`seo/audio.py`). Agents 
 against the slides, and report that a human ear-check of the voice and music is still worth doing.
 
 ## 6. Quality gate (all must pass, else fix; if unfixable, do not publish and record `status: "failed"` + reason)
+`python3 seo/quality_gate.py seo/scripts/<slug>.json --timing out/seo/<slug>/timing.json` prints PASS for all 8 checks
+(the build already ran it; `out/seo/<slug>/gate.json` keeps the report, and qa.json `pass` includes it).
 `out/seo/<slug>/qa.json` `pass: true` (1920x1080, LUFS −15…−13, true peak ≤ −0.9 dBFS, no black, caption words = spoken
 words, chapters valid, title ≤ 60 chars, primary query in the description's first 160 chars, description ≤ 4,900 chars,
 file < 95 MB); every number on screen traced to a connector result or a source in `facts`;

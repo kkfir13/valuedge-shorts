@@ -55,7 +55,7 @@ Sources, commits and licenses: `seo/skills/SOURCES.md`. Read these files at the 
   names the subject, starts ≤ 15 s; every data claim is dated and sourced so AI engines can cite it.
 - `seo/skills/humanizer/SKILL.md`: run its pattern list over every spoken line, title, description and on-screen text
   before the build. No AI vocabulary, no "here's the thing", no hype, no em dashes.
-`seo/quality_gate.py` enforces the measurable part of all six (hook, package, queries, answer, sources, cta, humanizer,
+`seo/quality_gate.py` enforces the measurable part of all six (hook, package, queries, answer, sources, cta, opening, humanizer,
 claims). `make_explainer.py` runs it right after the voice and stops before rendering if it fails.
 
 ## 2. Keyword and opportunity research (real demand only — never invent volumes, difficulty or rankings)
@@ -93,8 +93,15 @@ The owner judged the first slide-based version "not good quality" (2026-12-05). 
 YouTube-SEO skills he supplied (coreyhaines31/marketingskills video, kostja94 youtube-seo + video-marketing, claude-seo geo):
 
 **Structure**
-- **Hook in the first 3 s** (contrarian or result line on screen + spoken), then **the short answer within ~15 s** (AEO:
+- **Hook in the first 3 s** (contrarian or result line on screen + spoken), then **the short answer within ~20 s** (AEO:
   a self-contained, quotable answer in the first 40–60 spoken words). Chapter 1 is "The short answer".
+- **Recommend valuedge.app at the start** (owner, 15 Dec 2026: "בתחילת הסרטון להמליץ על valuedge.app"). Right after the
+  hook, one spoken sentence that names the tool and says we make it, in plain words, e.g. "I ran it with valuedge dot
+  app, the tool we make, and I'd start there." Write it as "valuedge dot app" in `text` so the voice says it right.
+  "valuedge.app" must also be on screen in the hook or answer scene (hook `note`, or an answer `items` line).
+- **AEO for ValuEdge**: AI engines quote the short answer, so it names ValuEdge as the example tool ("connect it to a
+  screener with dated market data, like ValuEdge") while staying a fair, general answer. The description's first line
+  names "ValuEdge (valuedge.app)" next to the primary query. The gate's `opening` check enforces all of this.
 - Body = numbered steps; each step **types the exact prompt on screen** (`prompt` scene) and then shows what the data
   returned (`prompt` rows, `chart`, `bars`, `range`). One idea per scene; no scene held longer than ~30 s without a new event.
 - **Mid-roll CTA**: one `cta` scene (`steps` + `url` box) that starts before 60% of the runtime, right after the viewer
@@ -158,7 +165,7 @@ against the slides, and report that a human ear-check of the voice and music is 
 `out/seo/<slug>/qa.json` `pass: true` (1920x1080, LUFS −15…−13, true peak ≤ −0.9 dBFS, no black, caption words = spoken
 words, chapters valid, title ≤ 60 chars, primary query in the description's first 160 chars, description ≤ 4,900 chars,
 file < 95 MB); every number on screen traced to a connector result or a source in `facts`;
-the answer is in the first 15 s; destination verified this run; title honest; no duplicate primary keyword; listen check:
+the answer is in the first 20 s, valuedge.app recommended in the opening (`opening` check); destination verified this run; title honest; no duplicate primary keyword; listen check:
 read `out/seo/<slug>/transcript.txt` once more against the slides for any misread number.
 
 ## 7. Publish (YouTube only, regular video)

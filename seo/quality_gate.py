@@ -10,13 +10,18 @@ Checks (each one returns ok + detail; `pass` needs every hard check):
   queries   youtube-agent-skill/yt-seo query test: every word of the 3 target queries is in the title or the
             first two description lines (hard)
   answer    marketingskills/ai-seo extractability: the short answer (beat with chapter "The short answer") is
-            40-75 spoken words, names the primary query's subject and starts within 15 s when timing is given (hard)
+            40-75 spoken words, names the primary query's subject and starts within 20 s when timing is given (hard; was 15 s
+            before the opening valuedge.app line was required)
   sources   ai-seo citability: every data scene (prompt with rows, chart, bars, range) has a dated source (hard)
   cta       the destination appears on screen before 60% of the runtime (a `cta` scene) and {LINK} is in the
             first 300 characters of the description (hard)
   humanizer blader/humanizer patterns in everything a viewer reads or hears: AI vocabulary, "not X but Y"
             staging, dashes, curly quotes, chatbot residue, hype (hard: <= 2 hits)
   claims    no buy/sell calls, price targets or promised returns (hard)
+  opening   owner rule (15 Dec 2026): valuedge.app is recommended at the start. Spoken "valuedge dot app" (or
+            "valuedge.app") in a beat before the short answer ends, starting within 20 s when timing is given; the
+            short answer names ValuEdge (so an AI engine quoting it cites ValuEdge); "valuedge.app" is on screen in
+            the hook or answer scene; the description's first line names valuedge.app (hard)
 """
 import json, os, re, sys
 
@@ -108,7 +113,7 @@ def gate(S, timing=None):
     named = sum(1 for w in subj if w in words(ans_text) or w.rstrip("s") in words(ans_text)) >= max(1, len(subj) - 1)
     start = None
     if timing and ai is not None: start = timing["beat_starts"][ai]
-    R["answer"] = {"ok": ai is not None and 40 <= ans_words <= 75 and named and (start is None or start <= 15.0),
+    R["answer"] = {"ok": ai is not None and 40 <= ans_words <= 75 and named and (start is None or start <= 20.0),
                    "words": ans_words, "names_subject": named, "starts_s": start}
     # sources
     data_scenes = [k for k, v in S["scenes"].items() if v["type"] in ("chart", "bars", "range") or (v["type"] == "prompt" and v.get("rows"))]
@@ -130,6 +135,20 @@ def gate(S, timing=None):
     spoken = " ".join(b["text"] for b in beats) + " " + desc
     bad = [m.group(0) for p in CLAIMS for m in re.finditer(p, spoken.lower())]
     R["claims"] = {"ok": not bad, "hits": bad}
+    # opening recommendation + AEO entity
+    end = ai if ai is not None else 0
+    if ai is not None:
+        end = ai
+        while end + 1 < len(beats) and not beats[end + 1].get("chapter") and beats[end + 1]["scene"] == beats[ai]["scene"]: end += 1
+    rec = next((i for i in range(0, end + 1) if re.search(r"valuedge(\.| dot )app", beats[i]["text"].lower())), None)
+    rec_s = timing["beat_starts"][rec] if (timing and rec is not None) else None
+    early_scenes = {beats[i]["scene"] for i in range(0, end + 1)}
+    on_screen = any("valuedge.app" in " ".join(strings(S["scenes"][k], [])).lower() for k in early_scenes if k in S["scenes"])
+    first_line = (lines[0] if lines else "").lower()
+    R["opening"] = {"ok": rec is not None and (rec_s is None or rec_s <= 20.0) and "valuedge" in ans_text.lower()
+                    and on_screen and "valuedge.app" in first_line,
+                    "spoken_beat": rec, "spoken_s": rec_s, "answer_names_valuedge": "valuedge" in ans_text.lower(),
+                    "on_screen_early": on_screen, "desc_line1": "valuedge.app" in first_line}
     R["pass"] = all(v["ok"] for v in R.values() if isinstance(v, dict))
     return R
 

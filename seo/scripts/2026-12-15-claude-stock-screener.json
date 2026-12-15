@@ -51,7 +51,7 @@
      ]
     }
    ],
-   "note": "Passed the low-debt filter. Fundamentals as of 9 Dec 2026, ValuEdge Stock Screener."
+   "note": "Passed the low-debt filter. Fundamentals as of 9 Dec 2026, from valuedge.app."
   },
   "answer": {
    "type": "answer",
@@ -60,7 +60,7 @@
    "text": "Connect Claude to a screener with dated data, then check what it ran and why each stock passed.",
    "items": [
     {
-     "text": "Connect real market data",
+     "text": "Connect real data, like valuedge.app",
      "at": [
       0,
       10
@@ -483,11 +483,11 @@
    "chapter": "Why a Claude stock screen can fool you"
   },
   {
-   "text": "Here's how to use Claude as a stock screener, and how to catch this.",
+   "text": "I ran it with valuedge dot app, the tool we make, and I'd start there. Here's how to use Claude as a stock screener.",
    "scene": "hook"
   },
   {
-   "text": "The short answer: to use Claude as a stock screener, connect it to a screener with dated market data.",
+   "text": "The short answer: to use Claude as a stock screener, connect it to a screener with dated market data, like ValuEdge.",
    "scene": "answer",
    "chapter": "The short answer"
   },
@@ -617,7 +617,7 @@
    "scene": "end"
   }
  ],
- "description": "How to use Claude as a stock screener with real data: an AI stock screener demo with the actual filters, results and data dates.\nRun the same screen free: {LINK}\n\nChapters\n{CHAPTERS}\n\nThe six steps\n1. Give Claude real data. On its own, Claude answers from training data with a cutoff date, so it has no current prices or statements.\n2. Connect a screener to Claude through a connector (Model Context Protocol, the open standard Anthropic introduced in November 2024).\n3. Write your rules in plain English, then check the exact filters Claude sent.\n4. Read the results and the data dates. A capped result window is not the whole market.\n5. Question the odd result. A negative debt-to-equity ratio means shareholder equity is below zero, not that debt is low.\n6. Add a second debt rule, such as net debt to EBITDA of 2 or less.\n\nPrompts used\n\"Find stocks with P/E under 20, revenue growth of 10% or more, debt-to-equity of 0.5 or less and positive free cash flow. Sort by ROIC.\"\n\"Run it. Show the top six with ROIC and debt-to-equity, and the data dates.\"\n\"Why do Booking and Fair Isaac have negative debt-to-equity?\"\n\"Add net debt to EBITDA of 2 or less and run it again.\"\n\nData shown (ValuEdge Stock Screener connector, NYSE and NASDAQ, market cap $300M or more, fundamentals as of 9 Dec 2026, prices as of 11 Dec 2026 close, retrieved 14 Dec 2026): 60 companies passed all four rules inside a bounded 60-candidate window. Top six by ROIC: Booking Holdings (BKNG) 65.8%, debt-to-equity -1.98; Fair Isaac (FICO) 64.4%, -1.36; Manulife (MFC) 64.1%, 0.28; NVIDIA (NVDA) 62.8%, 0.14; Micron (MU) 50.1%, 0.04; Western Digital (WDC) 49.3%, 0.08. Net debt to EBITDA: Booking 0.44, Fair Isaac 4.01. With a limit of 2, Fair Isaac drops out.\n\nPlans checked 14 Dec 2026 on valuedge.app/pricing: Free $0; the signup trial includes 3 successful chat screens.\n\nSources\nAnthropic, \"Introducing the Model Context Protocol\" (25 Nov 2024): https://www.anthropic.com/news/model-context-protocol\n\nDisclosure: ValuEdge makes this video and the connector shown. Not financial advice. Nothing here is a recommendation to buy or sell any security.\n\n#Claude #StockScreener #Investing",
+ "description": "How to use Claude as an AI stock screener with real data: connect it to ValuEdge (valuedge.app), then check the actual filters, results and data dates.\nRun the same screen free: {LINK}\n\nChapters\n{CHAPTERS}\n\nThe six steps\n1. Give Claude real data. On its own, Claude answers from training data with a cutoff date, so it has no current prices or statements.\n2. Connect a screener to Claude through a connector (Model Context Protocol, the open standard Anthropic introduced in November 2024).\n3. Write your rules in plain English, then check the exact filters Claude sent.\n4. Read the results and the data dates. A capped result window is not the whole market.\n5. Question the odd result. A negative debt-to-equity ratio means shareholder equity is below zero, not that debt is low.\n6. Add a second debt rule, such as net debt to EBITDA of 2 or less.\n\nPrompts used\n\"Find stocks with P/E under 20, revenue growth of 10% or more, debt-to-equity of 0.5 or less and positive free cash flow. Sort by ROIC.\"\n\"Run it. Show the top six with ROIC and debt-to-equity, and the data dates.\"\n\"Why do Booking and Fair Isaac have negative debt-to-equity?\"\n\"Add net debt to EBITDA of 2 or less and run it again.\"\n\nData shown (ValuEdge Stock Screener connector, NYSE and NASDAQ, market cap $300M or more, fundamentals as of 9 Dec 2026, prices as of 11 Dec 2026 close, retrieved 14 Dec 2026): 60 companies passed all four rules inside a bounded 60-candidate window. Top six by ROIC: Booking Holdings (BKNG) 65.8%, debt-to-equity -1.98; Fair Isaac (FICO) 64.4%, -1.36; Manulife (MFC) 64.1%, 0.28; NVIDIA (NVDA) 62.8%, 0.14; Micron (MU) 50.1%, 0.04; Western Digital (WDC) 49.3%, 0.08. Net debt to EBITDA: Booking 0.44, Fair Isaac 4.01. With a limit of 2, Fair Isaac drops out.\n\nPlans checked 14 Dec 2026 on valuedge.app/pricing: Free $0; the signup trial includes 3 successful chat screens.\n\nSources\nAnthropic, \"Introducing the Model Context Protocol\" (25 Nov 2024): https://www.anthropic.com/news/model-context-protocol\n\nDisclosure: ValuEdge makes this video and the connector shown. Not financial advice. Nothing here is a recommendation to buy or sell any security.\n\n#Claude #StockScreener #Investing",
  "facts": [
   {
    "claim": "Screen 1 (P/E<20, rev growth>=10%, D/E<=0.5, positive FCF, sort ROIC desc): 60 candidates passed in a bounded window; top six BKNG 65.79% D/E -1.977, FICO 64.35% D/E -1.363, MFC 64.08% 0.281, NVDA 62.85% 0.143, MU 50.11% 0.037, WDC 49.31% 0.084. Connector caveat on BKNG/FICO: negative D/E can reflect negative equity and does not establish low debt.",

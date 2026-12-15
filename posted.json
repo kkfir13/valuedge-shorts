@@ -4896,5 +4896,67 @@
   ],
   "shots": 27,
   "avg_shot_s": 2.09
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "2026-12-15-1744",
+  "title": "The Slower Company Won",
+  "yt_title": "IBM Grew Faster for 53 Years. Standard Oil Shareholders Got Richer.",
+  "story": "IBM vs Standard Oil of New Jersey, 1950-2003 (Siegel, The Future for Investors): IBM grew revenue, EPS and dividends per share faster, but with dividends reinvested Standard Oil returned 14.42%/yr vs 13.83%; $1,000 -> ~$1.26M vs ~$961,000; avg P/E 12.97 vs 26.76, avg yield 5.19% vs 2.18%",
+  "theme": "growth trap / price paid + reinvested dividends",
+  "sources": [
+   "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/jeremy-siegels-latest-book-lays-out-the-future-for-investors/",
+   "https://www.fool.com/investing/value/2011/10/31/dont-get-caught-in-the-growth-trap.aspx",
+   "https://theinvestmentsblog.blogspot.com/2014/06/the-growth-trap-ibm-vs-standard-oil.html?m=0",
+   "https://www.foxnews.com/story/a-contrarian-view-on-stock-investing.print",
+   "https://www.crossingwallstreet.com/?p=143"
+  ],
+  "buffer": {
+   "instagram": "6b216d4f666984ea22603075",
+   "tiktok": "6b216d5a063e298edf1c5d36",
+   "youtube": "6b216d5b0d561e904c0f350d"
+  },
+  "scheduled": "2026-12-16T16:30:00+02:00",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-15/2026-12-15-1744.mp4",
+  "voice": "kokoro am_fenrir (ElevenLabs had 782 characters left; resets 2026-12-17)",
+  "cta": "Follow for tomorrow's true market story.",
+  "sets": [
+   "desert race track (desert light, sunset version): frame 0 a silver IBM car of the future roars toward camera, FINISH banner with checkered line, dark OIL tank truck; you with one coin vs Walt (LESS MONEY); GROWTH PER YEAR scoreboard with grey vs dark-green bars for SALES/PROFITS/DIVIDENDS (53 YEARS); silver car blasts past the truck (FASTER!); sunset photo finish, the truck noses over the line (BORING, question)",
+   "1950 suburban lane: two porch houses side by side (yours blue, Walt's yellow), picket fences, mailboxes, a teal 1950 car; you holding a $1,000 bill (1950, ONE STOCK); Walt waving; dusk 2003 version with grey-haired you and Walt, a porch jar filling with dividend coins (REINVESTED), statement boards counting to $1,260,000 vs $961,000 (UNDER $1M); calm golden follow shot",
+   "1950 computing room: rows of blinking cabinets and spinning tape reels, COMPUTING ROOM 1950 sign, console; grey-suited salesman with an aura ('The future!', GREY SUIT)",
+   "roadside gas station on a green plain: canopy, red pumps, barrels, OIL CO. NEW JERSEY office, attendant; Walt at a growing paperwork stack (PAPERWORK)",
+   "farm egg stand (analogy): striped awning, egg trays, farmer, $10 BUDGET, price sign flipping $2 -> HALF PRICE! $1 a dozen, basket overflowing (2x EGGS)",
+   "teal stage (metaphor, push-through): two share vending machines (IBM 27x EARNINGS vs OIL 13x), a big 5% coin vs a tiny 2% coin, certificates streaming onto Walt's climbing pile (CHEAP SHARES), your tiny pile with a FASTER trophy; payoff: Walt's tower topples onto you (SHARES!)"
+  ],
+  "shots": [
+   "race:cut",
+   "race:whip",
+   "lane:whip",
+   "lane:cut",
+   "comp:whip",
+   "comp:cut",
+   "lane:whip",
+   "gas:dissolve",
+   "gas:cut",
+   "race:flash",
+   "race:whip",
+   "lane:flash",
+   "lane:cut",
+   "lane:whip",
+   "lane:cut",
+   "race:whip",
+   "eggs:whip",
+   "eggs:cut",
+   "eggs:cut",
+   "shop:zoom",
+   "shop:whip",
+   "shop:cut",
+   "shop:cut",
+   "shop:dissolve",
+   "shop:cut",
+   "shop:cut",
+   "lane:cut"
+  ],
+  "avg_shot_s": 2.07
  }
 ]

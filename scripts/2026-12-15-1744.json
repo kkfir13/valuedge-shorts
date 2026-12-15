@@ -1,0 +1,43 @@
+{
+ "slug": "2026-12-15-1744",
+ "title": "The Slower Company Won",
+ "film": true,
+ "seed": 1744,
+ "narrator": "am_fenrir",
+ "speed": 1.02,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs Starter plan has 782 characters left this month (narration ~810 + 300 margin needed); credits reset 2026-12-17",
+ "illustrative": "'You' and your neighbor Walt are invented everyman investors holding the two stocks of Jeremy Siegel's 1950-2003 comparison (all dividends reinvested, as in his calculation); the 'gas station with paperwork' joke, the egg analogy, every set, sign, prop and costume are invented illustrations.",
+ "beats": [
+  {"text": "The company that grew faster made its owners less money."},
+  {"text": "It's nineteen fifty, and you've got a thousand dollars for one stock."},
+  {"text": "You pick IBM, the computer maker, the future in a grey suit."},
+  {"text": "Your neighbor Walt picks Standard Oil of New Jersey, a gas station with paperwork."},
+  {"text": "For fifty-three years, IBM's sales, profits and dividends all grow faster."},
+  {"text": "In two thousand three, you compare, with every dividend reinvested."},
+  {"text": "Walt has one point two six million. You, under one million."},
+  {"text": "How did the boring company win?"},
+  {"text": "You see, with a fixed grocery budget, half-price eggs means twice the eggs."},
+  {"text": "You paid about twenty-seven times earnings. Walt paid about thirteen."},
+  {"text": "So his dividends paid over five percent a year. Yours, about two."},
+  {"text": "Every dividend bought Walt cheap shares, which paid more dividends."},
+  {"text": "Your company grew faster.", "twist": true},
+  {"text": "Walt just owned more of his.", "finale": true},
+  {"text": "Follow for tomorrow's true market story.", "cta": true}
+ ],
+ "facts": [
+  {"claim": "Comparison period 1950 to 2003 (53 years): IBM vs Standard Oil of New Jersey (today ExxonMobil), from Jeremy Siegel's The Future for Investors (2005)", "sources": ["https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/jeremy-siegels-latest-book-lays-out-the-future-for-investors/", "https://www.fool.com/investing/value/2011/10/31/dont-get-caught-in-the-growth-trap.aspx", "https://theinvestmentsblog.blogspot.com/2014/06/the-growth-trap-ibm-vs-standard-oil.html?m=0"]},
+  {"claim": "IBM grew faster in revenue (12.19% vs 8.04%), earnings per share (10.94% vs 7.47%) and dividends per share (9.19% vs 7.11%) a year", "sources": ["https://www.fool.com/investing/value/2011/10/31/dont-get-caught-in-the-growth-trap.aspx", "https://theinvestmentsblog.blogspot.com/2014/06/the-growth-trap-ibm-vs-standard-oil.html?m=0", "https://www.foxnews.com/story/a-contrarian-view-on-stock-investing.print"]},
+  {"claim": "$1,000 invested in 1950 with dividends reinvested: Standard Oil about $1.26 million, IBM about $961,000 (less than $1 million); annual returns 14.42% vs 13.83%", "sources": ["https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/jeremy-siegels-latest-book-lays-out-the-future-for-investors/", "https://www.fool.com/investing/value/2011/10/31/dont-get-caught-in-the-growth-trap.aspx", "https://theinvestmentsblog.blogspot.com/2014/06/the-growth-trap-ibm-vs-standard-oil.html?m=0"]},
+  {"claim": "Average price/earnings ratio 1950-2003: IBM 26.76, Standard Oil 12.97", "sources": ["https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/jeremy-siegels-latest-book-lays-out-the-future-for-investors/", "https://theinvestmentsblog.blogspot.com/2014/06/the-growth-trap-ibm-vs-standard-oil.html?m=0", "https://www.fool.com/investing/value/2011/10/31/dont-get-caught-in-the-growth-trap.aspx"]},
+  {"claim": "Average dividend yield: Standard Oil 5.19%, IBM 2.18%; the higher yield let reinvesting shareholders accumulate many more shares", "sources": ["https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/jeremy-siegels-latest-book-lays-out-the-future-for-investors/", "https://theinvestmentsblog.blogspot.com/2014/06/the-growth-trap-ibm-vs-standard-oil.html?m=0", "https://www.fool.com/investing/value/2011/10/31/dont-get-caught-in-the-growth-trap.aspx"]}
+ ],
+ "caption": "1950: pick IBM, the future, or Standard Oil of New Jersey, the dull oil company.\nFor 53 years IBM grew sales, profits and dividends faster.\nWith dividends reinvested, $1,000 in IBM became about $961,000. In Standard Oil: about $1.26 million.\nThe difference was the price paid.\n\n#valueinvesting #dividends #compounding #stockmarkethistory #longterminvesting #investing\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "IBM Grew Faster for 53 Years. Standard Oil Shareholders Got Richer.",
+ "sources": [
+  "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/jeremy-siegels-latest-book-lays-out-the-future-for-investors/",
+  "https://www.fool.com/investing/value/2011/10/31/dont-get-caught-in-the-growth-trap.aspx",
+  "https://theinvestmentsblog.blogspot.com/2014/06/the-growth-trap-ibm-vs-standard-oil.html?m=0",
+  "https://www.foxnews.com/story/a-contrarian-view-on-stock-investing.print",
+  "https://www.crossingwallstreet.com/?p=143"
+ ]
+}

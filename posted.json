@@ -4859,5 +4859,42 @@
   "shots": 25,
   "avg_shot_s": 2.15,
   "duration": 53.8
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "2026-12-15-0944",
+  "title": "The Owner Nobody Has Met",
+  "yt_title": "1968: Wall Street Closed Every Wednesday to Fight Paper. Who Owns Your Shares Now?",
+  "story": "1968 Wall Street paperwork crisis: NYSE (and other markets) closed on Wednesdays for months; every trade meant a paper certificate carried by runners firm to firm; volume beat the 29 Oct 1929 record again and again; fails to deliver reached ~$4.13B at year-end 1968; organized crime took hundreds of millions in securities; about one firm in six merged or closed. Fix: certificates immobilized in a vault (CCS 1968, DTC 1973), book-entry transfers. Punch: street-name shares are registered on the issuer's books in an intermediary's name, often Cede & Co. Analogy: paying a friend by phone - no cash flies, the bank changes two numbers.",
+  "theme": "market plumbing / paper certificates to book-entry; street name (who the company lists as registered owner)",
+  "sources": [
+   "https://www.sechistorical.org/museum/galleries/sro/sro03e.php",
+   "https://www.sechistorical.org/collection/papers/1990/1999_0101_DTCHistory.pdf",
+   "https://www.sechistorical.org/collection/papers/1970/1971_0730_NYSECrisis.pdf",
+   "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-97",
+   "https://dtcc.com/dtcc-connection/articles/2021/june/08/from-paper-certificates-to-quadrillions-in-securities",
+   "https://www.bbh.com/us/en/bbh-who-we-are/our-story/200-years-of-partnership/the-paperwork-crisis.html",
+   "https://fisherinvestments.com/en-us/marketminder/the-paper-crunch",
+   "https://nickgray.net/?p=3532",
+   "https://en.wikipedia.org/wiki/Cede_%26_Co."
+  ],
+  "buffer": {
+   "instagram": "6b20fb142c565a3e24d3ac23",
+   "tiktok": "6b20fb19c9b6d3500d959985",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-16T08:30:00+02:00",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-15/2026-12-15-0944.mp4",
+  "voice": "kokoro am_fenrir (ElevenLabs had 782 characters left; resets 2026-12-17)",
+  "cta": "Follow. Tomorrow's story is even stranger.",
+  "sets": [
+   "1968 lower-Manhattan street (golden morning): brick/shop fronts, WALL ST sign, columned NEW YORK STOCK EXCHANGE front whose doors slam shut with a CLOSED WEDNESDAYS sign; frame 0 a stock certificate tumbling toward camera with Sal the runner sprinting after it; Sal running in profile, handing a certificate to a broker clerk, smoking sneakers ('Overtime!'); same street at night with two crooks carrying off a SECURITIES sack; Sal on a bench with shoes off (STOP MOVING IT); calm follow shot",
+   "1968 back office buried in paper towers: hanging lamps, typewriter desks, SHARES TRADED TODAY board climbing to BEATS 1929!, NOT DELIVERED counter racing to $4,000,000,000 (FAILS!), paper drifting down, clerks buried; Sal under the paper mountain (question)",
+   "purple model-town stage (metaphor): six little broker houses (invented names), two merge, one sinks into the floor (1 IN 6)",
+   "1968 living room (analogy): orange wallpaper, teal sofa, red rotary phone, Sal and Rosie ('I'll pay you back!'), $20 bills floating then NO CASH, BANK LEDGER insert where two numbers change",
+   "steel certificate vault (metaphor, push-through): giant round vault door, shelves of CERTS boxes, certificate boxes sailing in, BOOK-ENTRY ledger filling, SHAREHOLDER REGISTER on a lectern: YOU? -> NOT YOU -> stamp CEDE & CO. on 'Company.' (Sal falls, STAMP!)"
+  ],
+  "shots": 27,
+  "avg_shot_s": 2.09
  }
 ]

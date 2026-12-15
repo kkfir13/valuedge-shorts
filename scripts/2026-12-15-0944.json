@@ -1,0 +1,139 @@
+{
+ "slug": "2026-12-15-0944",
+ "title": "The Owner Nobody Has Met",
+ "film": true,
+ "seed": 944,
+ "narrator": "am_fenrir",
+ "speed": 1.02,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs Starter plan has 782 characters left this month (narration ~800 + 300 margin needed); credits reset 2026-12-17",
+ "illustrative": "Sal is an invented everyman runner (framed 'Imagine you're Sal'); the shoes joke, the phone-payment analogy, every set, sign, prop and costume are invented illustrations. 'Cede' is respelled 'Seedee' for the voice only (pronounced SEE-dee).",
+ "beats": [
+  {
+   "text": "In nineteen sixty-eight, the New York Stock Exchange closed every Wednesday."
+  },
+  {
+   "text": "Not for a holiday. For paperwork."
+  },
+  {
+   "text": "Imagine you're Sal, a Wall Street runner."
+  },
+  {
+   "text": "Every sale was a paper certificate carried by hand, firm to firm."
+  },
+  {
+   "text": "Trading beat nineteen twenty-nine's busiest day, again and again."
+  },
+  {
+   "text": "Sal's shoes asked for overtime."
+  },
+  {
+   "text": "By December, four billion dollars of stock hadn't been delivered."
+  },
+  {
+   "text": "Crooks stole hundreds of millions in securities."
+  },
+  {
+   "text": "About one brokerage firm in six merged or vanished."
+  },
+  {
+   "text": "So how do you make a mountain of paper move faster?"
+  },
+  {
+   "text": "You see, when you pay a friend by phone, no cash flies anywhere. The bank just changes two numbers."
+  },
+  {
+   "text": "So Wall Street stopped moving the paper."
+  },
+  {
+   "text": "The certificates went into one vault, and only the bookkeeping moved."
+  },
+  {
+   "text": "Today, the company's own records often list your shares under someone else's name.",
+   "twist": true
+  },
+  {
+   "text": "A name called Cede and Company.",
+   "finale": true,
+   "say": "A name called Seedee and Company."
+  },
+  {
+   "text": "Follow. Tomorrow's story is even stranger.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In 1968 the NYSE (and other markets) closed on Wednesdays for months so firms could catch up with the paperwork backlog",
+   "sources": [
+    "https://www.sechistorical.org/museum/galleries/sro/sro03e.php",
+    "https://www.bbh.com/us/en/bbh-who-we-are/our-story/200-years-of-partnership/the-paperwork-crisis.html",
+    "https://fisherinvestments.com/en-us/marketminder/the-paper-crunch",
+    "https://law.virginia.edu/node/2171066"
+   ]
+  },
+  {
+   "claim": "Every trade required a paper stock certificate, physically carried by runners/messengers from firm to firm around lower Manhattan",
+   "sources": [
+    "https://fisherinvestments.com/en-us/marketminder/the-paper-crunch",
+    "https://dtcc.com/dtcc-connection/articles/2021/june/08/from-paper-certificates-to-quadrillions-in-securities"
+   ]
+  },
+  {
+   "claim": "In 1968 NYSE volume broke the 29 October 1929 daily record (1 April 1968), and the record was broken again many times that year (24 more times per SEC Historical Society; 13 June 1968: 21M shares vs 16M in 1929 per Fisher)",
+   "sources": [
+    "https://www.sechistorical.org/collection/papers/1990/1999_0101_DTCHistory.pdf",
+    "https://fisherinvestments.com/en-us/marketminder/the-paper-crunch"
+   ]
+  },
+  {
+   "claim": "Fails to deliver peaked at $4.13 billion at year-end 1968 (about $4 billion undelivered on the due date)",
+   "sources": [
+    "https://www.sechistorical.org/collection/papers/1970/1971_0730_NYSECrisis.pdf",
+    "https://fisherinvestments.com/en-us/marketminder/the-paper-crunch"
+   ]
+  },
+  {
+   "claim": "Organized crime took about/more than $400 million in stolen securities (Attorney General Mitchell's Senate testimony)",
+   "sources": [
+    "https://www.bbh.com/us/en/bbh-who-we-are/our-story/200-years-of-partnership/the-paperwork-crisis.html",
+    "https://nickgray.net/?p=3532"
+   ]
+  },
+  {
+   "claim": "About one in six brokerage / NYSE member firms merged, closed or liquidated in the late 1960s (by end of 1970)",
+   "sources": [
+    "https://www.bbh.com/us/en/bbh-who-we-are/our-story/200-years-of-partnership/the-paperwork-crisis.html",
+    "https://nickgray.net/?p=3532",
+    "https://www.sechistorical.org/collection/papers/1970/1971_0730_NYSECrisis.pdf"
+   ]
+  },
+  {
+   "claim": "The fix: certificates were immobilized in a central vault (Central Certificate Service from June 1968, then the Depository Trust Company, 1973) and transfers became book-entry (bookkeeping) records",
+   "sources": [
+    "https://www.sechistorical.org/collection/papers/1990/1999_0101_DTCHistory.pdf",
+    "https://dtcc.com/dtcc-connection/articles/2021/june/08/from-paper-certificates-to-quadrillions-in-securities",
+    "https://www.sechistorical.org/collection/papers/1970/1971_0730_NYSECrisis.pdf"
+   ]
+  },
+  {
+   "claim": "For shares held in street name, the issuer's books list an intermediary as the registered owner, often Cede & Co., DTC's nominee; investors are the beneficial owners on their broker's records",
+   "sources": [
+    "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-97",
+    "https://en.wikipedia.org/wiki/Cede_%26_Co."
+   ]
+  }
+ ],
+ "caption": "1968: the New York Stock Exchange closed every Wednesday. Not for a holiday, for paperwork.\nEvery trade was a paper certificate carried by hand, and by December $4 billion of stock hadn't been delivered.\nThe fix was a vault and a ledger. Today the company's books often list your shares under one name: Cede & Co.\n\n#stockmarkethistory #wallstreet #investing #longterminvesting #valueinvesting #stocks\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1968: Wall Street Closed Every Wednesday to Fight Paper. Who Owns Your Shares Now?",
+ "sources": [
+  "https://www.sechistorical.org/museum/galleries/sro/sro03e.php",
+  "https://www.sechistorical.org/collection/papers/1990/1999_0101_DTCHistory.pdf",
+  "https://www.sechistorical.org/collection/papers/1970/1971_0730_NYSECrisis.pdf",
+  "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-97",
+  "https://dtcc.com/dtcc-connection/articles/2021/june/08/from-paper-certificates-to-quadrillions-in-securities",
+  "https://www.bbh.com/us/en/bbh-who-we-are/our-story/200-years-of-partnership/the-paperwork-crisis.html",
+  "https://fisherinvestments.com/en-us/marketminder/the-paper-crunch",
+  "https://nickgray.net/?p=3532",
+  "https://en.wikipedia.org/wiki/Cede_%26_Co."
+ ]
+}

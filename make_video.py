@@ -103,7 +103,8 @@ def kokoro(beats, out_mp3, voice=None, speed=0.96, pace=1.0):
     sr0, chunks, words, t = 24000, [np.zeros(int(0.25 * 24000), np.float32)], [], 0.25
     for gi, g in enumerate(groups):
         texts = [beats[i]["text"].strip() for i in g]
-        a, sr0 = k.create(" ".join(texts), voice=voice, speed=speed, lang="en-us")
+        spoken = " ".join(beats[i].get("say", beats[i]["text"]).strip() for i in g)  # optional "say": pronunciation-only respelling; captions keep "text"
+        a, sr0 = k.create(spoken, voice=voice, speed=speed, lang="en-us")
         a = np.asarray(a, dtype=np.float32)
         nz = np.where(np.abs(a) > 0.01)[0]
         if len(nz): a = a[max(0, nz[0] - int(0.03 * sr0)): nz[-1] + int(0.08 * sr0)]

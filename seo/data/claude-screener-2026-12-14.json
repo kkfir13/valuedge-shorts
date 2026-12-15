@@ -1,0 +1,22 @@
+{
+ "source": "ValuEdge Stock Screener connector (screen_stocks), retrieved 2026-12-14 07:49-07:50 UTC",
+ "scope": "NYSE/NASDAQ, market cap >= $300M, valid fair value only (legacy bounded 60-candidate window, not exhaustive)",
+ "fundamentals_as_of": "2026-12-09", "technicals_as_of": "2026-12-11", "index_size": 43902,
+ "screen_1": {
+  "filters": {"peRatioMax": 20, "revenueGrowthYoyMin": 0.10, "debtEquityMax": 0.5, "positiveFcfOnly": true, "sortBy": "roic desc"},
+  "candidate_rows_passed_all_rules": 60,
+  "top6": [
+   {"t":"BKNG","name":"Booking Holdings","roic":0.6579,"debt_equity":-1.9771,"net_debt_ebitda":0.4436,"pe":17.00,"rev_growth_yoy":0.1339,"roe":-0.809,"caveat":"Negative debt/equity can reflect negative equity. It does not establish low debt."},
+   {"t":"FICO","name":"Fair Isaac","roic":0.6435,"debt_equity":-1.3628,"net_debt_ebitda":4.0062,"pe":16.76,"rev_growth_yoy":0.1591,"caveat":"Negative debt/equity can reflect negative equity. It does not establish low debt."},
+   {"t":"MFC","name":"Manulife Financial","roic":0.6408,"debt_equity":0.2807,"net_debt_ebitda":-1.3346,"pe":16.55,"rev_growth_yoy":8.2741},
+   {"t":"NVDA","name":"NVIDIA","roic":0.6285,"debt_equity":0.1431,"net_debt_ebitda":0.0329,"pe":13.64,"rev_growth_yoy":1.1420},
+   {"t":"MU","name":"Micron Technology","roic":0.5011,"debt_equity":0.0374,"net_debt_ebitda":-0.3049,"pe":10.05,"rev_growth_yoy":0.4885},
+   {"t":"WDC","name":"Western Digital","roic":0.4931,"debt_equity":0.0844,"net_debt_ebitda":-0.0555,"pe":10.36,"rev_growth_yoy":0.5070}
+  ]
+ },
+ "screen_2": {
+  "filters": "screen_1 + netDebtToEbitdaMax 2",
+  "top6": ["BKNG","MFC","NVDA","MU","WDC","SLDE"],
+  "dropped_vs_screen_1": ["FICO (net debt/EBITDA 4.01)"]
+ }
+}

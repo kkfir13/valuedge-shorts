@@ -127,3 +127,30 @@ table.facts td{font-size:36px;padding:12px 20px}table.facts td.nt{font-size:27px
 
 .zone{opacity:0}.zone .zrect{fill:rgba(95,211,165,.16);stroke:rgba(95,211,165,.55);stroke-width:2;stroke-dasharray:10 8}.zone .ztxt{fill:#7fd6b0;font-size:30px;font-weight:700;font-family:Inter}
 .zone.res .zrect{fill:rgba(240,144,127,.15);stroke:rgba(240,144,127,.6)}.zone.res .ztxt{fill:#f0a493}
+
+/* CTA scene (destination on screen mid-video, not only on the end card) */
+.ctagrid{display:flex;gap:60px;align-items:center}
+ol.ctasteps{list-style:none;flex:1.25}
+ol.ctasteps li{display:flex;gap:28px;align-items:flex-start;font-size:44px;line-height:1.25;padding:18px 0}
+ol.ctasteps li .n{flex:none;width:58px;height:58px;border-radius:29px;background:#5fd3a5;color:#0b1413;font-size:30px;font-weight:800;display:flex;align-items:center;justify-content:center}
+ol.ctasteps li small{display:block;font-size:29px;color:#93a6a2;margin-top:8px}
+.ctabox{flex:1;border-radius:26px;padding:48px 50px;background:linear-gradient(160deg,#143a30,#0f221f);border:2px solid #5fd3a5;text-align:center}
+.ctabox.pulse{box-shadow:0 0 0 10px rgba(95,211,165,.10),0 0 60px rgba(95,211,165,.18)}
+.ctalab{font-size:28px;letter-spacing:.14em;text-transform:uppercase;color:#7fd6b0;font-weight:700;margin-bottom:18px}
+.ctaurl{font-size:66px;font-weight:800;letter-spacing:-.02em;color:#fff}
+.ctanote{margin-top:22px;font-size:28px;color:#b8c7c4;line-height:1.35}
+/* thumbnail card: designed for a 168px-wide feed tile. 3 huge words, one huge figure, high contrast */
+.thumbcard{position:absolute;inset:0;z-index:300;display:flex;align-items:center;gap:40px;padding:0 110px;background:radial-gradient(900px 700px at 75% 40%,rgba(95,211,165,.20),transparent 65%),#081110}
+.thumbcard.warn{background:radial-gradient(900px 700px at 75% 40%,rgba(240,120,95,.26),transparent 65%),#0d0a09}
+.tleft{flex:1.05}
+.twords span{display:block;font-size:190px;line-height:.92;font-weight:900;letter-spacing:-.045em;color:#fff;text-transform:uppercase}
+.twords span:nth-child(2){color:#ffd25c}
+.ttag{display:inline-block;margin-top:34px;font-size:40px;font-weight:800;padding:12px 26px;border-radius:12px;background:#fff;color:#081110}
+.tright{flex:1;text-align:left}
+.tfig{font-size:250px;line-height:.9;font-weight:900;letter-spacing:-.05em;color:#ff7a5c;font-variant-numeric:tabular-nums}
+.thumbcard:not(.warn) .tfig{color:#5fd3a5}
+.tfignote{font-size:46px;font-weight:700;color:#e8f0ee;margin-top:16px}
+.tspark{margin-top:26px;overflow:visible}.tspark path{fill:none;stroke:#ff7a5c;stroke-width:9;stroke-linejoin:round;stroke-linecap:round}
+.tbrand{position:absolute;left:110px;bottom:70px;display:flex;align-items:center;gap:14px;font-size:38px;font-weight:800;color:#dfe8e6}
+.tbrand img{width:56px;height:56px;border-radius:12px}
+

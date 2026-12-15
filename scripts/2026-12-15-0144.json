@@ -1,0 +1,140 @@
+{
+ "slug": "2026-12-15-0144",
+ "title": "The Price of a Heat Wave",
+ "film": true,
+ "seed": 144,
+ "narrator": "am_fenrir",
+ "speed": 1.02,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs Starter plan has 782 characters left this month (narration ~720 + 300 margin needed); credits reset 2026-12-17",
+ "illustrative": "Seymour is an invented everyman broker (framed 'Imagine you're Seymour'); the ice-cream stand analogy, every set, sign, prop and costume are invented illustrations. Documented: a NYSE seat (membership; the term comes from members' assigned chairs in 1817) sold for a record $625,000 in early 1929; record volume days in 1928-29; in February 1929 the Exchange gave every member a quarter-seat 'dividend' (1,100 to 1,375 seats), described by economists as a stock split; after the crash seat prices fell, and in 1942 a seat sold for $17,000. 625,000 to 17,000 is a 97.3% fall (computed). Members earned commissions on trades executed on the floor; seat value tracked expected trading activity (NBER: capacity constraints, volume).",
+ "beats": [
+  {
+   "text": "In nineteen twenty-nine, America's priciest chair sold for six hundred twenty-five thousand dollars."
+  },
+  {
+   "text": "It wasn't a chair. It was a New York Stock Exchange seat."
+  },
+  {
+   "text": "Imagine you're Seymour, a broker, and you just bought one."
+  },
+  {
+   "text": "Every share traded on the floor paid members a commission."
+  },
+  {
+   "text": "And volume was breaking records."
+  },
+  {
+   "text": "The Exchange even split its seats: every member got an extra quarter."
+  },
+  {
+   "text": "Then came October."
+  },
+  {
+   "text": "By nineteen forty-two, a seat sold for seventeen thousand dollars."
+  },
+  {
+   "text": "How do you lose ninety-seven percent owning Wall Street's toll booth?"
+  },
+  {
+   "text": "You see, it's like buying an ice-cream stand on the hottest day of August, and paying as if summer never ends."
+  },
+  {
+   "text": "A seat didn't earn from rising prices. It earned from traffic."
+  },
+  {
+   "text": "After the crash, the traffic dried up."
+  },
+  {
+   "text": "Seymour never bought a chair.",
+   "twist": true
+  },
+  {
+   "text": "He paid for a heat wave as if it were the climate.",
+   "finale": true
+  },
+  {
+   "text": "Follow, and tomorrow I'll tell you another one.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A NYSE seat sold for a record $625,000 in 1929",
+   "sources": [
+    "https://time.com/archive/6598232/business-finance-exchange-seats",
+    "https://www.nber.org/papers/w11556.pdf",
+    "https://www.forbes.com/forbes/1999/1011/6409121a.html",
+    "https://www.newworldencyclopedia.org/entry/New_York_Stock_Exchange"
+   ]
+  },
+  {
+   "claim": "'Seat' means a membership on the NYSE; the term comes from the assigned chairs of the 1817 arrangement",
+   "sources": [
+    "https://www.nyse.com/history-of-nyse",
+    "https://www.newworldencyclopedia.org/entry/New_York_Stock_Exchange"
+   ]
+  },
+  {
+   "claim": "Members executed trades on the floor and earned commissions; seat values reflected expected trading volume/commissions",
+   "sources": [
+    "https://www.nber.org/papers/w11556.pdf",
+    "https://www.forbes.com/forbes/1999/1011/6409121a.html"
+   ]
+  },
+  {
+   "claim": "Trading volume set records in 1928-29 (record days of 6.9 million shares Nov 1928, 8.2 million Mar 1929; 16 million on Oct 29, 1929)",
+   "sources": [
+    "https://www.nber.org/papers/w11556.pdf",
+    "https://www.nyse.com/history-of-nyse"
+   ]
+  },
+  {
+   "claim": "February 1929: members approved a quarter-seat dividend to every member, raising seats from 1,100 to 1,375 (a 'stock split' of the exchange); quarter-seats then traded",
+   "sources": [
+    "https://www.nber.org/papers/w11556.pdf",
+    "https://time.com/archive/6743073/business-lower-seats",
+    "https://www.forbes.com/forbes/1999/1011/6409121a.html"
+   ]
+  },
+  {
+   "claim": "Market crash in October 1929",
+   "sources": [
+    "https://www.nyse.com/history-of-nyse",
+    "https://www.nber.org/papers/w11556.pdf"
+   ]
+  },
+  {
+   "claim": "In 1942 a NYSE seat sold for $17,000",
+   "sources": [
+    "https://www.forbes.com/forbes/1999/1011/6409121a.html",
+    "https://www.vantrumpreport.com/2020/10/23/did-you-know-you-could-rent-seats-on-the-stock-exchange/"
+   ]
+  },
+  {
+   "claim": "625,000 to 17,000 = a 97.3% fall (computed)",
+   "sources": [
+    "https://www.forbes.com/forbes/1999/1011/6409121a.html",
+    "https://www.vantrumpreport.com/2020/10/23/did-you-know-you-could-rent-seats-on-the-stock-exchange/"
+   ]
+  },
+  {
+   "claim": "Low seat prices after the crash reflected depressed markets / quiet trading (Dec 1940: two seats at $33,000, lowest since 1899)",
+   "sources": [
+    "https://www.nber.org/papers/w11556.pdf",
+    "https://time.com/archive/6764403/wall-street-low-tide"
+   ]
+  }
+ ],
+ "caption": "1929: a seat on the New York Stock Exchange sold for a record $625,000. Volume was breaking records, and the Exchange even split its seats.\nIn 1942 a seat sold for $17,000.\nThe seat earned from traffic, and buyers had paid for the busiest year as if it would last forever.\n\n#stockmarkethistory #1929 #valueinvesting #longterminvesting #investing #wallstreet\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "1929: A Stock Exchange Seat Cost $625,000. In 1942 One Sold for $17,000.",
+ "sources": [
+  "https://www.nber.org/papers/w11556.pdf",
+  "https://time.com/archive/6598232/business-finance-exchange-seats",
+  "https://time.com/archive/6743073/business-lower-seats",
+  "https://www.forbes.com/forbes/1999/1011/6409121a.html",
+  "https://www.vantrumpreport.com/2020/10/23/did-you-know-you-could-rent-seats-on-the-stock-exchange/",
+  "https://www.nyse.com/history-of-nyse",
+  "https://www.newworldencyclopedia.org/entry/New_York_Stock_Exchange",
+  "https://time.com/archive/6764403/wall-street-low-tide"
+ ]
+}

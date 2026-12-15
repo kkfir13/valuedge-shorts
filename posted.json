@@ -4822,5 +4822,42 @@
   "shots": 27,
   "avg_shot_s": 1.89,
   "duration": 50.966667
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "2026-12-15-0144",
+  "title": "The Price of a Heat Wave",
+  "yt_title": "1929: A Stock Exchange Seat Cost $625,000. In 1942 One Sold for $17,000.",
+  "story": "NYSE seat (membership; term from the members' chairs of 1817): a record $625,000 in 1929 amid record volume; Feb 1929 the Exchange split its seats with a quarter-seat dividend to every member (1,100 -> 1,375); after the October 1929 crash, a seat sold for $17,000 in 1942 (-97%). Mechanism: a seat earned commissions from traffic (volume), not from rising prices; buyers paid peak-traffic prices (ice-cream stand bought on the hottest day of August; 'paid for a heat wave as if it were the climate').",
+  "theme": "cyclical peak earnings / paying peak prices for a business whose income depends on traffic (volume)",
+  "sources": [
+   "https://www.nber.org/papers/w11556.pdf",
+   "https://time.com/archive/6598232/business-finance-exchange-seats",
+   "https://time.com/archive/6743073/business-lower-seats",
+   "https://www.forbes.com/forbes/1999/1011/6409121a.html",
+   "https://www.vantrumpreport.com/2020/10/23/did-you-know-you-could-rent-seats-on-the-stock-exchange/",
+   "https://www.nyse.com/history-of-nyse",
+   "https://www.newworldencyclopedia.org/entry/New_York_Stock_Exchange",
+   "https://time.com/archive/6764403/wall-street-low-tide"
+  ],
+  "buffer": {
+   "instagram": "6b208a82de170f7913bd127b",
+   "tiktok": "6b208a838f61f5c2da419610",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-16T00:30:00+02:00",
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-15/2026-12-15-0144.mp4",
+  "voice": "kokoro am_fenrir (ElevenLabs had 782 characters left; resets 2026-12-17)",
+  "cta": "Follow, and tomorrow I'll tell you another one.",
+  "sets": [
+   "maroon velvet auction stage: frame 0 a gilded red-velvet chair rises onto a pedestal while a price board rolls up to $625,000 (1929), top-hatted auctioneer, gavel SOLD!; quarter-size chair pops in beside it (+ 1/4 SEAT); cold 1942 version where the board drops to $17,000",
+   "1929 NYSE trading floor: marble columns, hexagonal POST 2, ticker-tape blizzard, brokers standing (NOBODY SITS), COMMISSION jar filling, SHARES TRADED TODAY board climbing to RECORD!; empty dusty 1942 floor with a dozing clerk",
+   "Seymour's panelled broker office: ticker machine under a glass dome, framed NYSE MEMBERSHIP, wall calendar flipping to OCTOBER 1929 under storm light, top-hatted official handing a 1/4 SEAT ('An extra quarter!'); calm lamp-lit follow shot",
+   "summer beach (analogy): striped ICE CREAM stand FOR SALE, queue of bathers, giant HOT thermometer bursting (AUGUST), Seymour paying a money bag (AS IF ALWAYS SUMMER); sunset version with Seymour on the gilded chair; payoff: snow hits on 'climate', chair collapses (WINTER!)",
+   "desert highway toll booth (metaphor): WALL ST. TOLL booth, barrier arm, cars streaming, coins into a bucket (TRAFFIC = INCOME), green RISING PRICES arrow (NOPE!), then empty cold road with tumbleweed"
+  ],
+  "shots": 25,
+  "avg_shot_s": 2.15,
+  "duration": 53.8
  }
 ]

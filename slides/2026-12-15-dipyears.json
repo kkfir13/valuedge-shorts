@@ -1,0 +1,89 @@
+{
+ "slug": "2026-12-15-dipyears",
+ "title": "S&P 500 intra-year drops vs. how the year ended: 1987 -34% then +2%, 2020 -34% then +16%, 2025 -19% then +16%; average drop ~14%, 35 of 46 years positive (1980-2025)",
+ "film": "films/slides/2026-12-15-dipyears.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "format": "myth vs. data",
+ "slides": [
+  {
+   "text": "1987: down 34%.\n2020: down 34%.\nhow did those years end?",
+   "position": "top"
+  },
+  {
+   "text": "1987, crash and all:\nthe s&p 500 still\nended the year up 2%",
+   "position": "top"
+  },
+  {
+   "text": "2020: down 34%\nby march. ended\nthe year up 16%",
+   "position": "top"
+  },
+  {
+   "text": "2025: down 19%\nat one point.\nended the year up 16%",
+   "position": "top"
+  },
+  {
+   "text": "since 1980, the average\nyear dropped about 14%\nat some point",
+   "position": "top"
+  },
+  {
+   "text": "and 35 of those\n46 years still\nended positive",
+   "position": "top"
+  },
+  {
+   "text": "be honest: what's the\nbiggest drop you've\nheld through?",
+   "position": "top"
+  }
+ ],
+ "caption": "S&P 500 drops vs. how the year ended: in 1987 the index fell 34% from its high and still finished the year up 2%. In 2020 it fell 34% by March and finished up 16%. In 2025 it fell 19% and finished up 16%. Since 1980 the average year had a peak-to-trough drop of about 14%, yet 35 of 46 calendar years (1980-2025) ended positive.\nS&P 500 price index, before dividends and inflation; drop = largest intra-year decline. Source: J.P. Morgan Guide to the Markets (data as of Sep 30, 2026). Past data, not a prediction.\nBe honest: what's the biggest drop you've held through?\n\n#stockmarket #sp500 #longterminvesting\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "S&P 500 drops vs. year-end: 1987 -34% to +2%, 2020 -34% to +16%",
+ "hook_alternatives": [
+  "\"a big drop means\na bad year.\"\n46 years of data:",
+  "the market fell 34%\nin 2020. guess how\nthe year ended",
+  "every year the market\ndrops ~14% at some point.\nthen what?",
+  "down 19% in 2025.\nmost people sold.\nhow did the year end?",
+  "46 years of s&p 500.\nalmost every year had a scare.\nhere's how they ended",
+  "be honest: would you have\nsold in march 2020?",
+  "the scariest years\non the chart\ndidn't end the way you think"
+ ],
+ "hook_pick": "two years, one identical number (-34%) and an open loop on the outcome; the top posts (santa, brkdips) paired a famous market moment with a number and a question",
+ "facts": [
+  {
+   "claim": "S&P 500, 1980-2025: average intra-year decline about 14% (14.2%), annual returns positive in 35 of 46 years; price index only, no dividends",
+   "sources": [
+    "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/market-insights/guide-to-the-markets/mi-guide-to-the-markets-us.pdf (J.P. Morgan Asset Management, Guide to the Markets US, data as of Sep 30 2026, slide 'S&P 500 intra-year declines vs. calendar year returns', p.16): 'Despite average intra-year drops of 14.2%, annual returns were positive in 35 of 46 years'",
+    "https://am.jpmorgan.com/us/en/asset-management/adv/insights/retirement-insights/navigating-market-volatility-retirement-guide/ (J.P. Morgan Asset Management, Navigating market volatility, 11/24/2026): 'the average intra-year decline has been around 14%', 'annual returns were positive in 35 of the past 46 years'",
+    "https://www.lpl.com/research/blog/another-big-up-year-with-a-sharp-drawdown.html (LPL Research, 'Another Big Up Year With a Sharp Drawdown', Nov 26 2025): 'the average drawdown in a given calendar year has been over 14% since 1980'",
+    "https://www.slickcharts.com/sp500/returns/details (Slickcharts, S&P 500 annual price returns by year): yearly price returns 1980-2025, 10 negative years and 2011 at 0.00% -> 35 positive"
+   ]
+  },
+  {
+   "claim": "1987: S&P 500 largest intra-year drop -34% (33.51%, Aug 25 to Dec 4 1987), calendar-year price return +2% (2.03%)",
+   "sources": [
+    "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/market-insights/guide-to-the-markets/mi-guide-to-the-markets-us.pdf (J.P. Morgan Asset Management, Guide to the Markets US, data as of Sep 30 2026, slide 'S&P 500 intra-year declines vs. calendar year returns', p.16): 1987 -34% / 2%",
+    "https://marottaonmoney.com/black-monday-bear-the-bear-market-of-1987/ (Marotta on Money, Black Monday Bear): fell 33.51% to Dec 4 1987, price index ended 1987 up 2.03%",
+    "https://www.slickcharts.com/sp500/returns/details (Slickcharts, S&P 500 annual price returns by year): 1987 2.03"
+   ]
+  },
+  {
+   "claim": "2020: S&P 500 fell 34% from the February peak to March 23 2020, and ended the year up 16% (16.26%, price)",
+   "sources": [
+    "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/market-insights/guide-to-the-markets/mi-guide-to-the-markets-us.pdf (J.P. Morgan Asset Management, Guide to the Markets US, data as of Sep 30 2026, slide 'S&P 500 intra-year declines vs. calendar year returns', p.16): 2020 -34% / 16%",
+    "https://www.foxbusiness.com/markets/stock-investors-who-panicked-during-the-pandemic-cheated-by-fastest-rebound-ever (Fox Business): 'From February's peak to March 23, 2020 stocks tanked 34%'",
+    "https://komonews.com/news/nation-world/sp-500-ends-at-another-record-high-as-tumultuous-2020-ends (AP via KOMO): S&P 500 gained 16.3% for 2020",
+    "https://www.slickcharts.com/sp500/returns/details (Slickcharts, S&P 500 annual price returns by year): 2020 16.26"
+   ]
+  },
+  {
+   "claim": "2025: S&P 500 largest intra-year drop -19% (18.9%), calendar-year price return +16% (16.39%)",
+   "sources": [
+    "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/market-insights/guide-to-the-markets/mi-guide-to-the-markets-us.pdf (J.P. Morgan Asset Management, Guide to the Markets US, data as of Sep 30 2026, slide 'S&P 500 intra-year declines vs. calendar year returns', p.16): 2025 -19% / 16%",
+    "https://www.lpl.com/research/blog/another-big-up-year-with-a-sharp-drawdown.html (LPL Research, 'Another Big Up Year With a Sharp Drawdown', Nov 26 2025): 'a drawdown of 18.9% this year'",
+    "https://finance.yahoo.com/news/stock-market-ends-2025-double-211712999.html (Yahoo Finance): S&P 500 'finished the year up 16%'",
+    "https://www.slickcharts.com/sp500/returns/details (Slickcharts, S&P 500 annual price returns by year): 2025 16.39"
+   ]
+  }
+ ]
+}

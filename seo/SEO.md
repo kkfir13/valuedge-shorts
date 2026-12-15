@@ -77,7 +77,13 @@ claims). `make_explainer.py` runs it right after the voice and stops before rend
 - Check `posted.json` stories (Shorts) so the SEO video does not repeat the same historical example.
 
 ## 4. Script (`seo/scripts/<slug>.json`, slug = `<YYYY-MM-DD>-<short-keyword>`)
-Copy the structure of `seo/scripts/2026-12-05-chatgpt-stock-analysis.json` (scenes + beats + description + facts + research).
+Copy the structure of `seo/scripts/2026-12-15-claude-stock-screener.json` (scenes + beats + description + facts + research,
+`"look": "ledger"`). It is the reference for the ledger look; the older `2026-12-05-chatgpt-stock-analysis.json` shows the
+retired dark-slide look, so take only its research/facts format from it.
+First ledger video: if `seo/library.json` has no entry for `2026-12-15-claude-stock-screener`, make that script the next
+video instead of researching a new topic. Rename it to the run's date, re-check every number in `facts` with the same
+ValuEdge connector calls (keep the original retrieval date where a value is unchanged, update value and date where it
+changed, drop a scene whose claim no longer holds), verify the destination URL, then build, gate and publish as usual.
 The owner judged the first slide-based version "not good quality" (2026-12-05). The bar since then, from the video and
 YouTube-SEO skills he supplied (coreyhaines31/marketingskills video, kostja94 youtube-seo + video-marketing, claude-seo geo):
 

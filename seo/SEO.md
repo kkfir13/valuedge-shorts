@@ -13,6 +13,8 @@ activation, paid plans), not views. Accuracy is the gate: a video that fails QA 
   delete a post this automation did not create.
 - YouTube slot: **08:30 Asia/Jerusalem only** (owner's split, 2026-12-05: 08:30 = SEO, 16:30 = Shorts). Buffer allows
   about 2 YouTube posts per rolling 24 h; `seo/yt_slot.py` picks the earliest free 08:30 slot and keeps the window at 2.
+  Buffer's free plan allows 2 YouTube posts per 24 h per channel (Buffer help, YouTube error library); failed
+  attempts appear to count too, so yt_slot.py counts past `error` posts at their due time.
   It counts 24 h plus a 30 min margin: with the daily 16:30 Short this gives one SEO video every other day. The 23.5 h
   window used before let every second morning fail with "daily posting limit" (12 and 14 Dec 2026). Expected: on the
   off day the run finds the next slot ~27 h away and produces that video, or skips if one is already waiting.
@@ -30,7 +32,10 @@ activation, paid plans), not views. Accuracy is the gate: a video that fails QA 
    createdAt from 3 days ago, plus every scheduled post. Save the JSON and run
    `python3 seo/yt_slot.py <file> <currentTime>`. Any SEO post of ours in status `error` (e.g. "daily posting limit",
    seen 2026-12-12) has not been published: re-check its raw URL and destination, then edit_post it to the slot
-   yt_slot.py returns (it counts as the waiting video) and fix its library entry. If the slot it returns is more than 48 h away, or a library entry is
+   yt_slot.py returns (it counts as the waiting video) and fix its library entry. Exception (owner, 15 Dec 2026: the
+   daily videos must come out in the new design): an errored SEO post whose script has no `"look": "ledger"` is not
+   rescheduled. Leave the Buffer post as it is (it never published), set its library entry `status: "dropped"` with
+   reason "old design, not retried after daily-limit error", and produce the new ledger video this run. If the slot it returns is more than 48 h away, or a library entry is
    already `ready`/`scheduled` for a future slot, do not produce a new video (no backlog): publish a `ready` one if its
    slot is free, run step 9, report and stop.
 

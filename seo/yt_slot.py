@@ -28,9 +28,14 @@ def main():
     nodes = [e.get("node", e) for e in raw]
     times = []
     for n in nodes:
-        if n.get("status") in ("error", "draft", "needs_approval"): continue
+        if n.get("status") in ("draft", "needs_approval"): continue
         t = n.get("sentAt") or n.get("dueAt")
-        if t: times.append(parse(t))
+        if not t: continue
+        # A failed attempt ("daily posting limit") still seems to count against Buffer's 2-per-24-h YouTube limit on
+        # the free plan: 15 Dec 2026 failed with only one sent upload in the 24 h before it, right after the failed
+        # 14 Dec attempt. Count past error posts at their due time; ignore error posts that were moved to the future.
+        if n.get("status") == "error" and parse(t) > parse(a.now): continue
+        times.append(parse(t))
     now = parse(a.now); checked = []
     for d in range(a.days + 1):
         day = (now + timedelta(days=d)).date()

@@ -13,6 +13,9 @@ activation, paid plans), not views. Accuracy is the gate: a video that fails QA 
   delete a post this automation did not create.
 - YouTube slot: **08:30 Asia/Jerusalem only** (owner's split, 2026-12-05: 08:30 = SEO, 16:30 = Shorts). Buffer allows
   about 2 YouTube posts per rolling 24 h; `seo/yt_slot.py` picks the earliest free 08:30 slot and keeps the window at 2.
+  It counts 24 h plus a 30 min margin: with the daily 16:30 Short this gives one SEO video every other day. The 23.5 h
+  window used before let every second morning fail with "daily posting limit" (12 and 14 Dec 2026). Expected: on the
+  off day the run finds the next slot ~27 h away and produces that video, or skips if one is already waiting.
 - Buffer's plan holds at most 10 scheduled posts in total. If list_posts shows 10 scheduled, do not create a post; report it.
 - Commits to `main`: only files under `seo/`. Fetch + rebase before pushing (the Shorts runs push to `main` too).
 

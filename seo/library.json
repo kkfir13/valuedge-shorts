@@ -711,7 +711,22 @@
    "status": "published",
    "youtube_url": "https://www.youtube.com/watch?v=LS_1ZMoeyzM",
    "metrics": {
-    "d7": null,
+    "d7": {
+     "recorded_on": "2026-12-15",
+     "note": "checkpoint window (slot 2026-12-10 + 7d = 12-17, ±2 days); metrics as of Buffer metricsUpdatedAt 2026-12-14T14:29:09Z, about 4.3 days after the slot",
+     "buffer_youtube": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate_pct": 0
+     },
+     "impressions": "DATA_UNAVAILABLE — not returned by Buffer for YouTube",
+     "ga4_gsc": "DATA_UNAVAILABLE — analytics feed doc 1aCUcVc4bsaB_ewI5tq6MZn_F4q9hJTYHQBXaR4E9Dr8 read 2026-12-15 (modified 2026-12-14T05:14Z): latest refresh attempt 2026-12-14T05:14:00Z GSC FAILED (HTTP 429), GA4 FAILED (HTTP 404); last-good GSC/GA4 datasets end Oct 2026, STALE (>72 h); no utm_campaign=seo_aeo rows",
+     "ahrefs_gsc": "DATA_UNAVAILABLE — Ahrefs plan insufficient (per 2026-12-13/14 checks; gsc-* not on plan)",
+     "ai_citations": "DATA_UNAVAILABLE — not observed (no Brand Radar access)",
+     "youtube_url": "https://www.youtube.com/watch?v=LS_1ZMoeyzM",
+     "lesson": "0 Buffer-reported views after ~4 days, same as the other SEO videos; notifySubscribers was false on this post. No search pickup yet; judge on d30/d90."
+    },
     "d30": null,
     "d90": null
    },
@@ -1198,7 +1213,7 @@
     "engine_change": "seo/film/engine.js chart scene: optional shaded `zones` [{lo,hi,label,cls:'res',right,inside,at}] and optional fv (null hides the reference line); backward compatible; CSS in seo/film/film.css."
    },
    "buffer_post_id": "6b1f5fbdcc218f1d97e38f60",
-   "slot": "2026-12-14T08:30:00+02:00",
+   "slot": "2026-12-15T08:30:00+02:00",
    "slot_check": "yt_slot.py 2026-12-14T05:17+02:00: 08:30 free (1 YouTube post in the 24 h before, 1 after). Buffer scheduled posts in org: 8 of 10 after creation.",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-14/2026-12-14-find-support-and-resistance.mp4",
    "media_check": "curl -sI 2026-12-14: HTTP 200, content-length 33976650 (= local file)",
@@ -1208,7 +1223,8 @@
     "d7": null,
     "d30": null,
     "d90": null
-   }
+   },
+   "notes": "2026-12-15 run: Buffer post 6b1f5fbdcc218f1d97e38f60 was in status error at its 14 Dec 08:30 slot (\"The daily posting limit for this channel has been reached!\"), so it was NOT published on 14 Dec. Re-checked: raw URL HTTP 200, 33,976,650 bytes; destination https://valuedge.app/pricing loaded (WebFetch, plans Free/Lite/Premium/Unlimited). yt_slot.py returned 2026-12-15T08:30+02:00 (1 post in the 24 h before, 1 after); edit_post rescheduled it there, Buffer status scheduled. Daily-limit errors so far hit the 08:30 SEO post on 12 and 14 Dec; exact Buffer counting rule not determined from sentAt times."
   }
  ]
 }

@@ -10,6 +10,17 @@ Built from: social-media-skills/tiktok-slideshow-skill (MIT — its renderer is 
 TikTok Sans) and moussaoui-ghiles' tiktok-slideshow-machine (content ledger, visual QA, one action per final slide).
 The reels' playbook (`AGENT.md`) is separate; nothing here changes the reels.
 
+## Reach rules (owner, 2026-12-16; these win over every other line in this file and over the scheduled task's prompt wherever they differ)
+Data behind them: TikTok slideshows stop at ~140 views with 3–6 s total watch time. Instagram rewards carousels that people swipe through.
+1. **Slide 1 is at most 8 words**, set large. Its first word is never a year or a date. It states the surprising outcome or what it means for the viewer's money. This replaces the 4–12-word range in section 3.
+2. **Also publish on Instagram as a carousel.**
+   - After the TikTok post, make 1080x1350 versions of the same slides. Use make_slides.py's size option if it has one. Otherwise re-run the text pass for 1080x1350, or crop a 1080x1350 window that keeps the whole text block and the character's face (check with Read). Never squash an image.
+   - Push the images next to the TikTok ones and confirm HTTP 200 and image/jpeg.
+   - Create one Buffer post on the Instagram channel ("valuedge.app", expected 6abd2d27ea19ca0bde348c11) with schedulingType "automatic", mode "shareNow", metadata `{"instagram": {"type": "post", "shouldShareToFeed": true}}`, the same caption, and the images in order with altText. Read it back.
+   - If Instagram rejects the post, report the exact error. The TikTok post stands.
+   - Record the Instagram post id and status in slides/posted.json.
+3. **Stats (section 7)** include the Instagram carousel's numbers too.
+
 ## 1. What a slideshow is
 - **5–7 slides, 1080×1920, a native TikTok photo post** (several image assets in one Buffer post), never a video.
 - **Swiping to the end is the signal**: slide 1 decides whether people swipe, the last slide decides comments.

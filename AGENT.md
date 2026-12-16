@@ -7,6 +7,20 @@ physical payoff on the last word)) and schedules it through
 Buffer to the ValuEdge Instagram (Reels), YouTube (Shorts) and TikTok accounts.
 Publishing is fully automatic, so **accuracy is the gate**: a video that is not verified does not get made.
 
+## Reach rules (owner, 2026-12-16; these win over every other line in this file and over the scheduled task's prompt wherever they differ)
+Data behind them: TikTok viewers leave after ~8 of 55 s and most TikTok videos stop at 110–170 views; Instagram viewers watch ~21 s and about half the reels break out. The two most-viewed TikToks were general-interest stories (marshmallow test 1,094 views; Hanoi rat bounties 730).
+1. **Hook without a date.** The first spoken sentence never starts with a year, a date or a number used as a date (no "1926:", no "May 6, 2010:"). In 12 words at most, it states the surprising outcome or what it means for the viewer's money ("Your shares are probably listed under someone else's name."). The date and setting come in beat 2. The caption's first line follows the same rule. Write the hook five ways and pick the one a stranger would stop scrolling for.
+2. **Title on screen for the first 2 s.** The first shot carries a big 3–7-word hook title in the upper third (e.g. `S.pop("label", 0, 62, {text, …})`), readable with the sound off. It never covers a face and is gone by ~2.2 s. The 1–2-word captions run as usual.
+3. **End on a question, not a follow.** The last beat keeps `"cta": true`, so the pause and the animated follow card stay. Its words are a question viewers can answer in one word, 4–9 words, tied to this story ("Would you have held on? Yes or no."). It must not be one of the last three `cta` lines in posted.json. The caption's second-to-last line is the same question in place of the follow line, and the caption still ends with the disclaimer line. QA: `cta` in out/<slug>.json is that question.
+4. **One general-interest story a day (a test).** At most one video per calendar day (Asia/Jerusalem, by its slot) may be a general-interest story about human behaviour, psychology, history or incentives. Its narration must land on investors or markets in its last third. Mark it `"theme_kind": "general"` in claims.json and posted.json, and check both so a day never gets two. Every accuracy, sourcing, no-advice and no-living-people rule still applies. This replaces section 1's ban on "rat bounties"/"marshmallows" stories for that one daily video only. All other videos stay stock-market stories.
+5. **TikTok: a 30-second cut, two a day.**
+   - Write the script so that a subset of beats tells the story on its own: hook, mystery question, twist, finale and cta question. List them as `"tiktok_beats"` in the script.
+   - After the full build passes QA, cut `out/<slug>_tt.mp4` from `out/<slug>.mp4` with ffmpeg, keeping only those beats' spans. Cut at beat boundaries (from the timing JSON / out/<slug>.json), use ~0.1 s audio crossfades and re-encode to h264/aac 1080x1920. Aim for 25–35 s in total, with the follow card intact at the end.
+   - QA the cut: duration; a look at the first second, a middle frame and the last second; captions in sync; no black.
+   - Push it next to the main file as `media/<YYYY-MM-DD>/<slug>_tt.mp4`, confirm HTTP 200, and use that URL for the TikTok post. Instagram and YouTube keep the full video. If the cut fails QA, post the full video to TikTok and say so in the report.
+   - TikTok gets videos only in the 16:30 and 00:30 slots. For an 08:30 slot, create no TikTok post and record `"tiktok": "skipped (08:30 slot, 2 a day)"`. Instagram keeps all three slots, and the queue and slot rules count Instagram posts.
+6. **Report** also: the hook line, the end question, whether it was the day's general-interest story, and the TikTok cut's length (or why the full video went to TikTok).
+
 ## 0. Queue mode (owner, 2026-11-18: "keep a spare in Buffer, schedule ahead")
 The scheduled task fires every 4 hours, and runs can also be started by hand. A run does NOT serve one fixed slot:
 - **Stop early if the queue is full.** Count the ValuEdge videos already waiting in Buffer (status `scheduled`, the three
@@ -39,7 +53,7 @@ The scheduled task fires every 4 hours, and runs can also be started by hand. A 
   early, panic selling, overtrading, recency bias); market myths tested against data; how a valuation metric was born
   and what it tells you. A psychology or non-finance story is allowed only when the narration itself is about investors
   or markets (e.g. a study run on real brokerage accounts) — never stories like "rat bounties" or "marshmallows" where
-  investing is only the metaphor. Tone: warm, witty, a twist at the end.
+  investing is only the metaphor (except the one daily general-interest test in "Reach rules" above). Tone: warm, witty, a twist at the end.
 - **Research deep, not wide-and-thin.** Read the actual pages (not just search snippets) of at least three independent
   sources per story, at least one of them primary or institutional (archives, official records, museums, academic papers,
   the institution's own history page, newspapers of the time). Every name, number, date and place in the narration must

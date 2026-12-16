@@ -1,58 +1,108 @@
 #!/usr/bin/env python3
-"""Pick the YouTube slot for the next SEO/AEO video without starving the Shorts automation.
+"""Pick YouTube slots so the ValuEdge channel never hits Buffer's daily posting limit.
 
-Buffer lets the ValuEdge YouTube channel publish about 2 videos per rolling 24 h ("daily posting limit for this
-channel has been reached"). Since 2026-12-05 the owner split the two daily slots: 08:30 Asia/Jerusalem belongs to the
-SEO/AEO video, 16:30 to the Shorts automation. This script never moves or deletes anyone's post; it only finds the
-earliest 08:30 slot that is free and keeps the rolling window at <= 2. With a Short every day at 16:30 this means one
-SEO video every other day, which matches the days that published in Dec 2026.
+The rule, as far as the Buffer history shows (8-16 Dec 2026): Buffer refuses a YouTube upload ("daily posting limit for
+this channel has been reached") when two other attempts already fall inside the 24 h before it, judged to the second, and
+a failed attempt counts as an attempt. Posting an SEO video at 08:30 and a Short at 16:30 every day puts same-type posts
+exactly 24 h apart, so about one day in three failed (12, 14 and 15 Dec), and each failure blocked the next post too.
 
-usage: python3 seo/yt_slot.py <youtube_posts.json> <now ISO with offset> [--offset +02:00] [--days 7]
-  youtube_posts.json = the `edges` (or a plain list of nodes) from Buffer list_posts on the YouTube channel,
-  covering at least the last 2 days and every scheduled post.
-prints JSON {"slot": "...", "reason": ..., "checked": [...]}; exit 1 if no slot within --days.
+Owner's choice (16 Dec 2026): the SEO/AEO video goes to YouTube **every day**; the Short goes to YouTube **every other
+day** (Instagram and TikTok keep getting a Short every day). The pattern this script produces:
+  day A: SEO 08:30, Short 16:30      day B: SEO 10:00 (no YouTube Short)
+Every three consecutive YouTube posts then span at least 25.5 h (24 h + a 1 h margin + 30 min). The script does not need the pattern
+hard-coded: it checks the real Buffer posts, so it recovers by itself after a failure or a hand-made post.
+
+usage:
+  python3 seo/yt_slot.py <youtube_posts.json> <now ISO with offset> [--kind seo]   # SEO run: earliest safe slot
+  python3 seo/yt_slot.py <youtube_posts.json> <now ISO with offset> --kind short --slot <16:30 ISO with offset>
+      # Shorts run: may this 16:30 Short also go to YouTube? Reserves the SEO slots of that day and the next day.
+  youtube_posts.json = the `edges` (or a plain list of nodes) from Buffer list_posts on the YouTube channel, covering
+  at least the last 2 days and every scheduled post.
+prints JSON. --kind seo: {"slot": ISO|null, "checked": [...]}, exit 1 if none within --days.
+             --kind short: {"youtube": true|false, "reason": ..., "reserved": [...]}, exit 0 either way.
 """
 import argparse, json, sys
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
+
+SEO_TIMES = ["08:30", "09:00", "09:30", "10:00", "10:30", "11:00"]  # Asia/Jerusalem, earliest first
+SEO_RESERVE_TODAY, SEO_RESERVE_NEXT = "08:30", "10:00"
+A_DAY_ANCHOR = date(2026, 12, 18)  # day A = a YouTube Short day; every second day from here
+
+
+def is_a_day(day): return (day.toordinal() - A_DAY_ANCHOR.toordinal()) % 2 == 0
 
 
 def parse(s): return datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
-def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("posts"); ap.add_argument("now"); ap.add_argument("--offset", default="+02:00")
-    ap.add_argument("--days", type=int, default=7); ap.add_argument("--lead-min", type=int, default=20)
-    ap.add_argument("--margin-min", type=int, default=30)
-    a = ap.parse_args()
-    raw = json.load(open(a.posts)); raw = raw.get("edges", raw) if isinstance(raw, dict) else raw
-    nodes = [e.get("node", e) for e in raw]
+def load_times(path, now):
+    raw = json.load(open(path)); raw = raw.get("edges", raw) if isinstance(raw, dict) else raw
     times = []
-    for n in nodes:
+    for n in (e.get("node", e) for e in raw):
         if n.get("status") in ("draft", "needs_approval"): continue
         t = n.get("sentAt") or n.get("dueAt")
         if not t: continue
-        # A failed attempt ("daily posting limit") still seems to count against Buffer's 2-per-24-h YouTube limit on
-        # the free plan: 15 Dec 2026 failed with only one sent upload in the 24 h before it, right after the failed
-        # 14 Dec attempt. Count past error posts at their due time; ignore error posts that were moved to the future.
-        if n.get("status") == "error" and parse(t) > parse(a.now): continue
+        # A failed attempt counts (15 Dec 2026 failed with one sent upload in the 24 h before it, right after the failed
+        # 14 Dec attempt). Count past error posts at their due time; ignore error posts that were moved to the future.
+        if n.get("status") == "error" and parse(t) > now: continue
         times.append(parse(t))
-    now = parse(a.now); checked = []
+    return sorted(times)
+
+
+def safe(times, cand, win):
+    """True if adding `cand` leaves every 3 consecutive attempts that include it spanning more than `win`,
+    and no other post within 1 h of it."""
+    if any(abs((t - cand).total_seconds()) < 3600 for t in times): return False
+    s = sorted(times + [cand]); i = s.index(cand)
+    for j in range(max(0, i - 2), min(i, len(s) - 3) + 1):
+        if s[j + 2] - s[j] <= win: return False
+    return True
+
+
+def at(day, hhmm, off): return parse(f"{day.isoformat()}T{hhmm}:00{off}")
+
+
+def has_seo(times, day, off):
+    lo, hi = at(day, "08:00", off), at(day, "12:00", off)
+    return any(lo <= t <= hi for t in times)
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("posts"); ap.add_argument("now")
+    ap.add_argument("--kind", choices=["seo", "short"], default="seo"); ap.add_argument("--slot")
+    ap.add_argument("--offset", default="+02:00"); ap.add_argument("--days", type=int, default=7)
+    ap.add_argument("--lead-min", type=int, default=20); ap.add_argument("--margin-min", type=int, default=60)
+    a = ap.parse_args()
+    now = parse(a.now); times = load_times(a.posts, now)
+    win = timedelta(hours=24, minutes=a.margin_min)
+
+    if a.kind == "short":
+        if not a.slot: sys.exit("--kind short needs --slot")
+        slot = parse(a.slot); day = slot.date(); nxt = day + timedelta(days=1)
+        if not is_a_day(day):
+            print(json.dumps({"youtube": False, "slot": slot.isoformat(), "reason": "day B: YouTube Short every other day, this one goes to Instagram and TikTok only"}, indent=1)); return
+        # The SEO video has priority: hold its slots on the Short's own day and the next day if they are still free.
+        reserved = []
+        for d, hhmm in ((day, SEO_RESERVE_TODAY), (nxt, SEO_RESERVE_NEXT)):
+            r = at(d, hhmm, a.offset)
+            if r > now and not has_seo(times, d, a.offset): reserved.append(r)
+        ok = safe(sorted(times + reserved), slot, win)
+        print(json.dumps({"youtube": ok, "slot": slot.isoformat(),
+                          "reason": "fits the 2-per-24-h limit" if ok else "YouTube Short every other day: this one goes to Instagram and TikTok only",
+                          "reserved": [r.isoformat() for r in reserved]}, indent=1)); return
+
+    checked = []
     for d in range(a.days + 1):
         day = (now + timedelta(days=d)).date()
-        slot = parse(f"{day.isoformat()}T08:30:00{a.offset}")
-        if slot < now + timedelta(minutes=a.lead_min): continue
-        same = [t for t in times if abs((t - slot).total_seconds()) < 3600]
-        # Count a full 24 h plus a margin (Buffer sends a little late). With the old 23.5 h window the 08:30 post failed
-        # with "daily posting limit" every second morning (12 and 14 Dec 2026) while the 11 and 13 Dec ones, each after a
-        # day with one upload, went out. The exact YouTube/Buffer rule is not documented; this reproduces the days that worked.
-        win = timedelta(hours=24, minutes=a.margin_min)
-        before = [t for t in times if timedelta(0) < slot - t < win]
-        after = [t for t in times if timedelta(0) < t - slot < win]
-        ok = not same and len(before) <= 1 and len(after) <= 1
-        checked.append({"slot": slot.isoformat(), "occupied": len(same), "in_24h_before": len(before), "in_24h_after": len(after), "ok": ok})
-        if ok:
-            print(json.dumps({"slot": slot.isoformat(), "checked": checked}, indent=1)); return
-    print(json.dumps({"slot": None, "reason": "no free 08:30 slot", "checked": checked}, indent=1)); sys.exit(1)
+        if has_seo(times, day, a.offset): continue  # one SEO video a day
+        pref = SEO_RESERVE_TODAY if is_a_day(day) else SEO_RESERVE_NEXT  # A: 08:30, B: 10:00
+        for hhmm in [pref] + [h for h in SEO_TIMES if h > pref]:
+            slot = at(day, hhmm, a.offset)
+            if slot < now + timedelta(minutes=a.lead_min): continue
+            ok = safe(times, slot, win); checked.append({"slot": slot.isoformat(), "ok": ok})
+            if ok:
+                print(json.dumps({"slot": slot.isoformat(), "checked": checked}, indent=1)); return
+    print(json.dumps({"slot": None, "reason": "no safe SEO slot", "checked": checked}, indent=1)); sys.exit(1)
 
 
 if __name__ == "__main__":

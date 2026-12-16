@@ -11,13 +11,13 @@ activation, paid plans), not views. Accuracy is the gate: a video that fails QA 
 - Never call ElevenLabs (its monthly characters belong to the Shorts). Voice = offline Kokoro `af_heart` via `seo/make_explainer.py`.
 - Buffer: YouTube channel only (Instagram/TikTok belong to the Shorts and the slideshow tasks). Never edit, move or
   delete a post this automation did not create.
-- YouTube slot: **08:30 Asia/Jerusalem only** (owner's split, 2026-12-05: 08:30 = SEO, 16:30 = Shorts). Buffer allows
-  about 2 YouTube posts per rolling 24 h; `seo/yt_slot.py` picks the earliest free 08:30 slot and keeps the window at 2.
-  Buffer's free plan allows 2 YouTube posts per 24 h per channel (Buffer help, YouTube error library); failed
-  attempts appear to count too, so yt_slot.py counts past `error` posts at their due time.
-  It counts 24 h plus a 30 min margin: with the daily 16:30 Short this gives one SEO video every other day. The 23.5 h
-  window used before let every second morning fail with "daily posting limit" (12 and 14 Dec 2026). Expected: on the
-  off day the run finds the next slot ~27 h away and produces that video, or skips if one is already waiting.
+- YouTube slot: **one SEO video every day** (owner, 16 Dec 2026: "SEO every day"; the Short goes to YouTube every other
+  day and keeps going to Instagram and TikTok daily). Buffer's free plan takes 2 YouTube uploads in any 24 h, judged to
+  the second, and a failed attempt counts. A daily 08:30 SEO + daily 16:30 Short sat exactly 24 h apart and failed on
+  12, 14 and 15 Dec 2026. `seo/yt_slot.py` now plans day A (SEO 08:30, Short 16:30) and day B (SEO 10:00, no YouTube
+  Short), so any 3 consecutive uploads span at least 25.5 h. It checks the real Buffer posts (past `error` posts count),
+  falls back to a later time that day (up to 11:00) if needed, and the Shorts automation asks the same script before
+  putting a Short on YouTube. Always use the slot it returns; never pick a time by hand.
 - Buffer's plan holds at most 10 scheduled posts in total. If list_posts shows 10 scheduled, do not create a post; report it.
 - Commits to `main`: only files under `seo/`. Fetch + rebase before pushing (the Shorts runs push to `main` too).
 
@@ -170,7 +170,7 @@ read `out/seo/<slug>/transcript.txt` once more against the slides for any misrea
 
 ## 7. Publish (YouTube only, regular video)
 1. `bash seo/push_media.sh <slug> <YYYY-MM-DD>` → raw URL. Check it with `curl -sI` (HTTP 200, video/mp4, right size).
-2. Re-run step 1.3 (`yt_slot.py`) and use its slot (08:30). Buffer create_post on the YouTube channel:
+2. Re-run step 1.3 (`yt_slot.py`) and use its slot (08:30 on day A, 10:00 on day B). Buffer create_post on the YouTube channel:
    schedulingType "automatic", mode "customScheduled", dueAt = slot, text = description.txt,
    assets = [{video: {url: raw URL}}] (no thumbnailOffset: Buffer ignores it for YouTube),
    metadata.youtube = {type: "regularVideo", title, categoryId: "27", privacy: "public", madeForKids: false,

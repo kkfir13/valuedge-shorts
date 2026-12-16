@@ -5062,5 +5062,73 @@
   "shots": 26,
   "avg_shot_s": 1.93,
   "duration_s": 50.266667
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "2026-12-16-1744",
+  "title": "The Holes That Never Came Back",
+  "yt_title": "The Planes Full of Bullet Holes Were the Lucky Ones. So Are Today's Funds.",
+  "story": "Abraham Wald, Statistical Research Group at Columbia (WWII): his memoranda estimate plane vulnerability from damage on the planes that returned (survivorship bias); popular officer/armor telling framed 'as the story goes'. Landing: about two in three US stock funds from 20 years ago are gone (SPIVA 2020 nearly 70%; Morningstar 2025 large blend 36.3% survived), worst performers likeliest to vanish (S&P Persistence Scorecard 2025; Morningstar)",
+  "theme": "survivorship bias (general-interest test)",
+  "theme_kind": "general",
+  "hook": "The planes full of bullet holes were the lucky ones.",
+  "sources": [
+   "https://apps.dtic.mil/sti/pdfs/ADA091073.pdf",
+   "https://www.ams.org/samplings/feature-column/fc-2016-06",
+   "https://en.wikipedia.org/wiki/Abraham_Wald",
+   "https://www.spglobal.com/spdji/en/spiva/article/spiva-us-year-end-2020",
+   "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt81bb25c707523e4f/6890cff4b1ec87fd0be6c50c/H2_2025_US_Active_Passive_Barometer.pdf",
+   "https://www.spglobal.com/spdji/en/documents/spiva/persistence-scorecard-year-end-2025.pdf",
+   "https://morningstar.co.uk/uk/news/195698/fund-survival-rates-vary-wildly-for-active-funds.aspx"
+  ],
+  "buffer": {
+   "instagram": "6b22ba3e0a4169127f21af12",
+   "tiktok": "6b22ba438014a41d8dac6273",
+   "youtube": "skipped (YouTube Short every other day)"
+  },
+  "scheduled": "2026-12-17T16:30:00+02:00",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs Starter plan had 782 characters left; resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-16/2026-12-16-1744.mp4",
+  "tiktok_video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-16/2026-12-16-1744_tt.mp4",
+  "tiktok_cut_s": 27.6,
+  "duration": 48.866667,
+  "mode": "film",
+  "cta": "Would you have spotted it? Yes or no.",
+  "sets": [
+   "WWII airfield at sunset/golden hour: runway with centre dashes, control tower, curved metal hangar, windsock, parked olive four-engine bombers; frame 0 a smoking bomber limps straight at the camera under a THE LUCKY ONES? title; calm golden follow shot with Captain Buck",
+   "hangar 3: riddled bomber up close, green tally board BULLET HOLES · RETURNING PLANES (WINGS / BODY / ENGINES), armor plates bolted onto the wings, then slammed onto the engines (CLANG!)",
+   "Statistical Research Group office, New York: mustard wallpaper, desk with a calculating machine, blackboard PLANES THAT RETURNED ... AND THE OTHERS?, Wald with a light bulb",
+   "navy night-sky stage (metaphor, push-through): model bombers on poles, the lost ones puff away, a pale ghost bomber with red engines sinks and crashes (MISSING!)",
+   "sunny brick-street marathon finish line (analogy): red FINISH banner, confetti, three cheering runners",
+   "maroon fund portrait gallery: STOCK FUNDS · 20 YEARS AGO with nine framed invented funds, two in three puff away (2 IN 3: GONE), the sign flips to TODAY"
+  ],
+  "shots": [
+   "airfield:cut",
+   "airfield:cut",
+   "airfield:dissolve",
+   "airfield:whip",
+   "hangar:whip",
+   "hangar:cut",
+   "hangar:cut",
+   "hangar:whip",
+   "srg:whip",
+   "srg:cut",
+   "sky:zoom",
+   "finish:whip",
+   "finish:cut",
+   "finish:cut",
+   "sky:whip",
+   "hangar:dissolve",
+   "gallery:flash",
+   "gallery:cut",
+   "gallery:cut",
+   "gallery:whip",
+   "airfield:dissolve",
+   "sky:whip",
+   "airfield:cut"
+  ],
+  "avg_shot_s": 2.12
  }
 ]

@@ -4,5 +4,12 @@
   "slug": "2026-11-19-0943",
   "story": "Panic of 1792: William Duer's borrowed-money collapse and the Buttonwood Agreement two months later",
   "theme": "leverage / birth of the NYSE"
+ },
+ {
+  "started": "2026-12-17T01:44:00+02:00",
+  "slug": "2026-12-17-0144",
+  "story": "Bessembinder (JFE 2018): most US stocks since 1926 lost to one-month Treasury bills; ~4% of companies made the whole net gain, 86 stocks half of it",
+  "theme": "skewness / a few big winners carry the market (most stocks lose to T-bills)",
+  "theme_kind": "market"
  }
 ]

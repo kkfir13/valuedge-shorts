@@ -1,0 +1,138 @@
+{
+ "slug": "2026-12-16-0144",
+ "title": "The Bond From Nowhere",
+ "film": true,
+ "seed": 144,
+ "narrator": "am_fenrir",
+ "speed": 1.02,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs Starter plan has 782 characters left this month (narration ~880 + 300 margin needed); credits reset 2026-12-17",
+ "illustrative": "'You' are an invented London bond buyer of 1822 and Mr. Pim is an invented clerk; Gregor MacGregor (1786-1845) appears as the self-styled Cazique of Poyais; the hotel-brochure analogy, every set, sign, prop and costume are invented illustrations.",
+ "beats": [
+  {
+   "text": "In eighteen twenty-two, London lent two hundred thousand pounds to a country that didn't exist."
+  },
+  {
+   "text": "Imagine you're a bond buyer in the City."
+  },
+  {
+   "text": "A Scottish soldier calls himself the prince of Poyais."
+  },
+  {
+   "text": "His bonds pay six percent, and a hundred-pound bond costs just eighty."
+  },
+  {
+   "text": "There's a guidebook, a capital city, even Poyais banknotes."
+  },
+  {
+   "text": "So you buy."
+  },
+  {
+   "text": "Then about two hundred and fifty settlers sail out."
+  },
+  {
+   "text": "They find no capital, no Poyais. Just jungle."
+  },
+  {
+   "text": "Most never come home."
+  },
+  {
+   "text": "So how did London's careful money miss it?"
+  },
+  {
+   "text": "You see, it's like booking a hotel from its brochure."
+  },
+  {
+   "text": "The pictures look perfect, the price looks fair, and nobody checks."
+  },
+  {
+   "text": "Bond buyers checked the price and the paperwork. Nobody sailed to check the land."
+  },
+  {
+   "text": "Then, in eighteen twenty-five, he launched a second Poyais loan.",
+   "twist": true
+  },
+  {
+   "text": "Three hundred thousand pounds, for the same country that still didn't exist.",
+   "finale": true
+  },
+  {
+   "text": "Follow for one more true story tomorrow.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "October 1822: a £200,000 loan 'for the service of the State of Poyais' was floated in London (2,000 bonds), sponsored by Sir John Perring's bank",
+   "sources": [
+    "https://live-sas-www-history.pantheon.sas.upenn.edu/sites/default/files/PEHF_Clavel.pdf",
+    "https://www.historytoday.com/miscellanies/gregor-macgregor-prince-poyais",
+    "https://globalfinancialdata.com/the-fraud-of-the-prince-of-poyais-on-london-stock-exchange",
+    "https://undiscoveredscotland.co.uk/usbiography/mac/gregormacgregor.html"
+   ]
+  },
+  {
+   "claim": "The bonds carried a 6 per cent coupon and were issued at about 80 (a £100 bond sold for £80)",
+   "sources": [
+    "https://live-sas-www-history.pantheon.sas.upenn.edu/sites/default/files/PEHF_Clavel.pdf",
+    "https://www.historytoday.com/miscellanies/gregor-macgregor-prince-poyais",
+    "https://globalfinancialdata.com/the-fraud-of-the-prince-of-poyais-on-london-stock-exchange",
+    "https://crimereads.com/poyais-con-men-bonds-gregor-macgregor/"
+   ]
+  },
+  {
+   "claim": "Gregor MacGregor, a Scottish soldier who had fought in the South American wars of independence, styled himself Cazique (prince) of Poyais",
+   "sources": [
+    "https://undiscoveredscotland.co.uk/usbiography/mac/gregormacgregor.html",
+    "https://history.com/news/the-con-man-who-invented-his-own-country",
+    "https://www.historytoday.com/miscellanies/gregor-macgregor-prince-poyais"
+   ]
+  },
+  {
+   "claim": "A printed guidebook, 'Sketch of the Mosquito Shore, including the Territory of Poyais' (credited to Captain Thomas Strangeways, 1822), promoted the land; a capital (St Joseph) was promised; Poyais dollars were printed and settlers exchanged their money for them",
+   "sources": [
+    "https://live-sas-www-history.pantheon.sas.upenn.edu/sites/default/files/PEHF_Clavel.pdf",
+    "https://www.historytoday.com/miscellanies/gregor-macgregor-prince-poyais",
+    "https://undiscoveredscotland.co.uk/usbiography/mac/gregormacgregor.html",
+    "https://www.amdigital.co.uk/insights/blog/conman-cazique-poyais",
+    "https://history.com/news/the-con-man-who-invented-his-own-country"
+   ]
+  },
+  {
+   "claim": "About 250 settlers sailed on the first two ships (Honduras Packet from London, Sept 1822; Kennersley Castle from Leith, Jan 1823) and found only jungle, no city",
+   "sources": [
+    "https://history.com/news/the-con-man-who-invented-his-own-country",
+    "https://undiscoveredscotland.co.uk/usbiography/mac/gregormacgregor.html",
+    "https://crimereads.com/poyais-con-men-bonds-gregor-macgregor/",
+    "https://www.amdigital.co.uk/insights/blog/conman-cazique-poyais"
+   ]
+  },
+  {
+   "claim": "About two-thirds of the settlers died (of ~250, about 180 died; fewer than 50 returned to Britain)",
+   "sources": [
+    "https://history.com/news/the-con-man-who-invented-his-own-country",
+    "https://crimereads.com/poyais-con-men-bonds-gregor-macgregor/",
+    "https://www.historytoday.com/miscellanies/gregor-macgregor-prince-poyais"
+   ]
+  },
+  {
+   "claim": "In 1825 MacGregor launched a second Poyais loan of £300,000",
+   "sources": [
+    "https://www.historytoday.com/miscellanies/gregor-macgregor-prince-poyais",
+    "https://news.stv.tv/scotland/how-scotlands-biggest-con-man-caused-the-first-modern-stock-market-crash",
+    "https://undiscoveredscotland.co.uk/usbiography/mac/gregormacgregor.html"
+   ]
+  }
+ ],
+ "caption": "1822: London investors bought 6% bonds of Poyais, a Central American country run by a Scottish 'prince'.\nThere was a guidebook, a capital city and banknotes. There was no Poyais.\nThe settlers found jungle. And in 1825 came a second Poyais loan.\n\n#stockmarkethistory #bonds #duediligence #investing #longterminvesting #valueinvesting\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "In 1822, London Investors Bought Bonds of a Country That Didn't Exist",
+ "sources": [
+  "https://live-sas-www-history.pantheon.sas.upenn.edu/sites/default/files/PEHF_Clavel.pdf",
+  "https://www.historytoday.com/miscellanies/gregor-macgregor-prince-poyais",
+  "https://history.com/news/the-con-man-who-invented-his-own-country",
+  "https://undiscoveredscotland.co.uk/usbiography/mac/gregormacgregor.html",
+  "https://crimereads.com/poyais-con-men-bonds-gregor-macgregor/",
+  "https://globalfinancialdata.com/the-fraud-of-the-prince-of-poyais-on-london-stock-exchange",
+  "https://news.stv.tv/scotland/how-scotlands-biggest-con-man-caused-the-first-modern-stock-market-crash",
+  "https://www.amdigital.co.uk/insights/blog/conman-cazique-poyais"
+ ]
+}

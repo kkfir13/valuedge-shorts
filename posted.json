@@ -4958,5 +4958,70 @@
    "lane:cut"
   ],
   "avg_shot_s": 2.07
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "2026-12-16-0144",
+  "title": "The Bond From Nowhere",
+  "story": "Poyais, 1822: Gregor MacGregor, self-styled Cazique (prince) of Poyais, sells a GBP 200,000 6% loan in London at about 80 per 100 bond; a printed guidebook, a capital, Poyais dollars; ~250 settlers find only jungle, about two-thirds die; in 1825 a second Poyais loan of GBP 300,000",
+  "sources": [
+   "https://live-sas-www-history.pantheon.sas.upenn.edu/sites/default/files/PEHF_Clavel.pdf",
+   "https://www.historytoday.com/miscellanies/gregor-macgregor-prince-poyais",
+   "https://history.com/news/the-con-man-who-invented-his-own-country",
+   "https://undiscoveredscotland.co.uk/usbiography/mac/gregormacgregor.html",
+   "https://crimereads.com/poyais-con-men-bonds-gregor-macgregor/",
+   "https://globalfinancialdata.com/the-fraud-of-the-prince-of-poyais-on-london-stock-exchange",
+   "https://news.stv.tv/scotland/how-scotlands-biggest-con-man-caused-the-first-modern-stock-market-crash",
+   "https://www.amdigital.co.uk/insights/blog/conman-cazique-poyais"
+  ],
+  "buffer": {
+   "instagram": "6b21dab3c3be3b34d993f5e3",
+   "tiktok": "6b21dab730d967cdc859c7e1",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-17T00:30:00+02:00",
+  "voice": "kokoro am_fenrir (ElevenLabs Starter plan had 782 characters left; resets 2026-12-17)",
+  "narrator": "am_fenrir",
+  "video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-16/2026-12-16-0144.mp4",
+  "cta": "Follow for one more true story tomorrow.",
+  "sets": [
+   "candle-lit 1822 City counting house: wood-panelled walls, long counter, NEW LOANS · 1822 price board (COLOMBIA/CHILE/POYAIS 6%), MOSQUITO SHORE wall map whose POYAIS block turns into a dashed red '?' (frame 0: a £200,000 money bag slides along the counter into a POYAIS chest), bond certificate with a £80 tag, guidebook insert, clerk Mr. Pim; golden follow shot",
+   "crimson reception hall: red carpet, gilded throne, POYAIS banners; MacGregor in a red coat and shako ('Call me Prince!'), Poyais dollar banknotes raining; lamp-lit 1825 version where a cloth lifts off an easel poster POYAIS LOAN No. 2 £300,000",
+   "London quay: dock, emigrant ship with sails, crates (SEEDS, TOOLS), TO POYAIS sign, two settlers waving (≈250 SETTLERS)",
+   "rain-dark jungle: palms and dense trees, CAPITAL CITY → signpost pointing at trees, settler with the guidebook (NO POYAIS), wide crane (JUNGLE.), empty clearing with a hat on a stick and a shovel",
+   "bright modern travel agency (analogy): SUNNY TRAVEL, PARADISE HOTEL ★★★★★ brochure, agent ('Paradise!'), FAIR PRICE tag, you stamp BOOKED without looking",
+   "ochre stage (mechanism, push-through): giant Poyais bond on a pedestal, BOND BUYER'S CHECKS board (price, interest, paperwork ticked; THE LAND '?'), toy ship, a giant £300,000 bag drops; payoff: the painted POYAIS scenery flat falls over backwards on 'exist.' (NO POYAIS!)"
+  ],
+  "shots": [
+   "bank:cut",
+   "bank:cut",
+   "bank:whip",
+   "bank:dissolve",
+   "hall:whip",
+   "hall:cut",
+   "bank:dissolve",
+   "bank:cut",
+   "bank:whip",
+   "hall:whip",
+   "bank:whip",
+   "quay:whip",
+   "jungle:flash",
+   "jungle:cut",
+   "jungle:dissolve",
+   "bank:whip",
+   "agency:whip",
+   "agency:cut",
+   "agency:cut",
+   "stage:zoom",
+   "stage:cut",
+   "hall:whip",
+   "hall:cut",
+   "stage:whip",
+   "stage:cut",
+   "bank:cut"
+  ],
+  "avg_shot_s": 2.1,
+  "duration": 54.633333,
+  "lufs": "-14.5"
  }
 ]

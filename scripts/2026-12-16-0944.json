@@ -1,0 +1,149 @@
+{
+ "slug": "2026-12-16-0944",
+ "title": "Margin Meant Borrowed Money",
+ "film": true,
+ "seed": 944,
+ "narrator": "am_fenrir",
+ "speed": 1.02,
+ "voice_note": "Kokoro am_fenrir: ElevenLabs Starter plan has 782 characters left this month (narration 831 + 300 margin needed); credits reset 2026-12-17 18:50 Israel time",
+ "illustrative": "'You' are Benjamin Graham (1894-1976) in 1929-1934; the old man is John Dix as described in Graham's memoirs (appearance invented); the mortgage analogy, every set, sign, prop and costume are invented illustrations.",
+ "beats": [
+  {
+   "text": "The father of value investing lost seventy percent of his fund."
+  },
+  {
+   "text": "And he still beat the market."
+  },
+  {
+   "text": "Imagine you're Ben Graham in nineteen twenty-nine."
+  },
+  {
+   "text": "You teach at Columbia, and live in a duplex over Central Park."
+  },
+  {
+   "text": "Then the crash. You end the year down twenty percent."
+  },
+  {
+   "text": "An old man says: sell out, pay off your debts."
+  },
+  {
+   "text": "You ignore him."
+  },
+  {
+   "text": "Nineteen thirty takes half of what's left."
+  },
+  {
+   "text": "By nineteen thirty-two, seventy cents of every dollar is gone."
+  },
+  {
+   "text": "So how does a man who beat the market lose that much?"
+  },
+  {
+   "text": "You see, it's like a house with a big mortgage."
+  },
+  {
+   "text": "The house falls, the loan doesn't. Only your part shrinks."
+  },
+  {
+   "text": "You owed about two million, and that debt never fell."
+  },
+  {
+   "text": "So in nineteen thirty-four, you write Security Analysis.",
+   "twist": true
+  },
+  {
+   "text": "On Wall Street, margin meant borrowed money. You gave it a new meaning: margin of safety.",
+   "finale": true
+  },
+  {
+   "text": "Follow. There's a better one tomorrow.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Graham Joint Account lost about 70% over 1929-1932 (-20% 1929, -50% / 50.5% 1930, -16% 1931, -3% 1932)",
+   "sources": [
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf",
+    "https://www.americanheritage.com/intelligent-investor",
+    "https://novelinvestor.com/rise-fall-rise-ben-graham/",
+    "https://lemoncakesinvesting.substack.com/p/notes-on-how-they-did-it-benjamin",
+    "https://completetradersedge.com/benjamin-graham-father-of-value-investing/"
+   ]
+  },
+  {
+   "claim": "Over the same 1929-1932 period the Dow fell more (about 74% per Kahn & Milne; ~80% per Grant via Novel Investor), so the fund 'beat the market'",
+   "sources": [
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf",
+    "https://novelinvestor.com/rise-fall-rise-ben-graham/"
+   ]
+  },
+  {
+   "claim": "Graham taught at Columbia from 1928 (evening division / Columbia Business School)",
+   "sources": [
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf",
+    "https://business.columbia.edu/heilbrunn/about/valueinvestinghistory",
+    "https://completetradersedge.com/benjamin-graham-father-of-value-investing/"
+   ]
+  },
+  {
+   "claim": "Around 1929 the Grahams lived in a duplex at the Beresford overlooking Central Park; Graham called the Beresford lease 'a bitter but salutary lesson'",
+   "sources": [
+    "https://www.americanheritage.com/intelligent-investor",
+    "https://completetradersedge.com/benjamin-graham-father-of-value-investing/",
+    "https://lemoncakesinvesting.substack.com/p/notes-on-how-they-did-it-benjamin"
+   ]
+  },
+  {
+   "claim": "Early (January) 1930 an old man, John Dix, advised Graham to sell out and pay off his debts; Graham dismissed it and later admitted Dix was 100 percent right",
+   "sources": [
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf",
+    "https://lemoncakesinvesting.substack.com/p/notes-on-how-they-did-it-benjamin"
+   ]
+  },
+  {
+   "claim": "The account owed about $2 million against about $4.5 million of unhedged long positions",
+   "sources": [
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf",
+    "https://novelinvestor.com/rise-fall-rise-ben-graham/",
+    "https://lemoncakesinvesting.substack.com/p/notes-on-how-they-did-it-benjamin",
+    "https://completetradersedge.com/benjamin-graham-father-of-value-investing/"
+   ]
+  },
+  {
+   "claim": "Security Analysis by Graham and David Dodd was published in 1934",
+   "sources": [
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf",
+    "https://www.americanheritage.com/intelligent-investor",
+    "https://business.columbia.edu/heilbrunn/about/valueinvestinghistory",
+    "https://completetradersedge.com/benjamin-graham-father-of-value-investing/"
+   ]
+  },
+  {
+   "claim": "Margin of safety is the central idea of Security Analysis (1934); Graham and Dodd coined/used the term there",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Margin_of_safety_(financial)",
+    "https://completetradersedge.com/benjamin-graham-father-of-value-investing/",
+    "https://business.columbia.edu/heilbrunn/about/valueinvestinghistory"
+   ]
+  },
+  {
+   "claim": "'Buying on margin' = buying with borrowed money; Graham's account carried about 44% margin debt",
+   "sources": [
+    "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf",
+    "https://novelinvestor.com/rise-fall-rise-ben-graham/"
+   ]
+  }
+ ],
+ "caption": "Benjamin Graham's fund lost about 70% from 1929 to 1932, while the Dow fell even more.\nThe stocks weren't what sank him. The borrowed money was: about $2 million of debt that never shrank.\nIn 1934 he wrote Security Analysis, built on one idea: margin of safety.\n\n#valueinvesting #benjamingraham #marginofsafety #stockmarkethistory #investing #longterminvesting\n\nFollow for a true market story every day.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "The Father of Value Investing Lost 70% in the 1929 Crash. Borrowed Money Did It.",
+ "sources": [
+  "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf",
+  "https://www.americanheritage.com/intelligent-investor",
+  "https://novelinvestor.com/rise-fall-rise-ben-graham/",
+  "https://completetradersedge.com/benjamin-graham-father-of-value-investing/",
+  "https://lemoncakesinvesting.substack.com/p/notes-on-how-they-did-it-benjamin",
+  "https://en.wikipedia.org/wiki/Margin_of_safety_(financial)",
+  "https://business.columbia.edu/heilbrunn/about/valueinvestinghistory"
+ ]
+}

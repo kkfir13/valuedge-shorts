@@ -5023,5 +5023,44 @@
   "avg_shot_s": 2.1,
   "duration": 54.633333,
   "lufs": "-14.5"
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "2026-12-16-0944",
+  "title": "Margin Meant Borrowed Money",
+  "yt_title": "The Father of Value Investing Lost 70% in the 1929 Crash. Borrowed Money Did It.",
+  "story": "Benjamin Graham's Joint Account 1929-32: -20% (1929), ~-50% (1930), -16% (1931), -3% (1932), ~70% in all vs Dow ~-74%; ~$2M borrowed against ~$4.5M unhedged longs; Jan 1930 an old man (John Dix) told him to sell out and pay off debts, Graham dismissed it; Columbia lecturer from 1928, Beresford duplex over Central Park; Security Analysis (Graham & Dodd, 1934) built around margin of safety. Mechanism: debt stays fixed while assets fall (house-with-a-mortgage analogy); punch: 'margin' meant borrowed money, he gave it a new meaning - margin of safety.",
+  "theme": "leverage vs margin of safety / the value master's own crash",
+  "sources": [
+   "https://www.ivey.uwo.ca/media/3065497/ben-graham-father-financial-analysis.pdf",
+   "https://www.americanheritage.com/intelligent-investor",
+   "https://novelinvestor.com/rise-fall-rise-ben-graham/",
+   "https://completetradersedge.com/benjamin-graham-father-of-value-investing/",
+   "https://lemoncakesinvesting.substack.com/p/notes-on-how-they-did-it-benjamin",
+   "https://en.wikipedia.org/wiki/Margin_of_safety_(financial)",
+   "https://business.columbia.edu/heilbrunn/about/valueinvestinghistory"
+  ],
+  "buffer": {
+   "instagram": "6b2249f824731906dc7343ef",
+   "tiktok": "6b2249fd49b9282569144f69",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-17T08:30:00+02:00",
+  "video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-16/2026-12-16-0944.mp4",
+  "voice": "kokoro am_fenrir (ElevenLabs Starter plan had 782 characters left; narration 803 + 300 margin needed; resets 2026-12-17 18:50 Israel time)",
+  "narrator": "am_fenrir",
+  "cta": "Follow. There's a better one tomorrow.",
+  "sets": [
+   "Art Deco elevator lobby (frame 0): dark panelled walls, two brass elevators whose half-moon floor dials read GRAHAM'S FUND and THE MARKET in cents; the fund needle plunges 100 -> 30 (-70%), the market's to 26 (-74%); red diamond rug",
+   "the Beresford duplex: blue-green wallpaper, tall window over Central Park (night skyline with moon; golden version), red curtains, sofa, floor lamp; calm golden follow shot",
+   "Columbia lecture hall: book-lined walls, COLUMBIA · 1928 sign, chalkboard PRICE vs VALUE (day) and FUND -70% / DOW -74% / ? (lamp-lit night), desks with two students",
+   "snowy Central Park, January 1930: bench, lamp post, bare trees, iron fence, brick apartment fronts behind, falling snow; the old man on the bench ('Sell out! Pay your debts!'), Ben waving 'NO, THANKS'",
+   "1929 brokers' loan desk: teal walls, brass teller cage, red BUY ON MARGIN! banner, LOANS · MARGIN sign, ledger board (1929 -20%, 1930 -50%, STOCKS falling / DEBT $2,000,000), coin stack halving, a silver-dollar pie shrinking to 30c; danger-light crash smash; golden finale where a giant SECURITY ANALYSIS book slams onto the counter and the banner flips to MARGIN OF SAFETY (SAFETY!)",
+   "cobalt stage (mechanism, push-through): a house tower on a pedestal split into a red LOAN block and a green YOURS block under a roof; the house sinks, the LOAN block stays, YOURS halves",
+   "small 1934 study: olive wallpaper, desk with typewriter and green lamp, growing manuscript, page CHAPTER 1 ... MARGIN OF SAFETY"
+  ],
+  "shots": 26,
+  "avg_shot_s": 1.93,
+  "duration_s": 50.266667
  }
 ]

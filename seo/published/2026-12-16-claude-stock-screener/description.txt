@@ -1,0 +1,38 @@
+How to use Claude as an AI stock screener with real data: connect it to ValuEdge (valuedge.app), then check the actual filters, results and data dates.
+Run the same screen free: https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-16-claude-stock-screener
+
+Chapters
+0:00 Why a Claude stock screen can fool you
+0:16 The short answer
+0:37 Step 1: Give Claude real data
+0:56 Step 2: Connect a screener to Claude
+1:33 Step 3: Write your rules in plain English
+1:56 Step 4: Read the results and the dates
+2:20 Step 5: Question the odd result
+2:40 Step 6: Add a second debt rule
+3:03 Try it yourself
+
+The six steps
+1. Give Claude real data. On its own, Claude answers from training data with a cutoff date, so it has no current prices or statements.
+2. Connect a screener to Claude through a connector (Model Context Protocol, the open standard Anthropic introduced in November 2024).
+3. Write your rules in plain English, then check the exact filters Claude sent.
+4. Read the results and the data dates. A capped result window is not the whole market.
+5. Question the odd result. A negative debt-to-equity ratio means shareholder equity is below zero, not that debt is low.
+6. Add a second debt rule, such as net debt to EBITDA of 2 or less.
+
+Prompts used
+"Find stocks with P/E under 20, revenue growth of 10% or more, debt-to-equity of 0.5 or less and positive free cash flow. Sort by ROIC."
+"Run it. Show the top six with ROIC and debt-to-equity, and the data dates."
+"Why do Booking and Fair Isaac have negative debt-to-equity?"
+"Add net debt to EBITDA of 2 or less and run it again."
+
+Data shown (ValuEdge Stock Screener connector, NYSE and NASDAQ, market cap $300M or more, fundamentals as of 9 Dec 2026; run 14 Dec 2026 and re-run 16 Dec 2026 with the same results): 60 companies passed all four rules inside a bounded 60-candidate window. Top six by ROIC: Booking Holdings (BKNG) 65.8%, debt-to-equity -1.98; Fair Isaac (FICO) 64.4%, -1.36; Manulife (MFC) 64.1%, 0.28; NVIDIA (NVDA) 62.8%, 0.14; Micron (MU) 50.1%, 0.04; Western Digital (WDC) 49.3%, 0.08. Net debt to EBITDA: Booking 0.44, Fair Isaac 4.01. With a limit of 2, Fair Isaac drops out.
+
+Plans checked 16 Dec 2026 on valuedge.app/pricing: Free $0; the signup trial includes 3 successful chat screens.
+
+Sources
+Anthropic, "Introducing the Model Context Protocol" (25 Nov 2024): https://www.anthropic.com/news/model-context-protocol
+
+Disclosure: ValuEdge makes this video and the connector shown. Not financial advice. Nothing here is a recommendation to buy or sell any security.
+
+#Claude #StockScreener #Investing

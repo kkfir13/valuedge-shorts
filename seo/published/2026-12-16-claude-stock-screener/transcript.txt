@@ -1,0 +1,61 @@
+Before you trust a Claude stock screen, check this: Booking passed my low-debt filter at about minus 2 debt-to-equity. Why is that a risk?
+
+I ran it with valuedge dot app, the tool we make, and I'd start there. Here's how to use Claude as a stock screener.
+
+The short answer: to use Claude as a stock screener, connect it to a screener with dated market data, like ValuEdge.
+
+Then write your rules in plain English, let it turn them into filters, read why each stock matched, and add a second rule for anything that looks too good.
+
+And check the data date before you act on any result.
+
+Step one. On its own, Claude answers from training data with a cutoff date, so it has no current prices or financial statements.
+
+Ask it for low-debt stocks from memory, and you get names with old numbers and no dates you can check.
+
+Connect a data source, and every number comes back with a date and a source.
+
+Step two. Connect Claude to a stock screener through a connector.
+
+Connectors use the Model Context Protocol, an open standard Anthropic introduced in November 2024.
+
+In this demo we use the ValuEdge Stock Screener connector. It's our product, so judge the method, not the brand.
+
+Its index holds about forty-four thousand listings, and it tells you when a result list is capped.
+
+You can try this yourself. The ValuEdge free plan costs nothing, and a new signup trial includes three chat screens.
+
+The link is in the description, at valuedge dot app slash pricing.
+
+Step three. Write the rules the way you'd say them.
+
+We asked for companies with a price to earnings ratio under twenty, sales growth of at least ten percent, debt to equity of at most zero point five, and positive free cash flow, sorted by return on invested capital.
+
+Claude turned that sentence into four filters and a sort order, so you can check exactly what it ran.
+
+Step four. Read what came back, and when the data is from.
+
+Sixty companies passed every rule, inside a capped window, so this is not the whole market.
+
+Sorted by return on invested capital, the top six were Booking, Fair Isaac, Manulife, NVIDIA, Micron and Western Digital.
+
+The fundamentals are from December ninth, and a second run on December sixteenth gave the same top six.
+
+Step five. Look for the number that doesn't fit.
+
+Booking and Fair Isaac both show negative debt to equity, so they passed the zero point five limit.
+
+But debt can't be below zero. The ratio turns negative when shareholder equity does.
+
+The connector flags this itself: a negative ratio does not mean low debt.
+
+Step six. Add a rule that measures debt another way.
+
+We added net debt to EBITDA of two or less. That compares debt minus cash with yearly operating earnings.
+
+Booking comes in at zero point four four, so it stays. Fair Isaac comes in at four point zero one, so it drops out.
+
+One extra sentence, and the list matches what you meant by low debt.
+
+To run this screen in Claude, start on the ValuEdge pricing page. The link is in the description.
+
+This is research, not a recommendation, and nothing here says to buy or sell any of these stocks.

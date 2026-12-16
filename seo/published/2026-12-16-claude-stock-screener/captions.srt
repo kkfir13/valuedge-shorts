@@ -1,0 +1,420 @@
+1
+00:00:01,150 --> 00:00:02,813
+Before you trust a Claude
+
+2
+00:00:02,673 --> 00:00:04,336
+stock screen, check this:
+
+3
+00:00:04,196 --> 00:00:06,328
+Booking passed my low-debt filter
+
+4
+00:00:06,188 --> 00:00:08,261
+at about minus 2 debt-to-equity.
+
+5
+00:00:08,121 --> 00:00:09,472
+Why is that a risk?
+
+6
+00:00:09,912 --> 00:00:11,858
+I ran it with valuedge dot app,
+
+7
+00:00:11,718 --> 00:00:12,874
+the tool we make,
+
+8
+00:00:12,734 --> 00:00:14,060
+and I'd start there.
+
+9
+00:00:13,920 --> 00:00:15,471
+Here's how to use Claude
+
+10
+00:00:15,331 --> 00:00:16,696
+as a stock screener.
+
+11
+00:00:16,936 --> 00:00:18,192
+The short answer:
+
+12
+00:00:18,052 --> 00:00:20,362
+to use Claude as a stock screener,
+
+13
+00:00:20,222 --> 00:00:21,912
+connect it to a screener
+
+14
+00:00:21,772 --> 00:00:23,399
+with dated market data,
+
+15
+00:00:23,259 --> 00:00:25,639
+like ValuEdge. Then write your
+
+16
+00:00:25,499 --> 00:00:26,974
+rules in plain English,
+
+17
+00:00:26,834 --> 00:00:28,697
+let it turn them into filters,
+
+18
+00:00:28,557 --> 00:00:30,310
+read why each stock matched,
+
+19
+00:00:30,170 --> 00:00:31,756
+and add a second rule for
+
+20
+00:00:31,616 --> 00:00:33,464
+anything that looks too good.
+
+21
+00:00:33,704 --> 00:00:35,515
+And check the data date before
+
+22
+00:00:35,375 --> 00:00:36,794
+you act on any result.
+
+23
+00:00:37,034 --> 00:00:38,558
+Step one. On its own,
+
+24
+00:00:38,418 --> 00:00:40,697
+Claude answers from training data
+
+25
+00:00:40,557 --> 00:00:41,955
+with a cutoff date,
+
+26
+00:00:41,815 --> 00:00:43,276
+so it has no current
+
+27
+00:00:43,136 --> 00:00:45,329
+prices or financial statements.
+
+28
+00:00:45,569 --> 00:00:47,955
+Ask it for low-debt stocks from memory,
+
+29
+00:00:47,815 --> 00:00:49,920
+and you get names with old numbers
+
+30
+00:00:49,780 --> 00:00:51,533
+and no dates you can check.
+
+31
+00:00:51,773 --> 00:00:53,162
+Connect a data source,
+
+32
+00:00:53,022 --> 00:00:54,954
+and every number comes back with
+
+33
+00:00:54,814 --> 00:00:56,134
+a date and a source.
+
+34
+00:00:56,374 --> 00:00:57,017
+Step two.
+
+35
+00:00:56,877 --> 00:00:58,324
+Connect Claude to a stock
+
+36
+00:00:58,184 --> 00:00:59,873
+screener through a connector.
+
+37
+00:01:00,113 --> 00:01:03,500
+Connectors use the Model Context Protocol,
+
+38
+00:01:03,360 --> 00:01:07,769
+an open standard Anthropic introduced in November 2024.
+
+39
+00:01:08,009 --> 00:01:09,369
+In this demo we use
+
+40
+00:01:09,229 --> 00:01:11,748
+the ValuEdge Stock Screener connector.
+
+41
+00:01:11,608 --> 00:01:12,846
+It's our product,
+
+42
+00:01:12,706 --> 00:01:14,127
+so judge the method,
+
+43
+00:01:13,987 --> 00:01:15,083
+not the brand.
+
+44
+00:01:15,323 --> 00:01:18,393
+Its index holds about forty-four thousand listings,
+
+45
+00:01:18,253 --> 00:01:19,633
+and it tells you when
+
+46
+00:01:19,493 --> 00:01:21,082
+a result list is capped.
+
+47
+00:01:21,322 --> 00:01:23,134
+You can try this yourself.
+
+48
+00:01:22,994 --> 00:01:25,486
+The ValuEdge free plan costs nothing,
+
+49
+00:01:25,346 --> 00:01:26,909
+and a new signup trial
+
+50
+00:01:26,769 --> 00:01:28,744
+includes three chat screens.
+
+51
+00:01:28,984 --> 00:01:30,960
+The link is in the description,
+
+52
+00:01:30,820 --> 00:01:33,989
+at valuedge dot app slash pricing. Step three.
+
+53
+00:01:33,849 --> 00:01:36,039
+Write the rules the way you'd say them.
+
+54
+00:01:36,279 --> 00:01:38,341
+We asked for companies with a
+
+55
+00:01:38,201 --> 00:01:40,776
+price to earnings ratio under twenty,
+
+56
+00:01:40,636 --> 00:01:43,210
+sales growth of at least ten percent,
+
+57
+00:01:43,070 --> 00:01:44,556
+debt to equity of at
+
+58
+00:01:44,416 --> 00:01:45,965
+most zero point five,
+
+59
+00:01:45,825 --> 00:01:47,823
+and positive free cash flow,
+
+60
+00:01:47,683 --> 00:01:50,298
+sorted by return on invested capital.
+
+61
+00:01:50,538 --> 00:01:52,752
+Claude turned that sentence into four
+
+62
+00:01:52,612 --> 00:01:54,171
+filters and a sort order,
+
+63
+00:01:54,031 --> 00:01:56,285
+so you can check exactly what it ran.
+
+64
+00:01:56,525 --> 00:01:58,347
+Step four. Read what came back,
+
+65
+00:01:58,207 --> 00:01:59,806
+and when the data is from.
+
+66
+00:02:00,046 --> 00:02:02,262
+Sixty companies passed every rule,
+
+67
+00:02:02,122 --> 00:02:03,686
+inside a capped window,
+
+68
+00:02:03,546 --> 00:02:05,683
+so this is not the whole market.
+
+69
+00:02:05,923 --> 00:02:08,606
+Sorted by return on invested capital,
+
+70
+00:02:08,466 --> 00:02:10,346
+the top six were Booking,
+
+71
+00:02:10,206 --> 00:02:12,353
+Fair Isaac, Manulife, NVIDIA,
+
+72
+00:02:12,213 --> 00:02:14,266
+Micron and Western Digital.
+
+73
+00:02:14,506 --> 00:02:17,059
+The fundamentals are from December ninth,
+
+74
+00:02:16,919 --> 00:02:18,724
+and a second run on December
+
+75
+00:02:18,584 --> 00:02:20,660
+sixteenth gave the same top six.
+
+76
+00:02:20,900 --> 00:02:22,259
+Step five. Look for the
+
+77
+00:02:22,119 --> 00:02:23,570
+number that doesn't fit.
+
+78
+00:02:23,810 --> 00:02:25,579
+Booking and Fair Isaac both
+
+79
+00:02:25,439 --> 00:02:27,324
+show negative debt to equity,
+
+80
+00:02:27,184 --> 00:02:29,808
+so they passed the zero point five limit.
+
+81
+00:02:30,048 --> 00:02:32,054
+But debt can't be below zero.
+
+82
+00:02:31,914 --> 00:02:35,516
+The ratio turns negative when shareholder equity does.
+
+83
+00:02:35,756 --> 00:02:37,955
+The connector flags this itself:
+
+84
+00:02:37,815 --> 00:02:40,552
+a negative ratio does not mean low debt.
+
+85
+00:02:40,792 --> 00:02:41,502
+Step six.
+
+86
+00:02:41,362 --> 00:02:43,993
+Add a rule that measures debt another way.
+
+87
+00:02:44,233 --> 00:02:45,672
+We added net debt to
+
+88
+00:02:45,532 --> 00:02:47,095
+EBITDA of two or less.
+
+89
+00:02:46,955 --> 00:02:48,952
+That compares debt minus cash
+
+90
+00:02:48,812 --> 00:02:50,972
+with yearly operating earnings.
+
+91
+00:02:51,212 --> 00:02:54,046
+Booking comes in at zero point four four,
+
+92
+00:02:53,906 --> 00:02:54,879
+so it stays.
+
+93
+00:02:54,739 --> 00:02:56,354
+Fair Isaac comes in at
+
+94
+00:02:56,214 --> 00:02:57,701
+four point zero one,
+
+95
+00:02:57,561 --> 00:02:58,832
+so it drops out.
+
+96
+00:02:59,072 --> 00:03:00,363
+One extra sentence,
+
+97
+00:03:00,223 --> 00:03:01,859
+and the list matches what
+
+98
+00:03:01,719 --> 00:03:03,223
+you meant by low debt.
+
+99
+00:03:03,463 --> 00:03:05,401
+To run this screen in Claude,
+
+100
+00:03:05,261 --> 00:03:07,559
+start on the ValuEdge pricing page.
+
+101
+00:03:07,419 --> 00:03:09,516
+The link is in the description.
+
+102
+00:03:09,757 --> 00:03:10,930
+This is research,
+
+103
+00:03:10,790 --> 00:03:12,194
+not a recommendation,
+
+104
+00:03:12,054 --> 00:03:13,860
+and nothing here says to buy
+
+105
+00:03:13,720 --> 00:03:15,566
+or sell any of these stocks.
+

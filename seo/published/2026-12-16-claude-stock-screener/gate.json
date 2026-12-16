@@ -1,0 +1,83 @@
+{
+ "hook": {
+  "ok": true,
+  "score": 77,
+  "band": "STRONG",
+  "formula": "The Question",
+  "parts": {
+   "SPECIFICITY": 74,
+   "ADDRESS": 76,
+   "STAKES": 88,
+   "CURIOSITY": 76,
+   "BREVITY": 79
+  },
+  "text": "Before you trust a Claude stock screen, check this: Booking passed my low-debt filter at about minus 2 debt-to-equity. Why is that a risk?"
+ },
+ "package": {
+  "ok": true,
+  "score": 98,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"How to Use Claude as a Stock Screener...\" - check the subject survives"
+   ]
+  ],
+  "good": [
+   "58 characters, inside the 60-character desktop cut",
+   "carries a concrete figure (6)",
+   "thumbnail and title carry different words"
+  ],
+  "thumb": "Not low debt"
+ },
+ "queries": {
+  "ok": true,
+  "queries": [
+   "claude stock screener",
+   "how to use claude as a stock screener",
+   "ai stock screener claude"
+  ],
+  "missing": {}
+ },
+ "answer": {
+  "ok": true,
+  "words": 61,
+  "names_subject": true,
+  "starts_s": 16.936
+ },
+ "sources": {
+  "ok": true,
+  "data_scenes": 4,
+  "missing_dated_source": []
+ },
+ "cta": {
+  "ok": true,
+  "link_in_first_300": true,
+  "cta_scenes": [
+   "cta"
+  ],
+  "before_60pct": true
+ },
+ "humanizer": {
+  "ok": true,
+  "hits": [
+   [
+    "description",
+    "chatbot-residue",
+    "as an ai"
+   ]
+  ]
+ },
+ "claims": {
+  "ok": true,
+  "hits": []
+ },
+ "opening": {
+  "ok": true,
+  "spoken_beat": 1,
+  "spoken_s": 9.912,
+  "answer_names_valuedge": true,
+  "on_screen_early": true,
+  "desc_line1": true
+ },
+ "pass": true
+}

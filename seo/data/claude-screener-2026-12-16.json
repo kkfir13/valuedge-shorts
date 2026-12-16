@@ -1,0 +1,95 @@
+{
+ "source": "ValuEdge Stock Screener connector (screen_stocks), retrieved 2026-12-16 02:53:20 and 02:53:42 UTC (metadata.retrieved_at)",
+ "scope": "NYSE/NASDAQ, market cap >= $300M, valid fair value only (legacy bounded 60-candidate window, not exhaustive); appliedFilters echoed by the server",
+ "fundamentals_as_of": "2026-12-09 (fundamentalsUpdatedAt per row)",
+ "technicals_as_of": "2026-12-14 / 2026-12-15 (per row dataAsOf)",
+ "index_size": 43906,
+ "screen_1": {
+  "filters": {
+   "peRatioMax": 20,
+   "revenueGrowthYoyMin": 0.1,
+   "debtEquityMax": 0.5,
+   "positiveFcfOnly": true,
+   "sortBy": "roic",
+   "sortDir": "desc"
+  },
+  "rawTotal": 60,
+  "funnel_remaining_after_all_four_rules": 60,
+  "matchedSymbols_count": 60,
+  "resultSetComplete": false,
+  "note": "fundamentalsDiagnostics.finalRows reported 39 (meaning not documented); the video states the funnel count (60 remaining after all four rules) and labels it a capped window",
+  "top6": [
+   {
+    "t": "BKNG",
+    "name": "Booking Holdings",
+    "roic": 0.6578872,
+    "debt_equity": -1.9771308,
+    "net_debt_ebitda": 0.4435957,
+    "pe": 16.297,
+    "rev_growth_yoy": 0.1338725,
+    "caveat": "Negative debt/equity can reflect negative equity. It does not establish low debt."
+   },
+   {
+    "t": "FICO",
+    "name": "Fair Isaac",
+    "roic": 0.6435404,
+    "debt_equity": -1.3628,
+    "net_debt_ebitda": 4.0062483,
+    "pe": 16.872,
+    "rev_growth_yoy": 0.1591493,
+    "caveat": "Negative debt/equity can reflect negative equity. It does not establish low debt."
+   },
+   {
+    "t": "MFC",
+    "name": "Manulife Financial",
+    "roic": 0.6407628,
+    "debt_equity": 0.2807222,
+    "net_debt_ebitda": -1.3345543,
+    "pe": 16.546,
+    "rev_growth_yoy": 8.2741493
+   },
+   {
+    "t": "NVDA",
+    "name": "NVIDIA",
+    "roic": 0.6284636,
+    "debt_equity": 0.1430554,
+    "net_debt_ebitda": 0.0328919,
+    "pe": 13.221,
+    "rev_growth_yoy": 1.1420341
+   },
+   {
+    "t": "MU",
+    "name": "Micron Technology",
+    "roic": 0.5011144,
+    "debt_equity": 0.0374265,
+    "net_debt_ebitda": -0.3048887,
+    "pe": 9.821,
+    "rev_growth_yoy": 0.488511
+   },
+   {
+    "t": "WDC",
+    "name": "Western Digital",
+    "roic": 0.4930703,
+    "debt_equity": 0.0844031,
+    "net_debt_ebitda": -0.0555438,
+    "pe": 11.304,
+    "rev_growth_yoy": 0.5070445
+   }
+  ]
+ },
+ "screen_2": {
+  "filters": "screen_1 + netDebtToEbitdaMax 2",
+  "top6": [
+   "BKNG",
+   "MFC",
+   "NVDA",
+   "MU",
+   "WDC",
+   "SLDE"
+  ],
+  "dropped_vs_screen_1": [
+   "FICO (net debt/EBITDA 4.01)"
+  ]
+ },
+ "compared_with": "seo/data/claude-screener-2026-12-14.json: every displayed value (ROIC, D/E, net debt/EBITDA, 60 passed, top six order, FICO dropped) unchanged; index size 43,902 -> 43,906"
+}

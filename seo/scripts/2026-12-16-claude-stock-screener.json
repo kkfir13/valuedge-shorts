@@ -1,0 +1,696 @@
+{
+ "slug": "2026-12-16-claude-stock-screener",
+ "title": "How to Use Claude as a Stock Screener (6 Steps, Real Data)",
+ "primary_keyword": "how to use claude as a stock screener",
+ "secondary_keywords": [
+  "claude stock screener",
+  "ai stock screener claude",
+  "claude stock screener prompt",
+  "claude ai stock screener",
+  "low debt stock screen"
+ ],
+ "queries": [
+  "claude stock screener",
+  "how to use claude as a stock screener",
+  "ai stock screener claude"
+ ],
+ "intent": "informational / how-to, with tool sub-intent (screener connector for Claude)",
+ "cluster": "AI Investing",
+ "destination": "https://valuedge.app/pricing",
+ "destination_label": "ValuEdge pricing page (Free $0; signup trial includes 3 chat screens; checked 16 Dec 2026)",
+ "look": "ledger",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "steps": 6,
+ "lead_s": 0.9,
+ "thumbnail_s": 0.4,
+ "thumb": {
+  "words": "Not low debt",
+  "figure": "−1.98",
+  "figure_note": "Booking Holdings, debt-to-equity",
+  "tag": "Passed the screen",
+  "tone": "warn"
+ },
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "title": "My low-debt screen passed Booking Holdings.",
+   "rows": [
+    {
+     "label": "Rule Claude ran: debt-to-equity",
+     "value": "0.5 or less",
+     "head": true
+    },
+    {
+     "label": "Booking Holdings, debt-to-equity",
+     "value": "−1.98",
+     "cls": "warn",
+     "mark_at": [
+      0,
+      16
+     ]
+    }
+   ],
+   "note": "Passed the low-debt filter. Fundamentals as of 9 Dec 2026, from valuedge.app."
+  },
+  "answer": {
+   "type": "answer",
+   "kicker": "The short answer",
+   "rail_title": "How to use Claude as a stock screener",
+   "text": "Connect Claude to a screener with dated data, then check what it ran and why each stock passed.",
+   "items": [
+    {
+     "text": "Connect real data, like valuedge.app",
+     "at": [
+      0,
+      10
+     ]
+    },
+    {
+     "text": "Write rules in plain English",
+     "at": [
+      1,
+      1
+     ]
+    },
+    {
+     "text": "Read why each stock matched",
+     "at": [
+      1,
+      13
+     ]
+    },
+    {
+     "text": "Add a rule for the odd result",
+     "at": [
+      1,
+      19
+     ]
+    },
+    {
+     "text": "Check the data date",
+     "at": [
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  "problem": {
+   "type": "compare",
+   "kicker": "Step 1 of 6",
+   "title": "Memory or a dated source",
+   "left": {
+    "title": "Claude from memory",
+    "items": [
+     {
+      "text": "Answers from training data",
+      "at": [
+       0,
+       6
+      ]
+     },
+     {
+      "text": "No current prices or statements",
+      "at": [
+       0,
+       17
+      ]
+     },
+     {
+      "text": "Old numbers, no dates",
+      "at": [
+       1,
+       10
+      ]
+     }
+    ]
+   },
+   "right": {
+    "title": "Claude + a screener connector",
+    "items": [
+     {
+      "text": "Filters run on real data",
+      "at": [
+       2,
+       0
+      ]
+     },
+     {
+      "text": "Every number has a date",
+      "at": [
+       2,
+       5
+      ]
+     }
+    ]
+   }
+  },
+  "mcp": {
+   "type": "mcp",
+   "kicker": "Step 2 of 6",
+   "title": "How the connector works",
+   "nodes": [
+    [
+     "Claude",
+     "your rules in plain English"
+    ],
+    [
+     "ValuEdge connector",
+     "Stock Screener"
+    ],
+    [
+     "Screener index",
+     "43,906 listings"
+    ]
+   ],
+   "note": "MCP is an open standard Anthropic introduced in November 2024. ValuEdge makes this connector.",
+   "note_at": [
+    1,
+    0
+   ],
+   "aside": {
+    "value": "43,906",
+    "label": "listings in the screener index",
+    "at": [
+     3,
+     0
+    ]
+   }
+  },
+  "cta": {
+   "type": "cta",
+   "kicker": "Try it on your own rules",
+   "title": "Run the same screen in Claude",
+   "steps": [
+    {
+     "text": "Open valuedge.app/pricing",
+     "small": "Free plan: $0",
+     "at": [
+      0,
+      5
+     ]
+    },
+    {
+     "text": "Connect the screener to Claude",
+     "at": [
+      0,
+      12
+     ]
+    },
+    {
+     "text": "Paste the prompt from the description",
+     "small": "Signup trial: 3 chat screens",
+     "at": [
+      1,
+      0
+     ]
+    }
+   ],
+   "url": "valuedge.app/pricing",
+   "url_label": "Start free",
+   "note": "Free plan $0. The signup trial includes 3 chat screens. Checked 16 Dec 2026.",
+   "box_at": [
+    1,
+    6
+   ]
+  },
+  "rules": {
+   "type": "prompt",
+   "kicker": "Step 3 of 6",
+   "title": "One sentence, four filters",
+   "prompt": "Find stocks with P/E under 20, revenue growth of 10% or more, debt-to-equity of 0.5 or less and positive free cash flow. Sort by ROIC.",
+   "result_label": "Filters Claude sent to the screener",
+   "rows": [
+    {
+     "label": "P/E",
+     "value": "< 20",
+     "note": "Price to earnings",
+     "at": [
+      1,
+      6
+     ]
+    },
+    {
+     "label": "Revenue growth",
+     "value": "≥ 10%",
+     "note": "Year over year",
+     "at": [
+      1,
+      12
+     ]
+    },
+    {
+     "label": "Debt-to-equity",
+     "value": "≤ 0.5",
+     "note": "The low-debt rule",
+     "at": [
+      1,
+      19
+     ]
+    },
+    {
+     "label": "Free cash flow",
+     "value": "Positive",
+     "note": "Trailing",
+     "at": [
+      1,
+      29
+     ]
+    },
+    {
+     "label": "Sort",
+     "value": "ROIC",
+     "note": "High to low",
+     "at": [
+      1,
+      33
+     ]
+    }
+   ],
+   "source": "ValuEdge Stock Screener connector (screen_stocks), NYSE and NASDAQ, market cap $300M or more. Fundamentals as of 9 Dec 2026. First run 14 Dec 2026, re-run 16 Dec 2026 with the same results.",
+   "aside": {
+    "value": "4",
+    "label": "filters from one sentence",
+    "at": [
+     2,
+     5
+    ]
+   }
+  },
+  "results": {
+   "type": "prompt",
+   "kicker": "Step 4 of 6",
+   "title": "Top 6 of 60 that passed",
+   "prompt": "Run it. Show the top six with ROIC and debt-to-equity, and the data dates.",
+   "result_label": "Screener returned: 60 passed in a capped window",
+   "rows": [
+    {
+     "label": "Booking Holdings (BKNG)",
+     "value": "65.8%",
+     "note": "D/E −1.98",
+     "at": [
+      2,
+      10
+     ],
+     "mark_at": [
+      2,
+      10
+     ]
+    },
+    {
+     "label": "Fair Isaac (FICO)",
+     "value": "64.4%",
+     "note": "D/E −1.36",
+     "at": [
+      2,
+      11
+     ]
+    },
+    {
+     "label": "Manulife (MFC)",
+     "value": "64.1%",
+     "note": "D/E 0.28",
+     "at": [
+      2,
+      13
+     ]
+    },
+    {
+     "label": "NVIDIA (NVDA)",
+     "value": "62.8%",
+     "note": "D/E 0.14",
+     "at": [
+      2,
+      14
+     ]
+    },
+    {
+     "label": "Micron (MU)",
+     "value": "50.1%",
+     "note": "D/E 0.04",
+     "at": [
+      2,
+      15
+     ]
+    },
+    {
+     "label": "Western Digital (WDC)",
+     "value": "49.3%",
+     "note": "D/E 0.08",
+     "at": [
+      2,
+      17
+     ]
+    }
+   ],
+   "source": "ValuEdge Stock Screener connector (screen_stocks), NYSE and NASDAQ, market cap $300M or more. Fundamentals as of 9 Dec 2026. First run 14 Dec 2026, re-run 16 Dec 2026 with the same results. ROIC shown. Bounded 60-candidate window, not every stock.",
+   "aside": {
+    "value": "60",
+    "label": "passed all four rules, inside a capped window",
+    "at": [
+     1,
+     0
+    ]
+   }
+  },
+  "odd": {
+   "type": "prompt",
+   "kicker": "Step 5 of 6",
+   "title": "Negative isn't low",
+   "prompt": "Why do Booking and Fair Isaac have negative debt-to-equity?",
+   "result_label": "Connector returned",
+   "rows": [
+    {
+     "label": "Booking, debt-to-equity",
+     "value": "−1.98",
+     "note": "Passed the 0.5 limit",
+     "at": [
+      1,
+      0
+     ],
+     "cls": "neg"
+    },
+    {
+     "label": "Fair Isaac, debt-to-equity",
+     "value": "−1.36",
+     "note": "Passed the 0.5 limit",
+     "at": [
+      1,
+      2
+     ],
+     "cls": "neg"
+    },
+    {
+     "label": "Why negative",
+     "value": "Equity < 0",
+     "note": "Debt itself can't be negative",
+     "at": [
+      2,
+      7
+     ]
+    },
+    {
+     "label": "Connector caveat",
+     "value": "Not low debt",
+     "note": "Negative D/E doesn't show low debt",
+     "at": [
+      3,
+      3
+     ],
+     "mark_at": [
+      3,
+      3
+     ]
+    }
+   ],
+   "source": "ValuEdge Stock Screener connector (screen_stocks), NYSE and NASDAQ, market cap $300M or more. Fundamentals as of 9 Dec 2026. First run 14 Dec 2026, re-run 16 Dec 2026 with the same results.",
+   "aside": {
+    "value": "2",
+    "label": "of the top 6 have a negative ratio",
+    "at": [
+     1,
+     0
+    ]
+   }
+  },
+  "fix": {
+   "type": "bars",
+   "kicker": "Step 6 of 6",
+   "title": "Net debt to EBITDA, limit 2",
+   "bars": [
+    {
+     "label": "Your limit",
+     "value": 2.0,
+     "display": "2.00×",
+     "cls": "hl",
+     "at": [
+      1,
+      7
+     ]
+    },
+    {
+     "label": "Booking stays",
+     "value": 0.44,
+     "display": "0.44×",
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "label": "Fair Isaac drops out",
+     "value": 4.01,
+     "display": "4.01×",
+     "cls": "px",
+     "at": [
+      2,
+      11
+     ],
+     "mark_at": [
+      2,
+      11
+     ]
+    }
+   ],
+   "formula": "Net debt = debt minus cash. EBITDA = yearly operating earnings before depreciation.",
+   "formula_at": [
+    1,
+    10
+   ],
+   "source": "ValuEdge Stock Screener, same rules plus net debt/EBITDA of 2 or less. Fundamentals as of 9 Dec 2026, re-run 16 Dec 2026.",
+   "ch": 520,
+   "aside": {
+    "value": "5",
+    "label": "of the first top 6 still pass the second rule",
+    "at": [
+     3,
+     0
+    ]
+   }
+  },
+  "end": {
+   "type": "end",
+   "line": "Screen stocks in Claude with dated data.",
+   "url": "valuedge.app/pricing",
+   "fine": "Research only. Not financial advice."
+  }
+ },
+ "beats": [
+  {
+   "text": "Before you trust a Claude stock screen, check this: Booking passed my low-debt filter at about minus 2 debt-to-equity. Why is that a risk?",
+   "scene": "hook",
+   "chapter": "Why a Claude stock screen can fool you"
+  },
+  {
+   "text": "I ran it with valuedge dot app, the tool we make, and I'd start there. Here's how to use Claude as a stock screener.",
+   "scene": "hook"
+  },
+  {
+   "text": "The short answer: to use Claude as a stock screener, connect it to a screener with dated market data, like ValuEdge.",
+   "scene": "answer",
+   "chapter": "The short answer"
+  },
+  {
+   "text": "Then write your rules in plain English, let it turn them into filters, read why each stock matched, and add a second rule for anything that looks too good.",
+   "scene": "answer"
+  },
+  {
+   "text": "And check the data date before you act on any result.",
+   "scene": "answer"
+  },
+  {
+   "text": "Step one. On its own, Claude answers from training data with a cutoff date, so it has no current prices or financial statements.",
+   "scene": "problem",
+   "chapter": "Step 1: Give Claude real data",
+   "step": 1
+  },
+  {
+   "text": "Ask it for low-debt stocks from memory, and you get names with old numbers and no dates you can check.",
+   "scene": "problem"
+  },
+  {
+   "text": "Connect a data source, and every number comes back with a date and a source.",
+   "scene": "problem"
+  },
+  {
+   "text": "Step two. Connect Claude to a stock screener through a connector.",
+   "scene": "mcp",
+   "chapter": "Step 2: Connect a screener to Claude",
+   "step": 2
+  },
+  {
+   "text": "Connectors use the Model Context Protocol, an open standard Anthropic introduced in November 2024.",
+   "scene": "mcp"
+  },
+  {
+   "text": "In this demo we use the ValuEdge Stock Screener connector. It's our product, so judge the method, not the brand.",
+   "scene": "mcp"
+  },
+  {
+   "text": "Its index holds about forty-four thousand listings, and it tells you when a result list is capped.",
+   "scene": "mcp"
+  },
+  {
+   "text": "You can try this yourself. The ValuEdge free plan costs nothing, and a new signup trial includes three chat screens.",
+   "scene": "cta"
+  },
+  {
+   "text": "The link is in the description, at valuedge dot app slash pricing.",
+   "scene": "cta"
+  },
+  {
+   "text": "Step three. Write the rules the way you'd say them.",
+   "scene": "rules",
+   "chapter": "Step 3: Write your rules in plain English",
+   "step": 3
+  },
+  {
+   "text": "We asked for companies with a price to earnings ratio under twenty, sales growth of at least ten percent, debt to equity of at most zero point five, and positive free cash flow, sorted by return on invested capital.",
+   "scene": "rules"
+  },
+  {
+   "text": "Claude turned that sentence into four filters and a sort order, so you can check exactly what it ran.",
+   "scene": "rules"
+  },
+  {
+   "text": "Step four. Read what came back, and when the data is from.",
+   "scene": "results",
+   "chapter": "Step 4: Read the results and the dates",
+   "step": 4
+  },
+  {
+   "text": "Sixty companies passed every rule, inside a capped window, so this is not the whole market.",
+   "scene": "results"
+  },
+  {
+   "text": "Sorted by return on invested capital, the top six were Booking, Fair Isaac, Manulife, NVIDIA, Micron and Western Digital.",
+   "scene": "results"
+  },
+  {
+   "text": "The fundamentals are from December ninth, and a second run on December sixteenth gave the same top six.",
+   "scene": "results"
+  },
+  {
+   "text": "Step five. Look for the number that doesn't fit.",
+   "scene": "odd",
+   "chapter": "Step 5: Question the odd result",
+   "step": 5
+  },
+  {
+   "text": "Booking and Fair Isaac both show negative debt to equity, so they passed the zero point five limit.",
+   "scene": "odd"
+  },
+  {
+   "text": "But debt can't be below zero. The ratio turns negative when shareholder equity does.",
+   "scene": "odd"
+  },
+  {
+   "text": "The connector flags this itself: a negative ratio does not mean low debt.",
+   "scene": "odd"
+  },
+  {
+   "text": "Step six. Add a rule that measures debt another way.",
+   "scene": "fix",
+   "chapter": "Step 6: Add a second debt rule",
+   "step": 6
+  },
+  {
+   "text": "We added net debt to EBITDA of two or less. That compares debt minus cash with yearly operating earnings.",
+   "scene": "fix"
+  },
+  {
+   "text": "Booking comes in at zero point four four, so it stays. Fair Isaac comes in at four point zero one, so it drops out.",
+   "scene": "fix"
+  },
+  {
+   "text": "One extra sentence, and the list matches what you meant by low debt.",
+   "scene": "fix"
+  },
+  {
+   "text": "To run this screen in Claude, start on the ValuEdge pricing page. The link is in the description.",
+   "scene": "end",
+   "chapter": "Try it yourself"
+  },
+  {
+   "text": "This is research, not a recommendation, and nothing here says to buy or sell any of these stocks.",
+   "scene": "end"
+  }
+ ],
+ "description": "How to use Claude as an AI stock screener with real data: connect it to ValuEdge (valuedge.app), then check the actual filters, results and data dates.\nRun the same screen free: {LINK}\n\nChapters\n{CHAPTERS}\n\nThe six steps\n1. Give Claude real data. On its own, Claude answers from training data with a cutoff date, so it has no current prices or statements.\n2. Connect a screener to Claude through a connector (Model Context Protocol, the open standard Anthropic introduced in November 2024).\n3. Write your rules in plain English, then check the exact filters Claude sent.\n4. Read the results and the data dates. A capped result window is not the whole market.\n5. Question the odd result. A negative debt-to-equity ratio means shareholder equity is below zero, not that debt is low.\n6. Add a second debt rule, such as net debt to EBITDA of 2 or less.\n\nPrompts used\n\"Find stocks with P/E under 20, revenue growth of 10% or more, debt-to-equity of 0.5 or less and positive free cash flow. Sort by ROIC.\"\n\"Run it. Show the top six with ROIC and debt-to-equity, and the data dates.\"\n\"Why do Booking and Fair Isaac have negative debt-to-equity?\"\n\"Add net debt to EBITDA of 2 or less and run it again.\"\n\nData shown (ValuEdge Stock Screener connector, NYSE and NASDAQ, market cap $300M or more, fundamentals as of 9 Dec 2026; run 14 Dec 2026 and re-run 16 Dec 2026 with the same results): 60 companies passed all four rules inside a bounded 60-candidate window. Top six by ROIC: Booking Holdings (BKNG) 65.8%, debt-to-equity -1.98; Fair Isaac (FICO) 64.4%, -1.36; Manulife (MFC) 64.1%, 0.28; NVIDIA (NVDA) 62.8%, 0.14; Micron (MU) 50.1%, 0.04; Western Digital (WDC) 49.3%, 0.08. Net debt to EBITDA: Booking 0.44, Fair Isaac 4.01. With a limit of 2, Fair Isaac drops out.\n\nPlans checked 16 Dec 2026 on valuedge.app/pricing: Free $0; the signup trial includes 3 successful chat screens.\n\nSources\nAnthropic, \"Introducing the Model Context Protocol\" (25 Nov 2024): https://www.anthropic.com/news/model-context-protocol\n\nDisclosure: ValuEdge makes this video and the connector shown. Not financial advice. Nothing here is a recommendation to buy or sell any security.\n\n#Claude #StockScreener #Investing",
+ "facts": [
+  {
+   "claim": "Screen 1 (P/E<20, rev growth>=10%, D/E<=0.5, positive FCF, sort ROIC desc): 60 candidates passed in a bounded window; top six BKNG 65.79% D/E -1.977, FICO 64.35% D/E -1.363, MFC 64.08% 0.281, NVDA 62.85% 0.143, MU 50.11% 0.037, WDC 49.31% 0.084. Connector caveat on BKNG/FICO: negative D/E can reflect negative equity and does not establish low debt.",
+   "sources": [
+    "seo/data/claude-screener-2026-12-14.json (ValuEdge screen_stocks, retrieved 2026-12-14 07:49-07:50 UTC)",
+    "seo/data/claude-screener-2026-12-16.json (ValuEdge screen_stocks, retrieved 2026-12-16 02:53 UTC: same top six and values)"
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "claim": "Net debt/EBITDA BKNG 0.44, FICO 4.01; adding netDebtToEbitdaMax 2 drops FICO, keeps BKNG.",
+   "sources": [
+    "seo/data/claude-screener-2026-12-14.json",
+    "seo/data/claude-screener-2026-12-16.json"
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "claim": "ValuEdge Free plan $0; signup trial includes 3 successful chat screens.",
+   "sources": [
+    "https://valuedge.app/pricing"
+   ],
+   "checked": "2026-12-16",
+   "note": "WebFetch 16 Dec 2026 run (stored copy 2026-12-15 03:00 UTC): H1 'Compare ValuEdge plans', Free $0, 'The signup Trial includes 3 successful chat screens.'"
+  },
+  {
+   "claim": "MCP is an open standard introduced by Anthropic in November 2024.",
+   "sources": [
+    "https://www.anthropic.com/news/model-context-protocol"
+   ],
+   "checked": "2026-12-05"
+  },
+  {
+   "claim": "Screener index size 43,906 listings (coverage.totalIndexed).",
+   "sources": [
+    "seo/data/claude-screener-2026-12-16.json"
+   ],
+   "checked": "2026-12-16"
+  }
+ ],
+ "research": {
+  "autocomplete_2026-12-14": {
+   "youtube 'claude stock'": [
+    "claude stock trading",
+    "claude stocks",
+    "claude stock market",
+    "claude stock analysis",
+    "claude stock screener"
+   ],
+   "youtube 'claude stock screener'": [
+    "claude code stock screener",
+    "claude ai stock screener"
+   ],
+   "google 'claude stock screener'": [
+    "claude stock screener prompt",
+    "claude stock screening",
+    "claude code stock screener",
+    "claude ai stock screener"
+   ]
+  },
+  "why_this_topic": "Not covered by the library (12-05 targeted ChatGPT stock analysis). ValuEdge's screener connector is the direct answer, and the signup trial includes chat screens, so the video can end in a signup.",
+  "run_2026-12-16": {
+   "volumes": "NOT AVAILABLE — Ahrefs keywords-explorer-overview returned 'Insufficient plan' (16 Dec 2026)",
+   "autocomplete": "Google/YouTube suggest endpoints not fetchable this run (WebFetch permission not granted); the 14 Dec 2026 autocomplete results above stand as the demand evidence",
+   "serp_2026-12-16 'how to use Claude as a stock screener'": [
+    "dev.to (Kevin Meneses): 'I gave Claude a stock screener' (EODHD API; sector/market cap/EPS>0 filters, no data dates shown)",
+    "analyticsvidhya.com: How to Use Claude for Stock Research, Portfolio Reviews and Trades",
+    "investwithai.substack.com: Building an advanced stock screener with AI",
+    "intrinio.com: How To Use Claude For Stock Analysis With Live Financial Data",
+    "claude.com tutorial: financial analysis workflows with Claude",
+    "several MCP server listings (mcp-stockscreen, Shibui Finance, tapetide)"
+   ],
+   "serp_gap": "Top results are articles or code tutorials; none shows a screen's actual filters, the data dates, or a result that passes a rule for the wrong reason (negative debt-to-equity) and how to fix it with a second rule."
+  }
+ }
+}

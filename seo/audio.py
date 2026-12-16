@@ -53,6 +53,7 @@ def mix(voice_mp3, dur, cuts, work, out_m4a, seed=0):
     m = json.loads(st[st.rindex("{"):st.rindex("}") + 1])
     ln = (f"loudnorm=I=-14:TP=-1.6:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
           f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
-    run(["ffmpeg", "-v", "error", "-y", "-i", pre, "-af", ln + ",aresample=48000", "-c:a", "aac", "-b:a", "192k", out_m4a])
+    # brick-wall at -2 dBFS after loudnorm: AAC encoding pushed true peak to -0.6 dBTP on 2026-12-16 (QA limit -0.9)
+    run(["ffmpeg", "-v", "error", "-y", "-i", pre, "-af", ln + ",aresample=48000,alimiter=limit=0.79:attack=2:release=50:level=disabled", "-c:a", "aac", "-b:a", "192k", out_m4a])
     # music level relative to voice (gated RMS), for QA
     return {"premix_lufs": float(m["input_i"])}

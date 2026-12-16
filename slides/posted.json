@@ -15,7 +15,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 6.96,
-   "updated": "2026-12-15T07:40:21.566Z"
+   "updated": "2026-12-16T06:41:30.978Z"
   }
  },
  {
@@ -72,12 +72,12 @@
   "status": "published (shareNow); Buffer status 'sending', 6 images, no error at 18:28Z",
   "published_at": "2026-12-03T18:28Z",
   "stats": {
-   "views": 124,
+   "views": 127,
    "reactions": 1,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 3.97,
-   "updated": "2026-12-15T07:40:21.566Z"
+   "avg_watch_s": 3.94,
+   "updated": "2026-12-16T06:41:30.978Z"
   }
  },
  {
@@ -140,7 +140,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 5.74,
-   "updated": "2026-12-15T07:40:21.566Z"
+   "updated": "2026-12-16T06:41:30.978Z"
   }
  },
  {
@@ -218,12 +218,12 @@
   "published_at": "2026-12-05T18:28Z",
   "stats_note": "At publish: crashes (ranked list, $ and years) 141 views/7.4s avg; bestdays (myth vs data, $ amounts) 153/6.3s; dow12 (then vs now trivia) 120/4.9s, 1 like. Money-number posts hold attention longer; no comments on any yet.",
   "stats": {
-   "views": 145,
+   "views": 146,
    "reactions": 5,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 7.98,
-   "updated": "2026-12-15T07:40:21.565Z"
+   "avg_watch_s": 7.89,
+   "updated": "2026-12-16T06:41:30.977Z"
   }
  },
  {
@@ -289,8 +289,8 @@
    "reactions": 1,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 3.58,
-   "updated": "2026-12-15T07:40:21.565Z"
+   "avg_watch_s": 3.23,
+   "updated": "2026-12-16T18:22:05.675Z"
   }
  },
  {
@@ -355,7 +355,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 3.04,
-   "updated": "2026-12-15T07:40:21.565Z"
+   "updated": "2026-12-16T18:22:05.590Z"
   }
  },
  {
@@ -425,7 +425,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 4.85,
-   "updated": "2026-12-15T07:40:21.565Z"
+   "updated": "2026-12-16T18:22:05.653Z"
   }
  },
  {
@@ -543,7 +543,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 38.22,
-   "updated": "2026-12-15T07:40:21.565Z"
+   "updated": "2026-12-16T18:22:05.638Z"
   }
  },
  {
@@ -630,7 +630,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 12.53,
-   "updated": "2026-12-15T07:40:21.565Z"
+   "updated": "2026-12-16T18:22:05.622Z"
   }
  },
  {
@@ -715,7 +715,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 8.67,
-   "updated": "2026-12-15T07:40:21.564Z"
+   "updated": "2026-12-16T18:22:05.674Z"
   }
  },
  {
@@ -796,7 +796,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 4.37,
-   "updated": "2026-12-15T07:40:21.564Z"
+   "updated": "2026-12-16T18:22:05.614Z"
   },
   "stats_read_note": "2026-12-12 run: slideshows 2-14 days old all 113-157 views, 0 comments; top 3 by views lumpsum 157 & bestdays 156 (both myth vs. data, hook about the viewer's own behaviour) and templeton 143 (step story); bottom 3 groner 113, zerostocks 114 (ranked list), dow12 121 (then vs. now). Step stories get the most likes (janitor 5, templeton 3)."
  },
@@ -869,7 +869,7 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 3.9,
-   "updated": "2026-12-15T07:40:21.564Z"
+   "updated": "2026-12-16T18:22:05.626Z"
   }
  },
  {
@@ -941,7 +941,15 @@
   ],
   "buffer_post_id": "6b2035f9877a81e6f1193a4a",
   "status": "published (shareNow); Buffer status 'sending', 7 images, no error at 18:31Z",
-  "stats_note": "As of Buffer metrics 2026-12-14 08:39Z (posts 2-14 days old): top 3 by views santa 312, brkdips 312 (reach 127), lumpsum 157 - all end on a question about the viewer's own decision (myth vs. data / be honest). Bottom 3: groner 113, zerostocks 114, dow12 121 - stories about other people or lists (step story, ranked list, then vs. now), though zerostocks (38.2 s) and groner (12.5 s) hold the longest average watch. Still 0 comments and 0 shares on every post; reactions led by person stories (janitor 5, templeton 3)."
+  "stats_note": "As of Buffer metrics 2026-12-14 08:39Z (posts 2-14 days old): top 3 by views santa 312, brkdips 312 (reach 127), lumpsum 157 - all end on a question about the viewer's own decision (myth vs. data / be honest). Bottom 3: groner 113, zerostocks 114, dow12 121 - stories about other people or lists (step story, ranked list, then vs. now), though zerostocks (38.2 s) and groner (12.5 s) hold the longest average watch. Still 0 comments and 0 shares on every post; reactions led by person stories (janitor 5, templeton 3).",
+  "stats": {
+   "views": 138,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_s": 2.52,
+   "updated": "2026-12-16T18:22:05.657Z"
+  }
  },
  {
   "date": "2026-12-15",
@@ -1000,5 +1008,87 @@
   "set": "pine-forest campsite: trail chart board, tent, campfire, backpack; hiker in red jacket + mustard beanie",
   "buffer_post_id": "6b2186ed8d03dfd0b21fb885",
   "status": "published (shareNow); Buffer status 'sending' at creation, 7 images, no error"
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "2026-12-16-dow1000",
+  "title": "Dow 1,000: first close above it Nov 1972 (1,003.16), low 577.60 Dec 1974, no new record close until Nov 1982 (1,065.49); CPI x2.3 over the decade; first close above 54,000 Aug 2026",
+  "format": "then vs. now",
+  "hook": "the dow hit 1,000.\nthen waited\nten years.",
+  "slides": [
+   "the dow hit 1,000.\nthen waited\nten years.",
+   "november 1972:\nthe dow's first close\nabove 1,000",
+   "two years later,\ndecember 1974:\nit closed at 577",
+   "no new record high\nuntil november 1982.\nalmost 10 years",
+   "prices more than\ndoubled. after inflation,\nthat record was\nworth under half",
+   "since then?\nthe dow first closed\nabove 54,000\nin august 2026",
+   "be honest: would you\nhave held through\nthose 10 years?"
+  ],
+  "caption": "Dow 1,000 in 1972, and the 10 years that followed: the Dow Jones Industrial Average first closed above 1,000 on November 14, 1972 (1,003.16). By December 6, 1974 it closed at 577.60. It did not set a new record close until November 3, 1982 (1,065.49), almost 10 years after its January 1973 high. Over that decade US consumer prices more than doubled (CPI-U x2.3), so the 1982 record bought less than half of what Dow 1,000 did in 1972. On August 4, 2026 the Dow closed above 54,000 for the first time.\nDow price index, before dividends; records are closing highs. Inflation: BLS CPI-U, Nov 1972 to Nov 1982. Past data, not a prediction.\nBe honest: would you have held through those 10 years?\n\n#dowjones #stockmarkethistory #longterminvesting\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+  "tiktok_title": "Dow 1,000 in 1972: no new record high until 1982",
+  "facts": [
+   {
+    "claim": "The Dow first closed above 1,000 on November 14, 1972, at 1,003.16",
+    "sources": [
+     "https://www.spglobal.com/spdji/en/landing/investment-themes/the-dow-milestones/ (S&P Dow Jones Indices, The Dow's 1,000-Point Milestones): first close above 1,000 on 11/14/1972 at 1,003.16",
+     "https://www.goldmansachs.com/our-firm/history/moments/1972-djia-1000 (Goldman Sachs history, 1972 DJIA 1000): crossed 1,000 on November 14, 1972, close of 1,003.16",
+     "https://www.islandnet.com/~kpolsson/dowjones/dow1954.htm (Polsson, Chronology of the DJIA): Nov 14 1972 closes above 1,000 (1,003.16) for the first time"
+    ]
+   },
+   {
+    "claim": "On December 6, 1974 the Dow closed at 577.60",
+    "sources": [
+     "https://static.moaf.org/docs/1970s%20Bear%20Market.pdf (Museum of American Finance, Financial History, '1970s Bear Market'): 'The DJIA dropped to 577.60' on Friday, December 6, 1974",
+     "https://www.benzinga.com/general/education/17/12/10879087/this-day-in-market-history-the-1974-bear-market-bottom (Benzinga, The 1974 Bear Market Bottom): Dec 6 1974 close of 577.60"
+    ]
+   },
+   {
+    "claim": "No new record close until November 3, 1982 (1,065.49), which broke the record close of 1,051.70 set January 11, 1973 - almost 10 years after the first 1,000 close (Nov 1972) and more than nine years after the old record",
+    "sources": [
+     "https://csmonitor.com/1982/1104/110409.html (Christian Science Monitor, Nov 4 1982, 'Dow industrials index shatters its record'): broke 'its all-time closing high of 1,051.70, set Jan. 11, 1973'",
+     "https://reaganfoundation.org/ronald-reagan/white-house-diaries/diary-entry-11031982 (Reagan Foundation, diary entry 11/03/1982 note): Dow closed at a record 1,065.49 on November 3, 1982",
+     "https://www.islandnet.com/~kpolsson/dowjones/dow1954.htm (Polsson, Chronology of the DJIA): Nov 3 1982 close at 1,065.49, 'its first all-time high in more than nine years'"
+    ]
+   },
+   {
+    "claim": "US consumer prices more than doubled Nov 1972 - Nov 1982: CPI-U 42.4 -> 98.0 (x2.31); annual averages 1972 41.8 -> 1982 96.5 (x2.31). 1,065.49/1,003.16 = 1.062; 1.062/2.31 = 0.46 -> the 1982 record bought less than half as much as Dow 1,000 in 1972 (price index only)",
+    "sources": [
+     "https://www.bls.gov/cpi/tables/supplemental-files/historical-cpi-u-202101.pdf (BLS, Historical CPI-U): Nov 1972 42.4, Nov 1982 98.0; annual avg 1972 41.8, 1982 96.5",
+     "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913- (Federal Reserve Bank of Minneapolis, CPI 1913-): annual average 1972 41.8, 1982 96.5"
+    ]
+   },
+   {
+    "claim": "The Dow first closed above 54,000 on August 4, 2026 (54,085.88)",
+    "sources": [
+     "https://www.spglobal.com/spdji/en/landing/investment-themes/the-dow-milestones/ (S&P Dow Jones Indices, The Dow's 1,000-Point Milestones): first close above 54,000 on 08/04/2026 at 54,085.88",
+     "https://www.ebc.com/forex/dow-jones-record-54085-caterpillar-oil (EBC Financial Group): Dow closed at a record 54,085.88 on 4 August 2026, its first close above 54,000"
+    ]
+   }
+  ],
+  "media": [
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/slide-01.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/slide-02.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/slide-03.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/slide-04.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/slide-05.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/slide-06.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/slide-07.jpg"
+  ],
+  "media_instagram": [
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/ig/slide-01.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/ig/slide-02.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/ig/slide-03.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/ig/slide-04.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/ig/slide-05.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/ig/slide-06.jpg",
+   "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/slides-media/slides/2026-12-16/2026-12-16-dow1000/ig/slide-07.jpg"
+  ],
+  "status": "published (shareNow); Buffer status 'sending', 7 images, no error at 18:34Z",
+  "buffer_post_id": "6b22d97b0cbafbb111e7a34c",
+  "instagram_post_id": "6b22d991c7dc102673039727",
+  "instagram_status": "sending, 7 images (1080x1350), no error at 18:34Z",
+  "published_at": "2026-12-16T18:33:31Z",
+  "set": "1970s brokerage branch customer room (walnut panels, orange carpet, quote board, orange waiting chairs, wall clock); character Walt, ages dark->grey->white",
+  "stats_note_2026-12-16": "TikTok views 2-14 days (Buffer, updated 2026-12-16): top santa 312, brkdips 312, lumpsum 157 (famous market names/moments + a yes/no question); bottom groner 113, zerostocks 114, spiva 115 (less-known names/terms; hooks opening on a year or a quote). Avg watch mostly 3-8 s; zerostocks 38 s avg but few views."
  }
 ]

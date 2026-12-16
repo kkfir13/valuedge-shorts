@@ -288,7 +288,7 @@ def layout_text(draw, slide, fmt, font_path, style, area, label):
     """Fit the slide's text (and optional subtext) into area = (left, top, width, height)."""
     left, top, width, height = area
     pad_x = 30 if style == "highlight" else 0
-    main_start = 84 if fmt == "tiktok" else 80
+    main_start = int(slide.get("size") or (84 if fmt == "tiktok" else 80))  # per-slide start size (hook set large)
     font, lines, _, _ = fit_text(
         draw, slide["text"].strip(), font_path, width - 2 * pad_x, int(height * 0.7),
         main_start, MIN_MAIN, 0.2, f"{label} text", "SemiBold" if style == "highlight" else "Bold")

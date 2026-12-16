@@ -59,7 +59,7 @@ def main():
     for s, f in zip(slides, frames):
         img = f"{work}/frames/f{f:04d}.jpg"
         if not os.path.exists(img): sys.exit(f"missing scene still {img}")
-        rs["slides"].append({k: v for k, v in s.items() if k in ("text", "position", "style", "strip", "fg", "bg")} | {"image": img, "layout": "background"})
+        rs["slides"].append({k: v for k, v in s.items() if k in ("text", "position", "style", "strip", "fg", "bg", "size")} | {"image": img, "layout": "background"})
     rsp = f"{work}/render_spec.json"; json.dump(rs, open(rsp, "w"), indent=1)
     r = subprocess.run([sys.executable, f"{ROOT}/slides/render_slides.py", rsp, "--out", out, "--no-instagram"],
                        capture_output=True, text=True)

@@ -287,6 +287,9 @@ python3 make_video.py scripts/<slug>.json --tts kokoro                        # 
    `madeForKids:false`) and one TikTok post (`metadata.tiktok.title` = yt_title), `mode:"customScheduled"`, `schedulingType:"automatic"`, `dueAt` at 08:30, 16:30 and 00:30
    (next day) Asia/Jerusalem (UTC+02:00 in winter, +03:00 in summer — take the offset from Buffer get_account).
    Buffer's plan allows 10 scheduled posts at once; never exceed it.
+   **Attaching the video (2026-12-17):** while `upload_asset` refuses with "connector requires additional permissions",
+   pass the raw URL directly: `assets: [{"video": {"id": null, "url": "<raw media URL>"}}]` — Buffer fetches it (read the post
+   back and check `assets[0].source` and `video.durationMs`).
    Buffer also allows at most 2 YouTube posts per calendar day (Asia/Jerusalem): when picking the slot, skip a slot whose day
    already has 2 YouTube posts (scheduled or sent); if YouTube still rejects it, retry YouTube alone once at the next free slot.
    Since 2026-12-05 the YouTube post goes only into a 16:30 slot (08:30 belongs to the SEO/AEO video task).

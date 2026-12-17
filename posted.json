@@ -5148,12 +5148,12 @@
    "https://strathprints.strath.ac.uk/97040/1/OConnell-etal-2026-What-does-shareholder-wealth-creation-tell.pdf"
   ],
   "buffer": {
-   "instagram": null,
-   "tiktok": null,
+   "instagram": "6b235ae24de1011d29f50b1f",
+   "tiktok": "6b235ae29e2b71323a120cac",
    "youtube": "skipped (00:30 slot)"
   },
-  "scheduled": null,
-  "publish_status": "NOT SCHEDULED: Buffer upload_asset refused ('connector requires additional permissions, reconnect'); create_post now needs an uploaded asset id. Video and TikTok cut are on the media branch; intended slot 2026-12-18T00:30:00+02:00 (Instagram reel + TikTok 30s cut).",
+  "scheduled": "2026-12-18T00:30:00+02:00",
+  "publish_status": "Scheduled by the 2026-12-17 05:44 run: Buffer upload_asset still refused (reconnect needed), but create_post accepts assets [{video:{id:null,url:<raw URL>}}] (Buffer fetched the file: 53.4 s / 26.5 s h264). Instagram full video, TikTok 30-s cut.",
   "retry": null,
   "voice": "kokoro am_fenrir (ElevenLabs Starter plan had 782 characters left; resets 2026-12-17 16:50 UTC)",
   "narrator": "am_fenrir",

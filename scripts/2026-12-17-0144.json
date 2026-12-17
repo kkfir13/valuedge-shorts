@@ -1,0 +1,137 @@
+{
+ "slug": "2026-12-17-0144",
+ "title": "Four in a Hundred",
+ "film": true,
+ "seed": 144,
+ "narrator": "am_fenrir",
+ "speed": 0.94,
+ "theme_kind": "market",
+ "voice_note": "Kokoro am_fenrir: ElevenLabs Starter plan has 782 characters left this month (narration ~800 + 300 margin needed); credits reset 2026-12-17 18:50 Israel time",
+ "illustrative": "Lucky Lou, the piggy bank race, the trading-card pack and all sets, props and signs are invented illustrations. All figures come from Hendrik Bessembinder, 'Do stocks outperform Treasury bills?', Journal of Financial Economics 2018 (CRSP U.S. common stocks, 1926-2016).",
+ "beats": [
+  {
+   "text": "Most American stocks ever listed lost to boring Treasury bills."
+  },
+  {
+   "text": "A finance professor checked every US stock since nineteen twenty-six."
+  },
+  {
+   "text": "Imagine you're Lucky Lou, picking one at random."
+  },
+  {
+   "text": "The typical stock stayed listed just seven and a half years."
+  },
+  {
+   "text": "And more than half did worse than a one-month government IOU."
+  },
+  {
+   "text": "Lou's thrilling stock loses a race to a sleeping piggy bank."
+  },
+  {
+   "text": "So how did the stock market make anyone rich?"
+  },
+  {
+   "text": "You see, it's like a pack of trading cards."
+  },
+  {
+   "text": "Most cards are duds, but one shiny card is worth more than the whole box."
+  },
+  {
+   "text": "A stock can only lose what you paid, but a winner can grow a hundredfold."
+  },
+  {
+   "text": "Just eighty-six stocks made half of all the wealth."
+  },
+  {
+   "text": "The whole net gain came from about four companies in every hundred."
+  },
+  {
+   "text": "And the other ninety-six, all together?",
+   "twist": true
+  },
+  {
+   "text": "They only tied the Treasury bills.",
+   "finale": true
+  },
+  {
+   "text": "Would you have found the four? Yes or no.",
+   "cta": true
+  }
+ ],
+ "tiktok_beats": [
+  0,
+  5,
+  6,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "facts": [
+  {
+   "claim": "Hendrik Bessembinder's study 'Do stocks outperform Treasury bills?' (Journal of Financial Economics, 2018) covers U.S. common stocks in the CRSP database since 1926 (to 2016), nearly 26,000 stocks",
+   "sources": [
+    "https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457",
+    "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+    "https://blogs.wpcarey.asu.edu/20171206-home-runs-stock-market-are-harder-hit-we-thought",
+    "https://strathprints.strath.ac.uk/97040/1/OConnell-etal-2026-What-does-shareholder-wealth-creation-tell.pdf"
+   ]
+  },
+  {
+   "claim": "About 58% of stocks (the majority) had lifetime buy-and-hold returns below one-month Treasury bills",
+   "sources": [
+    "https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457",
+    "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+    "https://alphaarchitect.com/2017/01/26/treasury-bills-outperform-stocks-say/"
+   ]
+  },
+  {
+   "claim": "The median length of time a stock appears in the CRSP database is 7.5 years (90 months)",
+   "sources": [
+    "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+    "https://strathprints.strath.ac.uk/97040/1/OConnell-etal-2026-What-does-shareholder-wealth-creation-tell.pdf"
+   ]
+  },
+  {
+   "claim": "The best-performing ~4% of companies (1,092, 4.3%) account for the entire net wealth creation of the US stock market since 1926",
+   "sources": [
+    "https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457",
+    "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+    "https://alphaarchitect.com/2017/01/26/treasury-bills-outperform-stocks-say/",
+    "https://strathprints.strath.ac.uk/97040/1/OConnell-etal-2026-What-does-shareholder-wealth-creation-tell.pdf"
+   ]
+  },
+  {
+   "claim": "86 stocks account for half of the wealth creation",
+   "sources": [
+    "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+    "https://alphaarchitect.com/2017/01/26/treasury-bills-outperform-stocks-say/"
+   ]
+  },
+  {
+   "claim": "The other ~96% of stocks collectively matched one-month Treasury bills",
+   "sources": [
+    "https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457",
+    "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+    "https://alphaarchitect.com/2017/01/26/treasury-bills-outperform-stocks-say/"
+   ]
+  },
+  {
+   "claim": "Mechanism: skewness of returns (losses are capped at -100%, gains are not) plus compounding",
+   "sources": [
+    "https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457",
+    "https://alphaarchitect.com/2017/01/26/treasury-bills-outperform-stocks-say/"
+   ]
+  }
+ ],
+ "caption": "Most American stocks ever listed lost to boring Treasury bills.\nA study of every US stock since 1926 found that about 58% did worse over their lives than one-month T-bills.\nThe whole net gain of the market came from about 4% of companies, and just 86 stocks made half of the wealth.\n\n#stockmarket #investing #longterminvesting #diversification #stockmarkethistory #valueinvesting\n\nWould you have found the four? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Most US Stocks Since 1926 Lost to T-Bills. Four in a Hundred Made the Whole Gain.",
+ "sources": [
+  "https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457",
+  "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+  "https://blogs.wpcarey.asu.edu/20171206-home-runs-stock-market-are-harder-hit-we-thought",
+  "https://alphaarchitect.com/2017/01/26/treasury-bills-outperform-stocks-say/",
+  "https://strathprints.strath.ac.uk/97040/1/OConnell-etal-2026-What-does-shareholder-wealth-creation-tell.pdf"
+ ]
+}

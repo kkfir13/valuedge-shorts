@@ -5130,5 +5130,77 @@
    "airfield:cut"
   ],
   "avg_shot_s": 2.12
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "2026-12-17-0144",
+  "title": "Four in a Hundred",
+  "yt_title": "Most US Stocks Since 1926 Lost to T-Bills. Four in a Hundred Made the Whole Gain.",
+  "story": "Hendrik Bessembinder, 'Do stocks outperform Treasury bills?' (JFE 2018; CRSP US common stocks 1926-2016): ~58% of stocks had lifetime returns below one-month T-bills; median listing life 7.5 years; the best ~4% of companies (1,092) made the entire net gain; 86 stocks made half; the other 96% together matched T-bills",
+  "theme": "skewness / a few big winners carry the market (most stocks lose to T-bills)",
+  "theme_kind": "market",
+  "hook": "Most American stocks ever listed lost to boring Treasury bills.",
+  "sources": [
+   "https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457",
+   "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+   "https://blogs.wpcarey.asu.edu/20171206-home-runs-stock-market-are-harder-hit-we-thought",
+   "https://alphaarchitect.com/2017/01/26/treasury-bills-outperform-stocks-say/",
+   "https://strathprints.strath.ac.uk/97040/1/OConnell-etal-2026-What-does-shareholder-wealth-creation-tell.pdf"
+  ],
+  "buffer": {
+   "instagram": null,
+   "tiktok": null,
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": null,
+  "publish_status": "NOT SCHEDULED: Buffer upload_asset refused ('connector requires additional permissions, reconnect'); create_post now needs an uploaded asset id. Video and TikTok cut are on the media branch; intended slot 2026-12-18T00:30:00+02:00 (Instagram reel + TikTok 30s cut).",
+  "retry": null,
+  "voice": "kokoro am_fenrir (ElevenLabs Starter plan had 782 characters left; resets 2026-12-17 16:50 UTC)",
+  "narrator": "am_fenrir",
+  "video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-17/2026-12-17-0144.mp4",
+  "tiktok_video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-17/2026-12-17-0144_tt.mp4",
+  "tiktok_cut_s": 26.5,
+  "duration": 53.433333,
+  "mode": "film",
+  "cta": "Would you have found the four? Yes or no.",
+  "sets": [
+   "1920s fairground midway at night: striped tents, STOCK RAFFLE bulb sign, a giant striped raffle drum of EVERY US STOCK spinning, stock-certificate tickets flying at the camera on frame 0, top-hatted barker ('Pick any one!'), Lucky Lou pulls a ticket ('This one!')",
+   "the fair's pig-race pen: sand track, FINISH flag, THE BIG RACE sign, hay crates; a sleeping T-BILLS piggy bank beats Lou's sputtering rocket cart (PIG WINS); Lou 'How?!'",
+   "card-catalogue archive hall: book walls, cabinets, magnifying glass, a wall of stock tiles EVERY US STOCK 1926-2016 turning red (58% LOST TO T-BILLS), a TREASURY BILL ONE MONTH I.O.U. on the table (professor never shown)",
+   "railway station hall: brick walls, CENTRAL STATION, STOCK EXCHANGE DEPARTURES board flipping LISTED -> DELISTED, big clock, green train pulling out (TYPICAL STAY 7 1/2 YEARS)",
+   "kid's bedroom (analogy): blue wallpaper, striped bedspread, posters, a CARDS pack ripped open, grey DUD cards and one glowing gold RARE card (WORTH MORE THAN THE BOX)",
+   "golden orchard (mechanism, push-through): a 10x10 grid of potted saplings; one withers to ZERO (MAX LOSS: WHAT YOU PAID), four shoot up into giant trees (x100), coins rain (86 STOCKS = HALF), overhead 4 IN 100; calm golden follow shot",
+   "plum stage: a giant balance scale, the 96 IN 100 pile tips one pan down; payoff: the sleeping T-BILLS piggy bank drops on the other pan and slams it level on 'bills.' (TIE!)"
+  ],
+  "shots": [
+   "fair:cut",
+   "fair:whip",
+   "archive:whip",
+   "archive:cut",
+   "fair:dissolve",
+   "fair:cut",
+   "station:whip",
+   "station:cut",
+   "archive:whip",
+   "archive:cut",
+   "fair:whip",
+   "fair:cut",
+   "fair:dissolve",
+   "fair:cut",
+   "bedroom:whip",
+   "bedroom:cut",
+   "bedroom:cut",
+   "bedroom:cut",
+   "orchard:zoom",
+   "orchard:cut",
+   "orchard:whip",
+   "orchard:dissolve",
+   "orchard:cut",
+   "scale:whip",
+   "scale:cut",
+   "scale:smash",
+   "orchard:cut"
+  ],
+  "avg_shot_s": 1.98
  }
 ]

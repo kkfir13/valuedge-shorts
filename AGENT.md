@@ -35,12 +35,12 @@ The scheduled task fires every 4 hours, and runs can also be started by hand. A 
   the third, and the YouTube post is lost). YouTube posts go only into the 16:30 slot (owner, 2026-12-05: the 08:30
   YouTube slot belongs to the separate SEO/AEO video task, see seo/SEO.md); a video whose slot is 08:30 or 00:30 goes to
   Instagram and TikTok only (record `"youtube": "skipped (08:30 slot, SEO)"` or `"youtube": "skipped (00:30 slot)"`).
-  **YouTube Short every other day** (owner, 2026-12-16: the SEO video goes to YouTube every day, the Short every other
-  day; Instagram and TikTok still get every video). Before creating the YouTube post for a 16:30 slot, list_posts on the
+  **YouTube Shorts paused while YouTube takes one upload a day** (since 2026-12-14; the owner gave the daily upload to the
+  SEO video; Instagram and TikTok still get every video; see seo/SEO.md). Before creating the YouTube post for a 16:30 slot, list_posts on the
   YouTube channel (6afae6ebece6dfde5fe2e0fd; status scheduled, sending, sent and error, createdAt from 3 days ago, plus
   every scheduled post), save the JSON and run
   `python3 seo/yt_slot.py <file> <currentTime> --kind short --slot <the 16:30 slot ISO with offset>`. Create the YouTube
-  post only if it prints `"youtube": true`; otherwise record `"youtube": "skipped (YouTube Short every other day)"`. Never move a YouTube post to
+  post only if it prints `"youtube": true`; otherwise record `"youtube": "skipped (YouTube takes one upload a day, SEO has it)"`. Never move a YouTube post to
   another day to catch up, and never retry a YouTube post that failed with the daily-limit error.
 - **Pick the slot when publishing**, not at the start: the earliest of 08:30 / 16:30 / 00:30 Asia/Jerusalem that is at
   least 25 minutes away and has no ValuEdge post (scheduled, sending or sent) on any of the three channels. Days ahead is fine.

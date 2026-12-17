@@ -11,13 +11,12 @@ activation, paid plans), not views. Accuracy is the gate: a video that fails QA 
 - Never call ElevenLabs (its monthly characters belong to the Shorts). Voice = offline Kokoro `af_heart` via `seo/make_explainer.py`.
 - Buffer: YouTube channel only (Instagram/TikTok belong to the Shorts and the slideshow tasks). Never edit, move or
   delete a post this automation did not create.
-- YouTube slot: **one SEO video every day** (owner, 16 Dec 2026: "SEO every day"; the Short goes to YouTube every other
-  day and keeps going to Instagram and TikTok daily). Buffer's free plan takes 2 YouTube uploads in any 24 h, judged to
-  the second, and a failed attempt counts. A daily 08:30 SEO + daily 16:30 Short sat exactly 24 h apart and failed on
-  12, 14 and 15 Dec 2026. `seo/yt_slot.py` now plans day A (SEO 08:30, Short 16:30) and day B (SEO 10:00, no YouTube
-  Short), so any 3 consecutive uploads span at least 25.5 h. It checks the real Buffer posts (past `error` posts count),
-  falls back to a later time that day (up to 11:00) if needed, and the Shorts automation asks the same script before
-  putting a Short on YouTube. Always use the slot it returns; never pick a time by hand.
+- YouTube slot: **one SEO video every day** (owner, 16 Dec 2026: "SEO every day"). Since 14 Dec 2026 YouTube, through
+  Buffer, takes only **one upload per rolling 24 h**, and a failed attempt counts: the 17 Dec 08:30 SEO video was refused
+  with one upload (16 Dec 16:31) in the 24 h before it. `seo/yt_slot.py` (default `--per-24h 1`) gives each upload a
+  slot at least 24.5 h after the previous attempt, so the SEO time moves 30 min later each day (08:30, 09:00 ...) and
+  after 20:00 it skips a day and starts again at 08:30. The Shorts automation asks the same script and gets
+  `"youtube": false`, so Shorts go to Instagram and TikTok only. Always use the slot it returns; never pick a time by hand.
 - Buffer's plan holds at most 10 scheduled posts in total. If list_posts shows 10 scheduled, do not create a post; report it.
 - Commits to `main`: only files under `seo/`. Fetch + rebase before pushing (the Shorts runs push to `main` too).
 
@@ -170,11 +169,11 @@ read `out/seo/<slug>/transcript.txt` once more against the slides for any misrea
 
 ## 7. Publish (YouTube only, regular video)
 1. `bash seo/push_media.sh <slug> <YYYY-MM-DD>` → raw URL. Check it with `curl -sI` (HTTP 200, video/mp4, right size).
-2. Re-run step 1.3 (`yt_slot.py`) and use its slot (08:30 on day A, 10:00 on day B). Buffer create_post on the YouTube channel:
+2. Re-run step 1.3 (`yt_slot.py`) and use its slot. Buffer create_post on the YouTube channel:
    schedulingType "automatic", mode "customScheduled", dueAt = slot, text = description.txt,
    assets = [{video: {url: raw URL}}] (no thumbnailOffset: Buffer ignores it for YouTube),
    metadata.youtube = {type: "regularVideo", title, categoryId: "27", privacy: "public", madeForKids: false,
-   notifySubscribers: true}. One attempt plus at most one retry; never shareNow (it would break the 2-per-24 h window).
+   notifySubscribers: true}. One attempt plus at most one retry; never shareNow (it would break the one-per-24 h window).
 3. get_post: confirm status scheduled, dueAt, the asset. Library entry status `scheduled` with the Buffer id. A later run
    (or the 7-day review) sets `published` + the YouTube URL once Buffer reports it sent (get_post → externalLink if given;
    otherwise record "YouTube URL not returned by Buffer").

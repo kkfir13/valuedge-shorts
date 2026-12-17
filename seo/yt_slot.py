@@ -12,6 +12,14 @@ day** (Instagram and TikTok keep getting a Short every day). The pattern this sc
 Every three consecutive YouTube posts then span at least 25.5 h (24 h + a 1 h margin + 30 min). The script does not need the pattern
 hard-coded: it checks the real Buffer posts, so it recovers by itself after a failure or a hand-made post.
 
+UPDATE 17 Dec 2026: the 2-per-24-h model was wrong. The 17 Dec 08:30 SEO video was refused with only ONE upload
+(the 16 Dec 16:30 Short) in the 24 h before it. Every attempt from 14 Dec on fits "one upload per rolling 24 h":
+14 Dec 08:30 refused, 14 Dec 16:31 sent, 15 Dec 08:30 and 16:30 refused, 16 Dec 16:31 sent, 17 Dec 08:30 refused.
+So the default is now --per-24h 1: one YouTube upload at a time, each at least 24 h + --margin-min after the previous
+attempt (failed attempts count). In that mode the SEO video takes the day's upload, its time moves later by the margin
+each day (08:30, 09:00, 09:30 ...) and, once it would pass 20:00, the script skips a day and starts again at 08:30.
+--kind short then always answers "youtube": false. --per-24h 2 keeps the old day A / day B plan.
+
 usage:
   python3 seo/yt_slot.py <youtube_posts.json> <now ISO with offset> [--kind seo]   # SEO run: earliest safe slot
   python3 seo/yt_slot.py <youtube_posts.json> <now ISO with offset> --kind short --slot <16:30 ISO with offset>
@@ -24,7 +32,8 @@ prints JSON. --kind seo: {"slot": ISO|null, "checked": [...]}, exit 1 if none wi
 import argparse, json, sys
 from datetime import date, datetime, timedelta
 
-SEO_TIMES = ["08:30", "09:00", "09:30", "10:00", "10:30", "11:00"]  # Asia/Jerusalem, earliest first
+SEO_TIMES = ["08:30", "09:00", "09:30", "10:00", "10:30", "11:00"]  # Asia/Jerusalem, earliest first (--per-24h 2)
+ONE_A_DAY_TIMES = [f"{h:02d}:{m:02d}" for h in range(8, 21) for m in (0, 30)][1:-1]  # 08:30 .. 20:00 (--per-24h 1)
 SEO_RESERVE_TODAY, SEO_RESERVE_NEXT = "08:30", "10:00"
 A_DAY_ANCHOR = date(2026, 12, 18)  # day A = a YouTube Short day; every second day from here
 
@@ -49,6 +58,11 @@ def load_times(path, now):
     return sorted(times)
 
 
+def safe1(times, cand, win):
+    """--per-24h 1: no other attempt within `win` of `cand`, either side."""
+    return all(abs(t - cand) >= win for t in times)
+
+
 def safe(times, cand, win):
     """True if adding `cand` leaves every 3 consecutive attempts that include it spanning more than `win`,
     and no other post within 1 h of it."""
@@ -62,8 +76,8 @@ def safe(times, cand, win):
 def at(day, hhmm, off): return parse(f"{day.isoformat()}T{hhmm}:00{off}")
 
 
-def has_seo(times, day, off):
-    lo, hi = at(day, "08:00", off), at(day, "12:00", off)
+def has_seo(times, day, off, hi_hhmm="12:00"):
+    lo, hi = at(day, "08:00", off), at(day, hi_hhmm, off)
     return any(lo <= t <= hi for t in times)
 
 
@@ -71,10 +85,29 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("posts"); ap.add_argument("now")
     ap.add_argument("--kind", choices=["seo", "short"], default="seo"); ap.add_argument("--slot")
     ap.add_argument("--offset", default="+02:00"); ap.add_argument("--days", type=int, default=7)
-    ap.add_argument("--lead-min", type=int, default=20); ap.add_argument("--margin-min", type=int, default=60)
+    ap.add_argument("--lead-min", type=int, default=20); ap.add_argument("--margin-min", type=int, default=None)
+    ap.add_argument("--per-24h", type=int, choices=[1, 2], default=1)
     a = ap.parse_args()
+    if a.margin_min is None: a.margin_min = 30 if a.per_24h == 1 else 60
     now = parse(a.now); times = load_times(a.posts, now)
     win = timedelta(hours=24, minutes=a.margin_min)
+
+    if a.per_24h == 1:
+        if a.kind == "short":
+            print(json.dumps({"youtube": False, "slot": a.slot,
+                              "reason": "YouTube takes one upload a day and the owner gave it to the SEO video; this Short goes to Instagram and TikTok only"}, indent=1)); return
+        checked = []
+        for d in range(a.days + 1):
+            day = (now + timedelta(days=d)).date()
+            for hhmm in ONE_A_DAY_TIMES:
+                slot = at(day, hhmm, a.offset)
+                if slot < now + timedelta(minutes=a.lead_min): continue
+                ok = safe1(times, slot, win)
+                if ok:
+                    checked.append({"slot": slot.isoformat(), "ok": True})
+                    print(json.dumps({"slot": slot.isoformat(), "checked": checked}, indent=1)); return
+            checked.append({"day": day.isoformat(), "ok": False})
+        print(json.dumps({"slot": None, "reason": "no safe SEO slot", "checked": checked}, indent=1)); sys.exit(1)
 
     if a.kind == "short":
         if not a.slot: sys.exit("--kind short needs --slot")

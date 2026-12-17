@@ -1,0 +1,166 @@
+{
+ "slug": "2026-12-17-0944",
+ "title": "The Bubble That Built a Hospital",
+ "film": true,
+ "seed": 944,
+ "narrator": "am_fenrir",
+ "speed": 0.94,
+ "theme_kind": "market",
+ "voice_note": "Kokoro am_fenrir: ElevenLabs Starter plan has 782 characters left this month (narration ~780 + 300 margin needed); credits reset 2026-12-17 18:50 Israel time",
+ "illustrative": "The barber, his cat, the coffee house, the cow and the herd, the strangers, all sets, signs and props are invented illustrations. Thomas Guy (1644-1724) is a historical figure; his figures come from the sources listed.",
+ "tiktok_beats": [
+  0,
+  2,
+  4,
+  6,
+  7,
+  8,
+  9,
+  12,
+  13,
+  14
+ ],
+ "beats": [
+  {
+   "text": "One of London's great hospitals was paid for by a stock bubble."
+  },
+  {
+   "text": "Picture London, seventeen twenty. South Sea shares start near a hundred and thirty pounds."
+  },
+  {
+   "text": "By summer, they're near a thousand."
+  },
+  {
+   "text": "Your barber's buying. So is his cat."
+  },
+  {
+   "text": "But old Bible seller Thomas Guy is quietly selling."
+  },
+  {
+   "text": "He'd bought sailors' pay IOUs years ago. Now they're South Sea shares."
+  },
+  {
+   "text": "So why sell now, when everyone's buying?"
+  },
+  {
+   "text": "You see, say you own a cow for her milk."
+  },
+  {
+   "text": "Strangers offer you a whole herd for her. Sell the cow."
+  },
+  {
+   "text": "Guy kept them for the government's steady interest. When the price ran far past that, he sold."
+  },
+  {
+   "text": "More than two hundred thousand pounds."
+  },
+  {
+   "text": "By autumn, the shares were back under two hundred."
+  },
+  {
+   "text": "He built a hospital for four hundred poor patients.",
+   "twist": true
+  },
+  {
+   "text": "He never guessed the top. He just knew what the milk was worth.",
+   "finale": true
+  },
+  {
+   "text": "Would you have sold the cow? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Guy's Hospital in London (Southwark) was founded and endowed by Thomas Guy with the fortune he made selling South Sea Company stock in 1720",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Guy",
+    "https://blog.nationalarchives.gov.uk/the-south-sea-bubble-of-1720",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3072263",
+    "https://www.ebsco.com/research-starters/history/collapse-south-sea-bubble"
+   ]
+  },
+  {
+   "claim": "South Sea shares started 1720 at about £128 (near 130)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/South_Sea_Company",
+    "https://www.ebsco.com/research-starters/history/collapse-south-sea-bubble"
+   ]
+  },
+  {
+   "claim": "By summer 1720 they reached about £1,000 (Wikipedia: £1,000 early August; EBSCO: £1,000 in July; National Archives: £950 end of June, peak about £1,050)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/South_Sea_Company",
+    "https://www.ebsco.com/research-starters/history/collapse-south-sea-bubble",
+    "https://blog.nationalarchives.gov.uk/the-south-sea-bubble-of-1720"
+   ]
+  },
+  {
+   "claim": "By autumn 1720 the price was back under £200 (National Archives £190 late summer, £124 December; Wikipedia £150 end of September; EBSCO £135 in September)",
+   "sources": [
+    "https://blog.nationalarchives.gov.uk/the-south-sea-bubble-of-1720",
+    "https://en.wikipedia.org/wiki/South_Sea_Company",
+    "https://www.ebsco.com/research-starters/history/collapse-south-sea-bubble"
+   ]
+  },
+  {
+   "claim": "Thomas Guy was a London bookseller who sold Bibles (Oxford licence), born 1644, so in his seventies in 1720 (aged 76 per PMC)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Guy",
+    "https://hekint.org/2024/03/18/thomas-guy-and-his-statue/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3072263"
+   ]
+  },
+  {
+   "claim": "He had bought Royal Navy seamen's pay tickets (IOUs given to sailors instead of money); in 1711 they were converted into South Sea Company shares",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Guy",
+    "https://gsttfoundation.org.uk/wp-content/uploads/2021/08/Historical-Report.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3072263"
+   ]
+  },
+  {
+   "claim": "Guy held the shares for the steady government payment (buy and hold for nearly a decade) and sold when the price rose to very high levels, while the bubble was still rising",
+   "sources": [
+    "https://www.gresham.ac.uk/sites/default/files/2021-03-30-1300_PAUL_SouthSea-T.pdf",
+    "https://gsttfoundation.org.uk/wp-content/uploads/2021/08/Historical-Report.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3072263"
+   ]
+  },
+  {
+   "claim": "The government paid interest on the debt converted into South Sea stock (5% per Wikipedia, 6% per EBSCO; rate not stated in narration)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/South_Sea_Company",
+    "https://www.ebsco.com/research-starters/history/collapse-south-sea-bubble"
+   ]
+  },
+  {
+   "claim": "He sold for more than £200,000 (Wikipedia £234,428; PMC over £250,000 from his April-June 1720 ledger; Hektoen over £200,000; GSTT around £200,000)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Guy",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3072263",
+    "https://hekint.org/2024/03/18/thomas-guy-and-his-statue/"
+   ]
+  },
+  {
+   "claim": "The hospital was for about 400 poor patients",
+   "sources": [
+    "https://www.british-history.ac.uk/node/56486",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3072263"
+   ]
+  }
+ ],
+ "caption": "One of London's great hospitals was paid for by a stock bubble.\nIn 1720 South Sea shares ran from about £128 to about £1,000. An old Bible seller, Thomas Guy, had held his shares for years for the steady government interest. When the price ran far past that, he sold: more than £200,000. By autumn the shares were back under £200. His money built Guy's Hospital.\n\n#stockmarkethistory #southseabubble #valueinvesting #longterminvesting #investing #bubbles\n\nWould you have sold the cow? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "A Stock Bubble Paid for a London Hospital: Thomas Guy Sold the South Sea Bubble",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Thomas_Guy",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3072263",
+  "https://blog.nationalarchives.gov.uk/the-south-sea-bubble-of-1720",
+  "https://www.gresham.ac.uk/sites/default/files/2021-03-30-1300_PAUL_SouthSea-T.pdf",
+  "https://gsttfoundation.org.uk/wp-content/uploads/2021/08/Historical-Report.pdf",
+  "https://www.ebsco.com/research-starters/history/collapse-south-sea-bubble",
+  "https://en.wikipedia.org/wiki/South_Sea_Company",
+  "https://www.british-history.ac.uk/node/56486",
+  "https://hekint.org/2024/03/18/thomas-guy-and-his-statue/"
+ ]
+}

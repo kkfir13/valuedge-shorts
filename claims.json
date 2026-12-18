@@ -11,5 +11,12 @@
   "story": "Charles Ponzi's 1920 Boston postal-reply-coupon scheme (50% in 45 days) undone by Clarence Barron's coupon count: 160 million needed, ~27,000 existed",
   "theme": "too-good-to-be-true returns / check the arithmetic (investment fraud)",
   "theme_kind": "market"
+ },
+ {
+  "started": "2026-12-19T01:44:00+02:00",
+  "slug": "2026-12-19-0144",
+  "story": "Fred Schwed's 'Where Are the Customers' Yachts?' (1940): the old Battery joke (bankers' and brokers' yachts) + SEC fee math: $100,000, 4%/yr, 20 years -> ~$208,000 at 0.25% fee vs ~$179,000 at 1%",
+  "theme": "fees / costs compound against you (where the customers' yachts went)",
+  "theme_kind": "market"
  }
 ]

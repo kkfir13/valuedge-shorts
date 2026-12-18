@@ -1,0 +1,89 @@
+{
+ "slug": "2026-12-18-winners",
+ "title": "The disposition effect: 10,000 accounts 1987-1993 realized 14.8% of gains vs 9.8% of losses (Dec flipped 10.8 vs 12.8); winners sold beat losers held by 3.4 pts next year (Odean 1998)",
+ "film": "films/slides/2026-12-18-winners.js",
+ "theme": {
+  "style": "highlight",
+  "strip": "white"
+ },
+ "format": "be honest",
+ "slides": [
+  {
+   "text": "be honest:\nyou sell the wrong\nstock first",
+   "position": "top",
+   "size": 112
+  },
+  {
+   "text": "a study tracked\n10,000 real brokerage\naccounts, 1987 to 1993",
+   "position": "top"
+  },
+  {
+   "text": "when they sold,\nthey cashed in about\n15% of their winners",
+   "position": "top"
+  },
+  {
+   "text": "but under 10%\nof their losers.\nthe losers stayed",
+   "position": "top"
+  },
+  {
+   "text": "only in december\ndid it flip: tax time,\nlosers got sold",
+   "position": "top"
+  },
+  {
+   "text": "the winners they sold\nthen beat the losers\nthey kept by 3.4 points\nover the next year",
+   "position": "top"
+  },
+  {
+   "text": "be honest: winner\nor loser, which do\nyou sell first?",
+   "position": "top"
+  }
+ ],
+ "caption": "Why investors sell winners and hold losers (the disposition effect): a study of 10,000 accounts at a large US discount broker, 1987 to 1993, found that on days they sold, investors realized about 15% of their paper gains (14.8%) but under 10% of their paper losses (9.8%). Only in December did it flip (10.8% vs. 12.8%), when tax-loss selling kicks in. And the winners they sold went on to beat the losers they kept by 3.4 percentage points over the next year.\nSource: T. Odean, \"Are Investors Reluctant to Realize Their Losses?\", Journal of Finance, 1998. Returns are market-adjusted (excess) returns over the following 252 trading days; past data, not a prediction.\nBe honest: winner or loser, which do you sell first?\n\n#behavioralfinance #investingpsychology #longterminvesting\n\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "tiktok_title": "Why investors sell winners and keep losers: 10,000 accounts studied",
+ "facts": [
+  {
+   "claim": "The study covered 10,000 accounts at a large discount brokerage, trading records 1987 through 1993",
+   "sources": [
+    "https://faculty.haas.berkeley.edu/odean/papers/disposition/disposit.pdf (Odean, 'Are Investors Reluctant to Realize Their Losses?', Journal of Finance 53(5), 1998 — primary): 'I obtained the trading records from 1987 through 1993 for 10,000 accounts at a large discount brokerage house'",
+    "https://en.wikipedia.org/wiki/Disposition_effect: 10,000 customer accounts at a nationwide discount brokerage, January 1987 through December 1993",
+    "https://acquirersmultiple.com/2021/10/james-montier-investors-sell-more-winners-than-losers/ (James Montier, via The Acquirer's Multiple): about 10,000 accounts, discount brokerage, 1987 to 1993",
+    "https://rpc.cfainstitute.org/research/cfa-digest/1999/05/are-investors-reluctant-to-realize-their-losses-digest-summary (CFA Digest): January 1987 through December 1993"
+   ]
+  },
+  {
+   "claim": "Over the whole year, proportion of gains realized (PGR) 0.148 vs proportion of losses realized (PLR) 0.098 — about 15% of winners vs under 10% of losers on days the account sold",
+   "sources": [
+    "Odean 1998, Table I (primary): entire year PGR 0.148, PLR 0.098",
+    "https://en.wikipedia.org/wiki/Disposition_effect: PGR about 14.8%, PLR about 9.8%",
+    "https://acquirersmultiple.com/2021/10/james-montier-investors-sell-more-winners-than-losers/: investors sold an average of 15 percent of winning positions and 9 percent of losing positions"
+   ]
+  },
+  {
+   "claim": "In December it flipped: PGR 0.108 vs PLR 0.128 (tax-motivated selling)",
+   "sources": [
+    "Odean 1998, Table I (primary): December PGR 0.108, PLR 0.128; abstract: 'Tax-motivated selling is most evident in December'",
+    "https://en.wikipedia.org/wiki/Disposition_effect: in December PGR fell to 10.8% and PLR rose to 12.8%",
+    "https://rpc.cfainstitute.org/research/cfa-digest/1999/05/are-investors-reluctant-to-realize-their-losses-digest-summary: realize winners at a much higher rate than losers 'except in December'"
+   ]
+  },
+  {
+   "claim": "Winners sold beat the losers held by 3.4 percentage points (market-adjusted) over the following year",
+   "sources": [
+    "Odean 1998 (primary): 'the average excess return over the following year is 3.4 percent more than it is for losers that are not sold'; Table VI difference 0.0341 at 252 trading days",
+    "https://acquirersmultiple.com/2021/10/james-montier-investors-sell-more-winners-than-losers/: the winners sold outperformed the losers that continued to be held by an average of 3.4 percent per annum"
+   ]
+  }
+ ],
+ "hook_alternatives": [
+  "be honest:\nyou sell the wrong\nstock first",
+  "you sell your winners.\nyou keep your losers",
+  "your losers stay.\nyour winners go.\nthat costs you",
+  "the stock you sold\nkept winning",
+  "10,000 accounts made\nthe same mistake",
+  "cutting flowers,\nwatering weeds",
+  "the stock you keep\nis the wrong one",
+  "investors sell winners\nfirst. bad idea"
+ ],
+ "hook_pick": "8 words, starts 'be honest' (brkdips, a top-3 post, was 'be honest'), no year first, speaks to the viewer's own money; open loop (which stock is wrong?) closed by slides 3-6; bottom posts opened with a year or a quote",
+ "set": "backyard spring garden: raised flower bed (winners, green + stake) and wilted weed bed (losers, red - stake), white fence, harvest basket; Nell the gardener in green jacket and mustard cap; snow for December"
+}

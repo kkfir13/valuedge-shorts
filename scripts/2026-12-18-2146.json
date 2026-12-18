@@ -1,0 +1,152 @@
+{
+ "slug": "2026-12-18-2146",
+ "title": "The Fund That Can't Buy Stocks",
+ "film": true,
+ "seed": 2146,
+ "tempo": 1.05,
+ "voice_label": "eleven:jackson-v4",
+ "theme_kind": "market",
+ "illustrative": "Steady Stan (the trustee you play), Flashy Frank, the wedding guests and all sets, signs and props are invented illustrations; no real person is shown. Fund facts come from the sources listed.",
+ "tiktok_beats": [
+  0,
+  2,
+  6,
+  7,
+  8,
+  11,
+  12,
+  13
+ ],
+ "beats": [
+  {
+   "text": "A fund forbidden to buy new stocks beat almost all its rivals."
+  },
+  {
+   "text": "New York, nineteen thirty-five: you get thirty giant companies, equal shares each."
+  },
+  {
+   "text": "Never buy anything new. Sell only if dividends stop or the company fails."
+  },
+  {
+   "text": "Next door, Flashy Frank swaps stocks more often than socks."
+  },
+  {
+   "text": "The Pennsylvania Railroad goes bust and drops off."
+  },
+  {
+   "text": "In twenty fifteen, Morningstar finds your fund beat ninety-eight percent of its peers over ten years."
+  },
+  {
+   "text": "So how does a frozen fund win?"
+  },
+  {
+   "text": "You see, it's like a family dinner: whoever marries in gets a chair."
+  },
+  {
+   "text": "When a company you own gets bought, the buyer takes its chair."
+  },
+  {
+   "text": "Woolworth's chair is now Foot Locker's."
+  },
+  {
+   "text": "Winners are never sold early."
+  },
+  {
+   "text": "And your old Santa Fe railroad was finally swallowed by a bigger buyer.",
+   "twist": true
+  },
+  {
+   "text": "So the fund that can't buy stocks now owns Berkshire Hathaway.",
+   "finale": true
+  },
+  {
+   "text": "Could you lock your stocks for eighty years?",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Corporate Leaders Trust was created by a trust indenture dated November 18, 1935 under New York law (Empire Trust Company / Corporate Leaders of America); today Voya Corporate Leaders Trust Fund, still operating (NAV Dec 17 2026)",
+   "sources": [
+    "https://sec.gov/Archives/edgar/data/24924/000119312519122573/d724769d485bpos.htm",
+    "https://jasonzweig.com/the-fund-that-does-a-lot-by-doing-nothing/",
+    "https://individuals.voya.com/product/mutual-fund/profile/voya-corporate-leaders-trust-fund-series-b"
+   ]
+  },
+  {
+   "claim": "It started with the same number of shares in each of 30 large US companies (the 30 largest, banks excluded)",
+   "sources": [
+    "https://www.fa-mag.com/news/buy-and-hold-fund-prospers-with-no-new-bets-in-80-years-20950.html",
+    "https://jasonzweig.com/the-fund-that-does-a-lot-by-doing-nothing/",
+    "https://www.investmentnews.com/mutual-funds/mutual-fund-born-during-great-depression-proves-the-value-of-buy-and-hold/67975",
+    "https://www.mutualfundobserver.com/?p=495",
+    "https://sec.gov/Archives/edgar/data/24924/000119312519122573/d724769d485bpos.htm"
+   ]
+  },
+  {
+   "claim": "It cannot buy new stocks; holdings change only through mergers and spin-offs; a holding may be sold only if it stops paying dividends, is delisted, or the company goes bankrupt",
+   "sources": [
+    "https://www.investmentnews.com/mutual-funds/mutual-fund-born-during-great-depression-proves-the-value-of-buy-and-hold/67975",
+    "https://www.mutualfundobserver.com/?p=495",
+    "https://sec.gov/Archives/edgar/data/24924/000119312519122573/d724769d485bpos.htm",
+    "https://individuals.voya.com/product/mutual-fund/profile/voya-corporate-leaders-trust-fund-series-b",
+    "https://jasonzweig.com/the-fund-that-does-a-lot-by-doing-nothing/"
+   ]
+  },
+  {
+   "claim": "Pennsylvania Railroad left the portfolio (bankrupt 1970)",
+   "sources": [
+    "https://www.investmentnews.com/mutual-funds/mutual-fund-born-during-great-depression-proves-the-value-of-buy-and-hold/67975",
+    "https://www.businessinsider.in/a-fund-that-hasnt-bought-any-new-stocks-in-80-years-is-beating-98-of-its-competitors/articleshow/46442405.cms"
+   ]
+  },
+  {
+   "claim": "Per Morningstar (reported Feb/Mar 2015) it beat 98 percent of its large value peers over the past five and ten years",
+   "sources": [
+    "https://www.fa-mag.com/news/buy-and-hold-fund-prospers-with-no-new-bets-in-80-years-20950.html",
+    "https://www.businessinsider.in/a-fund-that-hasnt-bought-any-new-stocks-in-80-years-is-beating-98-of-its-competitors/articleshow/46442405.cms"
+   ]
+  },
+  {
+   "claim": "When an owned company was acquired, the fund took the acquirer's stock",
+   "sources": [
+    "https://www.businessinsider.in/a-fund-that-hasnt-bought-any-new-stocks-in-80-years-is-beating-98-of-its-competitors/articleshow/46442405.cms",
+    "https://www.mutualfundobserver.com/?p=495",
+    "https://sec.gov/Archives/edgar/data/24924/000119312519122573/d724769d485bpos.htm"
+   ]
+  },
+  {
+   "claim": "Foot Locker is held because F. W. Woolworth, an original holding, became Venator and then Foot Locker",
+   "sources": [
+    "https://www.investmentnews.com/mutual-funds/mutual-fund-born-during-great-depression-proves-the-value-of-buy-and-hold/67975",
+    "https://www.mutualfundobserver.com/?p=495",
+    "https://www.sec.gov/Archives/edgar/data/0000024924/000020119698000033/0000201196-98-000033.txt"
+   ]
+  },
+  {
+   "claim": "Berkshire Hathaway is held as successor to the Atchison, Topeka and Santa Fe Railway (Santa Fe merged into BNSF, which Berkshire bought)",
+   "sources": [
+    "https://www.fa-mag.com/news/buy-and-hold-fund-prospers-with-no-new-bets-in-80-years-20950.html",
+    "https://www.businessinsider.in/a-fund-that-hasnt-bought-any-new-stocks-in-80-years-is-beating-98-of-its-competitors/articleshow/46442405.cms",
+    "https://www.investmentnews.com/mutual-funds/mutual-fund-born-during-great-depression-proves-the-value-of-buy-and-hold/67975",
+    "https://www.mutualfundobserver.com/?p=495"
+   ]
+  },
+  {
+   "claim": "Flashy Frank, the trustee 'you', the wedding family and all sets/props are invented illustrations",
+   "sources": []
+  }
+ ],
+ "caption": "A fund forbidden to buy new stocks beat almost all its rivals.\nIt started in 1935 with equal shares of 30 giant US companies and one rule: never buy anything new. Companies dropped out only if dividends stopped or they failed; mergers brought the buyers in.\nIn 2015 Morningstar found it beat 98% of its large-value peers over 5 and 10 years. Its old Santa Fe railroad ended up inside Berkshire Hathaway.\n\n#buyandhold #longterminvesting #stockmarkethistory #valueinvesting #investing #mutualfunds\n\nCould you lock your stocks for eighty years?\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "This Fund Can't Buy New Stocks. It Ended Up Owning Berkshire Hathaway Anyway.",
+ "sources": [
+  "https://www.fa-mag.com/news/buy-and-hold-fund-prospers-with-no-new-bets-in-80-years-20950.html",
+  "https://www.businessinsider.in/a-fund-that-hasnt-bought-any-new-stocks-in-80-years-is-beating-98-of-its-competitors/articleshow/46442405.cms",
+  "https://www.investmentnews.com/mutual-funds/mutual-fund-born-during-great-depression-proves-the-value-of-buy-and-hold/67975",
+  "https://www.mutualfundobserver.com/?p=495",
+  "https://sec.gov/Archives/edgar/data/24924/000119312519122573/d724769d485bpos.htm",
+  "https://www.sec.gov/Archives/edgar/data/0000024924/000020119698000033/0000201196-98-000033.txt",
+  "https://jasonzweig.com/the-fund-that-does-a-lot-by-doing-nothing/",
+  "https://individuals.voya.com/product/mutual-fund/profile/voya-corporate-leaders-trust-fund-series-b"
+ ]
+}

@@ -5348,5 +5348,46 @@
    "kitchen:cut"
   ],
   "avg_shot_s": 2.03
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "2026-12-18-2146",
+  "title": "The Fund That Can't Buy Stocks",
+  "yt_title": "This Fund Can't Buy New Stocks. It Ended Up Owning Berkshire Hathaway Anyway.",
+  "story": "Corporate Leaders Trust (indenture Nov 18, 1935, New York; now Voya Corporate Leaders Trust Fund): equal shares of 30 big US companies, may never buy a new stock; sells only if dividends stop, delisting or failure; mergers/spin-offs bring buyers in. Pennsylvania Railroad dropped out (bankrupt 1970); Woolworth's seat became Foot Locker; Morningstar 2015: beat 98% of large-value peers over 5 and 10 years; its Atchison, Topeka & Santa Fe railroad became Berkshire Hathaway shares",
+  "theme": "buy-and-hold / doing nothing: a fund that can never buy a new stock",
+  "theme_kind": "market",
+  "hook": "A fund forbidden to buy new stocks beat almost all its rivals.",
+  "sources": [
+   "https://www.fa-mag.com/news/buy-and-hold-fund-prospers-with-no-new-bets-in-80-years-20950.html",
+   "https://www.businessinsider.in/a-fund-that-hasnt-bought-any-new-stocks-in-80-years-is-beating-98-of-its-competitors/articleshow/46442405.cms",
+   "https://www.investmentnews.com/mutual-funds/mutual-fund-born-during-great-depression-proves-the-value-of-buy-and-hold/67975",
+   "https://www.mutualfundobserver.com/?p=495",
+   "https://sec.gov/Archives/edgar/data/24924/000119312519122573/d724769d485bpos.htm",
+   "https://www.sec.gov/Archives/edgar/data/0000024924/000020119698000033/0000201196-98-000033.txt",
+   "https://jasonzweig.com/the-fund-that-does-a-lot-by-doing-nothing/",
+   "https://individuals.voya.com/product/mutual-fund/profile/voya-corporate-leaders-trust-fund-series-b"
+  ],
+  "buffer": {
+   "instagram": "6b2598c71b94594abeb15110",
+   "tiktok": "skipped (08:30 slot, 2 a day)",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-19T08:30:00+02:00",
+  "retry": null,
+  "voice": "ElevenLabs Jackson eleven_v4 (tempo 1.05), transcript matched 146/146 words",
+  "cta": "Could you lock your stocks for eighty years?",
+  "sets": [
+   "1935 steel trust vault: round vault door, glass cabinet of 30 share certificates (DUPONT, SEARS, WOOLWORTH, SANTA FE RAILWAY, PENNSYLVANIA R.R. ...) with a gold padlock (frame 0: a flying certificate chased into the cabinet, the lock snaps shut under a FORBIDDEN TO BUY title), THE RULES · 1935 plaque, ledger desk; calm golden follow shot with Steady Stan before the vault door",
+   "Flashy Frank's neon 1960s sock-and-stock shop: purple wallpaper, pink checkerboard floor, FRANK'S HOT PICKS board flipping BUY!/SELL!, a clothesline of the same old socks (SAME SOCKS, stink puff)",
+   "storm-lit rail yard: two tracks, water tower, telegraph poles, a long green PENN R.R. locomotive that collapses (BANKRUPT), conductor",
+   "2015 night arena: FUND SCORES · 2015 scoreboard (YOU BEAT 98%), three-step podium with the fund as a padlocked block of ice (CAN'T BUY), 40 rival fund jars toppling",
+   "pink family wedding banquet hall (analogy): dressed table, cake, garland, THE FAMILY DINNER sign, Aunt Rose and Uncle seated, the groom walks in and takes a chair ('Pull up a chair!')",
+   "burnt-orange mechanism stage (push-through): the fund's long table of tall company chairs with name cards (DUPONT -> THE BUYER, WOOLWORTH -> FOOT LOCKER, winners' chairs grow), a toy Santa Fe train gulped by BIGGER BUYER jaws, the ice-block fund on a pedestal; payoff: a giant BERKSHIRE HATHAWAY certificate slams onto it on 'Hathaway.' (OWNED!)"
+  ],
+  "shots": 28,
+  "avg_shot_s": 2.0,
+  "duration_s": 56.133333,
+  "tiktok_cut": "not made (08:30 slot gets no TikTok)"
  }
 ]

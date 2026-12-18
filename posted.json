@@ -5276,5 +5276,77 @@
    "meadow:cut"
   ],
   "avg_shot_s": 1.81
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "2026-12-18-1744",
+  "title": "The Profit in the Customers' Pockets",
+  "yt_title": "It Earned the Dividend and Still Didn't Pay It: Con Edison, 1974",
+  "story": "Con Edison, April 1974: New York's power company skipped its 45-cent quarterly dividend, the first miss in 89 years (paid since 1885), although Q1 1974 earnings were 48 cents a share; oil had gone from about $4.50 to $15.50 a barrel, fuel was paid at once but billed to customers weeks later and more than $100 million of fuel cost sat unbilled - a cash shortage, not a lack of profit",
+  "theme": "dividend safety / earnings vs cash: a long dividend record vs the cash to pay it",
+  "theme_kind": "market",
+  "hook": "Your company can earn the dividend and still not pay it.",
+  "sources": [
+   "https://time.com/archive/6876778/utilities-shock-from-con-ed/",
+   "https://www.nrc.gov/docs/ML1002/ML100271792.pdf",
+   "https://api.thecrimson.com/article/1974/4/25/denying-consolidated-edison-pbcbonsolidated-edison-will",
+   "https://ir.lawnet.fordham.edu/cgi/viewcontent.cgi?article=1640&context=ulj",
+   "https://www.fundinguniverse.com/company-histories/consolidated-edison-inc-history",
+   "https://www.bostonfed.org/-/media/Documents/conference/15/conf15f.pdf",
+   "https://archive.spectator.co.uk/article/1st-june-1974/28/writing-on-the-wall-street"
+  ],
+  "buffer": {
+   "instagram": "6b25605bb0080467bdb7bee7",
+   "tiktok": "6b25605ca03edf1240c69136",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-19T00:30:00+02:00",
+  "retry": null,
+  "voice": "ElevenLabs Jackson eleven_v4 (tempo 1.05), transcript matched 139/139 words",
+  "narrator": "eleven:jackson-v4",
+  "video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-18/2026-12-18-1744.mp4",
+  "tiktok_video_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-18/2026-12-18-1744_tt.mp4",
+  "tiktok_cut_s": 31.1,
+  "duration": 54.766667,
+  "mode": "film",
+  "cta": "Sell or hold? Answer in one word.",
+  "sets": [
+   "1970s New York night plaza (frame 0: a giant green 45-cent dividend cheque flies over the lit city toward a brick POWER PLANT with four striped stacks; title EARNED IT. DIDN'T PAY.); dusk version with NEW YORK · 1974; street clock with racing hands (PAY LATER) and a customer with coins in his pocket",
+   "Dot's orange-wallpaper 1970s kitchen: DIVIDENDS PAID wall chart ticking 1885 -> 1974, TV on the avocado counter whose CON ED line plunges red, PAYCHECK envelope, the landlord at the door ('Rent's due!'); calm golden cta shot with Dot pointing up",
+   "sleepy dentist's office: teal dental chair, FLOSS! poster, the dentist dozing over the ANNUAL REPORT (ZZZ)",
+   "fiery boiler room: furnace glow, red and black oil barrels, price board OIL · PER BARREL $4.50 -> $15.50 (smash), dollar bills flying to the barrels (PAID NOW)",
+   "wood-panelled boardroom: two directors ('Skip it.'), a giant rubber stamp slams SKIPPED onto the 45-cent cheque, wall board FIRST QUARTER 1974 EARNED 48¢ > DIVIDEND 45¢",
+   "violet mechanism stage (push-through): PROFIT tank full (REAL), CASH tank empty, a mountain of UNSENT BILLS ($100,000,000+, NOT SENT), a giant brass DIVIDEND WINDOW cash register whose drawer shoots open empty on 'cash.' (EMPTY!)"
+  ],
+  "shots": [
+   "night:cut",
+   "kitchen:whip",
+   "night:whip",
+   "kitchen:dissolve",
+   "night:cut",
+   "kitchen:cut",
+   "kitchen:cut",
+   "dentist:whip",
+   "dentist:cut",
+   "boiler:whip",
+   "boiler:smash",
+   "board:dissolve",
+   "board:cut",
+   "kitchen:smash",
+   "board:whip",
+   "kitchen:cut",
+   "kitchen:whip",
+   "kitchen:cut",
+   "boiler:whip",
+   "night:cut",
+   "tanks:zoom",
+   "tanks:cut",
+   "tanks:cut",
+   "night:whip",
+   "tanks:dissolve",
+   "tanks:cut",
+   "kitchen:cut"
+  ],
+  "avg_shot_s": 2.03
  }
 ]

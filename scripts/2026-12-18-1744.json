@@ -1,0 +1,132 @@
+{
+ "slug": "2026-12-18-1744",
+ "title": "The Profit in the Customers' Pockets",
+ "film": true,
+ "seed": 1744,
+ "tempo": 1.05,
+ "voice_label": "eleven:jackson-v4",
+ "theme_kind": "market",
+ "illustrative": "Dot (the shareholder), the dentist, the landlord, the board members, all sets, signs and props are invented illustrations. Con Edison's figures come from the sources listed; no executive is named or shown.",
+ "tiktok_beats": [
+  0,
+  2,
+  5,
+  6,
+  8,
+  10,
+  11,
+  12
+ ],
+ "beats": [
+  {
+   "text": "Your company can earn the dividend and still not pay it."
+  },
+  {
+   "text": "Spring, nineteen seventy-four. You own Con Edison, New York's power company."
+  },
+  {
+   "text": "It hasn't missed a dividend in eighty-nine years."
+  },
+  {
+   "text": "So boring, your dentist reads its annual report to fall asleep."
+  },
+  {
+   "text": "Then the oil it burns jumps from four fifty a barrel to fifteen fifty."
+  },
+  {
+   "text": "In April, the board skips your forty-five-cent dividend. The stock crashes."
+  },
+  {
+   "text": "Yet that quarter it earned forty-eight cents a share. Where's your money?"
+  },
+  {
+   "text": "You see, it's a paycheck that comes two months late. Rent's due today."
+  },
+  {
+   "text": "Con Ed paid for oil right away. Customers paid weeks later."
+  },
+  {
+   "text": "Over a hundred million dollars of fuel sat in unsent bills."
+  },
+  {
+   "text": "The profit was real. It sat in customers' pockets.",
+   "twist": true
+  },
+  {
+   "text": "A dividend isn't paid with profit. It's paid with cash.",
+   "finale": true
+  },
+  {
+   "text": "Sell or hold? Answer in one word.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Con Edison omitted/skipped its quarterly common dividend in April 1974 (announced Tuesday April 23, 1974), the first time in its 89-year history; it had paid dividends since 1885",
+   "sources": [
+    "https://time.com/archive/6876778/utilities-shock-from-con-ed/",
+    "https://www.nrc.gov/docs/ML1002/ML100271792.pdf",
+    "https://api.thecrimson.com/article/1974/4/25/denying-consolidated-edison-pbcbonsolidated-edison-will",
+    "https://ir.lawnet.fordham.edu/cgi/viewcontent.cgi?article=1640&context=ulj",
+    "https://archive.spectator.co.uk/article/1st-june-1974/28/writing-on-the-wall-street"
+   ]
+  },
+  {
+   "claim": "The skipped quarterly dividend was 45 cents a share",
+   "sources": [
+    "https://time.com/archive/6876778/utilities-shock-from-con-ed/",
+    "https://www.nrc.gov/docs/ML1002/ML100271792.pdf"
+   ]
+  },
+  {
+   "claim": "First-quarter 1974 earnings were 48 cents a share (enough to cover the 45-cent dividend)",
+   "sources": [
+    "https://time.com/archive/6876778/utilities-shock-from-con-ed/",
+    "https://www.nrc.gov/docs/ML1002/ML100271792.pdf"
+   ]
+  },
+  {
+   "claim": "The stock fell sharply after the omission (TIME: from 18 to 12, a third of its value; NRC/PSC record: low of 9 1/2 on April 30, 1974)",
+   "sources": [
+    "https://time.com/archive/6876778/utilities-shock-from-con-ed/",
+    "https://www.nrc.gov/docs/ML1002/ML100271792.pdf",
+    "https://www.fundinguniverse.com/company-histories/consolidated-edison-inc-history"
+   ]
+  },
+  {
+   "claim": "Low-sulfur residual oil, Con Ed's main generating fuel, rose from about $4.50 to $15.50 a barrel (1973 to early 1974)",
+   "sources": [
+    "https://time.com/archive/6876778/utilities-shock-from-con-ed/",
+    "https://ir.lawnet.fordham.edu/cgi/viewcontent.cgi?article=1640&context=ulj"
+   ]
+  },
+  {
+   "claim": "Fuel costs were recovered from customers only after a lag (TIME: 60 days between paying for fuel and collecting; PSC record: billed 40-60 days after consumption; FundingUniverse: about four months) -> a severe cash shortage, not a lack of earnings",
+   "sources": [
+    "https://time.com/archive/6876778/utilities-shock-from-con-ed/",
+    "https://www.nrc.gov/docs/ML1002/ML100271792.pdf",
+    "https://www.fundinguniverse.com/company-histories/consolidated-edison-inc-history",
+    "https://www.bostonfed.org/-/media/Documents/conference/15/conf15f.pdf"
+   ]
+  },
+  {
+   "claim": "More than $100 million of fuel cost had not yet been billed (TIME: $107 million spent with no bills sent yet; PSC record: $106.8 million unbilled at Dec 31 1973, $367 million at March 31 1974)",
+   "sources": [
+    "https://time.com/archive/6876778/utilities-shock-from-con-ed/",
+    "https://www.nrc.gov/docs/ML1002/ML100271792.pdf"
+   ]
+  }
+ ],
+ "caption": "Your company can earn the dividend and still not pay it.\nIn April 1974 Con Edison, which had paid dividends since 1885, skipped its 45-cent quarterly dividend for the first time in 89 years. That quarter it earned 48 cents a share. But the oil it burned had jumped from $4.50 to $15.50 a barrel, and customers paid for the power weeks later. Over $100 million of fuel sat in bills not yet sent. Profit isn't cash.\n\n#dividends #dividendinvesting #stockmarkethistory #valueinvesting #longterminvesting #investing\n\nSell or hold? Answer in one word.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "It Earned the Dividend and Still Didn't Pay It: Con Edison, 1974",
+ "sources": [
+  "https://time.com/archive/6876778/utilities-shock-from-con-ed/",
+  "https://www.nrc.gov/docs/ML1002/ML100271792.pdf",
+  "https://api.thecrimson.com/article/1974/4/25/denying-consolidated-edison-pbcbonsolidated-edison-will",
+  "https://ir.lawnet.fordham.edu/cgi/viewcontent.cgi?article=1640&context=ulj",
+  "https://www.fundinguniverse.com/company-histories/consolidated-edison-inc-history",
+  "https://www.bostonfed.org/-/media/Documents/conference/15/conf15f.pdf",
+  "https://archive.spectator.co.uk/article/1st-june-1974/28/writing-on-the-wall-street"
+ ]
+}

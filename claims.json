@@ -11,12 +11,5 @@
   "story": "Charles Ponzi's 1920 Boston postal-reply-coupon scheme (50% in 45 days) undone by Clarence Barron's coupon count: 160 million needed, ~27,000 existed",
   "theme": "too-good-to-be-true returns / check the arithmetic (investment fraud)",
   "theme_kind": "market"
- },
- {
-  "started": "2026-12-18T17:44:00+02:00",
-  "slug": "2026-12-18-1744",
-  "story": "Con Edison, April 23 1974: skipped its 45-cent quarterly dividend for the first time in 89 years (paid since 1885) although Q1 earnings were 48 cents a share - oil had gone from $4.50 to $15.50 a barrel and fuel costs were billed to customers weeks later, so the cash wasn't there",
-  "theme": "dividend safety / earnings vs cash: a long dividend record vs the cash to pay it",
-  "theme_kind": "market"
  }
 ]

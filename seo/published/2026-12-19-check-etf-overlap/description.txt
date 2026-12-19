@@ -1,0 +1,46 @@
+How to check ETF overlap, with VOO vs QQQ as the example: compare holdings by weight using dated SEC filings and ValuEdge (valuedge.app).
+Check your own two funds free: https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-19-check-etf-overlap
+
+Chapters
+0:00 Why two ETFs can be one bet
+0:16 The short answer
+0:38 Step 1: Count weight, not tickers
+1:00 Step 2: Get dated holdings
+1:40 Step 3: Add up the smaller weights
+2:04 Step 4: Check both directions
+2:32 Step 5: Check the mix
+2:53 Step 6: Spot twins and recheck
+3:20 Try it yourself
+
+The six steps
+1. Count weight, not tickers. VOO and QQQ share 86 stocks out of 518 names, but the shared ones are the biggest weights.
+2. Get both holdings lists from a dated source, such as the funds' SEC Form N-PORT filings.
+3. Add up the smaller weight of every shared stock. That sum is the weighted overlap.
+4. Check both directions. Overlap is not symmetric when one fund is much smaller.
+5. Look at the top ten of the mix you would actually own.
+6. Spot twins (two funds on one index) and recheck after each new filing.
+
+Prompts used
+"How much do VOO and QQQ overlap by weight? Show the five biggest shared stocks."
+"What share of each fund sits in the other? What does QQQ hold that VOO doesn't?"
+"Compare VOO with IVV the same way. Then show how VOO and QQQ changed since June."
+
+Data shown (ValuEdge ETF Screener & Overlap connector, SEC N-PORT holdings as of 30 Sep 2026; VOO and IVV filed 27 Nov 2026, QQQ filed 30 Nov 2026; retrieved 19 Dec 2026; identified common stock only, cash and derivatives excluded):
+VOO vs QQQ: 86 shared stocks, 518 distinct names; weighted overlap 55.8%. Largest shared weights: NVIDIA 8.35%, Apple 7.37%, Microsoft 5.77%, Amazon 3.71%, Alphabet class A 3.06%.
+92.9% of QQQ's weight is in stocks VOO also holds; 55.9% of VOO's weight is in QQQ stocks. QQQ holds 15 stocks VOO doesn't (7.0% of QQQ); the largest is SpaceX at 2.71%.
+Top ten weight: VOO 39.0%, QQQ 46.8%, a 50/50 mix 42.8% (+3.7 points vs VOO alone).
+VOO vs IVV: 503 shared stocks, weighted overlap 99.8%.
+QQQ inside VOO: 95.4% on 30 Jun 2026, 92.9% on 30 Sep 2026.
+Coverage today: 13 US stock ETFs (GDX, IJH, IJK, IJR, IVV, IWB, IWD, MGK, MOAT, QQQ, SMH, VOO, VUG).
+
+Plans checked 19 Dec 2026 on valuedge.app/pricing: Free $0 with 3 shared research uses per 7 days.
+
+Sources
+SEC N-PORT filings: VOO https://www.sec.gov/Archives/edgar/data/36405/000003640526000657/xslFormNPORT-P_X01/primary_doc.xml
+QQQ https://www.sec.gov/Archives/edgar/data/1067839/000106783926000035/xslFormNPORT-P_X01/primary_doc.xml
+IVV https://www.sec.gov/Archives/edgar/data/1100663/000207169126029094/xslFormNPORT-P_X01/primary_doc.xml
+SpaceX joins the Nasdaq-100 on 7 Jul 2026: https://aljazeera.com/economy/2026/7/7/spacex-shares-slide-as-it-joins-the-tech-heavy-nasdaq-100
+
+Disclosure: ValuEdge makes this video and the connector shown. Not financial advice. Nothing here is a recommendation to buy or sell any fund or security.
+
+#ETF #VOO #QQQ

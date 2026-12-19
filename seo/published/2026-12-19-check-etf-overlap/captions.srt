@@ -1,0 +1,408 @@
+1
+00:00:01,150 --> 00:00:03,666
+Before you buy QQQ next to VOO,
+
+2
+00:00:03,526 --> 00:00:05,225
+look at this number:
+
+3
+00:00:05,085 --> 00:00:08,234
+93% of it you already own. What's left?
+
+4
+00:00:08,674 --> 00:00:11,008
+I checked it with valuedge dot app,
+
+5
+00:00:10,868 --> 00:00:12,106
+the tool we make,
+
+6
+00:00:11,966 --> 00:00:13,386
+and I'd start there.
+
+7
+00:00:13,246 --> 00:00:15,397
+Here's how to check ETF overlap,
+
+8
+00:00:15,257 --> 00:00:16,290
+step by step.
+
+9
+00:00:16,530 --> 00:00:17,971
+The short answer:
+
+10
+00:00:17,831 --> 00:00:19,561
+to check ETF overlap,
+
+11
+00:00:19,421 --> 00:00:22,669
+compare the two funds' holdings by weight,
+
+12
+00:00:22,529 --> 00:00:23,681
+not by count,
+
+13
+00:00:23,541 --> 00:00:25,199
+using dated filings,
+
+14
+00:00:25,059 --> 00:00:28,202
+like the ValuEdge ETF overlap connector.
+
+15
+00:00:28,442 --> 00:00:30,232
+For each stock both funds hold,
+
+16
+00:00:30,092 --> 00:00:32,387
+take the smaller weight and add them up.
+
+17
+00:00:32,627 --> 00:00:34,442
+Then check it from both sides,
+
+18
+00:00:34,302 --> 00:00:36,117
+see what the second fund adds,
+
+19
+00:00:35,977 --> 00:00:37,198
+and look at the top
+
+20
+00:00:37,058 --> 00:00:38,102
+ten of the mix.
+
+21
+00:00:38,342 --> 00:00:40,638
+Step one. Count weight, not tickers.
+
+22
+00:00:40,878 --> 00:00:43,489
+VOO and QQQ share eighty-six stocks,
+
+23
+00:00:43,349 --> 00:00:45,693
+out of five hundred and eighteen
+
+24
+00:00:45,553 --> 00:00:48,270
+different names across the two funds.
+
+25
+00:00:48,510 --> 00:00:50,480
+That sounds like a small overlap.
+
+26
+00:00:50,720 --> 00:00:53,142
+But those eighty-six include NVIDIA,
+
+27
+00:00:53,002 --> 00:00:54,436
+Apple and Microsoft,
+
+28
+00:00:54,296 --> 00:00:56,634
+the biggest weights in both funds.
+
+29
+00:00:56,874 --> 00:00:58,430
+So measure how much of your
+
+30
+00:00:58,290 --> 00:01:00,190
+money sits in the same companies.
+
+31
+00:01:00,430 --> 00:01:01,137
+Step two.
+
+32
+00:01:00,997 --> 00:01:03,729
+Get both holdings lists from a dated source.
+
+33
+00:01:03,969 --> 00:01:07,398
+Here that's the funds' SEC filings, called N-PORT,
+
+34
+00:01:07,258 --> 00:01:10,043
+with holdings as of September thirtieth,
+
+35
+00:01:09,903 --> 00:01:11,631
+filed in late November.
+
+36
+00:01:11,871 --> 00:01:14,595
+We pulled them with the ValuEdge ETF
+
+37
+00:01:14,455 --> 00:01:17,179
+overlap connector inside an AI chat.
+
+38
+00:01:17,039 --> 00:01:18,437
+It's our product,
+
+39
+00:01:18,297 --> 00:01:19,903
+so judge the method,
+
+40
+00:01:19,763 --> 00:01:20,991
+not the brand.
+
+41
+00:01:21,231 --> 00:01:24,420
+It covers thirteen large US stock ETFs today,
+
+42
+00:01:24,280 --> 00:01:26,077
+so check that your funds
+
+43
+00:01:25,937 --> 00:01:27,244
+are on the list.
+
+44
+00:01:27,484 --> 00:01:28,886
+You can run this on
+
+45
+00:01:28,746 --> 00:01:30,148
+your own two funds.
+
+46
+00:01:30,008 --> 00:01:33,302
+The ValuEdge free plan costs nothing and includes
+
+47
+00:01:33,162 --> 00:01:36,181
+three shared research uses every seven days.
+
+48
+00:01:36,421 --> 00:01:38,396
+The link is in the description,
+
+49
+00:01:38,256 --> 00:01:41,526
+at valuedge dot app slash pricing. Step three.
+
+50
+00:01:41,386 --> 00:01:43,383
+Ask for the overlap by weight.
+
+51
+00:01:43,623 --> 00:01:45,428
+For every stock in both funds,
+
+52
+00:01:45,288 --> 00:01:47,455
+take the smaller of its two weights.
+
+53
+00:01:47,695 --> 00:01:50,019
+NVIDIA is eight point three eight
+
+54
+00:01:49,879 --> 00:01:52,011
+percent of VOO and eight point
+
+55
+00:01:51,871 --> 00:01:53,745
+three five percent of QQQ,
+
+56
+00:01:53,605 --> 00:01:55,223
+so it adds eight point
+
+57
+00:01:55,083 --> 00:01:57,645
+three five. Apple, Microsoft,
+
+58
+00:01:57,505 --> 00:01:59,807
+Amazon and Alphabet come next.
+
+59
+00:02:00,047 --> 00:02:02,297
+Add up all eighty-six and the weighted
+
+60
+00:02:02,157 --> 00:02:04,664
+overlap is fifty-five point eight percent.
+
+61
+00:02:04,904 --> 00:02:07,624
+Step four. Check the overlap from both sides,
+
+62
+00:02:07,484 --> 00:02:09,178
+because it isn't the same.
+
+63
+00:02:09,418 --> 00:02:12,578
+Ninety-two point nine percent of QQQ
+
+64
+00:02:12,438 --> 00:02:15,108
+sits in stocks VOO also holds.
+
+65
+00:02:14,968 --> 00:02:18,209
+Only fifty-five point nine percent of
+
+66
+00:02:18,069 --> 00:02:20,208
+VOO sits in QQQ stocks.
+
+67
+00:02:20,448 --> 00:02:23,757
+QQQ holds just fifteen stocks that VOO doesn't,
+
+68
+00:02:23,617 --> 00:02:25,975
+worth seven percent of the fund.
+
+69
+00:02:26,216 --> 00:02:27,991
+The largest is SpaceX at
+
+70
+00:02:27,851 --> 00:02:29,627
+two point seven percent.
+
+71
+00:02:29,487 --> 00:02:32,415
+It joined the Nasdaq one hundred in July.
+
+72
+00:02:32,655 --> 00:02:33,361
+Step five.
+
+73
+00:02:33,221 --> 00:02:35,457
+Look at the mix you would actually own.
+
+74
+00:02:35,697 --> 00:02:36,781
+In VOO alone,
+
+75
+00:02:36,641 --> 00:02:38,600
+the ten biggest stocks are
+
+76
+00:02:38,460 --> 00:02:40,825
+thirty-nine percent of the fund.
+
+77
+00:02:40,685 --> 00:02:43,493
+In QQQ, they're forty-six point eight.
+
+78
+00:02:43,733 --> 00:02:45,553
+Split your money fifty-fifty,
+
+79
+00:02:45,413 --> 00:02:46,841
+and the top ten become
+
+80
+00:02:46,701 --> 00:02:48,617
+forty-two point eight percent.
+
+81
+00:02:48,857 --> 00:02:51,215
+So adding QQQ raised the top ten's
+
+82
+00:02:51,075 --> 00:02:53,472
+share by three point seven points.
+
+83
+00:02:53,712 --> 00:02:54,466
+Step six.
+
+84
+00:02:54,326 --> 00:02:55,816
+Run the same check on
+
+85
+00:02:55,676 --> 00:02:57,535
+funds that track one index,
+
+86
+00:02:57,395 --> 00:02:58,925
+and recheck the date.
+
+87
+00:02:59,165 --> 00:03:00,759
+VOO and IVV share all
+
+88
+00:03:00,619 --> 00:03:02,807
+five hundred and three stocks,
+
+89
+00:03:02,667 --> 00:03:04,591
+with a weighted overlap of
+
+90
+00:03:04,451 --> 00:03:06,812
+ninety-nine point eight percent.
+
+91
+00:03:07,052 --> 00:03:10,157
+Holding both gives you the same portfolio twice.
+
+92
+00:03:10,397 --> 00:03:11,928
+And holdings drift.
+
+93
+00:03:11,788 --> 00:03:13,598
+From June to September,
+
+94
+00:03:13,458 --> 00:03:16,242
+the share of QQQ inside VOO fell from
+
+95
+00:03:16,102 --> 00:03:20,248
+ninety-five point four to ninety-two point nine percent.
+
+96
+00:03:20,488 --> 00:03:22,109
+To check your own funds,
+
+97
+00:03:21,969 --> 00:03:24,241
+start on the ValuEdge pricing page.
+
+98
+00:03:24,101 --> 00:03:26,177
+The link is in the description.
+
+99
+00:03:26,417 --> 00:03:27,623
+This is research,
+
+100
+00:03:27,483 --> 00:03:28,926
+not a recommendation,
+
+101
+00:03:28,786 --> 00:03:30,407
+and nothing here says to
+
+102
+00:03:30,267 --> 00:03:31,750
+buy or sell any fund.
+

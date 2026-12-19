@@ -65,11 +65,13 @@ def main():
         if b["scene"] not in S["scenes"]: raise SystemExit(f"beat {i}: unknown scene {b['scene']}")
 
     # 1. voice (offline Kokoro), cached by the exact text + voice + speed
-    key = hashlib.sha1(json.dumps([[b["text"] for b in beats], S.get("voice", VOICE), S.get("speed", 1.0)]).encode()).hexdigest()[:12]
+    key = hashlib.sha1(json.dumps([[b["text"] for b in beats], S.get("voice", VOICE), S.get("speed", 1.0)] + ([[b.get("say") for b in beats]] if any(b.get("say") for b in beats) else [])).encode()).hexdigest()[:12]
     voice, wj = f"{work}/voice-{key}.mp3", f"{work}/words-{key}.json"
     if os.path.exists(voice) and os.path.exists(wj): words = json.load(open(wj)); print("voice: reused", key)
     else:
-        words = mv.kokoro([{"text": b["text"]} for b in beats], voice, S.get("voice", VOICE), S.get("speed", 1.0), S.get("pace", 1.0))
+        # optional per-beat "say": pronunciation-only respelling (e.g. "V O O" for VOO); captions keep "text"
+        vb = [dict({"text": b["text"]}, **({"say": b["say"]} if b.get("say") else {})) for b in beats]
+        words = mv.kokoro(vb, voice, S.get("voice", VOICE), S.get("speed", 1.0), S.get("pace", 1.0))
         json.dump(words, open(wj, "w"))
     lead = float(S.get("lead_s", 0.9))  # silent lead-in: the hook card is fully on screen (clean thumbnail) before the first word
     if lead > 0:

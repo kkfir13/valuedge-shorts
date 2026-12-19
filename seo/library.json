@@ -1107,7 +1107,22 @@
    "status": "published",
    "youtube_url": "https://www.youtube.com/watch?v=gfRHZT9V8sI",
    "metrics": {
-    "d7": null,
+    "d7": {
+     "recorded_on": "2026-12-19",
+     "note": "checkpoint window (slot 2026-12-13 + 7d = 12-20, ±2 days); metrics as of Buffer metricsUpdatedAt 2026-12-19T01:59:03Z, about 5.8 days after the slot",
+     "buffer_youtube": {
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "engagement_rate_pct": 0
+     },
+     "impressions": "DATA_UNAVAILABLE — not returned by Buffer for YouTube",
+     "ga4_gsc": "DATA_UNAVAILABLE — analytics feed doc 1aCUcVc4bsaB_ewI5tq6MZn_F4q9hJTYHQBXaR4E9Dr8 read 2026-12-19 (modified 2026-12-18T05:13Z): latest refresh attempt 2026-12-18T05:13Z GSC FAILED (connector HTTP 429), GA4 FAILED (tunnel-client HTTP 404); last-good GSC/GA4 datasets end Oct 2026, STALE (>72 h)",
+     "ahrefs_gsc": "DATA_UNAVAILABLE — Ahrefs not on plan (Insufficient plan on keywords-explorer, 16 Dec 2026); not retried",
+     "ai_citations": "DATA_UNAVAILABLE — not observed (no Brand Radar access)",
+     "youtube_url": "https://www.youtube.com/watch?v=gfRHZT9V8sI",
+     "lesson": "2 Buffer-reported views after ~5.8 days (best d7 so far, still negligible); no search pickup data available. Judge on d30/d90."
+    },
     "d30": null,
     "d90": null
    },
@@ -1371,6 +1386,136 @@
    "slot_check": "yt_slot.py 2026-12-16T04:52+02:00: 16 Dec 08:30 not ok (2 attempts in the 24 h before: the 15 Dec 08:30 and 16:30 error posts); 17 Dec 08:30 ok (1 before, 0 after). Buffer scheduled posts in org: 8 of 10 after creation.",
    "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-16/2026-12-16-claude-stock-screener.mp4",
    "media_check": "curl -sI 2026-12-16: HTTP 200, content-length 11288647 (= local file)",
+   "status": "published",
+   "youtube_url": "https://www.youtube.com/watch?v=CG-P99JWUBw",
+   "metrics": {
+    "d7": null,
+    "d30": null,
+    "d90": null
+   },
+   "notes": [
+    "git push of seo-media printed 'This repository moved. Please use the new location: https://github.com/valuedge-app/valuedge-shorts.git'; the kkfir13 raw URL still serves the file (HTTP 200).",
+    "2026-12-19: Buffer get_post status sent, dueAt 2026-12-18T07:00Z (09:00 Asia/Jerusalem; the 17 Dec 08:30 attempt was refused by the daily limit and the post moved), sentAt 2026-12-18T07:01:46Z, externalLink https://www.youtube.com/watch?v=CG-P99JWUBw. Buffer views 2, likes 0, comments 0 (metricsUpdatedAt 2026-12-19T01:59Z)."
+   ],
+   "sent_at": "2026-12-18T07:01:46Z"
+  },
+  {
+   "date": "2026-12-19",
+   "slug": "2026-12-19-check-etf-overlap",
+   "primary_keyword": "how to check etf overlap",
+   "secondary_keywords": [
+    "etf overlap",
+    "voo and qqq overlap",
+    "etf overlap checker",
+    "weighted etf overlap",
+    "voo vs ivv"
+   ],
+   "intent": "informational / how-to, with tool sub-intent (ETF overlap tool inside an AI chat)",
+   "cluster": "Portfolio and ETF research",
+   "title": "How to Check ETF Overlap by Weight (Real 2026 Filings)",
+   "example_ticker": "VOO, QQQ, IVV (ETFs)",
+   "look": "ledger",
+   "destination": "https://valuedge.app/pricing",
+   "utm_link": "https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-19-check-etf-overlap",
+   "destination_verified": true,
+   "destination_note": "2026-12-19: WebFetch https://valuedge.app/pricing (URL from WebSearch allowed_domains valuedge.app; stored copy 2026-12-18 19:54 UTC) loaded 'Pricing | ValuEdge', H1 'Compare ValuEdge plans'; Free $0; 'Shared stock research: 3 uses per 7 days'. Also checked https://valuedge.app/features/portfolio-tracking (H1 'Portfolio Analysis Tool for Stocks & ETFs', lists 'ETF overlap'), not used as destination (no plan/CTA info).",
+   "research": {
+    "volumes": "NOT AVAILABLE — Ahrefs not on plan (Insufficient plan, 16 Dec 2026); not retried",
+    "autocomplete": "NOT AVAILABLE this run — suggestqueries.google.com WebFetch permission prompt withdrawn (PROVENANCE_REQUIRED) and blocked by the shell proxy (HTTP 403)",
+    "demand_evidence_serp_2026-12-19": {
+     "'how to check ETF overlap'": [
+      "aol.com: Is ETF overlap hurting your portfolio? How to check and the best tools to use",
+      "bankrate.com/investing/etf-overlap",
+      "koyfin.com blog: How do I check ETF overlap in my portfolio?",
+      "levelup.gitconnected.com: How to Analyze ETF Holdings Overlap Using Claude MCP",
+      "investmentnews.com: ETF Overlap 101",
+      "stockanalysis.com fund holdings overlap tool + tutorial",
+      "wisesheets, etfbeacon, bestetf.net, investingintheweb, sharesight, walnutinvest guides/tools"
+     ],
+     "'VOO and QQQ overlap'": [
+      "stockanalysis.com overlap tool pre-filled QQQ,VOO",
+      "morningstar.ca: Should You Own Both QQQ and VOO?",
+      "snowball-analytics.com/etf-overlap/voo-vs-qqq",
+      "etfrc.com overlap VOO/QQQ",
+      "etfbff.com VOO vs QQQ",
+      "wisesheets.io/compare/qqq-vs-voo"
+     ]
+    },
+    "why_this_topic": "Many dedicated overlap tools and pre-built VOO-vs-QQQ pages show sustained search demand; library had no ETF/portfolio video (cluster 'Portfolio and ETF research'); ValuEdge has an ETF overlap connector with dated SEC N-PORT data, so the demo is real and ends in a signup.",
+    "serp_gap": "Top results are calculators or articles quoting one overlap number; none shows that overlap is asymmetric (92.9% vs 55.9%), what the second fund adds by name, the concentration of the actual 50/50 mix, or that overlap drifts between filings (95.4% -> 92.9%).",
+    "candidates_scored": [
+     "how to check etf overlap (chosen)",
+     "how to tell if a dividend is safe (strong SERP; dividend connector available; next candidate)",
+     "how to calculate margin of safety (SERP mixed with accounting break-even intent; skipped)"
+    ]
+   },
+   "facts": [
+    {
+     "claim": "VOO vs QQQ (as of 2026-09-30): 86 common stocks, 518 combined distinct positions, weighted overlap 55.8366%; QQQ in VOO (second_in_first) 92.8504%; VOO in QQQ 55.8761%; QQQ-only 15 positions 6.9977%; VOO-only 417 positions 44.0229%. Shared weights NVDA 8.3463 (VOO 8.38, QQQ 8.3463), AAPL 7.3694 (7.3694/7.37), MSFT 5.7748 (5.7748/5.7753), AMZN 3.7081 (3.7081/4.0752), GOOGL 3.0617 (3.0674/3.0617). Largest QQQ-only: SpaceX 2.7093, Shopify 0.7503, ASML 0.7131, ARM 0.5288. Top10: VOO 39.0481, QQQ 46.7974, 50/50 mix 42.7754 (+3.7273 pp vs VOO).",
+     "sources": [
+      "seo/data/etf-overlap-VOO-QQQ-2026-12-19.json (ValuEdge compare_etf_overlap, retrieved 2026-12-19 ~03:05 UTC; SEC N-PORT VOO filed 2026-11-27, QQQ filed 2026-11-30)"
+     ],
+     "checked": "2026-12-19"
+    },
+    {
+     "claim": "VOO vs IVV (as of 2026-09-30): 503 common, weighted overlap 99.7754%, no single-fund positions.",
+     "sources": [
+      "seo/data/etf-overlap-VOO-IVV-2026-12-19.json (ValuEdge compare_etf_overlap, retrieved 2026-12-19)"
+     ],
+     "checked": "2026-12-19"
+    },
+    {
+     "claim": "QQQ in VOO (second_in_first) 95.3792% on 2026-06-30 vs 92.8504% on 2026-09-30; overlap 54.508% -> 55.8366%.",
+     "sources": [
+      "seo/data/etf-overlap-change-VOO-QQQ-2026-12-19.json (ValuEdge get_etf_changes, retrieved 2026-12-19)"
+     ],
+     "checked": "2026-12-19"
+    },
+    {
+     "claim": "Connector coverage: 13 US equity ETFs (GDX, IJH, IJK, IJR, IVV, IWB, IWD, MGK, MOAT, QQQ, SMH, VOO, VUG), reports dated 2026-06-30 and 2026-09-30; research queries share the screener allowance.",
+     "sources": [
+      "ValuEdge ETF Screener & Overlap connector server instructions and tool schema (read 2026-12-19)"
+     ],
+     "checked": "2026-12-19"
+    },
+    {
+     "claim": "SpaceX joined the Nasdaq-100 on 7 July 2026.",
+     "sources": [
+      "https://aljazeera.com/economy/2026/7/7/spacex-shares-slide-as-it-joins-the-tech-heavy-nasdaq-100",
+      "https://www.etf.com/sections/news/spacex-joins-nasdaq-100-july-7-here-are-etfs-feel-it-most"
+     ],
+     "checked": "2026-12-19 (WebSearch result titles)"
+    },
+    {
+     "claim": "ValuEdge Free plan $0; Shared stock research 3 uses per 7 days.",
+     "sources": [
+      "https://valuedge.app/pricing"
+     ],
+     "checked": "2026-12-19",
+     "note": "WebFetch 19 Dec 2026 (stored copy 2026-12-18 19:54 UTC): title 'Pricing | ValuEdge', H1 'Compare ValuEdge plans', Free $0, 'Shared stock research: 3 uses per 7 days'."
+    }
+   ],
+   "transcript": "seo/published/2026-12-19-check-etf-overlap/transcript.txt",
+   "thumbnail_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/main/seo/published/2026-12-19-check-etf-overlap/thumbnail.jpg",
+   "qa": {
+    "duration_s": 214.13,
+    "size_mb": 12.0,
+    "resolution": "1920x1080",
+    "lufs": -14.0,
+    "true_peak_dbfs": -1.4,
+    "caption_words": 550,
+    "script_words": 550,
+    "chapters_ok": true,
+    "title_chars": 54,
+    "description_chars": 3028,
+    "hook_score": 74,
+    "pass": true
+   },
+   "buffer_post_id": "6b25f77e4d1fecd24a8233e4",
+   "slot": "2026-12-19T10:00:00+02:00",
+   "slot_check": "seo/yt_slot.py (--per-24h 1) at 2026-12-19T04:53+02:00 and again 05:18+02:00 returned 2026-12-19T10:00:00+02:00 (previous upload sent 2026-12-18T07:01:46Z)",
+   "media_url": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/seo-media/2026-12-19/2026-12-19-check-etf-overlap.mp4",
+   "media_check": "curl -sI 2026-12-19: HTTP/2 200, content-length 11997149 (= local file), application/octet-stream",
    "status": "scheduled",
    "youtube_url": null,
    "metrics": {
@@ -1378,7 +1523,10 @@
     "d30": null,
     "d90": null
    },
-   "notes": "git push of seo-media printed 'This repository moved. Please use the new location: https://github.com/valuedge-app/valuedge-shorts.git'; the kkfir13 raw URL still serves the file (HTTP 200)."
+   "notes": [
+    "Voice: per-beat 'say' respelling added to seo/make_explainer.py (Kokoro reads 'VOO' as 'voo', 'IVV' as 'iv', 'ETF' as 'etf'); spoken as 'V O O', 'I V V', 'E T F'. A human ear-check of voice and music is still worth doing.",
+    "git push reports 'This repository moved: https://github.com/valuedge-app/valuedge-shorts.git'; raw URLs under kkfir13 still return 200 today."
+   ]
   }
  ]
 }

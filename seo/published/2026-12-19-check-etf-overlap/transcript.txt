@@ -1,0 +1,69 @@
+Before you buy QQQ next to VOO, look at this number: 93% of it you already own. What's left?
+
+I checked it with valuedge dot app, the tool we make, and I'd start there. Here's how to check ETF overlap, step by step.
+
+The short answer: to check ETF overlap, compare the two funds' holdings by weight, not by count, using dated filings, like the ValuEdge ETF overlap connector.
+
+For each stock both funds hold, take the smaller weight and add them up.
+
+Then check it from both sides, see what the second fund adds, and look at the top ten of the mix.
+
+Step one. Count weight, not tickers.
+
+VOO and QQQ share eighty-six stocks, out of five hundred and eighteen different names across the two funds.
+
+That sounds like a small overlap.
+
+But those eighty-six include NVIDIA, Apple and Microsoft, the biggest weights in both funds.
+
+So measure how much of your money sits in the same companies.
+
+Step two. Get both holdings lists from a dated source.
+
+Here that's the funds' SEC filings, called N-PORT, with holdings as of September thirtieth, filed in late November.
+
+We pulled them with the ValuEdge ETF overlap connector inside an AI chat. It's our product, so judge the method, not the brand.
+
+It covers thirteen large US stock ETFs today, so check that your funds are on the list.
+
+You can run this on your own two funds. The ValuEdge free plan costs nothing and includes three shared research uses every seven days.
+
+The link is in the description, at valuedge dot app slash pricing.
+
+Step three. Ask for the overlap by weight.
+
+For every stock in both funds, take the smaller of its two weights.
+
+NVIDIA is eight point three eight percent of VOO and eight point three five percent of QQQ, so it adds eight point three five.
+
+Apple, Microsoft, Amazon and Alphabet come next.
+
+Add up all eighty-six and the weighted overlap is fifty-five point eight percent.
+
+Step four. Check the overlap from both sides, because it isn't the same.
+
+Ninety-two point nine percent of QQQ sits in stocks VOO also holds. Only fifty-five point nine percent of VOO sits in QQQ stocks.
+
+QQQ holds just fifteen stocks that VOO doesn't, worth seven percent of the fund.
+
+The largest is SpaceX at two point seven percent. It joined the Nasdaq one hundred in July.
+
+Step five. Look at the mix you would actually own.
+
+In VOO alone, the ten biggest stocks are thirty-nine percent of the fund. In QQQ, they're forty-six point eight.
+
+Split your money fifty-fifty, and the top ten become forty-two point eight percent.
+
+So adding QQQ raised the top ten's share by three point seven points.
+
+Step six. Run the same check on funds that track one index, and recheck the date.
+
+VOO and IVV share all five hundred and three stocks, with a weighted overlap of ninety-nine point eight percent.
+
+Holding both gives you the same portfolio twice.
+
+And holdings drift. From June to September, the share of QQQ inside VOO fell from ninety-five point four to ninety-two point nine percent.
+
+To check your own funds, start on the ValuEdge pricing page. The link is in the description.
+
+This is research, not a recommendation, and nothing here says to buy or sell any fund.

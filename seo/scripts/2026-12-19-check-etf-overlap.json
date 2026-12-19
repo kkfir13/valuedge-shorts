@@ -1,0 +1,689 @@
+{
+ "slug": "2026-12-19-check-etf-overlap",
+ "title": "How to Check ETF Overlap by Weight (Real 2026 Filings)",
+ "primary_keyword": "how to check etf overlap",
+ "secondary_keywords": [
+  "etf overlap",
+  "voo and qqq overlap",
+  "etf overlap checker",
+  "weighted etf overlap",
+  "voo vs ivv"
+ ],
+ "queries": [
+  "how to check etf overlap",
+  "etf overlap",
+  "voo and qqq overlap"
+ ],
+ "intent": "informational / how-to, with tool sub-intent (ETF overlap tool inside an AI chat)",
+ "cluster": "Portfolio and ETF research",
+ "destination": "https://valuedge.app/pricing",
+ "destination_label": "ValuEdge pricing page (Free $0; 3 shared research uses per 7 days; checked 19 Dec 2026)",
+ "look": "ledger",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "steps": 6,
+ "lead_s": 0.9,
+ "thumbnail_s": 0.4,
+ "thumb": {
+  "words": "Already inside",
+  "figure": "92.9%",
+  "figure_note": "of QQQ, by weight, sits in VOO stocks",
+  "tag": "SEC filings, 30 Sep 2026",
+  "tone": "warn"
+ },
+ "scenes": {
+  "hook": {
+   "type": "hook",
+   "title": "Own VOO? You already hold most of QQQ.",
+   "rows": [
+    {
+     "label": "Two funds, compared by weight",
+     "value": "VOO + QQQ",
+     "head": true
+    },
+    {
+     "label": "Share of QQQ already inside VOO",
+     "value": "92.9%",
+     "cls": "warn",
+     "mark_at": [
+      0,
+      11
+     ]
+    }
+   ],
+   "note": "SEC N-PORT holdings as of 30 Sep 2026, from valuedge.app."
+  },
+  "answer": {
+   "type": "answer",
+   "kicker": "The short answer",
+   "rail_title": "How to check ETF overlap",
+   "text": "Compare the holdings by weight, add the smaller shared weights, then check what the second fund adds.",
+   "items": [
+    {
+     "text": "Use dated holdings, like valuedge.app",
+     "at": [
+      0,
+      18
+     ]
+    },
+    {
+     "text": "Take the smaller weight per stock",
+     "at": [
+      1,
+      8
+     ]
+    },
+    {
+     "text": "Check it from both sides",
+     "at": [
+      2,
+      4
+     ]
+    },
+    {
+     "text": "See what the second fund adds",
+     "at": [
+      2,
+      9
+     ]
+    },
+    {
+     "text": "Check the top ten of the mix",
+     "at": [
+      2,
+      16
+     ]
+    }
+   ]
+  },
+  "count": {
+   "type": "compare",
+   "kicker": "Step 1 of 6",
+   "title": "Tickers or weight",
+   "left": {
+    "title": "Counting tickers",
+    "items": [
+     {
+      "text": "86 stocks shared",
+      "at": [
+       1,
+       4
+      ]
+     },
+     {
+      "text": "518 names across both funds",
+      "at": [
+       1,
+       9
+      ]
+     },
+     {
+      "text": "Looks like a small overlap",
+      "at": [
+       2,
+       1
+      ]
+     }
+    ]
+   },
+   "right": {
+    "title": "Counting weight",
+    "items": [
+     {
+      "text": "NVIDIA, Apple, Microsoft are shared",
+      "at": [
+       3,
+       4
+      ]
+     },
+     {
+      "text": "Shows where your money sits",
+      "at": [
+       4,
+       6
+      ]
+     }
+    ]
+   },
+   "source": "ValuEdge ETF Screener & Overlap connector (compare_etf_overlap), SEC N-PORT holdings as of 30 Sep 2026 (VOO filed 27 Nov, QQQ filed 30 Nov 2026). Retrieved 19 Dec 2026."
+  },
+  "source": {
+   "type": "mcp",
+   "kicker": "Step 2 of 6",
+   "title": "Where the holdings come from",
+   "nodes": [
+    [
+     "AI chat",
+     "your question"
+    ],
+    [
+     "ValuEdge connector",
+     "ETF Screener & Overlap"
+    ],
+    [
+     "SEC N-PORT filings",
+     "holdings as of 30 Sep 2026"
+    ]
+   ],
+   "note": "VOO filed 27 Nov 2026, QQQ filed 30 Nov 2026. ValuEdge makes this connector.",
+   "note_at": [
+    1,
+    4
+   ],
+   "aside": {
+    "value": "13",
+    "label": "US stock ETFs covered today",
+    "at": [
+     3,
+     2
+    ]
+   }
+  },
+  "cta": {
+   "type": "cta",
+   "kicker": "Try it on your own funds",
+   "title": "Check your two ETFs",
+   "steps": [
+    {
+     "text": "Open valuedge.app/pricing",
+     "small": "Free plan: $0",
+     "at": [
+      0,
+      11
+     ]
+    },
+    {
+     "text": "Connect the ETF overlap tool to your AI chat",
+     "at": [
+      0,
+      19
+     ]
+    },
+    {
+     "text": "Ask how much your two funds overlap",
+     "small": "3 shared research uses per 7 days",
+     "at": [
+      1,
+      1
+     ]
+    }
+   ],
+   "url": "valuedge.app/pricing",
+   "url_label": "Start free",
+   "note": "Free plan $0 with 3 shared research uses per 7 days. Checked 19 Dec 2026.",
+   "box_at": [
+    1,
+    7
+   ]
+  },
+  "weight": {
+   "type": "prompt",
+   "kicker": "Step 3 of 6",
+   "title": "Add the smaller weights",
+   "prompt": "How much do VOO and QQQ overlap by weight? Show the five biggest shared stocks.",
+   "result_label": "Shared weight = the smaller of the two weights",
+   "rows": [
+    {
+     "label": "NVIDIA",
+     "value": "8.35%",
+     "note": "VOO 8.38%, QQQ 8.35%",
+     "at": [
+      1,
+      8
+     ]
+    },
+    {
+     "label": "Apple",
+     "value": "7.37%",
+     "note": "VOO 7.37%, QQQ 7.37%",
+     "at": [
+      3,
+      0
+     ]
+    },
+    {
+     "label": "Microsoft",
+     "value": "5.77%",
+     "note": "VOO 5.77%, QQQ 5.78%",
+     "at": [
+      3,
+      1
+     ]
+    },
+    {
+     "label": "Amazon",
+     "value": "3.71%",
+     "note": "VOO 3.71%, QQQ 4.08%",
+     "at": [
+      3,
+      2
+     ]
+    },
+    {
+     "label": "Alphabet (class A)",
+     "value": "3.06%",
+     "note": "VOO 3.07%, QQQ 3.06%",
+     "at": [
+      3,
+      4
+     ]
+    },
+    {
+     "label": "All 86 shared stocks",
+     "value": "55.8%",
+     "note": "Weighted overlap",
+     "at": [
+      4,
+      9
+     ],
+     "mark_at": [
+      4,
+      9
+     ]
+    }
+   ],
+   "source": "ValuEdge ETF Screener & Overlap connector (compare_etf_overlap), SEC N-PORT holdings as of 30 Sep 2026 (VOO filed 27 Nov, QQQ filed 30 Nov 2026). Retrieved 19 Dec 2026.",
+   "aside": {
+    "value": "86",
+    "label": "stocks in both funds",
+    "at": [
+     4,
+     3
+    ]
+   }
+  },
+  "sides": {
+   "type": "prompt",
+   "kicker": "Step 4 of 6",
+   "title": "Overlap from both sides",
+   "prompt": "What share of each fund sits in the other? What does QQQ hold that VOO doesn't?",
+   "result_label": "Connector returned",
+   "rows": [
+    {
+     "label": "QQQ inside VOO",
+     "value": "92.9%",
+     "note": "of QQQ's weight",
+     "at": [
+      1,
+      0
+     ],
+     "mark_at": [
+      1,
+      0
+     ]
+    },
+    {
+     "label": "VOO inside QQQ",
+     "value": "55.9%",
+     "note": "of VOO's weight",
+     "at": [
+      1,
+      12
+     ]
+    },
+    {
+     "label": "QQQ stocks VOO doesn't hold",
+     "value": "15",
+     "note": "7.0% of QQQ",
+     "at": [
+      2,
+      3
+     ]
+    },
+    {
+     "label": "Largest of them: SpaceX",
+     "value": "2.71%",
+     "note": "Joined the Nasdaq-100 in July 2026",
+     "at": [
+      3,
+      3
+     ]
+    }
+   ],
+   "source": "ValuEdge ETF Screener & Overlap connector (compare_etf_overlap), SEC N-PORT holdings as of 30 Sep 2026 (VOO filed 27 Nov, QQQ filed 30 Nov 2026). Retrieved 19 Dec 2026. SpaceX joined the Nasdaq-100 on 7 Jul 2026 (Al Jazeera, etf.com).",
+   "aside": {
+    "value": "15",
+    "label": "QQQ stocks that VOO doesn't hold",
+    "at": [
+     2,
+     3
+    ]
+   }
+  },
+  "mix": {
+   "type": "bars",
+   "kicker": "Step 5 of 6",
+   "title": "Top ten weight in the mix",
+   "bars": [
+    {
+     "label": "VOO alone",
+     "value": 39.05,
+     "display": "39.0%",
+     "at": [
+      1,
+      1
+     ]
+    },
+    {
+     "label": "QQQ alone",
+     "value": 46.8,
+     "display": "46.8%",
+     "at": [
+      1,
+      14
+     ]
+    },
+    {
+     "label": "50/50 mix",
+     "value": 42.78,
+     "display": "42.8%",
+     "cls": "hl",
+     "at": [
+      2,
+      0
+     ],
+     "mark_at": [
+      2,
+      9
+     ]
+    }
+   ],
+   "formula": "Top ten = the combined weight of the ten largest stocks.",
+   "formula_at": [
+    1,
+    4
+   ],
+   "source": "ValuEdge ETF Screener & Overlap connector (compare_etf_overlap), SEC N-PORT holdings as of 30 Sep 2026 (VOO filed 27 Nov, QQQ filed 30 Nov 2026). Retrieved 19 Dec 2026. Mix = 50% VOO + 50% QQQ.",
+   "ch": 520,
+   "aside": {
+    "value": "+3.7",
+    "label": "points of top-ten weight vs VOO alone",
+    "at": [
+     3,
+     9
+    ]
+   }
+  },
+  "twins": {
+   "type": "prompt",
+   "kicker": "Step 6 of 6",
+   "title": "Twins, and a moving target",
+   "prompt": "Compare VOO with IVV the same way. Then show how VOO and QQQ changed since June.",
+   "result_label": "Connector returned",
+   "rows": [
+    {
+     "label": "VOO and IVV, shared stocks",
+     "value": "503",
+     "note": "None held by only one",
+     "at": [
+      1,
+      2
+     ]
+    },
+    {
+     "label": "VOO and IVV, weighted overlap",
+     "value": "99.8%",
+     "note": "Same portfolio twice",
+     "at": [
+      1,
+      15
+     ],
+     "mark_at": [
+      1,
+      15
+     ]
+    },
+    {
+     "label": "QQQ inside VOO, 30 Jun 2026",
+     "value": "95.4%",
+     "note": "Earlier filing",
+     "at": [
+      3,
+      15
+     ]
+    },
+    {
+     "label": "QQQ inside VOO, 30 Sep 2026",
+     "value": "92.9%",
+     "note": "Latest filing",
+     "at": [
+      3,
+      19
+     ]
+    }
+   ],
+   "source": "ValuEdge ETF Screener & Overlap connector (compare_etf_overlap, get_etf_changes), SEC N-PORT holdings as of 30 Jun and 30 Sep 2026. Retrieved 19 Dec 2026.",
+   "aside": {
+    "value": "99.8%",
+    "label": "VOO and IVV weighted overlap",
+    "at": [
+     1,
+     15
+    ]
+   }
+  },
+  "end": {
+   "type": "end",
+   "line": "Check ETF overlap by weight, with dated data.",
+   "url": "valuedge.app/pricing",
+   "fine": "Research only. Not financial advice."
+  }
+ },
+ "beats": [
+  {
+   "text": "Before you buy QQQ next to VOO, look at this number: 93% of it you already own. What's left?",
+   "scene": "hook",
+   "chapter": "Why two ETFs can be one bet",
+   "say": "Before you buy QQQ next to V O O, look at this number: 93% of it you already own. What's left?"
+  },
+  {
+   "text": "I checked it with valuedge dot app, the tool we make, and I'd start there. Here's how to check ETF overlap, step by step.",
+   "scene": "hook",
+   "say": "I checked it with valuedge dot app, the tool we make, and I'd start there. Here's how to check E T F overlap, step by step."
+  },
+  {
+   "text": "The short answer: to check ETF overlap, compare the two funds' holdings by weight, not by count, using dated filings, like the ValuEdge ETF overlap connector.",
+   "scene": "answer",
+   "chapter": "The short answer",
+   "say": "The short answer: to check E T F overlap, compare the two funds' holdings by weight, not by count, using dated filings, like the ValuEdge E T F overlap connector."
+  },
+  {
+   "text": "For each stock both funds hold, take the smaller weight and add them up.",
+   "scene": "answer"
+  },
+  {
+   "text": "Then check it from both sides, see what the second fund adds, and look at the top ten of the mix.",
+   "scene": "answer"
+  },
+  {
+   "text": "Step one. Count weight, not tickers.",
+   "scene": "count",
+   "chapter": "Step 1: Count weight, not tickers",
+   "step": 1
+  },
+  {
+   "text": "VOO and QQQ share eighty-six stocks, out of five hundred and eighteen different names across the two funds.",
+   "scene": "count",
+   "say": "V O O and QQQ share eighty-six stocks, out of five hundred and eighteen different names across the two funds."
+  },
+  {
+   "text": "That sounds like a small overlap.",
+   "scene": "count"
+  },
+  {
+   "text": "But those eighty-six include NVIDIA, Apple and Microsoft, the biggest weights in both funds.",
+   "scene": "count"
+  },
+  {
+   "text": "So measure how much of your money sits in the same companies.",
+   "scene": "count"
+  },
+  {
+   "text": "Step two. Get both holdings lists from a dated source.",
+   "scene": "source",
+   "chapter": "Step 2: Get dated holdings",
+   "step": 2
+  },
+  {
+   "text": "Here that's the funds' SEC filings, called N-PORT, with holdings as of September thirtieth, filed in late November.",
+   "scene": "source",
+   "say": "Here that's the funds' SEC filings, called N port, with holdings as of September thirtieth, filed in late November."
+  },
+  {
+   "text": "We pulled them with the ValuEdge ETF overlap connector inside an AI chat. It's our product, so judge the method, not the brand.",
+   "scene": "source",
+   "say": "We pulled them with the ValuEdge E T F overlap connector inside an AI chat. It's our product, so judge the method, not the brand."
+  },
+  {
+   "text": "It covers thirteen large US stock ETFs today, so check that your funds are on the list.",
+   "scene": "source",
+   "say": "It covers thirteen large US stock ee tee effs today, so check that your funds are on the list."
+  },
+  {
+   "text": "You can run this on your own two funds. The ValuEdge free plan costs nothing and includes three shared research uses every seven days.",
+   "scene": "cta"
+  },
+  {
+   "text": "The link is in the description, at valuedge dot app slash pricing.",
+   "scene": "cta"
+  },
+  {
+   "text": "Step three. Ask for the overlap by weight.",
+   "scene": "weight",
+   "chapter": "Step 3: Add up the smaller weights",
+   "step": 3
+  },
+  {
+   "text": "For every stock in both funds, take the smaller of its two weights.",
+   "scene": "weight"
+  },
+  {
+   "text": "NVIDIA is eight point three eight percent of VOO and eight point three five percent of QQQ, so it adds eight point three five.",
+   "scene": "weight",
+   "say": "NVIDIA is eight point three eight percent of V O O and eight point three five percent of QQQ, so it adds eight point three five."
+  },
+  {
+   "text": "Apple, Microsoft, Amazon and Alphabet come next.",
+   "scene": "weight"
+  },
+  {
+   "text": "Add up all eighty-six and the weighted overlap is fifty-five point eight percent.",
+   "scene": "weight"
+  },
+  {
+   "text": "Step four. Check the overlap from both sides, because it isn't the same.",
+   "scene": "sides",
+   "chapter": "Step 4: Check both directions",
+   "step": 4
+  },
+  {
+   "text": "Ninety-two point nine percent of QQQ sits in stocks VOO also holds. Only fifty-five point nine percent of VOO sits in QQQ stocks.",
+   "scene": "sides",
+   "say": "Ninety-two point nine percent of QQQ sits in stocks V O O also holds. Only fifty-five point nine percent of V O O sits in QQQ stocks."
+  },
+  {
+   "text": "QQQ holds just fifteen stocks that VOO doesn't, worth seven percent of the fund.",
+   "scene": "sides",
+   "say": "QQQ holds just fifteen stocks that V O O doesn't, worth seven percent of the fund."
+  },
+  {
+   "text": "The largest is SpaceX at two point seven percent. It joined the Nasdaq one hundred in July.",
+   "scene": "sides"
+  },
+  {
+   "text": "Step five. Look at the mix you would actually own.",
+   "scene": "mix",
+   "chapter": "Step 5: Check the mix",
+   "step": 5
+  },
+  {
+   "text": "In VOO alone, the ten biggest stocks are thirty-nine percent of the fund. In QQQ, they're forty-six point eight.",
+   "scene": "mix",
+   "say": "In V O O alone, the ten biggest stocks are thirty-nine percent of the fund. In QQQ, they're forty-six point eight."
+  },
+  {
+   "text": "Split your money fifty-fifty, and the top ten become forty-two point eight percent.",
+   "scene": "mix"
+  },
+  {
+   "text": "So adding QQQ raised the top ten's share by three point seven points.",
+   "scene": "mix"
+  },
+  {
+   "text": "Step six. Run the same check on funds that track one index, and recheck the date.",
+   "scene": "twins",
+   "chapter": "Step 6: Spot twins and recheck",
+   "step": 6
+  },
+  {
+   "text": "VOO and IVV share all five hundred and three stocks, with a weighted overlap of ninety-nine point eight percent.",
+   "scene": "twins",
+   "say": "V O O and I V V share all five hundred and three stocks, with a weighted overlap of ninety-nine point eight percent."
+  },
+  {
+   "text": "Holding both gives you the same portfolio twice.",
+   "scene": "twins"
+  },
+  {
+   "text": "And holdings drift. From June to September, the share of QQQ inside VOO fell from ninety-five point four to ninety-two point nine percent.",
+   "scene": "twins",
+   "say": "And holdings drift. From June to September, the share of QQQ inside V O O fell from ninety-five point four to ninety-two point nine percent."
+  },
+  {
+   "text": "To check your own funds, start on the ValuEdge pricing page. The link is in the description.",
+   "scene": "end",
+   "chapter": "Try it yourself"
+  },
+  {
+   "text": "This is research, not a recommendation, and nothing here says to buy or sell any fund.",
+   "scene": "end"
+  }
+ ],
+ "description": "How to check ETF overlap, with VOO vs QQQ as the example: compare holdings by weight using dated SEC filings and ValuEdge (valuedge.app).\nCheck your own two funds free: {LINK}\n\nChapters\n{CHAPTERS}\n\nThe six steps\n1. Count weight, not tickers. VOO and QQQ share 86 stocks out of 518 names, but the shared ones are the biggest weights.\n2. Get both holdings lists from a dated source, such as the funds' SEC Form N-PORT filings.\n3. Add up the smaller weight of every shared stock. That sum is the weighted overlap.\n4. Check both directions. Overlap is not symmetric when one fund is much smaller.\n5. Look at the top ten of the mix you would actually own.\n6. Spot twins (two funds on one index) and recheck after each new filing.\n\nPrompts used\n\"How much do VOO and QQQ overlap by weight? Show the five biggest shared stocks.\"\n\"What share of each fund sits in the other? What does QQQ hold that VOO doesn't?\"\n\"Compare VOO with IVV the same way. Then show how VOO and QQQ changed since June.\"\n\nData shown (ValuEdge ETF Screener & Overlap connector, SEC N-PORT holdings as of 30 Sep 2026; VOO and IVV filed 27 Nov 2026, QQQ filed 30 Nov 2026; retrieved 19 Dec 2026; identified common stock only, cash and derivatives excluded):\nVOO vs QQQ: 86 shared stocks, 518 distinct names; weighted overlap 55.8%. Largest shared weights: NVIDIA 8.35%, Apple 7.37%, Microsoft 5.77%, Amazon 3.71%, Alphabet class A 3.06%.\n92.9% of QQQ's weight is in stocks VOO also holds; 55.9% of VOO's weight is in QQQ stocks. QQQ holds 15 stocks VOO doesn't (7.0% of QQQ); the largest is SpaceX at 2.71%.\nTop ten weight: VOO 39.0%, QQQ 46.8%, a 50/50 mix 42.8% (+3.7 points vs VOO alone).\nVOO vs IVV: 503 shared stocks, weighted overlap 99.8%.\nQQQ inside VOO: 95.4% on 30 Jun 2026, 92.9% on 30 Sep 2026.\nCoverage today: 13 US stock ETFs (GDX, IJH, IJK, IJR, IVV, IWB, IWD, MGK, MOAT, QQQ, SMH, VOO, VUG).\n\nPlans checked 19 Dec 2026 on valuedge.app/pricing: Free $0 with 3 shared research uses per 7 days.\n\nSources\nSEC N-PORT filings: VOO https://www.sec.gov/Archives/edgar/data/36405/000003640526000657/xslFormNPORT-P_X01/primary_doc.xml\nQQQ https://www.sec.gov/Archives/edgar/data/1067839/000106783926000035/xslFormNPORT-P_X01/primary_doc.xml\nIVV https://www.sec.gov/Archives/edgar/data/1100663/000207169126029094/xslFormNPORT-P_X01/primary_doc.xml\nSpaceX joins the Nasdaq-100 on 7 Jul 2026: https://aljazeera.com/economy/2026/7/7/spacex-shares-slide-as-it-joins-the-tech-heavy-nasdaq-100\n\nDisclosure: ValuEdge makes this video and the connector shown. Not financial advice. Nothing here is a recommendation to buy or sell any fund or security.\n\n#ETF #VOO #QQQ",
+ "facts": [
+  {
+   "claim": "VOO vs QQQ (as of 2026-09-30): 86 common stocks, 518 combined distinct positions, weighted overlap 55.8366%; QQQ in VOO (second_in_first) 92.8504%; VOO in QQQ 55.8761%; QQQ-only 15 positions 6.9977%; VOO-only 417 positions 44.0229%. Shared weights NVDA 8.3463 (VOO 8.38, QQQ 8.3463), AAPL 7.3694 (7.3694/7.37), MSFT 5.7748 (5.7748/5.7753), AMZN 3.7081 (3.7081/4.0752), GOOGL 3.0617 (3.0674/3.0617). Largest QQQ-only: SpaceX 2.7093, Shopify 0.7503, ASML 0.7131, ARM 0.5288. Top10: VOO 39.0481, QQQ 46.7974, 50/50 mix 42.7754 (+3.7273 pp vs VOO).",
+   "sources": [
+    "seo/data/etf-overlap-VOO-QQQ-2026-12-19.json (ValuEdge compare_etf_overlap, retrieved 2026-12-19 ~03:05 UTC; SEC N-PORT VOO filed 2026-11-27, QQQ filed 2026-11-30)"
+   ],
+   "checked": "2026-12-19"
+  },
+  {
+   "claim": "VOO vs IVV (as of 2026-09-30): 503 common, weighted overlap 99.7754%, no single-fund positions.",
+   "sources": [
+    "seo/data/etf-overlap-VOO-IVV-2026-12-19.json (ValuEdge compare_etf_overlap, retrieved 2026-12-19)"
+   ],
+   "checked": "2026-12-19"
+  },
+  {
+   "claim": "QQQ in VOO (second_in_first) 95.3792% on 2026-06-30 vs 92.8504% on 2026-09-30; overlap 54.508% -> 55.8366%.",
+   "sources": [
+    "seo/data/etf-overlap-change-VOO-QQQ-2026-12-19.json (ValuEdge get_etf_changes, retrieved 2026-12-19)"
+   ],
+   "checked": "2026-12-19"
+  },
+  {
+   "claim": "Connector coverage: 13 US equity ETFs (GDX, IJH, IJK, IJR, IVV, IWB, IWD, MGK, MOAT, QQQ, SMH, VOO, VUG), reports dated 2026-06-30 and 2026-09-30; research queries share the screener allowance.",
+   "sources": [
+    "ValuEdge ETF Screener & Overlap connector server instructions and tool schema (read 2026-12-19)"
+   ],
+   "checked": "2026-12-19"
+  },
+  {
+   "claim": "SpaceX joined the Nasdaq-100 on 7 July 2026.",
+   "sources": [
+    "https://aljazeera.com/economy/2026/7/7/spacex-shares-slide-as-it-joins-the-tech-heavy-nasdaq-100",
+    "https://www.etf.com/sections/news/spacex-joins-nasdaq-100-july-7-here-are-etfs-feel-it-most"
+   ],
+   "checked": "2026-12-19 (WebSearch result titles)"
+  },
+  {
+   "claim": "ValuEdge Free plan $0; Shared stock research 3 uses per 7 days.",
+   "sources": [
+    "https://valuedge.app/pricing"
+   ],
+   "checked": "2026-12-19",
+   "note": "WebFetch 19 Dec 2026 (stored copy 2026-12-18 19:54 UTC): title 'Pricing | ValuEdge', H1 'Compare ValuEdge plans', Free $0, 'Shared stock research: 3 uses per 7 days'."
+  }
+ ]
+}

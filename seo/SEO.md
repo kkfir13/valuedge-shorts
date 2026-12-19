@@ -142,6 +142,8 @@ YouTube-SEO skills he supplied (coreyhaines31/marketingskills video, kostja94 yo
   frame. It must not repeat a title word and must read at 168 px wide. Save it as `seo/published/<slug>/thumbnail.jpg` (1280x720) and put its raw GitHub URL in the report so the
   owner can upload it in YouTube Studio.
 - Write for the ear: numbers as words in `text` (the hook may keep one digit, hookscore counts digits), short sentences, every beat ends with . ! or ?
+  Tickers and acronyms Kokoro misreads (VOO -> "voo", IVV -> "iv", ETF -> "etf") get a per-beat `say` respelling
+  ("V O O", "I V V", "E T F", "ee tee effs"); captions and the gate keep `text`. Check with kokoro_onnx Tokenizer().phonemize().
 
 `destination`: the most relevant ValuEdge page for the topic. Verify it with WebFetch before publishing (it must load a
 human-readable page about that feature). Known: `https://valuedge.app/mcp` (connector setup for ChatGPT/Claude).

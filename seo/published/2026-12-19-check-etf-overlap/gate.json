@@ -1,0 +1,78 @@
+{
+ "hook": {
+  "ok": true,
+  "score": 74,
+  "band": "STRONG",
+  "formula": "The Statistic",
+  "parts": {
+   "SPECIFICITY": 74,
+   "ADDRESS": 96,
+   "STAKES": 62,
+   "CURIOSITY": 76,
+   "BREVITY": 100
+  },
+  "text": "Before you buy QQQ next to VOO, look at this number: 93% of it you already own. What's left?"
+ },
+ "package": {
+  "ok": true,
+  "score": 100,
+  "issues": [
+   [
+    "mobile",
+    "a mobile feed shows about \"How to Check ETF Overlap by Weight...\" - check the subject survives"
+   ]
+  ],
+  "good": [
+   "54 characters, inside the 60-character desktop cut",
+   "1 all-caps word for emphasis",
+   "carries a concrete figure (2026)",
+   "thumbnail and title carry different words"
+  ],
+  "thumb": "Already inside"
+ },
+ "queries": {
+  "ok": true,
+  "queries": [
+   "how to check etf overlap",
+   "etf overlap",
+   "voo and qqq overlap"
+  ],
+  "missing": {}
+ },
+ "answer": {
+  "ok": true,
+  "words": 61,
+  "names_subject": true,
+  "starts_s": 16.53
+ },
+ "sources": {
+  "ok": true,
+  "data_scenes": 4,
+  "missing_dated_source": []
+ },
+ "cta": {
+  "ok": true,
+  "link_in_first_300": true,
+  "cta_scenes": [
+   "cta"
+  ],
+  "before_60pct": true
+ },
+ "humanizer": {
+  "ok": true,
+  "hits": []
+ },
+ "claims": {
+  "ok": true,
+  "hits": []
+ },
+ "opening": {
+  "ok": true,
+  "spoken_beat": 1,
+  "spoken_s": 8.674,
+  "answer_names_valuedge": true,
+  "on_screen_early": true,
+  "desc_line1": true
+ },
+ "pass": true
+}

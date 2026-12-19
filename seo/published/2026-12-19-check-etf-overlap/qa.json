@@ -1,0 +1,74 @@
+{
+ "slug": "2026-12-19-check-etf-overlap",
+ "duration_s": 214.13,
+ "size_mb": 12.0,
+ "resolution": "1920x1080",
+ "fps": 30,
+ "lufs": -14.0,
+ "true_peak_dbfs": -1.4,
+ "black_segments": [],
+ "caption_words": 550,
+ "script_words": 550,
+ "chapters": [
+  [
+   "0:00",
+   "Why two ETFs can be one bet"
+  ],
+  [
+   "0:16",
+   "The short answer"
+  ],
+  [
+   "0:38",
+   "Step 1: Count weight, not tickers"
+  ],
+  [
+   "1:00",
+   "Step 2: Get dated holdings"
+  ],
+  [
+   "1:40",
+   "Step 3: Add up the smaller weights"
+  ],
+  [
+   "2:04",
+   "Step 4: Check both directions"
+  ],
+  [
+   "2:32",
+   "Step 5: Check the mix"
+  ],
+  [
+   "2:53",
+   "Step 6: Spot twins and recheck"
+  ],
+  [
+   "3:20",
+   "Try it yourself"
+  ]
+ ],
+ "chapters_ok": true,
+ "title_chars": 54,
+ "keyword_in_description_first_160": true,
+ "description_chars": 3028,
+ "longest_scene_s": 27.8,
+ "thumbnail_offset_ms": 400,
+ "voice": "kokoro af_heart",
+ "link": "https://valuedge.app/pricing?utm_source=youtube&utm_medium=organic_video&utm_campaign=seo_aeo&utm_content=2026-12-19-check-etf-overlap",
+ "mix": {
+  "premix_lufs": -18.26
+ },
+ "gate": {
+  "hook": true,
+  "package": true,
+  "queries": true,
+  "answer": true,
+  "sources": true,
+  "cta": true,
+  "humanizer": true,
+  "claims": true,
+  "opening": true
+ },
+ "hook_score": 74,
+ "pass": true
+}

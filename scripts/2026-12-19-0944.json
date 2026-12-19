@@ -1,0 +1,155 @@
+{
+ "slug": "2026-12-19-0944",
+ "title": "One Bad Harvest",
+ "film": true,
+ "seed": 944,
+ "tempo": 1.05,
+ "voice_label": "eleven:jackson-v4",
+ "theme_kind": "market",
+ "illustrative": "Nervous Ned (the viewer's stand-in), the lemonade kid, the orchard, the apples and every sign and prop are invented illustrations; Benjamin Graham and David Dodd appear as generic cartoon professors in 1930s dress, not likenesses. Numbers come from the sources listed.",
+ "tiktok_beats": [
+  0,
+  2,
+  3,
+  5,
+  6,
+  12,
+  13,
+  14
+ ],
+ "beats": [
+  {
+   "text": "Stocks once crashed by half, and got more expensive."
+  },
+  {
+   "text": "You're Nervous Ned, in two thousand nine."
+  },
+  {
+   "text": "Yet the price-to-earnings ratio hits one hundred twenty-three."
+  },
+  {
+   "text": "Normally, about sixteen."
+  },
+  {
+   "text": "At that price, a lemonade stand takes over a century to repay you."
+  },
+  {
+   "text": "How do crashing stocks get pricier?"
+  },
+  {
+   "text": "In late two thousand eight, America's biggest companies, combined, lost money."
+  },
+  {
+   "text": "You see, a hailstorm flattens your orchard's harvest."
+  },
+  {
+   "text": "Price per apple? Outrageous. Yet the trees are fine."
+  },
+  {
+   "text": "In nineteen thirty-four, Graham and Dodd warned about this."
+  },
+  {
+   "text": "Never judge one year. Average five to ten years."
+  },
+  {
+   "text": "Averaged, stocks cost about thirteen times earnings."
+  },
+  {
+   "text": "Ten years later, the market had quadrupled.",
+   "twist": true
+  },
+  {
+   "text": "The scariest number in market history? Just one bad harvest.",
+   "finale": true
+  },
+  {
+   "text": "Would that number scare you? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The S&P 500 fell 56.8% from its 9 Oct 2007 peak to its 9 Mar 2009 low (close 676.53): 'fallen by more than half'.",
+   "sources": [
+    "https://www.atlantafed.org/cenfis/publications/notesfromthevault/0909",
+    "https://www.financialsense.com/contributors/matthew-kerkhoff/curious-nature-p-e-ratios",
+    "https://www.axios.com/2019/03/09/bull-market-turns-10-today"
+   ]
+  },
+  {
+   "claim": "The S&P 500 trailing P/E (reported earnings) rose above 100 in 2009 and peaked at 123.7 in May 2009, the highest on record.",
+   "sources": [
+    "https://historyofmarket.com/sp500/pe-by-year/",
+    "https://marshall-stevens.com/insights-center/the-sp-500-p-e-ratio-a-historical-perspective/",
+    "https://www.financialsense.com/contributors/matthew-kerkhoff/curious-nature-p-e-ratios",
+    "https://eco3min.fr/en/sp500-pe-ratio-dataset/"
+   ]
+  },
+  {
+   "claim": "The long-run average trailing P/E is about 16 (16.2-16.3, 1871 onward).",
+   "sources": [
+    "https://historyofmarket.com/sp500/pe-by-year/",
+    "https://eco3min.fr/en/sp500-pe-ratio-dataset/"
+   ]
+  },
+  {
+   "claim": "The spike happened because earnings fell faster than prices.",
+   "sources": [
+    "https://www.financialsense.com/contributors/matthew-kerkhoff/curious-nature-p-e-ratios",
+    "https://marshall-stevens.com/insights-center/the-sp-500-p-e-ratio-a-historical-perspective/"
+   ]
+  },
+  {
+   "claim": "In Q4 2008 the S&P 500 companies together posted a net loss (about -$10.3 to -$10.4 a share; about $180 billion combined).",
+   "sources": [
+    "https://ritholtz.com/2009/02/sp-500s-1st-quarterly-loss-ever",
+    "https://www.calculatedriskblog.com/2009/02/s-first-quarter-ever-of-negative.html",
+    "https://www.warc.com/newsandopinion/news/top-500-us-firms-post-landmark-loss/en-gb/24853"
+   ]
+  },
+  {
+   "claim": "Benjamin Graham and David Dodd published Security Analysis in 1934 and argued for averaging a company's earnings over five to ten years rather than one year (Graham: 'five or seven or perhaps ten years').",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Security_Analysis_(book)",
+    "https://en.wikipedia.org/wiki/Shiller_P/E",
+    "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture4.pdf"
+   ]
+  },
+  {
+   "claim": "On ten-year average earnings (cyclically adjusted P/E), stocks were about 13 times earnings in Feb-Mar 2009, below the long-run average of about 16.",
+   "sources": [
+    "https://www.cato.org/commentary/bears-shouldnt-do-math.md",
+    "https://www.crossingwallstreet.com/?p=3871",
+    "https://econbrowser.com/?p=9423"
+   ]
+  },
+  {
+   "claim": "Ten years after the 9 Mar 2009 low, the S&P 500 closed at 2,743.07 (8 Mar 2019), about four times 676.53.",
+   "sources": [
+    "https://archives.lincolndailynews.com/2019/Mar/09/NEWS/business_c.shtml",
+    "https://www.axios.com/2019/03/09/bull-market-turns-10-today",
+    "https://www.euronews.com/business/2019/03/09/graphic-wall-streets-oldest-ever-bull-market-turns-10-years-old"
+   ]
+  }
+ ],
+ "caption": "Stocks once crashed by half and got more expensive.\nSpring 2009: after the S&P 500 had fallen about 57% from its peak, its price-to-earnings ratio hit a record 123, because company profits had briefly collapsed. Benjamin Graham and David Dodd's fix from 1934: average earnings over five to ten years. Measured that way, stocks cost about 13 times earnings, cheaper than usual. Ten years later the index was about four times higher.\n\n#stockmarkethistory #valueinvesting #peratio #investing #longterminvesting #2009\n\nWould that number scare you? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "The 2009 P/E of 123: Why Stocks Looked Most Expensive Right After Crashing",
+ "sources": [
+  "https://historyofmarket.com/sp500/pe-by-year/",
+  "https://marshall-stevens.com/insights-center/the-sp-500-p-e-ratio-a-historical-perspective/",
+  "https://www.financialsense.com/contributors/matthew-kerkhoff/curious-nature-p-e-ratios",
+  "https://eco3min.fr/en/sp500-pe-ratio-dataset/",
+  "https://www.atlantafed.org/cenfis/publications/notesfromthevault/0909",
+  "https://ritholtz.com/2009/02/sp-500s-1st-quarterly-loss-ever",
+  "https://www.calculatedriskblog.com/2009/02/s-first-quarter-ever-of-negative.html",
+  "https://www.warc.com/newsandopinion/news/top-500-us-firms-post-landmark-loss/en-gb/24853",
+  "https://en.wikipedia.org/wiki/Security_Analysis_(book)",
+  "https://en.wikipedia.org/wiki/Shiller_P/E",
+  "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture4.pdf",
+  "https://www.cato.org/commentary/bears-shouldnt-do-math.md",
+  "https://www.crossingwallstreet.com/?p=3871",
+  "https://archives.lincolndailynews.com/2019/Mar/09/NEWS/business_c.shtml",
+  "https://www.axios.com/2019/03/09/bull-market-turns-10-today",
+  "https://www.euronews.com/business/2019/03/09/graphic-wall-streets-oldest-ever-bull-market-turns-10-years-old"
+ ]
+}

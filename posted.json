@@ -5472,5 +5472,52 @@
   "shots": 26,
   "avg_shot_s": 2.2,
   "duration": 57.2
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "2026-12-19-0944",
+  "title": "One Bad Harvest",
+  "story": "Spring 2009: after the S&P 500 fell 56.8% (9 Oct 2007 - 9 Mar 2009, close 676.53), its trailing P/E on reported earnings hit a record 123.7 (May 2009; long-run average ~16) because in Q4 2008 the index's companies, combined, posted a loss; Graham & Dodd (Security Analysis, 1934) said to average earnings over five to ten years, and on ten-year average earnings stocks cost ~13x in Feb-Mar 2009; the index closed at 2,743.07 on 8 Mar 2019 (~4x). Nervous Ned (you), the lemonade kid and the orchard are illustrations. Punch: the scariest number in market history was just one bad harvest.",
+  "theme": "valuation: one bad year of earnings distorts the P/E (Graham & Dodd averaged earnings)",
+  "theme_kind": "market",
+  "hook": "Stocks once crashed by half, and got more expensive.",
+  "sources": [
+   "https://historyofmarket.com/sp500/pe-by-year/",
+   "https://marshall-stevens.com/insights-center/the-sp-500-p-e-ratio-a-historical-perspective/",
+   "https://www.financialsense.com/contributors/matthew-kerkhoff/curious-nature-p-e-ratios",
+   "https://eco3min.fr/en/sp500-pe-ratio-dataset/",
+   "https://www.atlantafed.org/cenfis/publications/notesfromthevault/0909",
+   "https://ritholtz.com/2009/02/sp-500s-1st-quarterly-loss-ever",
+   "https://www.calculatedriskblog.com/2009/02/s-first-quarter-ever-of-negative.html",
+   "https://www.warc.com/newsandopinion/news/top-500-us-firms-post-landmark-loss/en-gb/24853",
+   "https://en.wikipedia.org/wiki/Security_Analysis_(book)",
+   "https://en.wikipedia.org/wiki/Shiller_P/E",
+   "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture4.pdf",
+   "https://www.cato.org/commentary/bears-shouldnt-do-math.md",
+   "https://www.crossingwallstreet.com/?p=3871",
+   "https://archives.lincolndailynews.com/2019/Mar/09/NEWS/business_c.shtml",
+   "https://www.axios.com/2019/03/09/bull-market-turns-10-today",
+   "https://www.euronews.com/business/2019/03/09/graphic-wall-streets-oldest-ever-bull-market-turns-10-years-old"
+  ],
+  "buffer": {
+   "instagram": "6b2641a187352906be0e8e6d",
+   "tiktok": "skipped (08:30 slot, 2 a day)",
+   "youtube": "skipped (08:30 slot, SEO)"
+  },
+  "scheduled": "2026-12-20T08:30:00+02:00",
+  "voice": "eleven:jackson-v4 (ElevenLabs Jackson, eleven_v4; 124/124 words matched)",
+  "cta": "Would that number scare you? Yes or no.",
+  "sets": [
+   "wet 2009 city street at dusk: modern facades, a green NEWS kiosk (STOCKS HALVED / PANIC), lamp posts; frame 0 a giant STOCKS -57% price tag tumbles out of the purple dusk sky onto the sidewalk under a CRASHED... AND PRICIER? title, then flips to a red P/E 123 and swells (arrow up)",
+   "Nervous Ned's 2009 den at night: blue-grey walls, desk with a laptop counter racing 16 -> 123 (S&P 500 P/E RATIO, MAY 2009), a TV with four S&P 500 PROFITS 2008 bars where Q4 plunges below zero (LOSS!), a framed USUAL 16 vs 2009 123 bar chart; Ned with a shaking newspaper ('One twenty-three?!')",
+   "sunny suburban lemonade stand: pink house, white fence, LEMONADE sign, PAYBACK: 123 YEARS card, a YEAR calendar racing 2009 -> 2132; flash to the same stand with the seller aged into a white-moustached old man and white-haired Ned ('Paid in full!')",
+   "apple orchard (analogy): rows of apple trees, golden, then a hailstorm (snow-like hail, lightning) knocking the apples off (SPLAT!), a basket of three apples by an ORCHARD $300,000 sign ($100,000 AN APPLE!), golden again (TREES: FINE); finale a spiky P/E 123 SCARIEST EVER? sign flattened by a giant falling apple (THUD!); calm golden question shot with Ned pointing up",
+   "1934 Columbia lecture room: cream plaster, wood panels, chalkboard EARNINGS: ONE YEAR (crossed out) -> AVERAGE 5-10 YEARS, lectern with SECURITY ANALYSIS · 1934, two generic professors Graham & Dodd ('Careful with one year!')",
+   "deep-green mechanism stage (push-through from the chalkboard): ten year-crates 1999-2008 stacked with apples (2008 nearly empty), a gold 10-YEAR AVERAGE bar, a price tag flipping 123 -> 13 (CHEAPER THAN USUAL); then two price columns 2009 · 677 vs 2019 · 2,743 growing x4"
+  ],
+  "shots": 27,
+  "avg_shot_s": 2.01,
+  "duration_s": 54.366667,
+  "media": "https://raw.githubusercontent.com/kkfir13/valuedge-shorts/media/media/2026-12-19/2026-12-19-0944.mp4"
  }
 ]

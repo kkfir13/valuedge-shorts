@@ -11,5 +11,12 @@
   "story": "Charles Ponzi's 1920 Boston postal-reply-coupon scheme (50% in 45 days) undone by Clarence Barron's coupon count: 160 million needed, ~27,000 existed",
   "theme": "too-good-to-be-true returns / check the arithmetic (investment fraud)",
   "theme_kind": "market"
+ },
+ {
+  "started": "2026-12-19T09:44:00+02:00",
+  "slug": "2026-12-19-0944",
+  "story": "Spring 2009: after stocks fell 57%, the S&P 500 trailing P/E hit a record ~123 (May 2009) because Q4 2008 earnings turned to a loss, while the Graham-Dodd style ten-year-average P/E was ~13; the index quadrupled by 2019",
+  "theme": "valuation: one bad year of earnings distorts the P/E (Graham & Dodd averaged earnings)",
+  "theme_kind": "market"
  }
 ]

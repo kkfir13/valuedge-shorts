@@ -11,5 +11,12 @@
   "story": "Charles Ponzi's 1920 Boston postal-reply-coupon scheme (50% in 45 days) undone by Clarence Barron's coupon count: 160 million needed, ~27,000 existed",
   "theme": "too-good-to-be-true returns / check the arithmetic (investment fraud)",
   "theme_kind": "market"
+ },
+ {
+  "started": "2026-12-19T05:44:00+02:00",
+  "slug": "2026-12-19-0544",
+  "story": "Samuel Insull's Chicago utility pyramid: Insull Utility Investments $30 -> $147 in 1929, throne-shaped Civic Opera opened Nov 4 1929 six days after the crash, receivership April 1932, small investors (many his own customers) lost 700M+ while the power companies kept running",
+  "theme": "stacked leverage / holding-company pyramid: debt paid first, the top share gets nothing",
+  "theme_kind": "market"
  }
 ]

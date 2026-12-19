@@ -1,0 +1,159 @@
+{
+ "slug": "2026-12-19-0544",
+ "title": "The Top Rung",
+ "film": true,
+ "seed": 544,
+ "tempo": 1.05,
+ "voice_label": "eleven:jackson-v4",
+ "theme_kind": "market",
+ "illustrative": "Hazel (the customer-shareholder), the meter man, the bankers, all sets, ladders, signs and props are invented illustrations; Samuel Insull is shown as a generic cartoon executive in period dress, not a likeness. Facts come from the sources listed.",
+ "tiktok_beats": [
+  0,
+  1,
+  5,
+  6,
+  10,
+  11,
+  12,
+  13
+ ],
+ "beats": [
+  {
+   "text": "Your lights stayed on. Your shares still turned to worthless paper."
+  },
+  {
+   "text": "Chicago, nineteen twenty-nine. Samuel Insull runs the city's power."
+  },
+  {
+   "text": "He sells shares to his customers. Like you."
+  },
+  {
+   "text": "His top company's shares leap from thirty dollars to one forty-seven."
+  },
+  {
+   "text": "Six days after the crash, he opens a throne-shaped opera house."
+  },
+  {
+   "text": "By nineteen thirty-two it collapses. Investors lose over seven hundred million dollars."
+  },
+  {
+   "text": "The power plants keep humming. So how did you lose?"
+  },
+  {
+   "text": "You see, picture a ladder on a ladder on a ladder."
+  },
+  {
+   "text": "The bottom wobbles an inch. The top swings a yard."
+  },
+  {
+   "text": "Insull stacked companies on companies, mostly with borrowed money."
+  },
+  {
+   "text": "The power plants sat at the bottom. You sat on top."
+  },
+  {
+   "text": "When it shook, the lenders got paid first.",
+   "twist": true
+  },
+  {
+   "text": "Everyone below you got paid. You were the top rung.",
+   "finale": true
+  },
+  {
+   "text": "Would you climb that ladder? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Samuel Insull (1859-1938), who came to the US in 1881 to work for Thomas Edison, ran Chicago's electric utility (Chicago Edison 1892, Commonwealth Edison 1907) and by the 1920s served millions",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samuel_Insull",
+    "https://www.ebsco.com/research-starters/history/insull-utilities-trusts-collapse",
+    "https://novelinvestor.com/toppling-of-the-insull-pyramid-scheme/"
+   ]
+  },
+  {
+   "claim": "Insull sold stocks and bonds of his companies to his own customers and employees",
+   "sources": [
+    "https://americanheritage.com/fall-samuel-insull",
+    "https://novelinvestor.com/toppling-of-the-insull-pyramid-scheme/",
+    "https://time.com/archive/6820261/power-death-of-an-era"
+   ]
+  },
+  {
+   "claim": "Insull Utility Investments, at the top of the pyramid, opened in 1929 at $30 a share and rose to $147",
+   "sources": [
+    "https://americanheritage.com/fall-samuel-insull",
+    "https://encyclopedia.com/law/law-magazines/samuel-insull-trial-1934",
+    "https://time.com/archive/6749146/business-shaken-empire/"
+   ]
+  },
+  {
+   "claim": "Insull's Civic Opera House opened on November 4, 1929 (with Aida), six days after the October 1929 crash, in a building shaped like a giant throne/chair ('Insull's Throne')",
+   "sources": [
+    "https://www.lyricopera.org/about/history/lyric-opera-house-history/",
+    "https://en.wikipedia.org/wiki/Civic_Opera_House_(Chicago)",
+    "https://en.wikipedia.org/wiki/Samuel_Insull"
+   ]
+  },
+  {
+   "claim": "The Insull empire went into receivership in April 1932; investors' losses estimated at roughly $750-800 million (American Heritage: nearly $800M; TIME 1938: about $750M; trial account: over $700M at Middle West plus $85M at Corporation Securities)",
+   "sources": [
+    "https://americanheritage.com/fall-samuel-insull",
+    "https://time.com/archive/6820261/power-death-of-an-era",
+    "https://encyclopedia.com/law/law-magazines/samuel-insull-trial-1934",
+    "https://novelinvestor.com/toppling-of-the-insull-pyramid-scheme/"
+   ]
+  },
+  {
+   "claim": "Shareholders were left with worthless paper (600,000 shareholders' savings wiped out)",
+   "sources": [
+    "https://www.pbs.org/greatprojects/interviews/platt_5.html",
+    "https://en.wikipedia.org/wiki/Samuel_Insull"
+   ]
+  },
+  {
+   "claim": "The operating utilities kept running: after reorganization Middle West still had 44 active subsidiaries serving 2,100 communities; Commonwealth Edison continued",
+   "sources": [
+    "https://time.com/archive/6755845/business-finance-after-insull",
+    "https://www.pbs.org/greatprojects/interviews/platt_5.html",
+    "https://en.wikipedia.org/wiki/Samuel_Insull"
+   ]
+  },
+  {
+   "claim": "The structure was a pyramid of holding companies several layers deep, each holding the stock of the companies below, highly leveraged and financed almost totally with borrowed money",
+   "sources": [
+    "https://americanheritage.com/fall-samuel-insull",
+    "https://novelinvestor.com/toppling-of-the-insull-pyramid-scheme/",
+    "https://time.com/archive/6749146/business-shaken-empire/"
+   ]
+  },
+  {
+   "claim": "Lenders were paid first: in the Middle West reorganization banks got 1,710,000 and bondholders 1,290,000 of the 3,300,000 new shares, stockholders about 300,000",
+   "sources": [
+    "https://time.com/archive/6755845/business-finance-after-insull",
+    "https://www.pbs.org/greatprojects/interviews/platt_5.html"
+   ]
+  },
+  {
+   "claim": "Ladder analogy (bottom wobbles an inch, top swings a yard) is an illustrative everyday analogy for stacked leverage, not a historical fact",
+   "sources": []
+  }
+ ],
+ "caption": "Your lights stayed on. Your shares still turned to worthless paper.\nChicago, 1929: Samuel Insull's top company jumped from $30 to $147 a share, and six days after the crash he opened a throne-shaped opera house. By 1932 his stack of companies owning companies, bought mostly with borrowed money, had collapsed. Investors lost over $700 million, while the power companies kept running.\n\n#stockmarkethistory #leverage #investing #longterminvesting #valueinvesting #1929\n\nWould you climb that ladder? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Insull's 1929 Stock Pyramid: Why Shares Died While the Power Plants Kept Running",
+ "sources": [
+  "https://americanheritage.com/fall-samuel-insull",
+  "https://encyclopedia.com/law/law-magazines/samuel-insull-trial-1934",
+  "https://www.lyricopera.org/about/history/lyric-opera-house-history/",
+  "https://en.wikipedia.org/wiki/Civic_Opera_House_(Chicago)",
+  "https://en.wikipedia.org/wiki/Samuel_Insull",
+  "https://time.com/archive/6820261/power-death-of-an-era",
+  "https://time.com/archive/6755845/business-finance-after-insull",
+  "https://time.com/archive/6749146/business-shaken-empire/",
+  "https://www.pbs.org/greatprojects/interviews/platt_5.html",
+  "https://novelinvestor.com/toppling-of-the-insull-pyramid-scheme/",
+  "https://www.ebsco.com/research-starters/history/insull-utilities-trusts-collapse"
+ ]
+}

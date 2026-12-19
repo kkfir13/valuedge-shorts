@@ -5429,5 +5429,48 @@
   "avg_shot_s": 2.06,
   "duration_s": 55.566667,
   "tiktok_cut": "out/2026-12-19-0144_tt.mp4, 34.3 s (beats 0, 2-3, 9-14)"
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "2026-12-19-0544",
+  "title": "The Top Rung",
+  "yt_title": "Insull's 1929 Stock Pyramid: Why Shares Died While the Power Plants Kept Running",
+  "story": "Samuel Insull's Chicago utility pyramid: he sold shares to his own customers and employees; Insull Utility Investments (top of the pyramid) opened in 1929 at $30 and rose to $147; his throne-shaped Civic Opera House opened Nov 4 1929, six days after the crash; receivership April 1932, investors lost an estimated $750-800M while the operating utilities kept running; holding companies stacked on holding companies, financed mostly with borrowed money, so lenders were paid first",
+  "theme": "stacked leverage / holding-company pyramid: debt paid first, the top share gets nothing",
+  "theme_kind": "market",
+  "hook": "Your lights stayed on. Your shares still turned to worthless paper.",
+  "sources": [
+   "https://americanheritage.com/fall-samuel-insull",
+   "https://encyclopedia.com/law/law-magazines/samuel-insull-trial-1934",
+   "https://www.lyricopera.org/about/history/lyric-opera-house-history/",
+   "https://en.wikipedia.org/wiki/Civic_Opera_House_(Chicago)",
+   "https://en.wikipedia.org/wiki/Samuel_Insull",
+   "https://time.com/archive/6820261/power-death-of-an-era",
+   "https://time.com/archive/6755845/business-finance-after-insull",
+   "https://time.com/archive/6749146/business-shaken-empire/",
+   "https://www.pbs.org/greatprojects/interviews/platt_5.html",
+   "https://novelinvestor.com/toppling-of-the-insull-pyramid-scheme/",
+   "https://www.ebsco.com/research-starters/history/insull-utilities-trusts-collapse"
+  ],
+  "buffer": {
+   "instagram": "6b2608d5d0c4ec9f2a3795c6",
+   "tiktok": "6b2608d5a35e6e409d9dd746 (30 s cut, 34.3 s)",
+   "youtube": "skipped (00:30 slot)"
+  },
+  "scheduled": "2026-12-20T00:30:00+02:00",
+  "retry": null,
+  "voice": "eleven:jackson-v4 (transcript matched 139/139 words; first take regenerated once after it ran 63.6 s)",
+  "cta": "Would you climb that ladder? Yes or no.",
+  "sets": [
+   "1929 Chicago night street under power lines: lit shop fronts (HOTEL, RADIO, THEATRE...), wooden poles with two wires, lamp posts; frame 0 a glowing spark races down the wire toward camera and the lamps pop on one by one under a LIGHTS ON. SHARES GONE. title; a POWER switch box Insull throws; Hazel under a lamp with her INSULL UTILITY INVESTMENTS certificate stamped WORTHLESS",
+   "Hazel's front porch: yellow victorian house, ELECTRIC meter by the door, picket fence; a capped salesman offers a share ('Shares, ma'am?')",
+   "1920s parlour: green wallpaper, radio cabinet, floor lamp, armchair, a giant PRICE PER SHARE gauge racing $30 -> $147 (golden), then slamming to $0 in storm light as the HOME picture falls (1932, bills fly out the window)",
+   "the throne-shaped Civic Opera House at sunset: tall central tower with two lower wings, colonnade, CIVIC OPERA · AIDA bulb sign, red carpet, Insull in a top hat and a guest ('Bravo!'), 6 DAYS AFTER THE CRASH / NOV 4, 1929",
+   "golden back yard (analogy): meadow, house side, fence, a ladder on a ladder on a ladder; the bottom wobbles 1 INCH, Hazel swings 1 YARD at the top ('Whoa!'); calm golden question shot with the ladders lying in the grass",
+   "crimson stage (mechanism, push-through): companies stacked on companies (POWER PLANTS with glowing bulbs, HOLDING CO., HOLDING CO., gold YOUR SHARES on top) with LOAN bags; bowler-hatted bankers on the ledges catch the coins (LENDERS FIRST); payoff: the YOUR SHARES tier snaps off and drops with Hazel on 'rung.' (CRASH!)"
+  ],
+  "shots": 26,
+  "avg_shot_s": 2.2,
+  "duration": 57.2
  }
 ]

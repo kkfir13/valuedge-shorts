@@ -1,0 +1,128 @@
+{
+ "slug": "2026-12-19-0144",
+ "title": "Where Are the Customers' Yachts?",
+ "film": true,
+ "seed": 144,
+ "tempo": 1.05,
+ "voice_label": "eleven:jackson-v4",
+ "theme_kind": "market",
+ "illustrative": "The visitor (Cousin Clem), the guides, the cyclist and all sets, boats, signs and props are invented illustrations of the old joke and of the SEC example; Fred Schwed is shown as a generic cartoon writer, not a likeness. Facts come from the sources listed.",
+ "tiktok_beats": [
+  0,
+  2,
+  3,
+  5,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "beats": [
+  {
+   "text": "A one percent fee can quietly cost you a small yacht."
+  },
+  {
+   "text": "You're a visitor in old New York, walked down to the Battery."
+  },
+  {
+   "text": "Yachts bob in the harbor. The bankers' and brokers', your guide beams."
+  },
+  {
+   "text": "So you ask: where are the customers' yachts?"
+  },
+  {
+   "text": "Fred Schwed, a trader burned in nineteen twenty-nine, made it his book's title in nineteen forty."
+  },
+  {
+   "text": "So where did the yachts go?"
+  },
+  {
+   "text": "You see, a fee is a slow leak in your tire."
+  },
+  {
+   "text": "Fine every day, until you're riding on the rim."
+  },
+  {
+   "text": "The Securities and Exchange Commission ran the numbers."
+  },
+  {
+   "text": "A hundred thousand dollars, four percent a year, twenty years."
+  },
+  {
+   "text": "A quarter percent fee leaves about two hundred eight thousand."
+  },
+  {
+   "text": "One percent leaves about one hundred seventy-nine."
+  },
+  {
+   "text": "Almost thirty thousand gone. You never got a bill.",
+   "twist": true
+  },
+  {
+   "text": "The customers' yachts were there all along. Somebody else was sailing them.",
+   "finale": true
+  },
+  {
+   "text": "Do you know your fund's fee? Yes or no.",
+   "cta": true
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Fred Schwed Jr.'s book 'Where Are the Customers' Yachts? or A Good Hard Look at Wall Street' was published in 1940 (Simon & Schuster, New York)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fred_Schwed",
+    "https://rpc.cfainstitute.org/en/research/financial-analysts-journal/1979/where-are-the-customers-yachts",
+    "https://novelinvestor.com/fred-schwed-jr-the-dream-market"
+   ]
+  },
+  {
+   "claim": "The book opens with an old anecdote: an out-of-town visitor shown the New York financial district; at the Battery a guide points at yachts at anchor, 'those are the bankers' and brokers' yachts'; the visitor asks 'Where are the customers' yachts?'",
+   "sources": [
+    "https://rpc.cfainstitute.org/en/research/financial-analysts-journal/1979/where-are-the-customers-yachts",
+    "https://mitpressbookstore.mit.edu/book/9780471770893"
+   ]
+  },
+  {
+   "claim": "The joke is older than the book: printed in 1885 (Forest and Stream) as a quip of Wall Street wit W. R. Travers at Newport; told as an old story ('long ago')",
+   "sources": [
+    "https://barrypopik.com/blog/where_are_the_customers_yachts",
+    "https://novelinvestor.com/fred-schwed-jr-the-dream-market"
+   ]
+  },
+  {
+   "claim": "Schwed was a Wall Street stock broker/professional trader who lost heavily (much of his wealth) in the 1929 crash",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fred_Schwed",
+    "https://mitpressbookstore.mit.edu/book/9780471770893"
+   ]
+  },
+  {
+   "claim": "SEC investor bulletin 'How Fees and Expenses Affect Your Investment Portfolio' (SEC Pub. No. 164, 2/14): $100,000 growing 4% a year for 20 years ends at about $208,000 with a 0.25% annual fee and about $179,000 with a 1% annual fee (difference about $29,000, 'almost thirty thousand'); own check: 100,000x1.0375^20 = 208,815, 100,000x1.03^20 = 180,611",
+   "sources": [
+    "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated",
+    "https://www.sec.gov/investor/alerts/ib_fees_expenses.pdf"
+   ]
+  },
+  {
+   "claim": "Ongoing fund fees (expense ratios) are deducted from the fund's assets, not billed to the investor separately",
+   "sources": [
+    "https://www.investor.gov/introduction-investing/getting-started/understanding-fees",
+    "https://www.sec.gov/investor/alerts/ib_fees_expenses.pdf"
+   ]
+  }
+ ],
+ "caption": "A 1% fee can quietly cost you a small yacht.\nAn old Wall Street joke: a visitor is shown the bankers' and brokers' yachts and asks, \"Where are the customers' yachts?\" Fred Schwed, a trader burned in 1929, made it the title of his 1940 book.\nThe SEC's own example: $100,000 at 4% a year for 20 years ends near $208,000 with a 0.25% fee, and near $179,000 with a 1% fee.\n\n#investing #fees #indexfunds #longterminvesting #stockmarkethistory #personalfinance\n\nDo you know your fund's fee? Yes or no.\nNot financial advice. Stories for long-term investors. valuedge.app",
+ "yt_title": "Where Are the Customers' Yachts? How a 1% Fee Eats Almost $30,000 (SEC Math)",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fred_Schwed",
+  "https://rpc.cfainstitute.org/en/research/financial-analysts-journal/1979/where-are-the-customers-yachts",
+  "https://mitpressbookstore.mit.edu/book/9780471770893",
+  "https://barrypopik.com/blog/where_are_the_customers_yachts",
+  "https://novelinvestor.com/fred-schwed-jr-the-dream-market",
+  "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated",
+  "https://www.sec.gov/investor/alerts/ib_fees_expenses.pdf"
+ ]
+}

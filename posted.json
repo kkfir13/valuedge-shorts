@@ -5389,5 +5389,45 @@
   "avg_shot_s": 2.0,
   "duration_s": 56.133333,
   "tiktok_cut": "not made (08:30 slot gets no TikTok)"
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "2026-12-19-0144",
+  "title": "Where Are the Customers' Yachts?",
+  "yt_title": "Where Are the Customers' Yachts? How a 1% Fee Eats Almost $30,000 (SEC Math)",
+  "story": "Fred Schwed Jr.'s 'Where Are the Customers' Yachts?' (Simon & Schuster, 1940; Schwed a trader who lost heavily in 1929): the old joke (printed 1885 as W. R. Travers's quip; Schwed's version at the Battery: a visitor shown the bankers' and brokers' yachts asks where the customers' yachts are) + SEC Investor Bulletin fee example: $100,000 at 4%/yr for 20 years ends ~$208,000 with a 0.25% fee vs ~$179,000 with a 1% fee (~$29,000 less)",
+  "theme": "fees / costs compound against you (where the customers' yachts went)",
+  "theme_kind": "market",
+  "hook": "A one percent fee can quietly cost you a small yacht.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fred_Schwed",
+   "https://rpc.cfainstitute.org/en/research/financial-analysts-journal/1979/where-are-the-customers-yachts",
+   "https://mitpressbookstore.mit.edu/book/9780471770893",
+   "https://barrypopik.com/blog/where_are_the_customers_yachts",
+   "https://novelinvestor.com/fred-schwed-jr-the-dream-market",
+   "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated",
+   "https://www.sec.gov/investor/alerts/ib_fees_expenses.pdf"
+  ],
+  "buffer": {
+   "instagram": "6b25cffc0f5247b3d5a02ac7",
+   "tiktok": "6b25cffdf769fff115179968 (30 s cut, 34.3 s)",
+   "youtube": "skipped (YouTube takes one upload a day, SEO has it)"
+  },
+  "scheduled": "2026-12-19T16:30:00+02:00",
+  "retry": null,
+  "voice": "ElevenLabs Jackson eleven_v4 (tempo 1.05), transcript matched 150/150 words",
+  "cta": "Do you know your fund's fee? Yes or no.",
+  "sets": [
+   "the Battery promenade at golden hour, dusk and sunset: stone seawall, iron railing, lamp posts, THE BATTERY sign, a fleet of cartoon yachts (GOLDEN BULL, FAT COMMISSION, EASY MONEY...), an empty red CUSTOMERS buoy, a far green statue; frame 0 a yacht named YOUR 1% FEE charges at the camera under a WHO GOT THE YACHT? title; finale the yacht renamed CUSTOMERS' MONEY sails past with the top-hatted guide at the helm and its wake splashes Clem (SPLASH!); calm golden question shot",
+   "1929 brokerage office: green wallpaper, STOCKS · OCTOBER 1929 price board crashing, glass-dome ticker machine with tape on the floor, danger-light smash",
+   "1940 bookshop: book walls, NEW BOOKS · 1940 sign, big blue cover WHERE ARE THE CUSTOMERS' YACHTS? with a yacht drawing, stacks on a table",
+   "brick street (analogy): Clem's maroon car, the rear tyre's slow leak (SSSS...), DAY 1 / DAY 300: FINE, the car drops onto the rim (KLUNK!)",
+   "marble government office: SECURITIES AND EXCHANGE COMMISSION plaque, clerks in green visors, a giant adding machine whose paper tape shoots up (CRUNCH!)",
+   "teal night stage (mechanism, push-through): two gold money towers on pedestals (0.25% FEE / 1% FEE) growing from $100,000 to $208,000 and $179,000 under a YEAR 0-20 board, fee taps, a pipe pouring coins into a toy yacht labelled FEES (ALMOST $30,000), Clem with NO BILL"
+  ],
+  "shots": 27,
+  "avg_shot_s": 2.06,
+  "duration_s": 55.566667,
+  "tiktok_cut": "out/2026-12-19-0144_tt.mp4, 34.3 s (beats 0, 2-3, 9-14)"
  }
 ]
